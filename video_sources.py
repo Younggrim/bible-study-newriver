@@ -160,6 +160,8 @@ DROP_VIDEO_IDS = {
     "Dub6b8BhM0w": "The Chosen 'Am I Too Nice to Judas?' -- behind the scenes, not teaching",
     "d7TzSZmMJ6w": "The Chosen 'Making the Crucifixion' -- behind the scenes, not teaching",
     "Ea5m4qqg-wI": "The Chosen 'TEAL TUESDAY LIVE' -- live show, not teaching",
+    "rSFHnN7wByw": "Give Me an Answer 'Atheist Thinks Christianity Is Just A Story' -- no passage",
+    "YopKLIoAsfs": "SpokenGospel 'What's Next for Spoken Gospel in 2027' -- channel update, not teaching",
 }
 
 FACADE_OPEN = '<div class="yt-facade"'
