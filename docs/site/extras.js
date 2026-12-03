@@ -333,6 +333,14 @@
     }
 
     /* ---------------- 5. Export my study ---------------- */
+    // The memory page (memory.html) keeps its verses as an object keyed by id,
+    // { version, verses: { id: verse }, deleted: { id: 1 } }. Accept a list too.
+    function memoryVerses(mem) {
+        var vs = mem && mem.verses, gone = (mem && mem.deleted) || {};
+        var list = Array.isArray(vs) ? vs : Object.keys(vs || {}).map(function (k) { return vs[k]; });
+        return list.filter(function (v) { return v && !v.deleted && !gone[v.id]; });
+    }
+
     function exportStudy() {
         var notes = load(NOTES, {}), marks = load('bs-marks', {}), mem = load('memory-verses-v1', {});
         var nl = Object.keys(notes).map(function (k) { return notes[k]; }).filter(function (n) { return n && !n.deleted && (n.body || '').trim(); })
@@ -352,7 +360,7 @@
         var order = {}; document.querySelectorAll('#bookSelect option').forEach(function (o, i) { order[o.value] = i; });
         var byRef = function (a, b) { return ((order[a.b] || 0) - (order[b.b] || 0)) || (a.ch - b.ch) || (a.v - b.v); };
         hl.sort(byRef); bm.sort(byRef);
-        var mv = (mem.verses || []).filter(function (v) { return v && !v.deleted; });
+        var mv = memoryVerses(mem);
         var when = new Date().toLocaleDateString(undefined, { year: 'numeric', month: 'long', day: 'numeric' });
         var h = '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>My Bible Study — ' + esc(when) + '</title>'
             + '<style>body{font:15px/1.6 Georgia,serif;color:#222;max-width:720px;margin:24px auto;padding:0 18px}h1{font:700 1.5rem Helvetica,Arial,sans-serif;margin:0}h2{font:700 1.1rem Helvetica,Arial,sans-serif;border-bottom:2px solid #8b3a2a;padding-bottom:4px;margin:28px 0 10px;color:#8b3a2a}'
@@ -392,7 +400,7 @@
     function shareDueDates() {
         if (!('caches' in window)) return;
         var mem = load('memory-verses-v1', {});
-        var list = (mem.verses || []).filter(function (v) { return v && !v.deleted && v.stage === 'review' && v.due; })
+        var list = memoryVerses(mem).filter(function (v) { return v.stage === 'review' && v.due; })
             .map(function (v) { return { ref: v.ref, due: v.due }; });
         caches.open('bs-reminders').then(function (c) {
             return c.put('/__memory-due', new Response(JSON.stringify({ on: memoryOn(), verses: list }), { headers: { 'Content-Type': 'application/json' } }));
@@ -523,9 +531,13 @@
     }
 
     /* ---------------- wire up ---------------- */
-    function chapterBits() { resumeTags(); noteButtons(); }
-    chapterBits(); offlineCard(); exportButton(); memoryToggle(); shareDueDates();
-    if (CH) audioTab(CH[1] + CH[2]);
+    // Each feature on its own: one that fails on someone's saved data must not
+    // stop the rest (a bad memory-verse shape once kept the Audio tab away).
+    function safely(fn) { try { fn(); } catch (e) { if (window.console) console.error(e); } }
+    function chapterBits() { safely(resumeTags); safely(noteButtons); }
+    chapterBits();
+    [offlineCard, exportButton, memoryToggle, shareDueDates].forEach(safely);
+    if (CH) safely(function () { audioTab(CH[1] + CH[2]); });
     // Continuous play brought the next chapter into this page: give it its own Audio tab.
     window.addEventListener('bible-chapter', function (e) { audioTab(e.detail && e.detail.page); });
     // videos (including New River's sermon overlay) can arrive after load
