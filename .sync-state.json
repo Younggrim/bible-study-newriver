@@ -1,6 +1,6 @@
 {
-  "upstream_commit": "0d0b23a6289844bcb8f689e037f27a54e156d5e4 Audio tab on chapter pages: listen, teaching links, sermons (#97)",
+  "upstream_commit": "2c916dfb87bba3c0e975ada29fbda609ede26edd Fix: Audio tab missing for anyone with memory verses",
   "upstream_fingerprints": {},
   "style_css_v": "fe7cadbc",
-  "script_js_v": "56520094"
+  "script_js_v": "ef379c62"
 }
