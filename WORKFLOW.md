@@ -1431,8 +1431,8 @@ grouping was removed). The HTML is unchanged: every page still carries its `tab-
 `tab-reflection` panes and their buttons, so every script above still finds them.
 `setupChapterTabs()` in `site/script.js` orders buttons and panes at run time:
 
-Summary, Authorship & Background, Map & Geography, Deep Dive, Commentary, Videos, Articles,
-Reflection, Notes
+Summary, Authorship & Background, Map & Geography, Deep Dive, Commentary, Videos, Audio,
+Articles, Reflection, Notes
 
 Summary opens by default. Map (`mapgeo.js`) and Notes (`chapter-notes.js`) add their tabs
 later, and an observer keeps the order. **Every chapter shows a Deep Dive tab**: where no
@@ -1446,6 +1446,24 @@ Commentary pane's links serve as its sources. Format, sources and copyright rule
 `deepdives/README.md`, and the order to write them in is `deepdives/QUEUE.txt`.
 `python3 add_deep_dives.py --check` reports coverage. The `tab.deepdive` label is in `i18n_strings.py`
 (`tab.study` and `tab.reflect` are left over from the grouping and unused).
+
+### The Audio tab
+
+Added at run time by `site/extras.js` (Dec 2026), so no chapter HTML carries it. Top to
+bottom: the chapter's Listen player (a button that presses audio.js's own player through
+`window.BibleAudio`, so iOS keeps its one `<audio>` element and the lock-screen controls),
+up to four "Teaching on this chapter" rows that open on Blue Letter Bible (Guzik, Ries,
+McGee, Courson, Chuck Smith, in that order), a "More teachers on Blue Letter Bible" link,
+a SermonAudio row, and the credit line.
+
+A teacher's row shows only where BLB has that teacher's audio for the chapter. Coverage is
+data in `build_audio_teachers.py`, which writes `docs/site/audio-teachers.json`; the sync
+copies the JSON like any other site file. Rows link to the teacher's BLB book page, the
+deepest stable page (BLB's per-chapter links point at Bible text, not the teaching).
+
+**Links only.** Never download, proxy, rehost or play BLB or SermonAudio MP3s in the site's
+player, and never link Enduring Word, Thru the Bible or Searchlight MP3s directly; that
+needs permission that has not been asked for.
 
 ## Deploys
 

@@ -20,7 +20,14 @@
      6. Memory reminder a "Remind me when memory verses are due" switch with the
                         other reminders on the devotional page. Due dates are
                         copied into the 'bs-reminders' cache for sw.js, which
-                        adds a notification to the daily reminder push.        */
+                        adds a notification to the daily reminder push.
+     7. Audio tab       on chapter pages: the chapter's own Listen player
+                        (audio.js, the same single <audio> element), then
+                        "Teaching on this chapter" rows that open on Blue
+                        Letter Bible, a SermonAudio row and the credits.
+                        Teacher coverage is data, site/audio-teachers.json,
+                        built by build_audio_teachers.py. LINKS ONLY: never
+                        play, proxy or rehost BLB or SermonAudio MP3s here.  */
 (function () {
     'use strict';
 
@@ -406,9 +413,121 @@
         new MutationObserver(function () { lab.style.display = plan.style.display; }).observe(plan, { attributes: true, attributeFilter: ['style'] });
     }
 
+    /* ---------------- 7. Audio tab ---------------- */
+    var AUDIO_DATA = null;
+    function audioData() {
+        if (!AUDIO_DATA) AUDIO_DATA = fetch('site/audio-teachers.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+        return AUDIO_DATA;
+    }
+    var SVG = function (d) { return '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + d + '</svg>'; };
+    var ICON_PHONES = SVG('<path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4.5" height="7" rx="1.5"/><rect x="16.5" y="14" width="4.5" height="7" rx="1.5"/>');
+    var ICON_MIC = SVG('<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/>');
+    var ICON_OUT = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>';
+    css = ''
+        + '.ba-sec{margin:0 0 22px}'
+        + '.ba-sec h4{font:600 .78rem Inter,-apple-system,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--text-faint);margin:0 0 10px}'
+        + '.ba-listen{display:flex;align-items:center;gap:14px;padding:14px;border:1px solid var(--border-light);border-radius:12px;background:var(--bg-tint-2)}'
+        + '.ba-play{flex:none;width:52px;height:52px;border-radius:50%;border:none;background:var(--accent-link);color:#fff;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;font-size:1.1rem}'
+        + '.ba-play:focus-visible,.ba-row:focus-visible{outline:2px solid var(--accent-link);outline-offset:2px}'
+        + '.tab-content .ba-listen p{margin:0;font:.85rem/1.5 Inter,-apple-system,sans-serif;color:var(--text-secondary)}'
+        + '.ba-listen strong{display:block;font-size:.98rem;color:var(--ink-deep)}'
+        + '.ba-rows{display:flex;flex-direction:column;gap:8px}'
+        + '.tab-content a.ba-row{display:flex;align-items:center;gap:12px;min-height:56px;padding:10px 14px;border:1px solid var(--border-light);border-radius:10px;background:var(--bg-card);color:var(--ink-deep);text-decoration:none;-webkit-tap-highlight-color:transparent}'
+        + '.tab-content a.ba-row:hover{background:var(--bg-secondary);border-color:var(--border-medium)}'
+        + '.ba-row .ba-ic{flex:none;color:var(--accent-link);display:inline-flex}'
+        + '.ba-row .ba-tx{flex:1;min-width:0;font-family:Inter,-apple-system,sans-serif}'
+        + '.ba-row .ba-tx b{display:block;font-size:.95rem;font-weight:600;color:var(--ink-deep)}'
+        + '.ba-row .ba-tx span{display:block;font-size:.78rem;line-height:1.4;color:var(--text-faint)}'
+        + '.ba-row .ba-out{flex:none;color:var(--text-faint);display:inline-flex}'
+        + '.tab-content a.ba-more{display:inline-flex;align-items:center;gap:6px;margin:12px 0 0;font:600 .85rem Inter,-apple-system,sans-serif;color:var(--accent-link);text-decoration:none}'
+        + '.tab-content p.ba-cap{margin:6px 0 0;font:.75rem Inter,-apple-system,sans-serif;color:var(--text-faint)}'
+        + '.tab-content p.ba-credit{margin:26px 0 0;padding-top:12px;border-top:1px solid var(--rule-soft);font:.75rem/1.6 Inter,-apple-system,sans-serif;color:var(--text-faint)}'
+        + '.tab-content .ba-credit a{color:inherit}';
+    document.head.appendChild(el('style', { text: css }));
+
+    function linkRow(href, icon, title, sub, label) {
+        var a = el('a', { class: 'ba-row', href: href, target: '_blank', rel: 'noopener', 'aria-label': label || (title + ', ' + sub + ' (opens in a new tab)') });
+        a.innerHTML = '<span class="ba-ic">' + icon + '</span><span class="ba-tx"><b>' + esc(title) + '</b><span>' + esc(sub) + '</span></span><span class="ba-out">' + ICON_OUT + '</span>';
+        return a;
+    }
+    function teachersFor(data, slug, ch) {
+        var out = [];
+        (data.teachers || []).forEach(function (t) {
+            var b = t.books[slug];
+            if (!b || (b.only && b.only.indexOf(ch) < 0) || (b.x && b.x.indexOf(ch) >= 0)) return;
+            out.push({ t: t, url: b.u });
+        });
+        return out.slice(0, 4);
+    }
+    function syncListenButton(btn, st) {
+        st = st || (window.BibleAudio ? window.BibleAudio.state() : 'idle');
+        var lab = st === 'playing' ? 'Pause' : st === 'paused' ? 'Resume' : st === 'loading' ? 'Loading…' : 'Listen';
+        btn.innerHTML = '<i class="fas ' + (st === 'playing' ? 'fa-pause' : st === 'loading' ? 'fa-spinner fa-spin' : 'fa-play') + '" aria-hidden="true"></i>';
+        btn.setAttribute('aria-label', lab + ' to this chapter');
+        btn.title = lab;
+    }
+    window.addEventListener('bible-audio-state', function (e) {
+        document.querySelectorAll('.ba-play').forEach(function (b) { syncListenButton(b, e.detail && e.detail.state); });
+    });
+
+    function audioTab(page) {
+        var m = /^([1-3]?[a-z]+?)(\d+)$/.exec(page || '');
+        var bar = document.querySelector('.study-tabs'), summary = document.getElementById('tab-summary');
+        if (!m || !bar || !summary || document.getElementById('tab-audio')) return;
+        var slug = m[1], ch = parseInt(m[2], 10);
+        bar.appendChild(el('div', { class: 'study-tab', 'data-tab': 'audio', text: 'Audio' }));
+        var pane = el('div', { class: 'tab-content', id: 'tab-audio' });
+        summary.parentNode.insertBefore(pane, summary.nextElementSibling);   // orderChapterTabs() moves it into place
+        audioData().then(function (data) {
+            var info = data && data.books && data.books[slug];
+            var ref = (slug === 'psalms' ? 'Psalm' : bookName(slug)) + ' ' + ch;
+            pane.append(el('h3', { text: 'Audio' }));
+
+            // 1. Listen: the page's one player (audio.js); this button presses it.
+            var listen = el('div', { class: 'ba-sec' }, [el('h4', { text: 'Listen to the chapter' })]);
+            var box = el('div', { class: 'ba-listen' });
+            var btn = el('button', { class: 'ba-play', type: 'button' });
+            syncListenButton(btn);
+            btn.addEventListener('click', function () { if (window.BibleAudio) window.BibleAudio.toggle(); });
+            var txt = el('p');
+            txt.innerHTML = '<strong>' + esc(ref) + '</strong>Reads the chapter aloud in the translation you’re viewing. Speed and continuous play are just above the chapter text.';
+            box.append(btn, txt);
+            listen.append(box);
+            pane.append(listen);
+            if (!info) return;
+
+            // 2. Teaching: links out to Blue Letter Bible, never played here.
+            var teach = el('div', { class: 'ba-sec' }, [el('h4', { text: 'Teaching on this chapter' })]);
+            var rows = el('div', { class: 'ba-rows' });
+            teachersFor(data, slug, ch).forEach(function (x) {
+                rows.append(linkRow(x.url, ICON_PHONES, x.t.name, x.t.series, x.t.name + ', ' + x.t.series + ', on Blue Letter Bible (opens in a new tab)'));
+            });
+            teach.append(rows);
+            var blbAll = 'https://www.blueletterbible.org/kjv/' + info.b + '/' + ch + '/1/t_comms_' + ((info.i + ch) * 1000 + 1);
+            var more = el('a', { class: 'ba-more', href: blbAll, target: '_blank', rel: 'noopener' });
+            more.innerHTML = 'More teachers on Blue Letter Bible ' + ICON_OUT;
+            teach.append(more, el('p', { class: 'ba-cap', text: 'Opens on Blue Letter Bible' }));
+            pane.append(teach);
+
+            // 3. SermonAudio's sermons on this chapter.
+            var sa = el('div', { class: 'ba-sec' }, [el('h4', { text: 'Sermons' })]);
+            sa.append(el('div', { class: 'ba-rows' }, [linkRow('https://www.sermonaudio.com/sermons/scripture/' + info.s.toLowerCase() + '/' + ch,
+                ICON_MIC, 'More sermons on ' + ref, 'SermonAudio', 'More sermons on ' + ref + ' on SermonAudio (opens in a new tab)')]));
+            pane.append(sa);
+
+            // 4. Credits. BLB asks to be credited with a link to its home page.
+            var cr = el('p', { class: 'ba-credit' });
+            cr.innerHTML = 'Teaching audio courtesy of <a href="https://www.blueletterbible.org/" target="_blank" rel="noopener">Blue Letter Bible</a> and <a href="https://www.sermonaudio.com/" target="_blank" rel="noopener">SermonAudio</a>. ESV audio © Crossway.';
+            pane.append(cr);
+        });
+    }
+
     /* ---------------- wire up ---------------- */
     function chapterBits() { resumeTags(); noteButtons(); }
     chapterBits(); offlineCard(); exportButton(); memoryToggle(); shareDueDates();
+    if (CH) audioTab(CH[1] + CH[2]);
+    // Continuous play brought the next chapter into this page: give it its own Audio tab.
+    window.addEventListener('bible-chapter', function (e) { audioTab(e.detail && e.detail.page); });
     // videos (including New River's sermon overlay) can arrive after load
     var vids = document.getElementById('tab-videos');
     if (vids) new MutationObserver(function () { chapterBits(); }).observe(vids, { childList: true, subtree: true });

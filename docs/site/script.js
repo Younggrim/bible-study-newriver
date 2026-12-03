@@ -86,7 +86,7 @@ if ('serviceWorker' in navigator) {
 
 /* Chapter tabs (Nov 2026). One row of individual tabs, in this order:
    Summary, Authorship & Background, Map & Geography, Deep Dive, Commentary,
-   Videos, Articles, Reflection, Notes. The panes stay in the HTML as built, so
+   Videos, Audio, Articles, Reflection, Notes. Audio is added by extras.js. The panes stay in the HTML as built, so
    every build and sync script still finds tab-summary, tab-videos and the rest;
    the order is fixed here at run time. Chapters whose Deep Dive is not written
    yet get a "Coming soon" Deep Dive tab; add_deep_dives.py replaces it with the
@@ -94,7 +94,7 @@ if ('serviceWorker' in navigator) {
    add their tabs after this runs, so an observer keeps the order.
    Keep this identical in both repos. */
 var TAB_ORDER = ['summary', 'authorship', 'mapgeo', 'deepdive', 'commentary',
-                 'videos', 'articles', 'reflection', 'notes'];
+                 'videos', 'audio', 'articles', 'reflection', 'notes'];
 function ensureDeepDiveTab() {
     var bar = document.querySelector('.study-tabs');
     var summary = document.getElementById('tab-summary');
@@ -832,7 +832,7 @@ onChapterChange(sortVideos);
         if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
     } catch (e) {}
     var s = document.createElement('script');
-    s.src = 'site/extras.js?v=3';
+    s.src = 'site/extras.js?v=4';
     s.defer = true;
     document.body.appendChild(s);
 })();

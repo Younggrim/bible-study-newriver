@@ -206,6 +206,8 @@
         playBtn.setAttribute('aria-label', playText.textContent);
         playBtn.title = playText.textContent;
         syncBar();
+        // The chapter Audio tab (extras.js) shows its own button for this same player.
+        try { window.dispatchEvent(new CustomEvent('bible-audio-state', { detail: { state: s, label: playText.textContent } })); } catch (e) {}
         if ('mediaSession' in navigator) {
             try { navigator.mediaSession.playbackState = s === 'playing' ? 'playing' : s === 'paused' ? 'paused' : 'none'; } catch (e) {}
         }
@@ -363,6 +365,14 @@
             begin(answer, currentTranslation());
         });
     });
+
+    // One player per page: the Audio tab's button just presses this one, so
+    // iOS keeps the single <audio> element and the lock-screen controls.
+    window.BibleAudio = {
+        toggle: function () { playBtn.click(); },
+        state: function () { return state; },
+        label: function () { return playText.textContent; }
+    };
 
     function isRecording(answer) { return !!(answer && answer.url && (answer.source === 'esv' || answer.source === 'fcbh')); }
 
