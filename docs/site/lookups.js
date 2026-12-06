@@ -92,6 +92,7 @@
         + '.lk-links{display:flex;flex-wrap:wrap;gap:6px}'
         + '.lk-links a{font-size:.82rem;padding:4px 9px;border-radius:6px;background:var(--bg-tint);color:var(--ink-deep);text-decoration:none}'
         + '.lk-links a.here{background:var(--accent-link);color:#fff}'
+        + '.lk-links a.lk-study{background:transparent;border:1px solid var(--accent-link);color:var(--accent-link);font-weight:600}'
         + '.lk-quote{border-left:3px solid var(--accent-link);padding:2px 0 2px 12px;margin:6px 0 4px;font-family:Georgia,"Times New Roman",serif;font-size:1rem;line-height:1.6;color:var(--text-body)}'
         + '.lk-quote-ref{font-size:.85rem;font-weight:700;margin:12px 0 0;color:var(--ink-deep)}'
         + '.lk-quote-ref a{color:var(--accent-link);font-weight:600;margin-left:6px;font-size:.8rem}'
@@ -306,6 +307,19 @@
         return a;
     }
 
+    // "Study more": the site's own topical pages that cover this person, term or prophecy.
+    function studyMore(links, into, heading) {
+        if (!links || !links.length) return;
+        if (heading !== false) into.appendChild(el('p', 'lk-sec', 'Study more on this site'));
+        var row = el('div', 'lk-links');
+        links.forEach(function (l) {
+            var a = el('a', 'lk-study', l[0] + ' ›');
+            a.href = l[1];
+            row.appendChild(a);
+        });
+        into.appendChild(row);
+    }
+
     function render() {
         var key = stack[stack.length - 1];
         var kind = key.charAt(0), e = data && data.e[key];
@@ -328,6 +342,7 @@
                 a.href = q[0] + '.html#v' + q[1];
                 ref.appendChild(a);
                 body.append(ref, el('blockquote', 'lk-quote', q[3]));
+                if (q[4]) studyMore(q[4], body, false);
             });
             body.appendChild(el('p', 'lk-meta', 'New Testament writers often quote from memory or from the Greek translation of the Old Testament, so the wording can differ.'));
             body.appendChild(el('p', 'lk-credit', 'Old Testament text: Berean Standard Bible (public domain).'));
@@ -382,6 +397,7 @@
                 }
                 if (row.childNodes.length) body.appendChild(row);
             }
+            studyMore(e.s, body);
             var credit = el('p', 'lk-credit', 'Written with AI help. ');
             if (kind === 'p' || kind === 'l') {
                 credit.appendChild(document.createTextNode('Who and where each name refers to: '));
