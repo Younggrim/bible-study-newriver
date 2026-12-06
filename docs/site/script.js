@@ -832,7 +832,7 @@ onChapterChange(sortVideos);
         if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
     } catch (e) {}
     var s = document.createElement('script');
-    s.src = 'site/extras.js?v=5';
+    s.src = 'site/extras.js?v=6';
     s.defer = true;
     document.body.appendChild(s);
 })();

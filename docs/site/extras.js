@@ -310,7 +310,11 @@
                     if (!p) return Promise.resolve();
                     return fetch(p, { cache: 'reload' }).then(function (r) {
                         if (!r.ok) throw new Error(r.status);
-                        return r.clone().text().then(function (t) { grabAssets(t); return cache.put(p, r); });
+                        return r.clone().text().then(function (t) { grabAssets(t); return cache.put(p, r); }).then(function () {
+                            // The tap-to-open names and places (lookups.js) for this chapter; not every chapter has them.
+                            var look = 'bible/LOOK/' + p.replace(/\.html$/, '.json');
+                            return fetch(look, { cache: 'reload' }).then(function (lr) { if (lr.ok) return cache.put(look, lr); }).catch(function () {});
+                        });
                     }).catch(function () { failed++; }).then(function () {
                         done++; fill.style.width = Math.round(done / total * 100) + '%';
                         btn.textContent = 'Saving… ' + done + ' / ' + total;
