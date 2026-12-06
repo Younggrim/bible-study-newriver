@@ -1,6 +1,6 @@
 {
-  "upstream_commit": "f0934018c9fdd0ad2f1c781c8fcb77fdca846d2a Fix: Audio tab missing for anyone with memory verses (#98)",
+  "upstream_commit": "005eebc8650767f49b6b8d5766d1bcde8634fc69 Tap-to-open notes on people, places, groups, measures, feasts and OT quotes (NT)",
   "upstream_fingerprints": {},
   "style_css_v": "fe7cadbc",
-  "script_js_v": "ef379c62"
+  "script_js_v": "674ddbcc"
 }
