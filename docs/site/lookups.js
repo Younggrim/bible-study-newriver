@@ -57,7 +57,17 @@
     /* ---------- styles ---------- */
 
     var STYLE = ''
-        + '.lk{cursor:pointer;text-decoration:underline dotted;text-decoration-color:color-mix(in srgb,currentColor 45%,transparent);text-decoration-thickness:1px;text-underline-offset:3px;border-radius:3px}'
+        // One color per kind, so a reader learns what a tap will open: people blue, places green, everything else gold.
+        // These are kind accents (like the per-translation colors), the same on both sites.
+        + ':root{--lk-p:#2f6fb0;--lk-l:#2e8b57;--lk-t:#c08a1e}'
+        + '@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--lk-p:#7fb2e8;--lk-l:#6fcf97;--lk-t:#e6c477}}'
+        + ':root[data-theme="dark"]{--lk-p:#7fb2e8;--lk-l:#6fcf97;--lk-t:#e6c477}'
+        + '.lk{--lk-c:var(--lk-t);cursor:pointer;text-decoration:underline;text-decoration-style:dotted;text-decoration-color:var(--lk-c);text-decoration-thickness:2.5px;text-underline-offset:4px;text-decoration-skip-ink:none;border-radius:3px}'
+        + '.lk-p{--lk-c:var(--lk-p)}.lk-l{--lk-c:var(--lk-l)}'
+        + '.lk:active{background:color-mix(in srgb,var(--lk-c) 18%,transparent)}'
+        + '.lk-dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:0}'
+        + '.lk-legend{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;max-width:900px;margin:0 auto 10px;padding:0 4px;font:500 .75rem/1.4 "Inter",-apple-system,sans-serif;color:var(--text-faint)}'
+        + '.lk-legend b{font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.68rem}'
         + '.lk:hover,.lk:focus-visible{background:var(--bg-tint);outline:none}'
         + '.lk-q{display:inline-block;vertical-align:super;font:600 .58em/1 "Inter",-apple-system,sans-serif;letter-spacing:.04em;color:var(--accent-link);border:1px solid var(--border-light);background:var(--bg-card,#fff);border-radius:5px;padding:2px 4px;margin:0 2px;cursor:pointer}'
         + '.lk-q:focus-visible{outline:2px solid var(--accent-link);outline-offset:1px}'
@@ -163,7 +173,8 @@
     function wrap(node, start, end, key) {
         var mid = node.splitText(start);
         mid.splitText(end - start);
-        var span = el('span', 'lk');
+        var k = key.charAt(0);
+        var span = el('span', 'lk lk-' + (k === 'p' || k === 'l' ? k : 't'));
         span.setAttribute('data-lk', key);
         span.setAttribute('role', 'button');
         span.setAttribute('tabindex', '0');
@@ -213,9 +224,21 @@
         });
     }
 
+    // A one-line key above the Scripture: what the colored underlines mean.
+    function legend() {
+        var have = document.querySelector('.lk-legend');
+        if (have) { if (have.nextElementSibling !== container) container.parentNode.insertBefore(have, container); return; }
+        var dot = function (c) { var d = el('span', 'lk-dot'); d.style.background = 'var(' + c + ')'; return d; };
+        var row = el('div', 'lk-legend', [el('b', null, 'Tap to learn more'),
+            el('span', null, [dot('--lk-p'), 'People']), el('span', null, [dot('--lk-l'), 'Places']),
+            el('span', null, [dot('--lk-t'), 'Terms & customs'])]);
+        container.parentNode.insertBefore(row, container);
+    }
+
     function markAll() {
         if (!data) return;
         injectStyle();
+        if (!off()) legend();
         container.classList.toggle('lk-off', off());
         container.querySelectorAll('.translation-block').forEach(function (b) { markBlock(b, data); });
     }
@@ -380,6 +403,7 @@
         toggle.addEventListener('click', function () {
             try { localStorage.setItem(OFF_KEY, '1'); } catch (err) {}
             container.classList.add('lk-off'); close();
+            var lg = document.querySelector('.lk-legend'); if (lg) lg.remove();
             showUndo();
         });
         body.appendChild(toggle);
@@ -404,7 +428,7 @@
         b.style.margin = '8px auto 0'; b.style.textAlign = 'center';
         b.addEventListener('click', function () {
             try { localStorage.removeItem(OFF_KEY); } catch (err) {}
-            container.classList.remove('lk-off'); b.remove();
+            container.classList.remove('lk-off'); b.remove(); if (data) legend();
         });
         container.parentNode.insertBefore(b, container.nextSibling);
     }
