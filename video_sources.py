@@ -162,6 +162,22 @@ DROP_VIDEO_IDS = {
     "Ea5m4qqg-wI": "The Chosen 'TEAL TUESDAY LIVE' -- live show, not teaching",
     "rSFHnN7wByw": "Give Me an Answer 'Atheist Thinks Christianity Is Just A Story' -- no passage",
     "YopKLIoAsfs": "SpokenGospel 'What's Next for Spoken Gospel in 2027' -- channel update, not teaching",
+    "5LWpqaDTyJY": "BibleProject 'Advent Visual Podcast: Peace' -- podcast, no passage",
+    "zE-BRp51uzQ": "BibleProject 'Advent Visual Podcast: Joy' -- podcast, no passage",
+    "HLGJX1PXvDU": "The BEAT 'Have Christians Been WRONG About Homosexuality?' -- no passage",
+    "ls2uMYJXxgQ": "The BEAT '5 Things Christian Husbands Need to STOP Doing' -- no passage",
+    "BBt2dI3lJIg": "GotQuestions 'How can I meditate on God's Word?' -- no passage",
+    "jSCwZY2M0sc": "GotQuestions 'Is being red-pilled a biblical concept?' -- current topic, no passage",
+    "KCXLH3hE2lU": "The Chosen 'It Doesn't Get Any Darker' -- behind the scenes, not teaching",
+    "fFlgGGD7sxg": "The Chosen 'New Scenes + Writers Q&A LIVE' -- live show, not teaching",
+    "rFmeYxLDbKc": "SpokenGospel 'New Creation | 26 of 30 Pictures of Jesus' -- no single passage",
+    "e-K9uUoQBiM": "SpokenGospel 'The Suffering Servant | 27 of 30 Pictures of Jesus' -- no single passage",
+    "jTrthEZEJYk": "SpokenGospel 'King of Kings | 28 of 30 Pictures of Jesus' -- no single passage",
+    "wpsHaLxRXQg": "SpokenGospel 'Son of Man | 29 of 30 Pictures of Jesus' -- no single passage",
+    "OlmzpPC7eAo": "SpokenGospel 'Immanuel | 30 of 30 Pictures of Jesus' -- no single passage",
+    "wqxvTlo07MQ": "Give Me an Answer 'Rutgers Student Asks...Why God Is Too Weak To Stop Evil' -- no passage",
+    "qNQy97SA8Ow": "David Guzik 'What Jesus' Handling of Peter Teaches Us | Lead Like Jesus Ep. 7' -- no passage",
+    "GxREMnzJPy4": "Brandon Robbins 'What The Chosen Left Out About Jesus' Arrest (S6E2)' -- show commentary",
 }
 
 FACADE_OPEN = '<div class="yt-facade"'
