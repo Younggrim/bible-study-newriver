@@ -224,7 +224,7 @@
         if (answer.source === 'esv' || answer.source === 'fcbh') {
             srcLabel.append(el('b', null, answer.source === 'esv' ? t('audio.esv', 'ESV audio') : t('audio.recording', 'Audio recording')),
                 answer.source === 'fcbh' ? ' · Faith Comes By Hearing' + (answer.drama ? ' · ' + t('audio.drama', 'dramatized') : '') : '',
-                answer.source === 'esv' ? ' · ' + t('audio.approx', 'verse shading is approximate') : '');
+                isRecording(answer) && !(answer.timings && answer.timings.length) ? ' · ' + t('audio.approx', 'verse shading is approximate') : '');
             if (answer.credit) {
                 credit.append(answer.credit.text + ' ');
                 if (answer.credit.link) {
@@ -335,7 +335,7 @@
         if (found[key]) return Promise.resolve(found[key]);
         var ctrl = 'AbortController' in window ? new AbortController() : null;
         var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, 8000);
-        return fetch(FUNCTION_URL + '?t=' + encodeURIComponent(code) + '&page=' + encodeURIComponent(pg), ctrl ? { signal: ctrl.signal } : {})
+        return fetch(FUNCTION_URL + '?t=' + encodeURIComponent(code) + '&page=' + encodeURIComponent(pg) + '&v=2', ctrl ? { signal: ctrl.signal } : {})
             .then(function (r) { return r.ok ? r.json() : { source: 'none' }; })
             .catch(function () { return { source: 'none', transient: true }; })
             .then(function (answer) {
@@ -383,8 +383,10 @@
         if (window.speechSynthesis) { utterance = null; window.speechSynthesis.cancel(); }
         engine = 'media';
         timings = answer.timings || [];
-        // The ESV's recordings come with no verse timings; estimate them (see estimateTimings).
-        estimating = !timings.length && answer.source === 'esv';
+        // The ESV's recordings, and some Bible Brain ones (BSB, Urdu, Arabic...), come
+        // with no verse timings; estimate them (see estimateTimings).
+        estimating = !timings.length;
+        estimateSource = answer.source;
         shownVerse = 0;
         a.src = answer.url;
         a.defaultPlaybackRate = rate;
@@ -490,15 +492,32 @@
        from the reader and on the right verse 80-90% of the time. The label
        says it is approximate.                                               */
     var EST_TAIL = 0.4, EST_LINE = 3, EST_TITLE = 9;
-    var estimating = false;
+    // Faith Comes By Hearing recordings open by announcing the book and chapter
+    // and leave a longer pause at the end. Fitted on their own timings for
+    // 2 John and John 3 in KJV, WEB, Hindi, Chinese and French (Dec 2026).
+    var FCBH_HEAD = 3.5, FCBH_TAIL = 5;
+    var estimating = false, estimateSource = 'esv';
 
+    // Roughly how long a stretch of text takes to read, in syllables. English
+    // counts vowel groups (what was measured above). Other scripts, for Bible
+    // Brain recordings without timings: accented Latin letters (French,
+    // Vietnamese) count like English once the accents are dropped, a Chinese
+    // character is a syllable, and an Arabic-script word is reckoned
+    // at about one syllable per two letters. Only the proportions within one
+    // chapter matter, so these need only be consistent, not exact.
+    var CJK = /[\u3400-\u9fff\uf900-\ufaff]/g;
     function syllables(text) {
-        return (text.match(/[A-Za-z\u2019']+/g) || []).reduce(function (n, w) {
-            return n + Math.max(1, (w.toLowerCase().replace(/e$/, '').match(/[aeiouy]+/g) || []).length);
+        return (text.match(/[\p{L}\p{M}\u2019']+/gu) || []).reduce(function (n, w) {
+            // Latin letters, accents removed first (French, Vietnamese "được" -> "duoc"): vowel groups.
+            var plain = w.normalize('NFD').replace(/\p{M}/gu, '').replace(/[\u0111\u0110]/g, 'd');
+            if (/^[A-Za-z\u2019']+$/.test(plain)) return n + Math.max(1, (plain.toLowerCase().replace(/e$/, '').match(/[aeiouy]+/g) || []).length);
+            var han = (w.match(CJK) || []).length;
+            if (han) return n + han;
+            return n + Math.max(1, Math.round(w.replace(/\p{M}/gu, '').length / 2));
         }, 0);
     }
 
-    function estimateTimings(block, duration) {
+    function estimateTimings(block, duration, source) {
         var byVerse = {}, order = [], lead = '', last = null;
         block.querySelectorAll('[data-v],.line,' + TITLES).forEach(function (n) {
             if (n.matches(TITLES)) { lead += ' ' + n.textContent; return; }
@@ -522,10 +541,11 @@
         });
         var total = parts.reduce(function (a, p) { return a + p.before + p.own; }, 0);
         if (!total) return [];
-        var span = Math.max(duration - EST_TAIL, 1), at = 0;
+        var head = source === 'fcbh' ? FCBH_HEAD : 0, tail = source === 'fcbh' ? FCBH_TAIL : EST_TAIL;
+        var span = Math.max(duration - head - tail, 1), at = 0;
         return parts.map(function (p) {
             at += p.before;
-            var start = span * at / total;
+            var start = (at ? head : 0) + span * at / total;
             at += p.own;
             return [p.v, start];
         });
@@ -536,7 +556,7 @@
         var my = gen, pg = page, block = currentTranslation().block;
         textOf(block).then(function () {
             if (my !== gen || pg !== page || !estimating || engine !== 'media') return;
-            timings = estimateTimings(block, a.duration);
+            timings = estimateTimings(block, a.duration, estimateSource);
         });
     }
     function readVerses(block) {
