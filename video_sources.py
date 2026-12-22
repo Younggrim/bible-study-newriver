@@ -27,9 +27,10 @@ ALIASES = {
         ["Give Me An Answer with Stuart &amp; Cliffe Knechtle"],
     # Truth For Life's official channel is named after Alistair Begg.
     "Alistair Begg": ["Truth For Life"],
+    "FamilyLife": ["FamilyLife®", "FamilyLife&reg;"],
 }
 
-# bible-study: 20 sources (7 added Dec 2026 at Jeremy's request)
+# bible-study: 28 sources (15 added Dec 2026 at Jeremy's request)
 BIBLE_STUDY_ALLOW = {
     "David Guzik",
     "Spoken Gospel",
@@ -51,9 +52,17 @@ BIBLE_STUDY_ALLOW = {
     "Sean McDowell",
     "Testify",
     "Alistair Begg",
+    "Paul David Tripp",
+    "CCEF",
+    "Focus on the Family",
+    "FamilyLife",
+    "Chip Ingram",
+    "Crossway",
+    "Gospel in Life",
+    "Cross Examined",
 }
 
-# New River: 13 of the above (the 7 Dec 2026 additions were approved for both sites), plus its own church videos which live in
+# New River: 21 of the above (the 15 Dec 2026 additions were approved for both sites), plus its own church videos which live in
 # docs/newriver-videos.json and are rendered at runtime, not filtered here.
 NEW_RIVER_ALLOW = {
     "David Guzik",
@@ -69,6 +78,14 @@ NEW_RIVER_ALLOW = {
     "Sean McDowell",
     "Testify",
     "Alistair Begg",
+    "Paul David Tripp",
+    "CCEF",
+    "Focus on the Family",
+    "FamilyLife",
+    "Chip Ingram",
+    "Crossway",
+    "Gospel in Life",
+    "Cross Examined",
 }
 
 # Individual videos to keep off both sites even though their channel is allowed.

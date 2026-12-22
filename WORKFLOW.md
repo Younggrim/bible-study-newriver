@@ -506,6 +506,13 @@ Added at Jeremy's request, on both sites:
   Recap's titles name their chapters ("Day 91 (Judges 6-7)") and the channel
   re-uploads the year, so it is the easiest one to place on chapter pages.
   Skip anything from Skip Heitzig over 90 minutes (full services).
+  A second set went in the same week, also on both sites: Paul David Tripp,
+  CCEF, Focus on the Family, FamilyLife (label "FamilyLife", alias
+  "FamilyLife®"), Chip Ingram (Living on the Edge), Crossway and Gospel in
+  Life (Tim Keller), all tracked; and Cross Examined, which is allowed for
+  hand-picked videos but deliberately not tracked, because most of its uploads
+  are political commentary. Skip Focus on the Family's cultural or policy
+  pieces and anything promotional.
 - **Articles** (`SOURCES` and `FEEDS` in `article_sources.py`): CCEF,
   Ligonier, Desiring God (articles only, not Ask Pastor John), The Gospel
   Coalition (articles only, skip reviews and op-eds) and 9Marks (church
