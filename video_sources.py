@@ -191,6 +191,7 @@ DROP_VIDEO_IDS = {
     "mT7ppmeQ-zc": "The Chosen 'We Need to Talk About Season 6' -- show update, not teaching",
     "eNlgR9RkaGw": "The Chosen 'Christmas Marathon' -- stream, not teaching",
     "1ncCCeYwTYc": "The Chosen 'Three Kings Christmas Episode' behind the scenes -- not teaching",
+    "eSOXprN_OUc": "GotQuestions 'What is general revelation and special revelation?' -- about revelation as a doctrine, not the Book of Revelation (was on revelation1; dropped 2026-12-22)",
 }
 
 FACADE_OPEN = '<div class="yt-facade"'
@@ -267,3 +268,15 @@ def strip_empty_videos_tab(text):
     text = re.sub(
         r'\s*<div class="study-tab" data-tab="videos">Videos</div>', "", text, count=1)
     return text, True
+
+
+EMPTY_GROUP = re.compile(
+    r'\n?[ \t]*<h3>Videos</h3>\s*<div class="video-grid">\s*</div>[ \t]*'
+    r'|\n?[ \t]*<div class="section-block">\s*<h2>Video Resources</h2>\s*</div>[ \t]*')
+
+
+def strip_empty_video_groups(text):
+    """On study pages, drop a "Videos" heading whose grid has no players left
+    (and a life page's "Video Resources" block with none), so a filtered
+    section does not show a bare heading. Returns (new_text, groups_removed)."""
+    return EMPTY_GROUP.subn("", text)

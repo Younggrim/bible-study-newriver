@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="site/apple-touch-icon.png"><meta name="theme-color" content="#a8642a">
+    <title>The Exodus &amp; Wilderness — Bible Study</title>
+    <!-- seo -->
+    <meta name="description" content="The exodus and the wilderness journey: Israel in Egypt, the call of Moses, the plagues and Passover, the Red Sea, manna, Sinai and the golden calf, the tabernacle, the spies, the bronze serpent, and how Christ fulfills the exodus.">
+    <link rel="canonical" href="https://bible.nrc.macdwellings.com/exodus-and-wilderness.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bible Study">
+    <meta property="og:title" content="The Exodus &amp; Wilderness — Bible Study">
+    <meta property="og:description" content="The exodus and the wilderness journey: Israel in Egypt, the call of Moses, the plagues and Passover, the Red Sea, manna, Sinai and the golden calf, the tabernacle, the spies, the bronze serpent, and how Christ fulfills the exodus.">
+    <meta property="og:url" content="https://bible.nrc.macdwellings.com/exodus-and-wilderness.html">
+    <meta property="og:image" content="https://bible.nrc.macdwellings.com/site/share/exodus-and-wilderness.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- /seo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site/style.css?v=fe7cadbc">
+    <style>
+        .topic-hero { position: relative; overflow: hidden; border: none; border-radius: var(--radius-lg); padding: 48px 36px; text-align: center; margin-bottom: 24px; box-shadow: var(--shadow-sm); }
+        .topic-hero h1 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 2.2rem; color: #fff; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); margin-bottom: 8px; }
+        .topic-hero .subtitle { font-family: 'Inter', sans-serif; font-size: 0.9rem; font-weight: 600; color: var(--banner-gold); letter-spacing: 1.4px; text-transform: uppercase; }
+
+        .back-link { display: inline-block; margin-bottom: 20px; font-size: 0.88rem; color: #a8642a; text-decoration: none; font-weight: 600; transition: color 0.2s; }
+        .back-link:hover { color: #7a4a1f; }
+        .back-link i { margin-right: 6px; }
+
+        .jump-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 6px; margin-bottom: 24px; }
+        .jump-card { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 8px; padding: 8px 10px; text-align: center; font-size: 0.76rem; font-weight: 600; color: #a8642a; text-decoration: none; transition: background 0.15s, transform 0.15s; }
+        .jump-card:hover { background: var(--bg-tint); transform: translateY(-1px); }
+
+        .section-block { background: var(--bg-card, #fff); border: 1px solid var(--border-light, var(--border-light)); border-radius: 12px; padding: 28px 32px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); margin-bottom: 24px; scroll-margin-top: 76px; }
+        .section-block h2 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 1.35rem; color: #a8642a; margin-bottom: 4px; }
+        .section-block .section-kicker { display: block; font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: var(--text-faint); margin-bottom: 6px; }
+        .section-block h3 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.95rem; color: #a8642a; margin: 20px 0 12px; }
+        .section-block h4 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.88rem; color: #a8642a; margin: 18px 0 10px; }
+        .section-block p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 14px; }
+        .section-block p:last-child { margin-bottom: 0; }
+
+        .verse-list { list-style: none; padding: 0; margin: 0; }
+        .verse-list li { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border-light); }
+        .verse-list li:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+        .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-bottom: 20px; }
+        .video-grid:last-child { margin-bottom: 0; }
+
+        .verse-ref { color: #a8642a; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; font-weight: 600; }
+        .verse-ref:hover { color: #7a4a1f; }
+        .verse-popup-overlay { display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.4); z-index:9998; }
+        .verse-popup-overlay.show { display:block; }
+        .verse-popup { display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:var(--bg-card); border-radius:12px; padding:24px 28px; max-width:500px; width:90%; max-height:70vh; overflow-y:auto; box-shadow:0 16px 48px rgba(0,0,0,0.2); z-index:9999; }
+        .verse-popup.show { display:block; }
+        .verse-popup .popup-ref { font-family:'Poppins','Inter',sans-serif; font-size:1rem; color:#a8642a; margin-bottom:12px; font-weight:700; }
+        .verse-popup .popup-text { font-family:'Merriweather',serif; font-size:0.92rem; line-height:1.9; color:var(--ink-deep); }
+        .verse-popup .popup-close { position:absolute; top:12px; right:16px; background:none; border:none; font-size:1.3rem; cursor:pointer; color:var(--text-faint); }
+        .verse-popup .popup-loading { font-size:0.85rem; color:var(--text-faint); font-style:italic; }
+
+        @media (max-width: 768px) { .topic-hero h1 { font-size: 1.6rem; } .topic-hero { padding: 28px 16px; } .section-block { padding: 20px 16px; } .video-grid { grid-template-columns: 1fr; } }
+        /* lighter accent so headings and links stay readable on the dark theme */
+        @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .back-link, :root:not([data-theme="light"]) .jump-card, :root:not([data-theme="light"]) .section-block h2, :root:not([data-theme="light"]) .section-block h3, :root:not([data-theme="light"]) .section-block h4, :root:not([data-theme="light"]) .verse-ref, :root:not([data-theme="light"]) .verse-popup .popup-ref { color: #e8b98a; } }
+        :root[data-theme="dark"] .back-link, :root[data-theme="dark"] .jump-card, :root[data-theme="dark"] .section-block h2, :root[data-theme="dark"] .section-block h3, :root[data-theme="dark"] .section-block h4, :root[data-theme="dark"] .verse-ref, :root[data-theme="dark"] .verse-popup .popup-ref { color: #e8b98a; }
+
+    </style>
+</head>
+<body>
+    <main class="main-content" style="margin-left:auto; margin-right:auto; max-width:1100px; margin-top:0;">
+
+        <div class="topic-hero">
+            <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M6 56V24C10 20 14 28 18 24C20 22 22 23 24 24V56"/><path d="M58 56V24C54 20 50 28 46 24C44 22 42 23 40 24V56"/><path d="M29 56L30.5 40"/><path d="M35 56L33.5 40"/><path d="M32 6C35 10 36 13 34 16C33 18 31 18 30 16C28 13 30 10 32 6Z"/><path d="M32 19V31"/></svg></div>
+            <p class="subtitle">Topical Study</p>
+            <h1>The Exodus &amp; Wilderness</h1>
+        </div>
+
+        <a href="topical-studies.html" class="back-link"><i class="fas fa-arrow-left"></i>All Subjects</a>
+
+        <nav class="jump-grid">
+            <a href="#overview" class="jump-card">Overview</a>
+            <a href="#israel-in-egypt" class="jump-card">Israel in Egypt</a>
+            <a href="#call-of-moses" class="jump-card">Call of Moses</a>
+            <a href="#ten-plagues" class="jump-card">The Plagues</a>
+            <a href="#passover" class="jump-card">Passover</a>
+            <a href="#red-sea" class="jump-card">Red Sea</a>
+            <a href="#manna-and-water" class="jump-card">Manna &amp; Water</a>
+            <a href="#mount-sinai" class="jump-card">Mount Sinai</a>
+            <a href="#golden-calf" class="jump-card">Golden Calf</a>
+            <a href="#the-tabernacle" class="jump-card">The Tabernacle</a>
+            <a href="#spies-and-unbelief" class="jump-card">The Spies</a>
+            <a href="#bronze-serpent" class="jump-card">Bronze Serpent</a>
+            <a href="#edge-of-the-land" class="jump-card">Edge of the Land</a>
+            <a href="#fulfilled-in-christ" class="jump-card">Fulfilled in Christ</a>
+        </nav>
+
+        <div class="section-block" id="overview">
+            <span class="section-kicker">The Foundation</span>
+            <h2>Out of Egypt</h2>
+            <h3>The Great Rescue of the Old Testament</h3>
+            <p>The exodus is the Old Testament's defining act of salvation. God heard His enslaved people groaning in Egypt, "remembered his covenant with Abraham, with Isaac, and with Jacob" (Exodus 2:24), and brought them out "with an outstretched arm and with great acts of judgment" (Exodus 6:6). Ever after, God introduces Himself to Israel this way: "I am the LORD your God, who brought you out of the land of Egypt, out of the house of slavery" (Exodus 20:2). The prophets look back to it, the psalms sing about it, and the Passover remembered it every year.</p>
+            <p>But the story does not end at the Red Sea. God brought Israel out of Egypt in order to bring them to Himself (Exodus 19:4), to make them His own people at Sinai, to dwell among them in the tabernacle and to lead them to the land He had promised. The forty years in the wilderness show both sides of the story: God's patient, daily faithfulness, and His people's repeated grumbling and unbelief.</p>
+            <h3>When and Where</h3>
+            <p>Scholars who accept the historical truth of the exodus disagree on its date. The "early date," around 1446 BC, is based mainly on 1 Kings 6:1, which places the exodus 480 years before Solomon began the temple. The "late date," around 1260 BC, points to the store city named Raamses (Exodus 1:11) and to archaeological evidence from Egypt and Canaan, and reads the 480 years as a symbolic or rounded figure. The exact route, including the location of Mount Sinai and the crossing of the sea (the Hebrew <em>Yam Suph</em>, often rendered "Sea of Reeds"), is also debated. These questions are worth studying, but they do not change the heart of the account: God really delivered His people.</p>
+            <h3>Pointing Forward</h3>
+            <p>The New Testament presents Jesus' work as a new and greater exodus. At the Transfiguration, Moses and Elijah spoke with Jesus about "his departure" (literally, His <em>exodus</em>), "which he was about to accomplish at Jerusalem" (Luke 9:31). Jesus is the Passover Lamb, the bread from heaven, the water from the rock and the One lifted up like the bronze serpent, and He leads His people out of slavery to sin into the rest of God.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'jH_aojNJM3E')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/jH_aojNJM3E/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Book of Exodus Summary: A Complete Animated Overview (Part 1)<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'twtaMoL5ijM')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/twtaMoL5ijM/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">A Summary of the Book of Exodus | GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Exodus 2:24')">Exodus 2:24</span> — God heard their groaning, and God remembered his covenant with Abraham, with Isaac, and with Jacob.</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 6:6')">Exodus 6:6</span> — I will redeem you with an outstretched arm and with great acts of judgment.</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 19:4')">Exodus 19:4</span> — You have seen how I bore you on eagles' wings and brought you to myself.</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 20:2')">Exodus 20:2</span> — I am the LORD your God, who brought you out of the land of Egypt, out of the house of slavery.</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 9:31')">Luke 9:31</span> — Moses and Elijah spoke of His departure, which He was about to accomplish at Jerusalem.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="israel-in-egypt">
+            <span class="section-kicker">Exodus 1-2</span>
+            <h2>Israel in Egypt</h2>
+            <h3>Story</h3>
+            <p>Genesis ends with Jacob's family, about seventy people, settled in Egypt under Joseph's protection. Exodus opens centuries later. The Israelites "were fruitful and increased greatly" (Exodus 1:7), just as God had promised Abraham, but "there arose a new king over Egypt, who did not know Joseph" (Exodus 1:8). Fearing their numbers, Pharaoh forced them into hard labor building store cities, and when that failed he ordered the Hebrew midwives to kill every newborn son. The midwives Shiphrah and Puah feared God and refused, and God blessed them (Exodus 1:15-21). Then Pharaoh commanded that every Hebrew boy be thrown into the Nile.</p>
+            <p>A Levite mother hid her baby for three months and then placed him in a basket among the reeds of the Nile. Pharaoh's own daughter found him, paid his mother to nurse him, and raised him as her son, naming him Moses (Exodus 2:1-10). Grown up, Moses saw an Egyptian beating a Hebrew and killed him. When the deed became known he fled to Midian, where he married Zipporah and spent forty years as a shepherd (Acts 7:23-30).</p>
+            <h3>Legacy and Lessons</h3>
+            <p>God's silence in these chapters is not God's absence. While Pharaoh plotted, God was quietly preparing a deliverer, using the courage of two midwives, a mother's faith and the irony of Pharaoh's own household raising the man who would bring Egypt to its knees. Hebrews says Moses' parents hid him "by faith," and that Moses later "refused to be called the son of Pharaoh's daughter, choosing rather to be mistreated with the people of God than to enjoy the fleeting pleasures of sin" (Hebrews 11:23-25). Moses' first attempt to rescue Israel, in his own strength and timing, failed. God's would not.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'xxHCVj6thKc')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/xxHCVj6thKc/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Exodus 1-2 | Suffering in Egypt | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'nUP_SjhN9nI')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/nUP_SjhN9nI/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Exodus 1 - I AM Present in Your Suffering<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Exodus 1:7-8')">Exodus 1:7-8</span> — The people of Israel multiplied greatly; then a new king arose who did not know Joseph.</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 1:17')">Exodus 1:17</span> — The midwives feared God and did not do as the king of Egypt commanded.</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 2:23-25')">Exodus 2:23-25</span> — Their cry for rescue came up to God, and God saw the people of Israel and knew.</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 11:24-25')">Hebrews 11:24-25</span> — By faith Moses refused to be called the son of Pharaoh's daughter.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="call-of-moses">
+            <span class="section-kicker">Exodus 3-4</span>
+            <h2>The Burning Bush and the Divine Name</h2>
+            <h3>Story</h3>
+            <p>While Moses kept his father-in-law's flock near Horeb, "the mountain of God," he saw a bush burning that was not consumed. When he turned aside to look, God called him by name: "Moses, Moses!" and told him, "Do not come near; take your sandals off your feet, for the place on which you are standing is holy ground" (Exodus 3:4-5). God said He had seen His people's affliction and heard their cry, and He was sending Moses to Pharaoh to bring them out.</p>
+            <p>Moses raised one objection after another: Who am I? What is Your name? What if they do not believe me? I am not eloquent. Please send someone else. God answered each one, gave him signs (a staff that became a serpent and a hand made leprous and then restored), and appointed Aaron to speak for him. Above all, God promised, "But I will be with you" (Exodus 3:12).</p>
+            <h3>I AM WHO I AM</h3>
+            <p>When Moses asked God's name, God said, "I AM WHO I AM... Say this to the people of Israel: 'I AM has sent me to you'" (Exodus 3:14). The name in the next verse, written YHWH and rendered "the LORD" in small capitals in most English Bibles, is related to the Hebrew verb "to be." It speaks of God as self-existent, unchanging and always present with His people. Jesus later used the same words of Himself: "Truly, truly, I say to you, before Abraham was, I am" (John 8:58), and His hearers picked up stones, knowing exactly what He claimed. For more, see <a href="names-of-god.html" style="color:var(--accent-link);">Names of God</a> and <a href="i-am-statements.html" style="color:var(--accent-link);">I AM Statements</a>.</p>
+            <h3>Legacy and Lessons</h3>
+            <p>God did not call Moses at the height of his ability in Egypt but after forty years of humbling in the wilderness. His answer to Moses' sense of inadequacy was not "You can do it" but "I will be with you." God's call rests on His presence, not on our qualifications.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'0XdbHW1_smw')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/0XdbHW1_smw/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Exodus 3-4 | The Call of Moses | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'DVpzsMUG4h4')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/DVpzsMUG4h4/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Exodus 3 - I AM Your God<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'Ab7UJ8yFvaU')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/Ab7UJ8yFvaU/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Sent By The Great “I Am” - Exodus 3:14<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Exodus 3:5')">Exodus 3:5</span> — Take your sandals off your feet, for the place on which you are standing is holy ground.</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 3:12')">Exodus 3:12</span> — He said, "But I will be with you."</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 3:14')">Exodus 3:14</span> — God said to Moses, "I AM WHO I AM."</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 4:11-12')">Exodus 4:11-12</span> — Who has made man's mouth? Now therefore go, and I will be with your mouth.</li>
+                <li><span class="verse-ref" onclick="showVerse('John 8:58')">John 8:58</span> — "Truly, truly, I say to you, before Abraham was, I am."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="ten-plagues">
+            <span class="section-kicker">Exodus 5-11</span>
+            <h2>The Ten Plagues</h2>
+            <h3>Story</h3>
+            <p>Pharaoh's first answer to Moses was contempt: "Who is the LORD, that I should obey his voice?" (Exodus 5:2). He made the slaves' work harder, and the people turned on Moses. God answered with ten plagues: water turned to blood, frogs, gnats, flies, the death of livestock, boils, hail, locusts, three days of darkness, and finally the death of the firstborn. Pharaoh's magicians imitated the first two and then gave up, saying, "This is the finger of God" (Exodus 8:19). From the fourth plague on, God distinguished between Egypt and the land of Goshen where Israel lived.</p>
+            <h3>Judgment on the Gods of Egypt</h3>
+            <p>The plagues were not random disasters. God said, "on all the gods of Egypt I will execute judgments: I am the LORD" (Exodus 12:12). The Nile, the source of Egypt's life, was struck; the sun, honored as a great god, was darkened; and Pharaoh, regarded as a god himself, was shown to be powerless to protect even his own son. Over and over the purpose is stated: so that Egypt and Israel "shall know that I am the LORD" (Exodus 7:5).</p>
+            <h3>The Hardened Heart</h3>
+            <p>Exodus says both that Pharaoh hardened his heart (Exodus 8:15, 32) and that God hardened it (Exodus 9:12). Many interpreters note that Pharaoh hardened himself first and repeatedly, and that God's hardening confirmed the choice Pharaoh had already made. Paul cites Pharaoh in Romans 9:17 to show God's sovereign purpose in displaying His power. The lesson is sobering: the person who keeps resisting God's clear warnings can reach the place where his heart no longer bends.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'zXzJ8wAM8xU')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/zXzJ8wAM8xU/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Exodus 7-10 | The Plagues | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'Sy3W80CZNzE')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/Sy3W80CZNzE/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Exodus 7 - I AM God Alone, Part 1<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'PE9cWx3_i_0')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/PE9cWx3_i_0/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Exodus 8-10 - I AM God Alone, Part 2<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Exodus 5:2')">Exodus 5:2</span> — Pharaoh said, "Who is the LORD, that I should obey his voice?"</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 7:5')">Exodus 7:5</span> — The Egyptians shall know that I am the LORD, when I stretch out my hand against Egypt.</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 8:19')">Exodus 8:19</span> — The magicians said to Pharaoh, "This is the finger of God."</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 12:12')">Exodus 12:12</span> — On all the gods of Egypt I will execute judgments: I am the LORD.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 9:17')">Romans 9:17</span> — For this very purpose I have raised you up, that I might show my power in you.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="passover">
+            <span class="section-kicker">Exodus 12-13</span>
+            <h2>The Passover</h2>
+            <h3>Story</h3>
+            <p>Before the last plague, God told each Israelite household to take an unblemished year-old lamb, kill it at twilight, and put some of its blood on the doorposts and lintel of the house. They were to eat it roasted, with unleavened bread and bitter herbs, dressed and ready to leave. That night the LORD struck down the firstborn in Egypt, but He said, "when I see the blood, I will pass over you" (Exodus 12:13). There was a great cry in Egypt, and Pharaoh finally let the people go. Israel left in haste, carrying their unleavened dough, and the Egyptians gave them silver, gold and clothing (Exodus 12:35-36).</p>
+            <h3>Fulfilled in Christ</h3>
+            <p>Passover became Israel's yearly memorial of redemption, and Jesus chose that feast to institute the Lord's Supper and to die. John the Baptist had called Him "the Lamb of God, who takes away the sin of the world" (John 1:29), and John notes that none of His bones were broken on the cross, as with the Passover lamb (John 19:36; Exodus 12:46). Paul writes, "Christ, our Passover lamb, has been sacrificed" (1 Corinthians 5:7). Safety that night did not depend on how good the family inside was, but on the blood on the door. For the feast and its meaning, see <a href="feasts-of-israel.html#passover" style="color:var(--accent-link);">Passover on Feasts of Israel</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'Tp8PlvPm4N0')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/Tp8PlvPm4N0/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Exodus 11-12:36 - I AM Your Passover<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'r0WCCS07hVk')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/r0WCCS07hVk/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Exodus 11-13 | Passover | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Exodus 12:13')">Exodus 12:13</span> — When I see the blood, I will pass over you.</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 12:26-27')">Exodus 12:26-27</span> — When your children ask, "What do you mean by this service?" you shall say, "It is the sacrifice of the LORD's Passover."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 1:29')">John 1:29</span> — "Behold, the Lamb of God, who takes away the sin of the world!"</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 5:7')">1 Corinthians 5:7</span> — Christ, our Passover lamb, has been sacrificed.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="red-sea">
+            <span class="section-kicker">Exodus 13:17-15:21</span>
+            <h2>Crossing the Sea</h2>
+            <h3>Story</h3>
+            <p>God did not lead Israel by the short road through Philistine territory, "lest the people change their minds when they see war" (Exodus 13:17). He led them by a pillar of cloud by day and a pillar of fire by night. Then Pharaoh changed his mind and pursued them with his chariots, trapping them between his army and the sea. The people panicked, but Moses said, "Fear not, stand firm, and see the salvation of the LORD... The LORD will fight for you, and you have only to be silent" (Exodus 14:13-14).</p>
+            <p>Moses stretched out his hand, and the LORD drove the sea back by a strong east wind all night. Israel walked through on dry ground, with the waters a wall on their right and left. When the Egyptians followed, the waters returned and covered them. "Israel saw the great power that the LORD used against the Egyptians, so the people feared the LORD, and they believed in the LORD and in his servant Moses" (Exodus 14:31). Moses and Israel sang the first great song of the Bible, and Miriam led the women with tambourines: "Sing to the LORD, for he has triumphed gloriously" (Exodus 15:21).</p>
+            <h3>Legacy and Lessons</h3>
+            <p>The crossing became Israel's picture of salvation: God made a way where there was no way and destroyed the enemy behind them. Paul says Israel was "baptized into Moses in the cloud and in the sea" (1 Corinthians 10:2), linking the crossing to Christian baptism as a passage from slavery into a new life. The song of Moses is sung again in heaven, together with "the song of the Lamb" (Revelation 15:3).</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'GD-MJJb4oIk')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/GD-MJJb4oIk/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Exodus 14-15 | Red Sea | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'Ii6Og-vQlbI')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/Ii6Og-vQlbI/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Exodus 14 - I AM Your Defender<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'jsBTG1ViscE')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/jsBTG1ViscE/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Stand Still - Exodus 14:13<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Exodus 13:21')">Exodus 13:21</span> — The LORD went before them in a pillar of cloud by day and a pillar of fire by night.</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 14:13-14')">Exodus 14:13-14</span> — Stand firm, and see the salvation of the LORD. The LORD will fight for you.</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 14:21-22')">Exodus 14:21-22</span> — The people of Israel went into the midst of the sea on dry ground.</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 15:2')">Exodus 15:2</span> — The LORD is my strength and my song, and he has become my salvation.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 10:1-2')">1 Corinthians 10:1-2</span> — Our fathers all passed through the sea, and all were baptized into Moses.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="manna-and-water">
+            <span class="section-kicker">Exodus 15:22-17:16</span>
+            <h2>Manna and Water from the Rock</h2>
+            <h3>Story</h3>
+            <p>Three days after the sea, the people found only bitter water at Marah and grumbled; God showed Moses a log that made the water sweet. A month later they grumbled again that they would rather have died in Egypt by the meat pots. God answered with mercy: "Behold, I am about to rain bread from heaven for you" (Exodus 16:4). Each morning a fine, flake-like substance covered the ground. The people asked, "What is it?" (Hebrew <em>man hu</em>), and it became known as manna. Each household was to gather what it needed for the day; leftovers bred worms, except on the sixth day, when a double portion kept for the Sabbath. Manna fed Israel for forty years until they reached Canaan (Exodus 16:35).</p>
+            <p>At Rephidim there was no water, and the people quarreled with Moses and tested the LORD, asking, "Is the LORD among us or not?" God told Moses to strike the rock at Horeb, and water came out of it (Exodus 17:6). There, too, Israel fought Amalek, and they prevailed as long as Moses' hands were raised, held up by Aaron and Hur when he grew tired (Exodus 17:8-13).</p>
+            <h3>Fulfilled in Christ</h3>
+            <p>Moses later explained the manna's purpose: God humbled them and fed them "that he might make you know that man does not live by bread alone, but man lives by every word that comes from the mouth of the LORD" (Deuteronomy 8:3). Jesus quoted that verse when He was tempted in the wilderness, and He said, "I am the bread of life"; the manna was a sign, but He is "the true bread from heaven" (John 6:32-35). Paul says Israel "drank from the spiritual Rock that followed them, and the Rock was Christ" (1 Corinthians 10:4). Daily bread for a daily walk is still how God provides for His people (Matthew 6:11).</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'0sDHxJAiZDI')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/0sDHxJAiZDI/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Exodus 16-18 | Manna | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'4FCTVJgqa6w')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/4FCTVJgqa6w/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Exodus 16 - I AM Your Provider<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Exodus 16:4')">Exodus 16:4</span> — Behold, I am about to rain bread from heaven for you.</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 17:6')">Exodus 17:6</span> — You shall strike the rock, and water shall come out of it, and the people will drink.</li>
+                <li><span class="verse-ref" onclick="showVerse('Deuteronomy 8:3')">Deuteronomy 8:3</span> — Man does not live by bread alone, but by every word that comes from the mouth of the LORD.</li>
+                <li><span class="verse-ref" onclick="showVerse('John 6:35')">John 6:35</span> — "I am the bread of life; whoever comes to me shall not hunger."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 10:4')">1 Corinthians 10:4</span> — They drank from the spiritual Rock that followed them, and the Rock was Christ.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="mount-sinai">
+            <span class="section-kicker">Exodus 19-24</span>
+            <h2>Mount Sinai and the Law</h2>
+            <h3>Story</h3>
+            <p>In the third month after leaving Egypt, Israel camped before Mount Sinai. God reminded them of what He had already done, "I bore you on eagles' wings and brought you to myself" (Exodus 19:4), and then offered them a covenant: if they obeyed His voice, they would be His "treasured possession," "a kingdom of priests and a holy nation" (Exodus 19:5-6). The order matters. God did not give the law so that Israel could earn its rescue; He gave it to a people He had already redeemed.</p>
+            <p>The mountain shook with thunder, lightning, a thick cloud, fire and a loud trumpet blast, and the people trembled. God spoke the Ten Commandments (Exodus 20), and then gave further laws, the "Book of the Covenant," applying them to daily life. The covenant was confirmed with sacrifice and blood, and Moses, Aaron and the elders of Israel "saw the God of Israel" and ate and drank in His presence (Exodus 24:8-11). Moses went up the mountain for forty days and nights to receive the tablets and the plans for the tabernacle.</p>
+            <h3>Legacy and Lessons</h3>
+            <p>The law revealed God's holy character and showed Israel how a redeemed people should live. It also exposed sin and pointed to the need for a better covenant. Jeremiah promised a new covenant in which God would write His law on His people's hearts (Jeremiah 31:31-33), and Hebrews contrasts the terrifying mountain of Sinai with "Mount Zion... and to Jesus, the mediator of a new covenant" (Hebrews 12:18-24). See <a href="ten-commandments.html" style="color:var(--accent-link);">Ten Commandments</a> and <a href="covenants.html#mosaic-covenant" style="color:var(--accent-link);">the Mosaic Covenant</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'vgpsLpzQhEQ')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/vgpsLpzQhEQ/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Exodus 19-20 | Ten Commandments | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'CE3FiySBgHA')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/CE3FiySBgHA/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">When God Spoke at Sinai - Exodus 19<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'Ts_FJ7TDNHo')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/Ts_FJ7TDNHo/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Exodus 20 - I AM The Lord Who Speaks<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Exodus 19:4-6')">Exodus 19:4-6</span> — You shall be my treasured possession... a kingdom of priests and a holy nation.</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 20:2-3')">Exodus 20:2-3</span> — I am the LORD your God... You shall have no other gods before me.</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 24:7')">Exodus 24:7</span> — All that the LORD has spoken we will do, and we will be obedient.</li>
+                <li><span class="verse-ref" onclick="showVerse('Jeremiah 31:33')">Jeremiah 31:33</span> — I will put my law within them, and I will write it on their hearts.</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 12:22-24')">Hebrews 12:22-24</span> — You have come to Mount Zion... and to Jesus, the mediator of a new covenant.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="golden-calf">
+            <span class="section-kicker">Exodus 32-34</span>
+            <h2>The Golden Calf</h2>
+            <h3>Story</h3>
+            <p>While Moses was on the mountain, the people grew impatient and said to Aaron, "Up, make us gods who shall go before us" (Exodus 32:1). Aaron collected their gold earrings and made a calf, and they said, "These are your gods, O Israel, who brought you up out of the land of Egypt!" (Exodus 32:4). Aaron even proclaimed a "feast to the LORD," mixing the worship of the true God with an idol. Within weeks of hearing God forbid idols, they made one.</p>
+            <p>God told Moses He would destroy the people and make a great nation from Moses instead. Moses interceded, appealing to God's reputation among the nations and His promises to Abraham, Isaac and Israel, "And the LORD relented from the disaster that he had spoken of bringing on his people" (Exodus 32:14). Coming down, Moses broke the tablets, burned the calf and called for those on the LORD's side; the Levites answered, and judgment fell on about three thousand men. Moses then offered to be blotted out of God's book for the people's sake.</p>
+            <h3>The Glory of God</h3>
+            <p>Afterward Moses pleaded that God's presence would still go with them: "If your presence will not go with me, do not bring us up from here" (Exodus 33:15). He asked, "Please show me your glory," and God passed by, proclaiming His name: "The LORD, the LORD, a God merciful and gracious, slow to anger, and abounding in steadfast love and faithfulness" (Exodus 34:6). The tablets were rewritten, the covenant renewed, and Moses' face shone from being with God.</p>
+            <h3>Legacy and Lessons</h3>
+            <p>The golden calf shows how quickly the human heart makes a god it can see and control, and how easily we mix the true God with our own inventions. It also shows the power of intercession and, above all, the mercy of God. Exodus 34:6-7 is quoted again and again throughout the Old Testament. John says that in Jesus "we have seen his glory... full of grace and truth" (John 1:14), the same glory Moses glimpsed, now seen face to face.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'TPa-SiXBx3M')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/TPa-SiXBx3M/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Exodus 32-34 | The Calf & Cleft | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'RrzsUAbqAD8')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/RrzsUAbqAD8/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Exodus 32:1-14 - I AM Merciful<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'f1EIAadQlIk')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/f1EIAadQlIk/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">The Real God or the God We Make? - Exodus 32:2-4<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Exodus 32:1')">Exodus 32:1</span> — "Up, make us gods who shall go before us."</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 32:14')">Exodus 32:14</span> — The LORD relented from the disaster that he had spoken of bringing on his people.</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 33:15')">Exodus 33:15</span> — If your presence will not go with me, do not bring us up from here.</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 34:6')">Exodus 34:6</span> — The LORD, a God merciful and gracious, slow to anger, abounding in steadfast love and faithfulness.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 10:7')">1 Corinthians 10:7</span> — Do not be idolaters as some of them were.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="the-tabernacle">
+            <span class="section-kicker">Exodus 25-31; 35-40</span>
+            <h2>God Dwelling in the Camp</h2>
+            <h3>In Scripture</h3>
+            <p>Nearly half of Exodus is about the tabernacle. God told Moses, "let them make me a sanctuary, that I may dwell in their midst" (Exodus 25:8), and gave detailed instructions for its courts, furniture, priesthood and offerings. After the golden calf, the people gave so generously for its construction that Moses had to tell them to stop (Exodus 36:5-7). Bezalel and Oholiab, filled with the Spirit of God with skill and craftsmanship, led the work (Exodus 31:1-6; 35:30-35).</p>
+            <p>When it was finished, "the cloud covered the tent of meeting, and the glory of the LORD filled the tabernacle" (Exodus 40:34). From then on, the cloud over the tabernacle led Israel through the wilderness: when it lifted, they set out, and when it settled, they camped (Exodus 40:36-38; Numbers 9:15-23).</p>
+            <h3>Why It Matters</h3>
+            <p>The tabernacle is the goal of the exodus. God brought Israel out of Egypt not only to free them, but to live with them. That is the story of the whole Bible: God dwelling with His people, fulfilled in Jesus, who "became flesh and dwelt among us" (John 1:14). For the furniture, priesthood and sacrifices in detail, see <a href="tabernacle-and-temple.html" style="color:var(--accent-link);">The Tabernacle &amp; Temple</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'J6Nq0gPVRCg')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/J6Nq0gPVRCg/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Exodus 25-27 | Tabernacle Plans | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'tDwlnbaSF0M')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/tDwlnbaSF0M/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Exodus 35-40 | Building the Tabernacle | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Exodus 25:8')">Exodus 25:8</span> — Let them make me a sanctuary, that I may dwell in their midst.</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 29:45-46')">Exodus 29:45-46</span> — I will dwell among the people of Israel and will be their God.</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 40:34')">Exodus 40:34</span> — The cloud covered the tent of meeting, and the glory of the LORD filled the tabernacle.</li>
+                <li><span class="verse-ref" onclick="showVerse('John 1:14')">John 1:14</span> — The Word became flesh and dwelt among us.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="spies-and-unbelief">
+            <span class="section-kicker">Numbers 13-14</span>
+            <h2>The Spies and Unbelief</h2>
+            <h3>Story</h3>
+            <p>About a year after Sinai, Israel reached the southern edge of Canaan at Kadesh. Moses sent twelve men, one from each tribe, to spy out the land. They came back with a cluster of grapes so large it took two men to carry it, and confirmed that the land "flows with milk and honey." But ten of them said, "the people who dwell in the land are strong, and the cities are fortified and very large," and "we seemed to ourselves like grasshoppers, and so we seemed to them" (Numbers 13:27-33). Only Caleb and Joshua urged the people to go up: "the LORD is with us; do not fear them" (Numbers 14:9).</p>
+            <p>The whole congregation wept all night, wished they had died in Egypt and talked of choosing a new leader to take them back. God declared that this generation, who had seen His glory and signs and yet tested Him "these ten times," would not enter the land. They would wander forty years, a year for each day of the spying, until that generation died in the wilderness. Only Caleb and Joshua would enter (Numbers 14:20-38). When the people then tried to invade on their own, against Moses' word, they were defeated.</p>
+            <h3>Legacy and Lessons</h3>
+            <p>The problem at Kadesh was not the giants; it was unbelief. Ten spies measured the giants against themselves; Caleb and Joshua measured them against God. Hebrews draws the warning for Christians: "they were unable to enter because of unbelief" (Hebrews 3:19). Moses' prayer for the rebellious people, appealing to God's steadfast love and forgiveness (Numbers 14:17-19), is another example of the intercession that points to Christ.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'CRxalUCY7PE')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/CRxalUCY7PE/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Numbers 13-14 | Spies in Canaan | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'PNvH8uB7Lsc')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/PNvH8uB7Lsc/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Unbelief’s Disguise - Numbers 13:27-31<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'sVCRNhJumuo')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/sVCRNhJumuo/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Moses’ Kind of Prayer - Numbers 14:15-20<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Numbers 13:30')">Numbers 13:30</span> — Caleb said, "Let us go up at once and occupy it, for we are well able to overcome it."</li>
+                <li><span class="verse-ref" onclick="showVerse('Numbers 14:9')">Numbers 14:9</span> — The LORD is with us; do not fear them.</li>
+                <li><span class="verse-ref" onclick="showVerse('Numbers 14:18')">Numbers 14:18</span> — The LORD is slow to anger and abounding in steadfast love, forgiving iniquity and transgression.</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 3:19')">Hebrews 3:19</span> — They were unable to enter because of unbelief.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="bronze-serpent">
+            <span class="section-kicker">Numbers 20-21</span>
+            <h2>Forty Years and the Bronze Serpent</h2>
+            <h3>Story</h3>
+            <p>Most of the forty years pass in silence. Near the end, Miriam died at Kadesh, and once more there was no water. God told Moses to speak to the rock, but Moses, angry with the people, said, "Hear now, you rebels: shall we bring water for you out of this rock?" and struck it twice. Water came, but God said that because Moses and Aaron did not believe Him and uphold Him as holy, they would not bring Israel into the land (Numbers 20:10-12). Aaron died soon after on Mount Hor.</p>
+            <p>Then the people grew impatient again and spoke against God and Moses, complaining about the "worthless food," the manna. God sent fiery serpents among them, and many died. When the people confessed their sin, God told Moses to make a serpent and set it on a pole, "and everyone who is bitten, when he sees it, shall live" (Numbers 21:8). Moses made it of bronze. The cure was not medicine or effort, only a look of faith at what God had provided. Centuries later, when Israel began burning incense to that same bronze serpent, King Hezekiah broke it in pieces (2 Kings 18:4).</p>
+            <h3>Fulfilled in Christ</h3>
+            <p>Jesus told Nicodemus, "as Moses lifted up the serpent in the wilderness, so must the Son of Man be lifted up, that whoever believes in him may have eternal life" (John 3:14-15). The snake-bitten Israelite could do nothing for himself but look; sinners are saved the same way, by looking in faith to Christ lifted up on the cross. Paul also uses this episode as a warning: "We must not put Christ to the test, as some of them did and were destroyed by serpents" (1 Corinthians 10:9).</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'cwgXtpLcPWI')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/cwgXtpLcPWI/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Numbers 20-21 | The Bronze Serpent | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'d7BFtVc3IRg')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/d7BFtVc3IRg/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">LOOK AND LIVE - Numbers 21:9<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'mccNY5ssF6Q')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/mccNY5ssF6Q/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Why is a bronze serpent used to save the Israelites in Numbers 21:8-9?  |  GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Numbers 20:12')">Numbers 20:12</span> — Because you did not believe in me, to uphold me as holy... you shall not bring this assembly into the land.</li>
+                <li><span class="verse-ref" onclick="showVerse('Numbers 21:8-9')">Numbers 21:8-9</span> — Everyone who is bitten, when he sees it, shall live.</li>
+                <li><span class="verse-ref" onclick="showVerse('John 3:14-15')">John 3:14-15</span> — As Moses lifted up the serpent in the wilderness, so must the Son of Man be lifted up.</li>
+                <li><span class="verse-ref" onclick="showVerse('Deuteronomy 8:2')">Deuteronomy 8:2</span> — Remember the whole way that the LORD your God has led you these forty years in the wilderness.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="edge-of-the-land">
+            <span class="section-kicker">Deuteronomy 1-34</span>
+            <h2>To the Edge of the Promised Land</h2>
+            <h3>Story</h3>
+            <p>Deuteronomy is Moses' farewell, a series of sermons preached to the new generation on the plains of Moab, across the Jordan from Jericho. He retold the story of the exodus and the wilderness, renewed the covenant, and called Israel to love the LORD wholeheartedly: "Hear, O Israel: The LORD our God, the LORD is one. You shall love the LORD your God with all your heart and with all your soul and with all your might" (Deuteronomy 6:4-5). He set before them life and death, blessing and curse, and urged them, "choose life" (Deuteronomy 30:19).</p>
+            <p>Then Moses climbed Mount Nebo, and God showed him the whole land he would not enter. "So Moses the servant of the LORD died there in the land of Moab," and God Himself buried him (Deuteronomy 34:5-6). Scripture's epitaph is that "there has not arisen a prophet since in Israel like Moses, whom the LORD knew face to face" (Deuteronomy 34:10). Joshua, full of the spirit of wisdom, led Israel across the Jordan.</p>
+            <h3>Legacy and Lessons</h3>
+            <p>Moses' story ends with grace mixed with loss. He did not enter Canaan, yet centuries later he stood on a mountain in the land, speaking with Jesus at the Transfiguration (Matthew 17:3). Moses himself pointed beyond his own ministry: "The LORD your God will raise up for you a prophet like me from among you... it is to him you shall listen" (Deuteronomy 18:15). Peter and Stephen both declared that this Prophet is Jesus (Acts 3:22; 7:37).</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'bk1D7aIjZyg')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/bk1D7aIjZyg/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Deuteronomy 31-34 | Moses Dies | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'WGF1i0h_nH8')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/WGF1i0h_nH8/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Mount Nebo - Deuteronomy 34:1-5<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'q5QEH9bH8AU')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/q5QEH9bH8AU/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Book of Deuteronomy Summary: A Complete Animated Overview<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Deuteronomy 6:4-5')">Deuteronomy 6:4-5</span> — Hear, O Israel: The LORD our God, the LORD is one. You shall love the LORD your God with all your heart.</li>
+                <li><span class="verse-ref" onclick="showVerse('Deuteronomy 18:15')">Deuteronomy 18:15</span> — The LORD your God will raise up for you a prophet like me; to him you shall listen.</li>
+                <li><span class="verse-ref" onclick="showVerse('Deuteronomy 30:19')">Deuteronomy 30:19</span> — I have set before you life and death, blessing and curse. Therefore choose life.</li>
+                <li><span class="verse-ref" onclick="showVerse('Deuteronomy 34:10')">Deuteronomy 34:10</span> — There has not arisen a prophet since in Israel like Moses, whom the LORD knew face to face.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="fulfilled-in-christ">
+            <span class="section-kicker">1 Corinthians 10:1-13; Hebrews 3-4</span>
+            <h2>The Exodus Fulfilled in Christ</h2>
+            <h3>Examples for Us</h3>
+            <p>Paul tells the Corinthians that everything in the wilderness happened to Israel "as an example, but they were written down for our instruction, on whom the end of the ages has come" (1 Corinthians 10:11). They were all rescued, all baptized into Moses, all ate the spiritual food and drank from the Rock that was Christ, "nevertheless, with most of them God was not pleased" (1 Corinthians 10:5). Their idolatry, immorality, testing of God and grumbling are warnings for anyone tempted to presume on God's grace. Yet the same passage ends with a promise: "God is faithful, and he will not let you be tempted beyond your ability, but with the temptation he will also provide the way of escape" (1 Corinthians 10:13).</p>
+            <h3>A Greater Moses and a Better Rest</h3>
+            <p>Hebrews calls Jesus worthy of more glory than Moses: Moses was faithful as a servant in God's house, but Christ is faithful as a Son over it (Hebrews 3:1-6). The writer then quotes Psalm 95, "Today, if you hear his voice, do not harden your hearts as in the rebellion," and warns against the unbelief that kept the wilderness generation out of the land (Hebrews 3:7-19). Even Joshua did not give God's people their final rest, so "there remains a Sabbath rest for the people of God" (Hebrews 4:8-9), entered by faith in Christ.</p>
+            <p>So the whole exodus story finds its meaning in Jesus. He is the Passover Lamb whose blood shelters us, the One who leads us through the waters, the bread from heaven and the Rock that gives water, the mediator of a better covenant, the presence of God dwelling among us, the One lifted up for us to look at and live, and the Prophet greater than Moses who brings His people home.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'QD4dwPzLPfw')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/QD4dwPzLPfw/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">1 Corinthians 10 – Idolatry Then and Now<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'ln7QQjVGJKE')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/ln7QQjVGJKE/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Jesus Promises Rest - Hebrews 3:7-19<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'JYyGZkokV3w')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/JYyGZkokV3w/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Hebrews 3-5:10 | A Better Rest | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 10:11')">1 Corinthians 10:11</span> — These things happened to them as an example, written down for our instruction.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 10:13')">1 Corinthians 10:13</span> — God is faithful; with the temptation He will also provide the way of escape.</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 3:5-6')">Hebrews 3:5-6</span> — Moses was faithful as a servant, but Christ is faithful over God's house as a son.</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 3:15')">Hebrews 3:15</span> — Today, if you hear his voice, do not harden your hearts as in the rebellion.</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 4:9')">Hebrews 4:9</span> — There remains a Sabbath rest for the people of God.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="related-studies">
+            <h2>Related Studies</h2>
+            <p style="margin:0;line-height:1.9;"><a href="ten-commandments.html" style="color:var(--accent-link);font-weight:600;">Ten Commandments</a> &middot; <a href="feasts-of-israel.html" style="color:var(--accent-link);font-weight:600;">Feasts of Israel</a> &middot; <a href="tabernacle-and-temple.html" style="color:var(--accent-link);font-weight:600;">The Tabernacle &amp; Temple</a></p>
+        </div>
+        <footer class="site-links" style="text-align:center;padding:20px 16px;font-size:0.75rem;color:var(--text-faint);line-height:1.8;border-top:1px solid var(--rule-warm);margin-top:32px;">
+            <p><a href="about.html" style="color:var(--text-faint);">How this site is made</a> &middot; <a href="privacy.html" style="color:var(--text-faint);">Privacy</a> &middot; <a href="contact.html?page=exodus-and-wilderness" style="color:var(--text-faint);">Contact</a></p>
+        </footer>
+        </main>
+    <script src="site/script.js?v=674ddbcc"></script>
+    <script src="site/i18n.js?v=644dc605"></script>
+    <script src="site/search.js?v=f2726bdb"></script>
+    <script>
+        function loadYT(el,id){el.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen style="width:100%;height:100%;position:absolute;top:0;left:0;border-radius:10px;"></iframe>';el.style.position='relative';}
+    </script>
+    <div class="verse-popup-overlay" id="verseOverlay" onclick="closeVerse()"></div>
+    <div class="verse-popup" id="versePopup">
+        <button class="popup-close" onclick="closeVerse()">&times;</button>
+        <div class="popup-ref" id="popupRef"></div>
+        <div class="popup-text" id="popupText"></div>
+    </div>
+    <script>
+    function showVerse(passage) {
+        var overlay = document.getElementById('verseOverlay');
+        var popup = document.getElementById('versePopup');
+        var refEl = document.getElementById('popupRef');
+        var textEl = document.getElementById('popupText');
+        refEl.textContent = passage;
+        textEl.innerHTML = '<span class="popup-loading">Loading verse...</span>';
+        overlay.classList.add('show');
+        popup.classList.add('show');
+        fetch('https://esv-proxy.cloudflare-dust598.workers.dev/?q=' + encodeURIComponent(passage))
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+            if (data.passages && data.passages[0]) {
+                textEl.innerHTML = data.passages[0];
+            } else {
+                textEl.innerHTML = '<em>Could not load this passage.</em>';
+            }
+        })
+        .catch(function() {
+            textEl.innerHTML = '<em>Unable to fetch verse. Try again later.</em>';
+        });
+    }
+    function closeVerse() {
+        document.getElementById('verseOverlay').classList.remove('show');
+        document.getElementById('versePopup').classList.remove('show');
+    }
+    </script>
+</body>
+</html>

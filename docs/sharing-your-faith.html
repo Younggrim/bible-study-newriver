@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="site/apple-touch-icon.png"><meta name="theme-color" content="#3d2b1f">
+    <title>What the Bible Says About Sharing Your Faith — Bible Study</title>
+    <!-- seo -->
+    <meta name="description" content="What the Bible says about sharing your faith: the Great Commission, being ready to give a reason for your hope, Philip, Paul in Athens and the woman at the well, and how to speak of Jesus with boldness and grace.">
+    <link rel="canonical" href="https://bible.nrc.macdwellings.com/sharing-your-faith.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bible Study">
+    <meta property="og:title" content="What the Bible Says About Sharing Your Faith — Bible Study">
+    <meta property="og:description" content="What the Bible says about sharing your faith: the Great Commission, being ready to give a reason for your hope, Philip, Paul in Athens and the woman at the well, and how to speak of Jesus with boldness and grace.">
+    <meta property="og:url" content="https://bible.nrc.macdwellings.com/sharing-your-faith.html">
+    <meta property="og:image" content="https://bible.nrc.macdwellings.com/site/share/sharing-your-faith.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- /seo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site/style.css?v=fe7cadbc">
+    <style>
+        .topic-hero { position: relative; overflow: hidden; border: none; border-radius: var(--radius-lg); padding: 36px; text-align: center; margin-bottom: 32px; box-shadow: var(--shadow-sm); }
+        .topic-hero h1 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 2.2rem; color: #fff; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); margin-bottom: 8px; }
+        .topic-hero .key-passage { font-family: 'Merriweather', serif; font-size: 1.05rem; font-style: italic; color: var(--text-on-dark); text-shadow: 1px 1px 6px rgba(0,0,0,0.7); max-width: 700px; margin: 16px auto 8px; line-height: 1.8; }
+        .topic-hero .ref { font-family: 'Inter', sans-serif; font-size: 0.85rem; font-weight: 600; color: var(--banner-gold); }
+        .section-block { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: var(--radius-lg); padding: 28px 32px; box-shadow: var(--shadow-sm); margin-bottom: 24px; }
+        .section-block h2 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 1.2rem; color: var(--accent-brown); margin-bottom: 16px; }
+        .verse-item { margin-bottom: 16px; padding-bottom: 16px; border-bottom: 1px solid var(--border-light); }
+        .verse-item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+        .verse-item .ref { font-weight: 700; color: #2c5a6b; font-size: 0.9rem; }
+        .verse-item .text { font-size: 0.9rem; color: var(--text-secondary); line-height: 1.7; margin-top: 4px; font-style: italic; }
+        .practical-item { font-size: 0.9rem; color: var(--text-secondary); line-height: 1.7; margin-bottom: 8px; padding-left: 20px; position: relative; }
+        .practical-item::before { content: "▸"; position: absolute; left: 0; color: #2c5a6b; }
+        @media (max-width: 768px) { .topic-hero h1 { font-size: 1.6rem; } .topic-hero { padding: 24px 16px; } .section-block { padding: 20px 16px; } }
+
+        /* Verse Popup */
+        .verse-ref { color: var(--accent-link); cursor: pointer; text-decoration: underline; text-decoration-style: dotted; font-weight: 600; }
+        .verse-ref:hover { color: #2c6b4f; }
+        .verse-popup-overlay { display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.4); z-index:9998; }
+        .verse-popup-overlay.show { display:block; }
+        .verse-popup { display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:var(--bg-card); border-radius:12px; padding:24px 28px; max-width:500px; width:90%; max-height:70vh; overflow-y:auto; box-shadow:0 16px 48px rgba(0,0,0,0.2); z-index:9999; }
+        .verse-popup.show { display:block; }
+        .verse-popup .popup-ref { font-family:'Poppins','Inter',sans-serif; font-size:1rem; color:var(--accent-link); margin-bottom:12px; font-weight:700; }
+        .verse-popup .popup-text { font-family:'Merriweather',serif; font-size:0.92rem; line-height:1.9; color:var(--ink-deep); }
+        .verse-popup .popup-close { position:absolute; top:12px; right:16px; background:none; border:none; font-size:1.3rem; cursor:pointer; color:var(--text-faint); }
+        .verse-popup .popup-loading { font-size:0.85rem; color:var(--text-faint); font-style:italic; }
+    
+    </style></head>
+<body>
+    <main class="main-content" style="margin-left:auto; margin-right:auto; max-width:1100px; margin-top:0;">
+        <div class="topic-hero">
+            <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="22"/><path d="M10 32H54"/><path d="M32 10C25 17 22 24 22 32C22 40 25 47 32 54"/><path d="M32 10C39 17 42 24 42 32C42 40 39 47 32 54"/><path d="M32 4V10"/><path d="M28 7H36"/></svg></div>
+            <h1>What the Bible Says About Sharing Your Faith</h1>
+            <p class="key-passage">"For I am not ashamed of the gospel, for it is the power of God for salvation to everyone who believes."</p>
+            <span class="ref">— Romans 1:16 (ESV)</span>
+        </div>
+        <div class="section-block">
+            <h2>Understanding Sharing Your Faith</h2>
+            <p>Few things make ordinary Christians more nervous than the word "evangelism." We picture street preachers, awkward conversations at work, or questions we cannot answer, and we quietly decide that telling others about Jesus is a job for pastors and the especially gifted. Scripture paints a simpler and more hopeful picture. The word "gospel" means good news, and sharing it is mostly a matter of telling people what God has done in Jesus and what He has done in us.</p>
+            <p>Before He ascended, Jesus told His followers, "All authority in heaven and on earth has been given to me. Go therefore and make disciples of all nations... And behold, I am with you always, to the end of the age" (Matthew 28:18-20). The command is sandwiched between two comforts: Jesus has all authority, and Jesus is always with us. The task was never meant to rest on our eloquence. He also promised the power for it: "you will receive power when the Holy Spirit has come upon you, and you will be my witnesses" (Acts 1:8). A witness does not have to be an expert. A witness tells what he has seen and heard.</p>
+            <p>Sharing our faith is also an act of love. Paul asks a chain of questions: "How then will they call on him in whom they have not believed? And how are they to believe in him of whom they have never heard? And how are they to hear without someone preaching?" (Romans 10:14). If the gospel really is "the power of God for salvation to everyone who believes" (Romans 1:16), then keeping it to ourselves is not politeness; it is withholding the best news anyone could ever hear.</p>
+        </div>
+        <div class="section-block">
+            <h2>What Scripture Teaches</h2>
+            <p><strong>We are ambassadors, not salesmen.</strong> Paul writes, "we are ambassadors for Christ, God making his appeal through us. We implore you on behalf of Christ, be reconciled to God" (2 Corinthians 5:20). An ambassador represents a King and delivers His message faithfully. The results belong to God. Paul could plant and Apollos could water, but only God gives the growth (1 Corinthians 3:6). That frees us from pressure and manipulation; our job is to be faithful and clear.</p>
+            <p><strong>Be ready, and be gentle.</strong> Peter tells believers to honor Christ as Lord in their hearts, "always being prepared to make a defense to anyone who asks you for a reason for the hope that is in you; yet do it with gentleness and respect" (1 Peter 3:15). Readiness means knowing the basic message and something of why we believe it. Gentleness and respect mean we never win an argument and lose a person. Paul adds, "Let your speech always be gracious, seasoned with salt, so that you may know how you ought to answer each person" (Colossians 4:6).</p>
+            <p><strong>Philip: led by the Spirit to one person.</strong> In the middle of a revival in Samaria, Philip was sent to a desert road to meet a single Ethiopian official reading Isaiah 53. He ran to the chariot, asked a good question ("Do you understand what you are reading?"), and then "beginning with this Scripture he told him the good news about Jesus" (Acts 8:35). Evangelism often looks like this: noticing the person God has put in front of us, asking, listening, and then pointing to Jesus from wherever they are.</p>
+            <p><strong>Paul in Athens: starting where people are.</strong> In a city full of idols, Paul reasoned in the synagogue and in the marketplace "every day with those who happened to be there" (Acts 17:17). At the Areopagus he began with something his hearers already knew, an altar "To the unknown god," and said, "What therefore you worship as unknown, this I proclaim to you" (Acts 17:23). He moved from creation to repentance to the resurrection. Some mocked, some wanted to hear more, and some believed. That is still the usual pattern.</p>
+            <p><strong>The woman at the well: telling your own story.</strong> After meeting Jesus, a Samaritan woman with a complicated past went back to her town and said, "Come, see a man who told me all that I ever did. Can this be the Christ?" (John 4:29). "Many Samaritans from that town believed in him because of the woman's testimony" (John 4:39). She had no training and many unanswered questions, but she had met Jesus, and she invited others to come and see.</p>
+            <p><strong>Boldness is something we pray for.</strong> Even Paul asked for prayer "that words may be given to me in opening my mouth boldly to proclaim the mystery of the gospel... that I may declare it boldly, as I ought to speak" (Ephesians 6:19-20). If the apostle needed courage, so do we. Fear is normal; it is not disqualifying. When the early church was threatened, they did not pray for safety but for boldness, and God answered (Acts 4:29-31).</p>
+        </div>
+        <div class="section-block">
+            <h2>Speaking of Jesus Naturally</h2>
+            <p>Know the message simply. The heart of the gospel is what Paul called "of first importance": "that Christ died for our sins in accordance with the Scriptures, that he was buried, that he was raised on the third day" (1 Corinthians 15:3-4). God made us and loves us; we have sinned and are separated from Him; Jesus died in our place and rose again; we receive forgiveness and new life by turning from sin and trusting Him. For a fuller outline, see <a href="the-gospel.html" style="color:var(--accent-link);">The Gospel</a>.</p>
+            <p>Pray for specific people by name, and ask God for open doors (Colossians 4:3). Then pay attention. Ask questions about what people believe and why, and listen well. Share your own story of how Jesus found you, what your life was like, and what has changed. Invite people to read one of the Gospels with you, or to come with you to church. Be honest when you do not know an answer, and offer to look into it together.</p>
+            <p>Let your life back up your words. Peter told believing wives that their conduct could win their husbands "without a word" (1 Peter 3:1), and Jesus said people would see our good works and give glory to our Father (Matthew 5:16). Kindness, integrity, and joy open doors that arguments never will. And remember that you are not alone: the Spirit goes ahead of you, Jesus is with you always, and the outcome is in God's hands.</p>
+        </div>
+        <div class="section-block">
+            <h2>Key Scriptures</h2>
+            <div class="verse-item"><span class="ref verse-ref" onclick="showVerse('Matthew 28:18-20')" style="cursor:pointer;">Matthew 28:18-20</span><p class="text">"And Jesus came and said to them, “All authority in heaven and on earth has been given to me. Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe all that I have commanded you. And behold, I am with you always, to the end of the age.”"</p></div>
+            <div class="verse-item"><span class="ref verse-ref" onclick="showVerse('Acts 1:8')" style="cursor:pointer;">Acts 1:8</span><p class="text">"But you will receive power when the Holy Spirit has come upon you, and you will be my witnesses in Jerusalem and in all Judea and Samaria, and to the end of the earth."</p></div>
+            <div class="verse-item"><span class="ref verse-ref" onclick="showVerse('Romans 1:16')" style="cursor:pointer;">Romans 1:16</span><p class="text">"For I am not ashamed of the gospel, for it is the power of God for salvation to everyone who believes, to the Jew first and also to the Greek."</p></div>
+            <div class="verse-item"><span class="ref verse-ref" onclick="showVerse('1 Peter 3:15')" style="cursor:pointer;">1 Peter 3:15</span><p class="text">"but in your hearts honor Christ the Lord as holy, always being prepared to make a defense to anyone who asks you for a reason for the hope that is in you; yet do it with gentleness and respect,"</p></div>
+            <div class="verse-item"><span class="ref verse-ref" onclick="showVerse('Romans 10:14-15')" style="cursor:pointer;">Romans 10:14-15</span><p class="text">"How then will they call on him in whom they have not believed? And how are they to believe in him of whom they have never heard? And how are they to hear without someone preaching? And how are they to preach unless they are sent? As it is written, “How beautiful are the feet of those who preach the good news!”"</p></div>
+            <div class="verse-item"><span class="ref verse-ref" onclick="showVerse('Colossians 4:5-6')" style="cursor:pointer;">Colossians 4:5-6</span><p class="text">"Walk in wisdom toward outsiders, making the best use of the time. Let your speech always be gracious, seasoned with salt, so that you may know how you ought to answer each person."</p></div>
+            <div class="verse-item"><span class="ref verse-ref" onclick="showVerse('2 Corinthians 5:20')" style="cursor:pointer;">2 Corinthians 5:20</span><p class="text">"Therefore, we are ambassadors for Christ, God making his appeal through us. We implore you on behalf of Christ, be reconciled to God."</p></div>
+            <div class="verse-item"><span class="ref verse-ref" onclick="showVerse('John 4:39')" style="cursor:pointer;">John 4:39</span><p class="text">"Many Samaritans from that town believed in him because of the woman’s testimony, “He told me all that I ever did.”"</p></div>
+            <div class="verse-item"><span class="ref verse-ref" onclick="showVerse('Ephesians 6:19-20')" style="cursor:pointer;">Ephesians 6:19-20</span><p class="text">"and also for me, that words may be given to me in opening my mouth boldly to proclaim the mystery of the gospel, for which I am an ambassador in chains, that I may declare it boldly, as I ought to speak."</p></div>
+            <div class="verse-item"><span class="ref verse-ref" onclick="showVerse('1 Corinthians 15:3-4')" style="cursor:pointer;">1 Corinthians 15:3-4</span><p class="text">"For I delivered to you as of first importance what I also received: that Christ died for our sins in accordance with the Scriptures, that he was buried, that he was raised on the third day in accordance with the Scriptures,"</p></div>
+        </div>
+        <div class="section-block">
+            <h2>Video Resources</h2>
+                <div class="yt-facade" onclick="loadYT(this,'9nqu4N32OVM')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/9nqu4N32OVM/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 17:16-34 - At Mars Hill<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'o4kwSfvk060')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/o4kwSfvk060/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">What does it mean to not be ashamed of the Gospel in Romans 1:16?  |  GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'p-WCqrssI8k')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/p-WCqrssI8k/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 8:26-40 - Led by the Spirit to One<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'2DeRAbIRNM0')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/2DeRAbIRNM0/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">God the Son Revealed as the Savior of the World - John 4:27-42<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+        </div>
+        <div class="section-block" id="related-studies">
+            <h2>Related Studies</h2>
+            <p style="margin:0;line-height:1.9;"><a href="the-gospel.html" style="color:var(--accent-link);font-weight:600;">The Gospel</a> &middot; <a href="courage.html" style="color:var(--accent-link);font-weight:600;">Courage</a> &middot; <a href="words-of-salvation.html" style="color:var(--accent-link);font-weight:600;">Words of Salvation</a></p>
+        </div>
+        <footer class="site-links" style="text-align:center;padding:20px 16px;font-size:0.75rem;color:var(--text-faint);line-height:1.8;border-top:1px solid var(--rule-warm);margin-top:32px;">
+            <p><a href="about.html" style="color:var(--text-faint);">How this site is made</a> &middot; <a href="privacy.html" style="color:var(--text-faint);">Privacy</a> &middot; <a href="contact.html?page=sharing-your-faith" style="color:var(--text-faint);">Contact</a></p>
+        </footer>
+    </main>
+    <script src="site/script.js?v=674ddbcc"></script>
+    <script src="site/i18n.js?v=644dc605"></script>
+    <script src="site/search.js?v=f2726bdb"></script>
+
+    <!-- Verse Popup Elements -->
+    <div class="verse-popup-overlay" id="verseOverlay" onclick="closeVerse()"></div>
+    <div class="verse-popup" id="versePopup">
+        <button class="popup-close" onclick="closeVerse()">&times;</button>
+        <div class="popup-ref" id="popupRef"></div>
+        <div class="popup-text" id="popupText"></div>
+    </div>
+    <script>
+    function showVerse(passage) {
+        var overlay = document.getElementById('verseOverlay');
+        var popup = document.getElementById('versePopup');
+        var refEl = document.getElementById('popupRef');
+        var textEl = document.getElementById('popupText');
+        refEl.textContent = passage;
+        textEl.innerHTML = '<span class="popup-loading">Loading verse...</span>';
+        overlay.classList.add('show');
+        popup.classList.add('show');
+        fetch('https://esv-proxy.cloudflare-dust598.workers.dev/?q=' + encodeURIComponent(passage))
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+            if (data.passages && data.passages[0]) {
+                textEl.innerHTML = data.passages[0];
+            } else {
+                textEl.innerHTML = '<em>Could not load this passage.</em>';
+            }
+        })
+        .catch(function() {
+            textEl.innerHTML = '<em>Unable to fetch verse. Try again later.</em>';
+        });
+    }
+    function closeVerse() {
+        document.getElementById('verseOverlay').classList.remove('show');
+        document.getElementById('versePopup').classList.remove('show');
+    }
+    </script>
+</body>
+</html>

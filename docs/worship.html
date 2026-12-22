@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="site/apple-touch-icon.png"><meta name="theme-color" content="#9b4a6b">
+    <title>Worship — Bible Study</title>
+    <!-- seo -->
+    <meta name="description" content="What the Bible teaches about worship: a whole-life response to God, from the altars of the patriarchs and the tabernacle to the Psalms, worship in spirit and truth, singing, prayer and praise, gathering on the Lord&#x27;s Day, giving, obedience, the danger of idolatry, and the worship of heaven.">
+    <link rel="canonical" href="https://bible.nrc.macdwellings.com/worship.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bible Study">
+    <meta property="og:title" content="Worship — Bible Study">
+    <meta property="og:description" content="What the Bible teaches about worship: a whole-life response to God, from the altars of the patriarchs and the tabernacle to the Psalms, worship in spirit and truth, singing, prayer and praise, gathering on the Lord&#x27;s Day, giving, obedience, the danger of idolatry, and the worship of heaven.">
+    <meta property="og:url" content="https://bible.nrc.macdwellings.com/worship.html">
+    <meta property="og:image" content="https://bible.nrc.macdwellings.com/site/share/worship.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- /seo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site/style.css?v=fe7cadbc">
+    <style>
+        .topic-hero { position: relative; overflow: hidden; border: none; border-radius: var(--radius-lg); padding: 48px 36px; text-align: center; margin-bottom: 24px; box-shadow: var(--shadow-sm); }
+        .topic-hero h1 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 2.2rem; color: #fff; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); margin-bottom: 8px; }
+        .topic-hero .subtitle { font-family: 'Inter', sans-serif; font-size: 0.9rem; font-weight: 600; color: var(--banner-gold); letter-spacing: 1.4px; text-transform: uppercase; }
+
+        .back-link { display: inline-block; margin-bottom: 20px; font-size: 0.88rem; color: #9b4a6b; text-decoration: none; font-weight: 600; transition: color 0.2s; }
+        .back-link:hover { color: #76354f; }
+        .back-link i { margin-right: 6px; }
+
+        .jump-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 6px; margin-bottom: 24px; }
+        .jump-card { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 8px; padding: 8px 10px; text-align: center; font-size: 0.76rem; font-weight: 600; color: #9b4a6b; text-decoration: none; transition: background 0.15s, transform 0.15s; }
+        .jump-card:hover { background: var(--bg-tint); transform: translateY(-1px); }
+
+        .section-block { background: var(--bg-card, #fff); border: 1px solid var(--border-light, var(--border-light)); border-radius: 12px; padding: 28px 32px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); margin-bottom: 24px; scroll-margin-top: 76px; }
+        .section-block h2 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 1.35rem; color: #9b4a6b; margin-bottom: 4px; }
+        .section-block .section-kicker { display: block; font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: var(--text-faint); margin-bottom: 6px; }
+        .section-block h3 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.95rem; color: #9b4a6b; margin: 20px 0 12px; }
+        .section-block h4 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.88rem; color: #9b4a6b; margin: 18px 0 10px; }
+        .section-block p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 14px; }
+        .section-block p:last-child { margin-bottom: 0; }
+
+        .verse-list { list-style: none; padding: 0; margin: 0; }
+        .verse-list li { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border-light); }
+        .verse-list li:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+        .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-bottom: 20px; }
+        .video-grid:last-child { margin-bottom: 0; }
+
+        .verse-ref { color: #9b4a6b; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; font-weight: 600; }
+        .verse-ref:hover { color: #76354f; }
+        .verse-popup-overlay { display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.4); z-index:9998; }
+        .verse-popup-overlay.show { display:block; }
+        .verse-popup { display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:var(--bg-card); border-radius:12px; padding:24px 28px; max-width:500px; width:90%; max-height:70vh; overflow-y:auto; box-shadow:0 16px 48px rgba(0,0,0,0.2); z-index:9999; }
+        .verse-popup.show { display:block; }
+        .verse-popup .popup-ref { font-family:'Poppins','Inter',sans-serif; font-size:1rem; color:#9b4a6b; margin-bottom:12px; font-weight:700; }
+        .verse-popup .popup-text { font-family:'Merriweather',serif; font-size:0.92rem; line-height:1.9; color:var(--ink-deep); }
+        .verse-popup .popup-close { position:absolute; top:12px; right:16px; background:none; border:none; font-size:1.3rem; cursor:pointer; color:var(--text-faint); }
+        .verse-popup .popup-loading { font-size:0.85rem; color:var(--text-faint); font-style:italic; }
+
+        @media (max-width: 768px) { .topic-hero h1 { font-size: 1.6rem; } .topic-hero { padding: 28px 16px; } .section-block { padding: 20px 16px; } .video-grid { grid-template-columns: 1fr; } }
+        /* lighter accent so headings and links stay readable on the dark theme */
+        @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .back-link, :root:not([data-theme="light"]) .jump-card, :root:not([data-theme="light"]) .section-block h2, :root:not([data-theme="light"]) .section-block h3, :root:not([data-theme="light"]) .section-block h4, :root:not([data-theme="light"]) .verse-ref, :root:not([data-theme="light"]) .verse-popup .popup-ref { color: #e6a9c2; } }
+        :root[data-theme="dark"] .back-link, :root[data-theme="dark"] .jump-card, :root[data-theme="dark"] .section-block h2, :root[data-theme="dark"] .section-block h3, :root[data-theme="dark"] .section-block h4, :root[data-theme="dark"] .verse-ref, :root[data-theme="dark"] .verse-popup .popup-ref { color: #e6a9c2; }
+
+    </style>
+</head>
+<body>
+    <main class="main-content" style="margin-left:auto; margin-right:auto; max-width:1100px; margin-top:0;">
+
+        <div class="topic-hero">
+            <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M20 12C13 24 15 40 24 50H40C49 40 51 24 44 12"/><path d="M20 16H44"/><path d="M28 16V50"/><path d="M32 16V50"/><path d="M36 16V50"/><path d="M22 56H42"/><path d="M32 50V56"/></svg></div>
+            <p class="subtitle">Topical Study</p>
+            <h1>Worship</h1>
+        </div>
+
+        <a href="topical-studies.html" class="back-link"><i class="fas fa-arrow-left"></i>All Subjects</a>
+
+        <nav class="jump-grid">
+            <a href="#overview" class="jump-card">Overview</a>
+            <a href="#garden-and-patriarchs" class="jump-card">Patriarchs</a>
+            <a href="#tabernacle-and-temple" class="jump-card">Tabernacle &amp; Temple</a>
+            <a href="#the-psalms" class="jump-card">The Psalms</a>
+            <a href="#spirit-and-truth" class="jump-card">Spirit &amp; Truth</a>
+            <a href="#singing" class="jump-card">Singing</a>
+            <a href="#prayer-and-praise" class="jump-card">Prayer &amp; Praise</a>
+            <a href="#the-lords-day" class="jump-card">The Lord's Day</a>
+            <a href="#giving-as-worship" class="jump-card">Giving</a>
+            <a href="#worship-and-obedience" class="jump-card">Obedience</a>
+            <a href="#idolatry" class="jump-card">Idolatry</a>
+            <a href="#heavens-worship" class="jump-card">Heaven's Worship</a>
+        </nav>
+
+        <div class="section-block" id="overview">
+            <span class="section-kicker">The Foundation</span>
+            <h2>A Whole-Life Response to God</h2>
+            <p>Worship is giving God the honor He deserves. The main Old Testament word means to bow down, and the main New Testament word carries the same picture: to fall down before someone greater, in reverence and love. "Ascribe to the LORD the glory due his name; worship the LORD in the splendor of holiness" (Psalm 29:2). We worship because of who God is, holy, almighty and good, and because of what He has done in creating and redeeming us.</p>
+            <p>Worship is much bigger than a church service or a style of music. Paul's great appeal at the turning point of Romans sums up the whole Christian life as worship: "I appeal to you therefore, brothers, by the mercies of God, to present your bodies as a living sacrifice, holy and acceptable to God, which is your spiritual worship" (Romans 12:1). Because of God's mercies, everything we are and do is offered back to Him. Gathered worship on the Lord's Day is the high point of a week lived for His glory, not a substitute for it.</p>
+            <h3>What This Study Covers</h3>
+            <p>The sections below trace worship through Scripture: altars in Genesis, the tabernacle and temple, the Psalms, Jesus' teaching on worship in spirit and truth, singing, prayer and praise, the gathered church, giving, the link between worship and obedience, the danger of false worship, and the worship of heaven that all our worship anticipates.</p>
+            <h3>A Word on Styles</h3>
+            <p>Believers worship in many settings: liturgical and free, with hymns or contemporary songs, with organ, guitar or no instruments at all, in quiet reverence or with lifted hands. Scripture gives principles (God-centered, Christ-exalting, Word-filled, Spirit-led, orderly, from the heart) more than a single prescribed style, and sincere Christians apply them differently. Some traditions hold that gathered worship should include only what Scripture commands (the regulative principle), while others allow whatever Scripture does not forbid (the normative principle). Both aim to honor God and not human preference.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'yDddG5uiWkk')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/yDddG5uiWkk/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">What does it mean to be a living sacrifice in Romans 12:1?  |  GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+                
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Romans 12:1')">Romans 12:1</span> — Present your bodies as a living sacrifice, holy and acceptable to God, which is your spiritual worship.</li>
+                <li><span class="verse-ref" onclick="showVerse('Psalm 29:2')">Psalm 29:2</span> — "Ascribe to the LORD the glory due his name; worship the LORD in the splendor of holiness."</li>
+                <li><span class="verse-ref" onclick="showVerse('Psalm 95:6')">Psalm 95:6</span> — "Oh come, let us worship and bow down; let us kneel before the LORD, our Maker!"</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 4:11')">Revelation 4:11</span> — "Worthy are you, our Lord and God, to receive glory and honor and power, for you created all things."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="garden-and-patriarchs">
+            <span class="section-kicker">Genesis — Altars and Offerings</span>
+            <h2>Worship in the Garden and Patriarchs</h2>
+            <h3>From Eden to Abel</h3>
+            <p>In the garden Adam and Eve lived in God's presence, and many see Eden itself as the first sanctuary, where God walked with His people. After the fall the first recorded act of worship is an offering: Cain brought fruit of the ground, and Abel "brought of the firstborn of his flock and of their fat portions. And the LORD had regard for Abel and his offering, but for Cain and his offering he had no regard" (Genesis 4:4-5). Hebrews explains the difference: "By faith Abel offered to God a more acceptable sacrifice than Cain" (Hebrews 11:4). From the beginning, God looked at the heart of the worshiper, not only at the gift.</p>
+            <h3>Altars Along the Way</h3>
+            <p>When Noah came out of the ark, his first act was to build an altar to the LORD (Genesis 8:20). Abram built altars wherever God met him, and "called upon the name of the LORD" (Genesis 12:7-8). Isaac and Jacob did the same, and Jacob named the place where he met God Bethel, "the house of God" (Genesis 28:16-22). The most striking moment came when Abraham went to offer Isaac and told his servants, "I and the boy will go over there and worship and come again to you" (Genesis 22:5). For Abraham, worship meant trusting God with what he loved most.</p>
+            <h3>Lessons</h3>
+            <p>Before there was a tabernacle, a priesthood or a hymnbook, there was simple worship: calling on God's name, giving Him the best, and responding to His promises with faith and obedience. That is still the heart of it.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'VoMa8fyziHY')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/VoMa8fyziHY/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Genesis 4-5 | Cain &amp; Abel | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'ArTCYprhV20')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/ArTCYprhV20/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Altars and Tents - Genesis 12:8<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Genesis 4:4')">Genesis 4:4</span> — The LORD had regard for Abel and his offering.</li>
+                <li><span class="verse-ref" onclick="showVerse('Genesis 8:20')">Genesis 8:20</span> — Noah built an altar to the LORD and offered burnt offerings.</li>
+                <li><span class="verse-ref" onclick="showVerse('Genesis 12:8')">Genesis 12:8</span> — Abram built an altar to the LORD and called upon the name of the LORD.</li>
+                <li><span class="verse-ref" onclick="showVerse('Genesis 22:5')">Genesis 22:5</span> — "I and the boy will go over there and worship and come again to you."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="tabernacle-and-temple">
+            <span class="section-kicker">God's Dwelling — Exodus 25:8</span>
+            <h2>Worship at the Tabernacle and Temple</h2>
+            <h3>God in Their Midst</h3>
+            <p>At Sinai God told Moses, "let them make me a sanctuary, that I may dwell in their midst" (Exodus 25:8). The tabernacle, and later Solomon's temple, became the center of Israel's worship: daily sacrifices, the priesthood, the festivals and the great Day of Atonement. Every detail taught that God is holy and approachable only on His terms, through sacrifice and a mediator. For each piece of the tabernacle and how it points to Christ, see <a href="tabernacle-and-temple.html" style="color:var(--accent-link);">The Tabernacle &amp; Temple</a>.</p>
+            <h3>Holiness and Joy</h3>
+            <p>Worship on God's terms mattered. When Aaron's sons Nadab and Abihu "offered unauthorized fire before the LORD," fire came out and consumed them, and Moses explained, "Among those who are near me I will be sanctified" (Leviticus 10:1-3). Yet the same worship was full of joy. When David brought the ark to Jerusalem the right way, he "danced before the LORD with all his might" (2 Samuel 6:14). When Solomon dedicated the temple and the singers and trumpeters praised God together, "For he is good, for his steadfast love endures forever," the glory of the LORD filled the house so that the priests could not stand to minister (2 Chronicles 5:13-14).</p>
+            <h3>Lessons</h3>
+            <p>The tabernacle and temple show that worship is God's idea and that He decides how sinners may come near. They also point forward to Jesus, in whom God dwells with us and through whom we draw near with confidence (Hebrews 10:19-22). Reverence and joy belong together.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'qVNs6VGsYsg')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/qVNs6VGsYsg/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Worship The Right Way — 2 Samuel 6:12-15<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'hUI1U996AYk')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/hUI1U996AYk/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">2 Chronicles 5:2-7:22 | God's Presence Returns | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Exodus 25:8')">Exodus 25:8</span> — "Let them make me a sanctuary, that I may dwell in their midst."</li>
+                <li><span class="verse-ref" onclick="showVerse('Leviticus 10:3')">Leviticus 10:3</span> — "Among those who are near me I will be sanctified, and before all the people I will be glorified."</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Samuel 6:14')">2 Samuel 6:14</span> — David danced before the LORD with all his might.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Chronicles 5:13-14')">2 Chronicles 5:13-14</span> — As the singers praised the LORD, the glory of the LORD filled the house of God.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="the-psalms">
+            <span class="section-kicker">Israel's Songbook — Psalm 95</span>
+            <h2>The Psalms as Israel's Songbook</h2>
+            <h3>Songs for Every Season</h3>
+            <p>The Psalms were Israel's hymnbook and prayer book, and they have been the church's ever since. They teach us not only that we should worship but how. There are hymns of praise, songs of thanksgiving, laments, songs of confession, songs of trust, royal psalms about God's King, and songs for pilgrims going up to Jerusalem. The whole book moves from lament toward praise and ends in a crescendo: "Let everything that has breath praise the LORD!" (Psalm 150:6).</p>
+            <h3>What the Psalms Teach About Worship</h3>
+            <p>Psalm 95 calls God's people to come with singing and thanksgiving, then to "worship and bow down; let us kneel before the LORD, our Maker" (Psalm 95:1-2, 6), and then warns against hardening the heart as Israel did in the wilderness (Psalm 95:7-11). Psalm 100 invites, "Enter his gates with thanksgiving, and his courts with praise!" (Psalm 100:4). The laments give words to grief, doubt and anger, showing that honest complaint brought to God is itself a form of worship. Psalm 22 begins with "My God, my God, why have you forsaken me?" yet confesses, "you are holy, enthroned on the praises of Israel" (Psalm 22:3).</p>
+            <h3>Lessons</h3>
+            <p>Praying and singing the Psalms trains our hearts to worship in every season, not only when life is good. Paul tells the churches to sing "psalms and hymns and spiritual songs" (Ephesians 5:19), and the Psalms are a good place to start.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'N5CeLpukkoc')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/N5CeLpukkoc/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Psalm 100 | Enter His Gates | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'LayCWOcWeZY')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/LayCWOcWeZY/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Psalm 150 - Let All Things Praise the LORD<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Psalm 95:1-2')">Psalm 95:1-2</span> — Let us sing to the LORD and come into His presence with thanksgiving.</li>
+                <li><span class="verse-ref" onclick="showVerse('Psalm 100:4')">Psalm 100:4</span> — "Enter his gates with thanksgiving, and his courts with praise!"</li>
+                <li><span class="verse-ref" onclick="showVerse('Psalm 22:3')">Psalm 22:3</span> — "Yet you are holy, enthroned on the praises of Israel."</li>
+                <li><span class="verse-ref" onclick="showVerse('Psalm 150:6')">Psalm 150:6</span> — "Let everything that has breath praise the LORD!"</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="spirit-and-truth">
+            <span class="section-kicker">Jesus' Teaching — John 4:23-24</span>
+            <h2>Spirit and Truth</h2>
+            <h3>Not This Mountain or That</h3>
+            <p>The Samaritan woman at the well raised the old argument about the right place to worship: Mount Gerizim or Jerusalem? Jesus answered that "the hour is coming when neither on this mountain nor in Jerusalem will you worship the Father" (John 4:21). With His coming, worship would no longer be tied to one holy place. He Himself is the true temple (John 2:19-21), and through Him people of every nation may draw near to God anywhere.</p>
+            <h3>In Spirit and Truth</h3>
+            <p>Then Jesus gave the defining word on worship: "the true worshipers will worship the Father in spirit and truth, for the Father is seeking such people to worship him. God is spirit, and those who worship him must worship in spirit and truth" (John 4:23-24). Worship "in spirit" is inward and real, from a heart made alive by the Holy Spirit, rather than mere outward ritual. Worship "in truth" is shaped by who God really is as He has revealed Himself, finally in Jesus, who is the truth (John 14:6). Many commentators note that we need both: spirit without truth drifts into emotionalism, and truth without spirit hardens into cold orthodoxy.</p>
+            <h3>Lessons</h3>
+            <p>The most remarkable phrase may be that the Father is seeking such worshipers. God is not reluctant to receive worship from sinners; He pursued a Samaritan woman with a broken past to make her a worshiper. He seeks us too.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'THdm2NrkTKY')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/THdm2NrkTKY/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">God the Son Revealed as Living Water - John 4:1-26<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'jJ-11P8pcuM')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/jJ-11P8pcuM/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">John 4 | The Woman at the Well | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('John 4:23-24')">John 4:23-24</span> — "God is spirit, and those who worship him must worship in spirit and truth."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 4:21')">John 4:21</span> — The hour is coming when worship will not be tied to this mountain or Jerusalem.</li>
+                <li><span class="verse-ref" onclick="showVerse('Philippians 3:3')">Philippians 3:3</span> — We worship by the Spirit of God and glory in Christ Jesus.</li>
+                <li><span class="verse-ref" onclick="showVerse('John 2:19-21')">John 2:19-21</span> — Jesus spoke of the temple of His body.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="singing">
+            <span class="section-kicker">Songs of the Church — Colossians 3:16</span>
+            <h2>Singing</h2>
+            <h3>A Singing People</h3>
+            <p>God's people have always sung. Moses and Miriam sang after the Red Sea (Exodus 15). David organized singers and musicians for the temple (1 Chronicles 15-16). Jesus and His disciples sang a hymn before going to the Mount of Olives (Matthew 26:30), and Paul and Silas sang in prison at midnight (Acts 16:25). The Bible contains more commands to sing than almost any other single act of worship.</p>
+            <h3>Psalms, Hymns and Spiritual Songs</h3>
+            <p>Two parallel passages show what Christian singing is for. Believers are to be "filled with the Spirit, addressing one another in psalms and hymns and spiritual songs, singing and making melody to the Lord with your heart" (Ephesians 5:18-19), and to "let the word of Christ dwell in you richly, teaching and admonishing one another in all wisdom, singing psalms and hymns and spiritual songs, with thankfulness in your hearts to God" (Colossians 3:16). Singing is directed to God, but it also teaches and encourages one another. That is why the words matter: songs carry truth into the heart and memory.</p>
+            <h3>Lessons</h3>
+            <p>Churches differ on instruments, song styles and whether to sing only Psalms (as some Reformed churches do) or also hymns and newer songs. Whatever the form, the questions are the same: Is it true to Scripture? Does it exalt Christ? Can the congregation sing it together from the heart? Singing is not a performance to watch but a gift to join.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'8lR-z-hKPlo')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/8lR-z-hKPlo/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Psalm 96 | Sing a New Song | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'jX0TpMapzzw')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/jX0TpMapzzw/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Colossians 3:1-17 - Risen With Jesus; Putting Off and Putting On<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Colossians 3:16')">Colossians 3:16</span> — Let the word of Christ dwell in you richly, singing psalms and hymns and spiritual songs.</li>
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 5:18-19')">Ephesians 5:18-19</span> — Be filled with the Spirit, addressing one another in psalms and hymns and spiritual songs.</li>
+                <li><span class="verse-ref" onclick="showVerse('Psalm 96:1')">Psalm 96:1</span> — Oh sing to the LORD a new song; sing to the LORD, all the earth!</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 16:25')">Acts 16:25</span> — At midnight Paul and Silas were praying and singing hymns to God.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="prayer-and-praise">
+            <span class="section-kicker">The Sacrifice of Praise — Hebrews 13:15</span>
+            <h2>Prayer and Praise</h2>
+            <h3>Praise at All Times</h3>
+            <p>David wrote one of his best-known songs of praise while on the run, after pretending to be insane to escape a Philistine king: "I will bless the LORD at all times; his praise shall continually be in my mouth" (Psalm 34:1). Praise in Scripture is not a mood that comes and goes with circumstances; it is a choice to declare God's worth, often in the dark. Hebrews calls it a sacrifice: "Through him then let us continually offer up a sacrifice of praise to God, that is, the fruit of lips that acknowledge his name" (Hebrews 13:15).</p>
+            <h3>Prayer as Worship</h3>
+            <p>Prayer is worship too. The Lord's Prayer begins not with our needs but with God: "Hallowed be your name. Your kingdom come, your will be done" (Matthew 6:9-10). Many find the pattern of adoration, confession, thanksgiving and supplication a helpful guide. Thanksgiving in particular runs through the New Testament: believers are to give thanks "always and for everything" (Ephesians 5:20) and "in all circumstances" (1 Thessalonians 5:18). For more on prayer see <a href="prayers-in-the-bible.html" style="color:var(--accent-link);">Prayers in the Bible</a>.</p>
+            <h3>Lessons</h3>
+            <p>Private worship and public worship feed each other. A believer who praises God through the week comes to the gathered church ready to worship, and the gathered church sends him back into the week with praise on his lips.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'SvTlw1kyebk')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/SvTlw1kyebk/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Psalm 34 - Praise from the Cave<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Psalm 34:1')">Psalm 34:1</span> — "I will bless the LORD at all times; his praise shall continually be in my mouth."</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 13:15')">Hebrews 13:15</span> — Let us continually offer up a sacrifice of praise to God, the fruit of lips that acknowledge His name.</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 6:9')">Matthew 6:9</span> — "Our Father in heaven, hallowed be your name."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Thessalonians 5:16-18')">1 Thessalonians 5:16-18</span> — Rejoice always, pray without ceasing, give thanks in all circumstances.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="the-lords-day">
+            <span class="section-kicker">Gathered Worship — Acts 2:42</span>
+            <h2>The Lord's Day and Gathering</h2>
+            <h3>The First Day of the Week</h3>
+            <p>Jesus rose on the first day of the week, and the early church gathered on that day. In Troas, "on the first day of the week, when we were gathered together to break bread," Paul preached until midnight (Acts 20:7). Paul told the Corinthians to set aside their gifts "on the first day of every week" (1 Corinthians 16:2), and John received his vision "in the Spirit on the Lord's day" (Revelation 1:10). Christians hold different views on how the Sabbath command applies to Sunday; for that question see <a href="feasts-of-israel.html#sabbath" style="color:var(--accent-link);">Feasts of Israel</a>. All agree that gathering for worship is vital.</p>
+            <h3>What the Church Did Together</h3>
+            <p>The first believers "devoted themselves to the apostles' teaching and the fellowship, to the breaking of bread and the prayers" (Acts 2:42). Their gatherings included Scripture reading and preaching, prayer, singing, the Lord's Supper, giving and mutual encouragement. In Corinth Paul described a meeting where "each one has a hymn, a lesson, a revelation" and gave one rule: "Let all things be done for building up" (1 Corinthians 14:26), and another: "all things should be done decently and in order" (1 Corinthians 14:40).</p>
+            <h3>Do Not Neglect to Meet</h3>
+            <p>Hebrews warns against "neglecting to meet together, as is the habit of some, but encouraging one another, and all the more as you see the Day drawing near" (Hebrews 10:24-25). Gathered worship is not a private event we attend but a family meal we share. For more on what the church is and does, see <a href="the-church.html#gathering-and-worship" style="color:var(--accent-link);">The Church &amp; Its Ordinances</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'mmdFyqxRJfo')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/mmdFyqxRJfo/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">1 Corinthians 14 | Order in Worship | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 2:42')">Acts 2:42</span> — They devoted themselves to the apostles' teaching and the fellowship, to the breaking of bread and the prayers.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 20:7')">Acts 20:7</span> — On the first day of the week the believers gathered to break bread.</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 10:24-25')">Hebrews 10:24-25</span> — Do not neglect to meet together, but encourage one another, all the more as the Day draws near.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 14:26')">1 Corinthians 14:26</span> — When you come together, let all things be done for building up.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="giving-as-worship">
+            <span class="section-kicker">Offerings — Philippians 4:18</span>
+            <h2>Giving as Worship</h2>
+            <h3>Bringing an Offering</h3>
+            <p>From Abel's offering onward, giving has been part of worship. pilgrims coming to Israel's great feasts were told, "They shall not appear before the LORD empty-handed" (Deuteronomy 16:16), and the psalmist sings, "Ascribe to the LORD the glory due his name; bring an offering, and come into his courts!" (Psalm 96:8). The wise men worshiped the child Jesus and opened their treasures to Him (Matthew 2:11).</p>
+            <h3>A Fragrant Offering</h3>
+            <p>In the New Testament, giving to support the gospel and care for people in need is described in the language of temple sacrifice. Paul calls the Philippians' gift "a fragrant offering, a sacrifice acceptable and pleasing to God" (Philippians 4:18), and Hebrews says that doing good and sharing what we have are "sacrifices... pleasing to God" (Hebrews 13:16). What God wants is a willing heart: "Each one must give as he has decided in his heart, not reluctantly or under compulsion, for God loves a cheerful giver" (2 Corinthians 9:7). For more see <a href="money-and-generosity.html" style="color:var(--accent-link);">Money &amp; Generosity</a>.</p>
+            <h3>Lessons</h3>
+            <p>Giving is worship because it says with our money what we say with our songs: God is worth more than what we hold. Jesus warned against giving to be seen (Matthew 6:1-4); the Father who sees in secret is the audience.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'DuhluqZDo6k')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/DuhluqZDo6k/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">How To Give: Matthew 6:1-4<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'NzI2BW_asUU')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/NzI2BW_asUU/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">2 Corinthians 8-9 | The Grace of Giving | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Psalm 96:8')">Psalm 96:8</span> — Ascribe to the LORD the glory due His name; bring an offering, and come into His courts.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Corinthians 9:7')">2 Corinthians 9:7</span> — "God loves a cheerful giver."</li>
+                <li><span class="verse-ref" onclick="showVerse('Philippians 4:18')">Philippians 4:18</span> — The gift was "a fragrant offering, a sacrifice acceptable and pleasing to God."</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 13:16')">Hebrews 13:16</span> — Do not neglect to do good and to share what you have, for such sacrifices are pleasing to God.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="worship-and-obedience">
+            <span class="section-kicker">Heart and Life — 1 Samuel 15:22</span>
+            <h2>Worship and Obedience</h2>
+            <h3>Better Than Sacrifice</h3>
+            <p>King Saul disobeyed God's command and then tried to cover it by offering sacrifices. Samuel answered, "Has the LORD as great delight in burnt offerings and sacrifices, as in obeying the voice of the LORD? Behold, to obey is better than sacrifice, and to listen than the fat of rams" (1 Samuel 15:22). Worship that tries to replace obedience is not worship God accepts.</p>
+            <h3>When God Refuses Worship</h3>
+            <p>The prophets said this with startling force. Through Amos God told a prosperous, religious Israel that was trampling the poor: "I hate, I despise your feasts... Take away from me the noise of your songs... But let justice roll down like waters, and righteousness like an ever-flowing stream" (Amos 5:21-24). Isaiah condemned a people who "draw near with their mouth and honor me with their lips, while their hearts are far from me" (Isaiah 29:13), and Jesus applied those words to the religious leaders of His day (Matthew 15:8-9). Micah summed up what God requires: "to do justice, and to love kindness, and to walk humbly with your God" (Micah 6:8).</p>
+            <h3>Lessons</h3>
+            <p>These warnings do not mean God despises singing or gathering; He commanded both. They mean He wants the whole person. Songs on Sunday and how we treat people on Monday belong together. That is why Romans 12:1 calls the offering of our whole lives our "spiritual worship."</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'zosgnX80_to')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/zosgnX80_to/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">1 Samuel 15:17-35 - How to Be Rejected by God<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'XLiKSsNZbD8')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/XLiKSsNZbD8/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Amos 3-6 | Let Justice Roll Like a River | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('1 Samuel 15:22')">1 Samuel 15:22</span> — "To obey is better than sacrifice, and to listen than the fat of rams."</li>
+                <li><span class="verse-ref" onclick="showVerse('Amos 5:24')">Amos 5:24</span> — "Let justice roll down like waters, and righteousness like an ever-flowing stream."</li>
+                <li><span class="verse-ref" onclick="showVerse('Isaiah 29:13')">Isaiah 29:13</span> — This people honor Me with their lips while their hearts are far from Me.</li>
+                <li><span class="verse-ref" onclick="showVerse('Micah 6:8')">Micah 6:8</span> — "What does the LORD require of you but to do justice, and to love kindness, and to walk humbly with your God?"</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="idolatry">
+            <span class="section-kicker">False Worship — Exodus 20:3-5</span>
+            <h2>Idolatry: False Worship</h2>
+            <h3>No Other Gods</h3>
+            <p>The first two commandments guard worship: "You shall have no other gods before me. You shall not make for yourself a carved image... You shall not bow down to them or serve them" (Exodus 20:3-5). The first forbids worshiping the wrong god; the second forbids worshiping the true God in the wrong way, by reducing Him to an image we can control. Within weeks Israel broke both, making a golden calf and declaring, "These are your gods, O Israel, who brought you up out of the land of Egypt!" (Exodus 32:4). They meant to honor the LORD, but they made Him in their own image.</p>
+            <h3>Idols of the Heart</h3>
+            <p>Paul traces all idolatry to one exchange: people "exchanged the truth about God for a lie and worshiped and served the creature rather than the Creator" (Romans 1:25). Idols need not be statues. Paul calls covetousness idolatry (Colossians 3:5), and Ezekiel speaks of people who "have taken their idols into their hearts" (Ezekiel 14:3). Anything we trust, love or serve in God's place, whether money, approval, pleasure, family, success or comfort, becomes an idol. The question is not whether we worship, but what.</p>
+            <h3>Lessons</h3>
+            <p>John ends his first letter abruptly: "Little children, keep yourselves from idols" (1 John 5:21). The cure is not just removing idols but delighting in Christ more, so that lesser loves take their proper place. See also <a href="ten-commandments.html" style="color:var(--accent-link);">Ten Commandments</a> and <a href="greed-and-materialism.html" style="color:var(--accent-link);">Greed &amp; Materialism</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'TPa-SiXBx3M')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/TPa-SiXBx3M/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Exodus 32-34 | The Calf &amp; Cleft | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'f1EIAadQlIk')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/f1EIAadQlIk/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">The Real God or the God We Make? - Exodus 32:2-4<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'vXHDUs28rPM')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/vXHDUs28rPM/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">What's the Command "No Idols" Really Getting At?<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Exodus 20:3-4')">Exodus 20:3-4</span> — "You shall have no other gods before me. You shall not make for yourself a carved image."</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 32:4')">Exodus 32:4</span> — Israel made a golden calf and said, "These are your gods, O Israel."</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 1:25')">Romans 1:25</span> — They worshiped and served the creature rather than the Creator.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 John 5:21')">1 John 5:21</span> — "Little children, keep yourselves from idols."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="heavens-worship">
+            <span class="section-kicker">Before the Throne — Revelation 4-5</span>
+            <h2>Heaven's Worship</h2>
+            <h3>Holy, Holy, Holy</h3>
+            <p>Isaiah saw the Lord on His throne, with seraphim calling to one another, "Holy, holy, holy is the LORD of hosts; the whole earth is full of his glory!" (Isaiah 6:3). John saw the same throne in Revelation 4, where living creatures "day and night... never cease to say, 'Holy, holy, holy, is the Lord God Almighty, who was and is and is to come!'" (Revelation 4:8), and the elders cast their crowns before the throne, saying, "Worthy are you, our Lord and God, to receive glory and honor and power, for you created all things" (Revelation 4:11).</p>
+            <h3>Worthy Is the Lamb</h3>
+            <p>In Revelation 5 the worship turns to the Lamb who was slain. A new song rises: "Worthy are you to take the scroll... for you were slain, and by your blood you ransomed people for God from every tribe and language and people and nation" (Revelation 5:9). Myriads of angels join in, "Worthy is the Lamb who was slain," and finally every creature in heaven and on earth: "To him who sits on the throne and to the Lamb be blessing and honor and glory and might forever and ever!" (Revelation 5:12-13). The Father and the Son receive the same worship, a powerful testimony to the deity of Christ.</p>
+            <h3>Lessons</h3>
+            <p>Our worship now joins worship that is already happening around God's throne (Hebrews 12:22-24). It is a rehearsal for eternity, when people from every nation will praise the Lamb together. That vision keeps our worship humble, God-centered and hopeful. See <a href="heaven-and-the-last-things.html#heaven" style="color:var(--accent-link);">Heaven, Hell &amp; the Last Things</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'2lPqvF437pI')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/2lPqvF437pI/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">What Isaiah Heard in Heaven - Isaiah 6:3-4<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Isaiah 6:3')">Isaiah 6:3</span> — "Holy, holy, holy is the LORD of hosts; the whole earth is full of his glory!"</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 4:8')">Revelation 4:8</span> — Day and night they never cease to say, "Holy, holy, holy, is the Lord God Almighty."</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 5:9')">Revelation 5:9</span> — The Lamb was slain and by His blood ransomed people for God from every tribe and nation.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 5:12')">Revelation 5:12</span> — "Worthy is the Lamb who was slain, to receive power and wealth and wisdom and might and honor and glory and blessing!"</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="related-studies">
+            <h2>Related Studies</h2>
+            <p style="margin:0;line-height:1.9;"><a href="prayers-in-the-bible.html" style="color:var(--accent-link);font-weight:600;">Prayers in the Bible</a> &middot; <a href="spiritual-disciplines.html" style="color:var(--accent-link);font-weight:600;">Spiritual Disciplines</a> &middot; <a href="tabernacle-and-temple.html" style="color:var(--accent-link);font-weight:600;">The Tabernacle &amp; Temple</a></p>
+        </div>
+        <footer class="site-links" style="text-align:center;padding:20px 16px;font-size:0.75rem;color:var(--text-faint);line-height:1.8;border-top:1px solid var(--rule-warm);margin-top:32px;">
+            <p><a href="about.html" style="color:var(--text-faint);">How this site is made</a> &middot; <a href="privacy.html" style="color:var(--text-faint);">Privacy</a> &middot; <a href="contact.html?page=worship" style="color:var(--text-faint);">Contact</a></p>
+        </footer>
+        </main>
+    <script src="site/script.js?v=674ddbcc"></script>
+    <script src="site/i18n.js?v=644dc605"></script>
+    <script src="site/search.js?v=f2726bdb"></script>
+    <script>
+        function loadYT(el,id){el.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen style="width:100%;height:100%;position:absolute;top:0;left:0;border-radius:10px;"></iframe>';el.style.position='relative';}
+    </script>
+    <div class="verse-popup-overlay" id="verseOverlay" onclick="closeVerse()"></div>
+    <div class="verse-popup" id="versePopup">
+        <button class="popup-close" onclick="closeVerse()">&times;</button>
+        <div class="popup-ref" id="popupRef"></div>
+        <div class="popup-text" id="popupText"></div>
+    </div>
+    <script>
+    function showVerse(passage) {
+        var overlay = document.getElementById('verseOverlay');
+        var popup = document.getElementById('versePopup');
+        var refEl = document.getElementById('popupRef');
+        var textEl = document.getElementById('popupText');
+        refEl.textContent = passage;
+        textEl.innerHTML = '<span class="popup-loading">Loading verse...</span>';
+        overlay.classList.add('show');
+        popup.classList.add('show');
+        fetch('https://esv-proxy.cloudflare-dust598.workers.dev/?q=' + encodeURIComponent(passage))
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+            if (data.passages && data.passages[0]) {
+                textEl.innerHTML = data.passages[0];
+            } else {
+                textEl.innerHTML = '<em>Could not load this passage.</em>';
+            }
+        })
+        .catch(function() {
+            textEl.innerHTML = '<em>Unable to fetch verse. Try again later.</em>';
+        });
+    }
+    function closeVerse() {
+        document.getElementById('verseOverlay').classList.remove('show');
+        document.getElementById('versePopup').classList.remove('show');
+    }
+    </script>
+</body>
+</html>
