@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="site/apple-touch-icon.png"><meta name="theme-color" content="#7a4f2a">
+    <title>Leaders of the Early Church — Bible Study</title>
+    <!-- seo -->
+    <meta name="description" content="The leaders of the early church beyond the Twelve: Barnabas, Silas, Timothy, Titus, Luke, John Mark, Priscilla and Aquila, Apollos, Stephen, Philip, Lydia and James the brother of Jesus, and what their lives teach.">
+    <link rel="canonical" href="https://bible.nrc.macdwellings.com/leaders-of-the-early-church.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bible Study">
+    <meta property="og:title" content="Leaders of the Early Church — Bible Study">
+    <meta property="og:description" content="The leaders of the early church beyond the Twelve: Barnabas, Silas, Timothy, Titus, Luke, John Mark, Priscilla and Aquila, Apollos, Stephen, Philip, Lydia and James the brother of Jesus, and what their lives teach.">
+    <meta property="og:url" content="https://bible.nrc.macdwellings.com/leaders-of-the-early-church.html">
+    <meta property="og:image" content="https://bible.nrc.macdwellings.com/site/share/leaders-of-the-early-church.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- /seo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site/style.css?v=fe7cadbc">
+    <style>
+        .topic-hero { position: relative; overflow: hidden; border: none; border-radius: var(--radius-lg); padding: 48px 36px; text-align: center; margin-bottom: 24px; box-shadow: var(--shadow-sm); }
+        .topic-hero h1 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 2.2rem; color: #fff; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); margin-bottom: 8px; }
+        .topic-hero .subtitle { font-family: 'Inter', sans-serif; font-size: 0.9rem; font-weight: 600; color: var(--banner-gold); letter-spacing: 1.4px; text-transform: uppercase; }
+
+        .back-link { display: inline-block; margin-bottom: 20px; font-size: 0.88rem; color: #7a4f2a; text-decoration: none; font-weight: 600; transition: color 0.2s; }
+        .back-link:hover { color: #5a3a1f; }
+        .back-link i { margin-right: 6px; }
+
+        .jump-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 6px; margin-bottom: 24px; }
+        .jump-card { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 8px; padding: 8px 10px; text-align: center; font-size: 0.76rem; font-weight: 600; color: #7a4f2a; text-decoration: none; transition: background 0.15s, transform 0.15s; }
+        .jump-card:hover { background: var(--bg-tint); transform: translateY(-1px); }
+
+        .section-block { background: var(--bg-card, #fff); border: 1px solid var(--border-light, var(--border-light)); border-radius: 12px; padding: 28px 32px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); margin-bottom: 24px; scroll-margin-top: 76px; }
+        .section-block h2 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 1.35rem; color: #7a4f2a; margin-bottom: 4px; }
+        .section-block .section-kicker { display: block; font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: var(--text-faint); margin-bottom: 6px; }
+        .section-block h3 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.95rem; color: #7a4f2a; margin: 20px 0 12px; }
+        .section-block h4 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.88rem; color: #7a4f2a; margin: 18px 0 10px; }
+        .section-block p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 14px; }
+        .section-block p:last-child { margin-bottom: 0; }
+
+        .verse-list { list-style: none; padding: 0; margin: 0; }
+        .verse-list li { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border-light); }
+        .verse-list li:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+        .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-bottom: 20px; }
+        .video-grid:last-child { margin-bottom: 0; }
+
+        .verse-ref { color: #7a4f2a; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; font-weight: 600; }
+        .verse-ref:hover { color: #5a3a1f; }
+        .verse-popup-overlay { display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.4); z-index:9998; }
+        .verse-popup-overlay.show { display:block; }
+        .verse-popup { display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:var(--bg-card); border-radius:12px; padding:24px 28px; max-width:500px; width:90%; max-height:70vh; overflow-y:auto; box-shadow:0 16px 48px rgba(0,0,0,0.2); z-index:9999; }
+        .verse-popup.show { display:block; }
+        .verse-popup .popup-ref { font-family:'Poppins','Inter',sans-serif; font-size:1rem; color:#7a4f2a; margin-bottom:12px; font-weight:700; }
+        .verse-popup .popup-text { font-family:'Merriweather',serif; font-size:0.92rem; line-height:1.9; color:var(--ink-deep); }
+        .verse-popup .popup-close { position:absolute; top:12px; right:16px; background:none; border:none; font-size:1.3rem; cursor:pointer; color:var(--text-faint); }
+        .verse-popup .popup-loading { font-size:0.85rem; color:var(--text-faint); font-style:italic; }
+
+        @media (max-width: 768px) { .topic-hero h1 { font-size: 1.6rem; } .topic-hero { padding: 28px 16px; } .section-block { padding: 20px 16px; } .video-grid { grid-template-columns: 1fr; } }
+        /* lighter accent so headings and links stay readable on the dark theme */
+        @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .back-link, :root:not([data-theme="light"]) .jump-card, :root:not([data-theme="light"]) .section-block h2, :root:not([data-theme="light"]) .section-block h3, :root:not([data-theme="light"]) .section-block h4, :root:not([data-theme="light"]) .verse-ref, :root:not([data-theme="light"]) .verse-popup .popup-ref { color: #d9ad7c; } }
+        :root[data-theme="dark"] .back-link, :root[data-theme="dark"] .jump-card, :root[data-theme="dark"] .section-block h2, :root[data-theme="dark"] .section-block h3, :root[data-theme="dark"] .section-block h4, :root[data-theme="dark"] .verse-ref, :root[data-theme="dark"] .verse-popup .popup-ref { color: #d9ad7c; }
+
+    </style>
+</head>
+<body>
+    <main class="main-content" style="margin-left:auto; margin-right:auto; max-width:1100px; margin-top:0;">
+
+        <div class="topic-hero">
+            <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8V42"/><path d="M32 12L47 36H32"/><path d="M32 17L21 36H32"/><path d="M10 42H54L48 50H16Z"/><path d="M8 57C12 54 16 54 20 57C24 60 28 60 32 57C36 54 40 54 44 57C48 60 52 60 56 57"/></svg></div>
+            <p class="subtitle">Topical Study</p>
+            <h1>Leaders of the Early Church</h1>
+        </div>
+
+        <a href="topical-studies.html" class="back-link"><i class="fas fa-arrow-left"></i>All Subjects</a>
+
+        <nav class="jump-grid">
+            <a href="#overview" class="jump-card">Overview</a>
+            <a href="#barnabas" class="jump-card">Barnabas</a>
+            <a href="#silas" class="jump-card">Silas</a>
+            <a href="#timothy" class="jump-card">Timothy</a>
+            <a href="#titus" class="jump-card">Titus</a>
+            <a href="#luke" class="jump-card">Luke</a>
+            <a href="#john-mark" class="jump-card">John Mark</a>
+            <a href="#priscilla-and-aquila" class="jump-card">Priscilla &amp; Aquila</a>
+            <a href="#apollos" class="jump-card">Apollos</a>
+            <a href="#stephen" class="jump-card">Stephen</a>
+            <a href="#philip-the-evangelist" class="jump-card">Philip</a>
+            <a href="#lydia" class="jump-card">Lydia</a>
+            <a href="#james-brother-of-jesus" class="jump-card">James</a>
+        </nav>
+
+        <div class="section-block" id="overview">
+            <span class="section-kicker">The Foundation</span>
+            <h2>The Church Beyond the Twelve</h2>
+            <p>Before He ascended, Jesus told His apostles, "You will receive power when the Holy Spirit has come upon you, and you will be my witnesses in Jerusalem and in all Judea and Samaria, and to the end of the earth" (Acts 1:8). The book of Acts tells how that happened, and it quickly becomes clear that the Twelve did not do it alone. Within a few chapters the story widens to include a generous Levite from Cyprus, seven men chosen to serve tables, a Pharisee turned apostle, and a growing circle of co-workers: men and women, Jews and Gentiles, young and old, preachers, hosts, writers, couriers and pastors.</p>
+            <p>This page looks at twelve of those people. None of them belonged to the original Twelve (James the brother of Jesus was not a believer during Jesus' ministry), yet each was used by God at a turning point. Stephen and Philip carried the gospel out of Jerusalem's comfort zone. Barnabas opened the door for Paul and for the Gentile church at Antioch. Silas, Timothy, Titus and Luke travelled with Paul and kept his churches going. Priscilla and Aquila taught, hosted and risked their necks. Apollos watered what Paul planted. Lydia opened her home as the first base for the gospel in Europe. James led the mother church in Jerusalem through its hardest question: what to do with Gentile believers.</p>
+            <h3>Gifts for the Body</h3>
+            <p>Paul says the risen Christ "gave the apostles, the prophets, the evangelists, the shepherds and teachers, to equip the saints for the work of ministry, for building up the body of Christ" (Ephesians 4:11-12). The people below show that variety in action. Some were public preachers; others were quiet helpers whose names appear only in a greeting at the end of a letter. Paul's own picture of ministry was a chain of faithful people: "what you have heard from me in the presence of many witnesses entrust to faithful men, who will be able to teach others also" (2 Timothy 2:2). The church has always grown that way, one faithful servant handing the faith on to the next.</p>
+            <h3>What We Know and What We Don't</h3>
+            <p>Most of what we know about these leaders comes from Acts and from passing references in the letters, and the sections below keep to that. Where later church tradition adds details (where someone was born, what became of them, how they died), the page labels it as tradition. For the original apostles, see <a href="the-12-apostles.html" style="color:var(--accent-link);">The 12 Apostles</a>; for Paul himself, see <a href="men-of-the-bible.html#paul" style="color:var(--accent-link);">Men of the Bible</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'CGbNw855ksw')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/CGbNw855ksw/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Book of Acts Summary: A Complete Animated Overview (Part 1)<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'Z-17KxpjL0Q')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/Z-17KxpjL0Q/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Book of Acts Summary: A Complete Animated Overview (Part 2)<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'QAWJVf0DaxE')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/QAWJVf0DaxE/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">A Summary of the Book of Acts | GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 1:8')">Acts 1:8</span> — "You will be my witnesses in Jerusalem and in all Judea and Samaria, and to the end of the earth."</li>
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 4:11-12')">Ephesians 4:11-12</span> — Christ gave apostles, prophets, evangelists, shepherds and teachers to equip the saints for the work of ministry.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Timothy 2:2')">2 Timothy 2:2</span> — Entrust what you have heard to faithful men who will be able to teach others also.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 3:5-6')">1 Corinthians 3:5-6</span> — Paul and Apollos are only servants: "I planted, Apollos watered, but God gave the growth."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="barnabas">
+            <span class="section-kicker">Son of Encouragement — Acts 4:36</span>
+            <h2>Barnabas</h2>
+            <h3>Story</h3>
+            <p>His real name was Joseph, but the apostles called him Barnabas, "son of encouragement." He was a Levite from Cyprus, and the first thing Acts tells us is that he sold a field and laid the money at the apostles' feet (Acts 4:36-37), a quiet act of generosity set in deliberate contrast to the deceit of Ananias and Sapphira in the next chapter. When the newly converted Saul came to Jerusalem, every disciple was afraid of him. It was Barnabas who took him, brought him to the apostles and vouched for him (Acts 9:26-27).</p>
+            <p>When the gospel began reaching Greeks in Antioch, the Jerusalem church sent Barnabas to look into it. "When he came and saw the grace of God, he was glad," and he urged them all to remain faithful to the Lord, "for he was a good man, full of the Holy Spirit and of faith" (Acts 11:23-24). Seeing how much work there was, he went to Tarsus to find Saul and brought him to Antioch, where they taught for a whole year and the disciples were first called Christians. The two carried famine relief to Jerusalem (Acts 11:29-30), and then the Holy Spirit said, "Set apart for me Barnabas and Saul for the work to which I have called them" (Acts 13:2). On that first missionary journey the order of names gradually changes from "Barnabas and Saul" to "Paul and Barnabas," and Barnabas seems to have accepted it gladly. The partnership ended over his cousin John Mark, when Barnabas wanted to give the young man a second chance and Paul did not, and "there arose a sharp disagreement, so that they separated from each other" (Acts 15:39).</p>
+            <h3>Legacy and Lessons</h3>
+            <p>Barnabas had a gift for seeing what God was doing in people others had written off: a former persecutor, a crowd of Gentile converts, a young man who had quit. Twice he risked his own reputation to give someone a place, and both times the church was richer for it: Saul became Paul, and Mark later became "very useful" to Paul and wrote a Gospel. He was not perfect. At Antioch he was briefly "led astray" by Peter's withdrawal from eating with Gentiles (Galatians 2:13), a reminder that good men can be swayed by pressure. But he is the New Testament's clearest picture of an encourager, someone whose generosity, faith and willingness to stand beside people made room for others to flourish.</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 4:36-37')">Acts 4:36-37</span> — Joseph, called Barnabas, "son of encouragement," sold a field and laid the money at the apostles' feet.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 9:26-27')">Acts 9:26-27</span> — When the disciples feared Saul, Barnabas brought him to the apostles and told how he had seen the Lord.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 11:23-24')">Acts 11:23-24</span> — He saw the grace of God and was glad, "for he was a good man, full of the Holy Spirit and of faith."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 13:2')">Acts 13:2</span> — "Set apart for me Barnabas and Saul for the work to which I have called them."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 15:37-39')">Acts 15:37-39</span> — Barnabas wanted to take John Mark; a sharp disagreement parted him from Paul.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="silas">
+            <span class="section-kicker">Paul's Partner on the Second Journey — Acts 15:40</span>
+            <h2>Silas</h2>
+            <h3>Story</h3>
+            <p>Silas first appears as one of the "leading men among the brothers" in Jerusalem, chosen with Judas Barsabbas to carry the Jerusalem Council's letter to the Gentile churches in Antioch (Acts 15:22, 27). He was a prophet who "encouraged and strengthened the brothers with many words" (Acts 15:32). When Paul and Barnabas parted, Paul chose Silas, and the two set out on what became the second missionary journey (Acts 15:40). As a respected Jewish believer from the Jerusalem church who, like Paul, was a Roman citizen (Acts 16:37), he was well suited to carry the council's decision to the churches.</p>
+            <p>In Philippi he and Paul were dragged before the magistrates, beaten with rods and fastened in the stocks of the inner prison, and "about midnight Paul and Silas were praying and singing hymns to God, and the prisoners were listening to them" (Acts 16:25). An earthquake opened the doors, and the jailer and his household believed. Silas went on with Paul to Thessalonica and Berea, stayed behind with Timothy when Paul had to flee, and rejoined him in Corinth (Acts 17:14-15; 18:5). In the letters he is called by his Roman name, Silvanus. He is named with Paul and Timothy as a sender of both letters to the Thessalonians (1 Thessalonians 1:1), as one who preached Christ in Corinth (2 Corinthians 1:19), and as the "faithful brother" by whom Peter wrote his first letter (1 Peter 5:12), possibly as the one who carried it or helped write it.</p>
+            <h3>Legacy and Lessons</h3>
+            <p>Silas is a model of the steady partner. He served under Paul and later with Peter, he suffered without complaint, and his first recorded response to a beating and a night in the stocks was to sing. Joy in the dark is not a personality trait but the fruit of trusting God, and the jailer who heard those hymns was never the same. Silas also shows that leaders are often made in the second chair: carrying letters, strengthening churches, going where he was sent.</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 15:22')">Acts 15:22</span> — The Jerusalem church sent Judas Barsabbas and Silas, "leading men among the brothers."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 15:32')">Acts 15:32</span> — Judas and Silas, themselves prophets, encouraged and strengthened the brothers.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 16:25')">Acts 16:25</span> — "About midnight Paul and Silas were praying and singing hymns to God."</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Corinthians 1:19')">2 Corinthians 1:19</span> — Jesus Christ, proclaimed by Paul, Silvanus and Timothy, was not Yes and No; in Him it is always Yes.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Peter 5:12')">1 Peter 5:12</span> — Peter wrote "by Silvanus, a faithful brother."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="timothy">
+            <span class="section-kicker">Paul's True Child in the Faith — 1 Timothy 1:2</span>
+            <h2>Timothy</h2>
+            <h3>Story</h3>
+            <p>Timothy grew up in Lystra, the son of a Jewish believing mother and a Greek father (Acts 16:1). Paul later reminded him of "your sincere faith, a faith that dwelt first in your grandmother Lois and your mother Eunice and now, I am sure, dwells in you as well," and of how "from childhood you have been acquainted with the sacred writings" (2 Timothy 1:5; 3:15). He was probably converted during Paul's first visit to the region, and by the second visit he was "well spoken of by the brothers at Lystra and Iconium," so Paul took him along (Acts 16:2-3).</p>
+            <p>From then on Timothy is everywhere in Paul's story. He stayed behind to strengthen new churches, was sent to Thessalonica, Corinth and Philippi as Paul's representative, and is named as co-sender of six of Paul's letters. Paul trusted him like no one else: "I have no one like him, who will be genuinely concerned for your welfare... as a son with a father he has served with me in the gospel" (Philippians 2:20-22). Later Paul left him in Ephesus to correct false teaching and set the church in order, and wrote him two letters. The second, written from prison shortly before Paul's death, asks him to "do your best to come to me soon" (2 Timothy 4:9). Hebrews 13:23 mentions that "our brother Timothy has been released," so he too was imprisoned for the faith at some point.</p>
+            <h3>Legacy and Lessons</h3>
+            <p>Timothy was young, apparently timid, and often unwell (1 Timothy 5:23; 2 Timothy 1:7), yet God used him to pastor one of the most important churches of the ancient world. Paul's counsel to him still speaks to anyone who feels too young or too ordinary: "Let no one despise you for your youth, but set the believers an example in speech, in conduct, in love, in faith, in purity" (1 Timothy 4:12). His story also honours the quiet faithfulness of a mother and grandmother who taught a boy the Scriptures long before he met an apostle.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'kr1YfYbSg94')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/kr1YfYbSg94/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">1 &amp; 2 Timothy: The Bible Explained<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'8mRBshY56gA')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/8mRBshY56gA/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">2 Timothy 1:1-12 - A Spirit of Boldness<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 16:1-2')">Acts 16:1-2</span> — A disciple named Timothy, well spoken of by the brothers at Lystra and Iconium.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Timothy 1:5')">2 Timothy 1:5</span> — A sincere faith that dwelt first in his grandmother Lois and his mother Eunice.</li>
+                <li><span class="verse-ref" onclick="showVerse('Philippians 2:20-22')">Philippians 2:20-22</span> — "I have no one like him... as a son with a father he has served with me in the gospel."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Timothy 4:12')">1 Timothy 4:12</span> — "Let no one despise you for your youth, but set the believers an example."</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Timothy 3:14-15')">2 Timothy 3:14-15</span> — From childhood he had known the sacred writings that make one wise for salvation.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="titus">
+            <span class="section-kicker">Troubleshooter and Church Builder — Titus 1:5</span>
+            <h2>Titus</h2>
+            <h3>Story</h3>
+            <p>Titus is never mentioned in Acts, but Paul's letters show him as one of his most capable co-workers. He was a Greek, and Paul took him to Jerusalem as a kind of test case: "even Titus, who was with me, was not forced to be circumcised, though he was a Greek" (Galatians 2:3). His uncircumcised presence among the apostles was living proof that Gentiles are saved by grace through faith in Christ, without becoming Jews first.</p>
+            <p>Paul trusted him with hard assignments. When the church at Corinth was in turmoil and Paul had written them a severe letter, it was Titus he sent. Paul was so anxious for news that he could not rest when Titus did not arrive at Troas (2 Corinthians 2:13), and so relieved when he did: "God, who comforts the downcast, comforted us by the coming of Titus" (2 Corinthians 7:6). Titus then went back to Corinth to complete the collection for the poor in Jerusalem, of his own accord and with "the same earnest care" Paul had (2 Corinthians 8:16-17). Paul calls him "my partner and fellow worker for your benefit" (2 Corinthians 8:23). Later Paul left him on Crete, a notoriously difficult place, "so that you might put what remained into order, and appoint elders in every town" (Titus 1:5), and wrote him the letter that bears his name. The last we hear, he had gone to Dalmatia (2 Timothy 4:10).</p>
+            <h3>Legacy and Lessons</h3>
+            <p>Titus was the man you sent when things were messy. He carried hard words, rebuilt trust, collected money with integrity and organised young churches. The letter to Titus shows what Paul expected from such a leader: sound doctrine, godly elders, and a church whose lives "adorn the doctrine of God our Savior" (Titus 2:10). His story also reminds us that some of the church's most effective servants are hardly known, because their work is done behind the scenes, building others up.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'-4mJ7zdoqGs')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/-4mJ7zdoqGs/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Titus 1:1-5 - A Challenge for Titus<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Galatians 2:3')">Galatians 2:3</span> — Titus, a Greek, was not forced to be circumcised.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Corinthians 7:6')">2 Corinthians 7:6</span> — "God, who comforts the downcast, comforted us by the coming of Titus."</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Corinthians 8:16-17')">2 Corinthians 8:16-17</span> — God put into Titus' heart the same earnest care Paul had for the church.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Corinthians 8:23')">2 Corinthians 8:23</span> — "As for Titus, he is my partner and fellow worker for your benefit."</li>
+                <li><span class="verse-ref" onclick="showVerse('Titus 1:4-5')">Titus 1:4-5</span> — To Titus, "my true child in a common faith," left in Crete to appoint elders in every town.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="luke">
+            <span class="section-kicker">The Beloved Physician — Colossians 4:14</span>
+            <h2>Luke</h2>
+            <h3>Story</h3>
+            <p>Luke is named only three times in the New Testament, yet he wrote more of it than anyone else: the Gospel of Luke and the book of Acts, both addressed to "most excellent Theophilus" (Luke 1:3; Acts 1:1). Paul calls him "Luke the beloved physician" (Colossians 4:14). In that passage Paul lists his Jewish co-workers first and then names Luke separately, which is why most scholars believe Luke was a Gentile, the only non-Jewish author of Scripture. Early church writers say he came from Antioch in Syria; that is tradition, not something the Bible states.</p>
+            <p>Luke tells us how he worked. He did not see Jesus' ministry himself, but he received the accounts of "those who from the beginning were eyewitnesses and ministers of the word," and having "followed all things closely for some time past," he wrote "an orderly account... that you may have certainty concerning the things you have been taught" (Luke 1:2-4). In Acts he quietly reveals his own presence: at Troas the narrative shifts from "they" to "we" (Acts 16:10), and the "we" sections continue on and off through Philippi, the voyage to Jerusalem and the shipwreck on the way to Rome (Acts 27-28). He stayed with Paul during his imprisonments, and in Paul's last letter, when others had left, Paul wrote simply, "Luke alone is with me" (2 Timothy 4:11).</p>
+            <h3>Legacy and Lessons</h3>
+            <p>Luke combined a historian's care with a pastor's heart. His Gospel gives us the Christmas story, the prodigal son, the good Samaritan and Zacchaeus, and it pays special attention to the poor, women, outcasts and Gentiles. Acts gives the church its story from Pentecost to Rome. His careful research shows that faith and honest investigation go together; the gospel rests on events that really happened. And his loyalty to Paul to the very end is a picture of friendship in ministry: the doctor who stayed.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'Kh1W0PR-5i4')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/Kh1W0PR-5i4/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Who was Luke in the Bible? | GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Luke 1:1-4')">Luke 1:1-4</span> — Luke followed all things closely and wrote an orderly account, so that Theophilus might have certainty.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 1:1-2')">Acts 1:1-2</span> — "In the first book, O Theophilus, I have dealt with all that Jesus began to do and teach."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 16:10')">Acts 16:10</span> — "Immediately we sought to go on into Macedonia," the first of Luke's "we" passages.</li>
+                <li><span class="verse-ref" onclick="showVerse('Colossians 4:14')">Colossians 4:14</span> — "Luke the beloved physician greets you."</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Timothy 4:11')">2 Timothy 4:11</span> — "Luke alone is with me."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="john-mark">
+            <span class="section-kicker">Failure Restored — 2 Timothy 4:11</span>
+            <h2>John Mark</h2>
+            <h3>Story</h3>
+            <p>John, also called Mark, grew up in Jerusalem. His mother Mary owned a house large enough for the church to gather in, and it was there that "many were gathered together and were praying" the night an angel freed Peter from prison (Acts 12:12). Mark was the cousin of Barnabas (Colossians 4:10), and Barnabas and Saul took him along to Antioch and then on their first missionary journey as their assistant (Acts 12:25; 13:5). But at Perga, for reasons Luke does not give, "John left them and returned to Jerusalem" (Acts 13:13).</p>
+            <p>That decision had consequences. When Paul planned a second journey, Barnabas wanted to take Mark again, but Paul "thought best not to take with them one who had withdrawn from them in Pamphylia," and the disagreement was so sharp that the two great missionaries went separate ways (Acts 15:37-39). Barnabas took Mark to Cyprus. Years later the story has turned around. Mark is with Paul during his imprisonment and Paul tells the Colossians to welcome him (Colossians 4:10; Philemon 24). In his final letter Paul writes, "Get Mark and bring him with you, for he is very useful to me for ministry" (2 Timothy 4:11). Peter calls him "Mark, my son" (1 Peter 5:13). Early Christian writers, beginning with Papias in the early second century, say that Mark wrote down Peter's preaching about Jesus, and the church has always received the Gospel of Mark as his. Some have suggested that the young man who fled naked from Gethsemane, mentioned only in Mark 14:51-52, was Mark himself, but that is a guess.</p>
+            <h3>Legacy and Lessons</h3>
+            <p>Mark's story is one of the most hopeful in the New Testament. A young man quit when the work got hard, and an apostle refused to trust him again. Yet God was not finished with him. Through Barnabas's patience, Peter's fatherly care and his own perseverance, Mark became useful to the very man he had let down, and he gave the church its earliest Gospel. Failure is not final for those who keep following Jesus, and the church needs both Pauls who take the mission seriously and Barnabases who give second chances.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                
+                <div class="yt-facade" onclick="loadYT(this,'Guf4mMn8Ta8')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/Guf4mMn8Ta8/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 15:22-41 - Freedom and Forgiveness<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 12:12')">Acts 12:12</span> — The church prayed at the house of Mary, the mother of John whose other name was Mark.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 13:13')">Acts 13:13</span> — At Perga, "John left them and returned to Jerusalem."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 15:37-39')">Acts 15:37-39</span> — Paul refused to take Mark again, and Barnabas took Mark with him to Cyprus.</li>
+                <li><span class="verse-ref" onclick="showVerse('Colossians 4:10')">Colossians 4:10</span> — "Mark the cousin of Barnabas... if he comes to you, welcome him."</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Timothy 4:11')">2 Timothy 4:11</span> — "Get Mark and bring him with you, for he is very useful to me for ministry."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="priscilla-and-aquila">
+            <span class="section-kicker">Tentmakers and Teachers — Acts 18:26</span>
+            <h2>Priscilla and Aquila</h2>
+            <h3>Story</h3>
+            <p>Aquila was a Jew from Pontus, and his wife Priscilla (Paul calls her Prisca) worked alongside him as a tentmaker. They had recently come from Rome "because Claudius had commanded all the Jews to leave Rome," an expulsion the Roman historian Suetonius also mentions, usually dated around AD 49. In Corinth Paul found them, "and because he was of the same trade he stayed with them and worked" (Acts 18:2-3). For a year and a half they shared a workshop, a home and the work of the gospel.</p>
+            <p>When Paul left Corinth they moved with him to Ephesus and stayed there (Acts 18:18-19). There they heard Apollos, an eloquent preacher who knew only the baptism of John, and rather than correcting him publicly, "they took him aside and explained to him the way of God more accurately" (Acts 18:26). Wherever they lived, a church met in their home, in Ephesus (1 Corinthians 16:19) and later back in Rome (Romans 16:5). Paul calls them "my fellow workers in Christ Jesus, who risked their necks for my life," and says that "all the churches of the Gentiles give thanks" for them (Romans 16:3-4). They are still in his thoughts in his last letter (2 Timothy 4:19).</p>
+            <h3>Legacy and Lessons</h3>
+            <p>They are never mentioned apart from each other, and four of the six times their names appear, Priscilla is named first, which may suggest she was the more prominent of the two in ministry. They show what a marriage given to Christ can do: an open home, an open table, shared work and a shared mission. They show too that ordinary jobs can carry the gospel; their trade took them from Rome to Corinth to Ephesus and back. And the way they helped Apollos, privately, humbly and accurately, is a model for correcting a brother without crushing him.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'1kw-phO7ako')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/1kw-phO7ako/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 18 Summary in 5 Minutes - 2BeLikeChrist<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">2BeLikeChrist</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 18:2-3')">Acts 18:2-3</span> — Paul stayed and worked with Aquila and Priscilla, for they were tentmakers by trade.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 18:26')">Acts 18:26</span> — They took Apollos aside and explained to him the way of God more accurately.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 16:3-5')">Romans 16:3-5</span> — "My fellow workers in Christ Jesus, who risked their necks for my life"; greet the church in their house.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 16:19')">1 Corinthians 16:19</span> — Aquila and Prisca, with the church in their house, send hearty greetings.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="apollos">
+            <span class="section-kicker">Eloquent Preacher — Acts 18:24</span>
+            <h2>Apollos</h2>
+            <h3>Story</h3>
+            <p>Apollos was a Jew from Alexandria in Egypt, a great center of learning, and Luke describes him as "an eloquent man, competent in the Scriptures." He had been instructed in the way of the Lord and, "being fervent in spirit, he spoke and taught accurately the things concerning Jesus, though he knew only the baptism of John" (Acts 18:24-25). Something was missing, perhaps a full grasp of Pentecost and Christian baptism, and Priscilla and Aquila filled the gap privately. Apollos received their teaching humbly.</p>
+            <p>He then went to Achaia with letters of recommendation, and "he greatly helped those who through grace had believed, for he powerfully refuted the Jews in public, showing by the Scriptures that the Christ was Jesus" (Acts 18:27-28). In Corinth his gifts were so admired that some believers formed a faction around him: "I follow Paul," "I follow Apollos" (1 Corinthians 1:12). Paul refused to treat him as a rival: "What then is Apollos? What is Paul? Servants through whom you believed... I planted, Apollos watered, but God gave the growth" (1 Corinthians 3:5-6). Apollos seems to have stayed away from Corinth for a while rather than feed the division (1 Corinthians 16:12), and Paul later asks Titus to help him on his way (Titus 3:13). Martin Luther suggested Apollos as the author of Hebrews; it is an interesting guess, but no one knows.</p>
+            <h3>Legacy and Lessons</h3>
+            <p>Apollos combined real gifts with a teachable spirit, a rare and valuable mix. A gifted preacher let a tentmaking couple correct him, and he was more useful afterwards. His story also warns against celebrity culture in the church. The Corinthians wanted to rank their teachers; Paul insisted that every servant is only a servant and that the growth belongs to God alone.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'wbUUnhpjkyc')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/wbUUnhpjkyc/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 18:23-19:7 - The Necessities of Discipleship<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 18:24-25')">Acts 18:24-25</span> — An eloquent man, competent in the Scriptures, fervent in spirit, though he knew only the baptism of John.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 18:27-28')">Acts 18:27-28</span> — He powerfully refuted the Jews in public, showing by the Scriptures that the Christ was Jesus.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 3:5-6')">1 Corinthians 3:5-6</span> — "I planted, Apollos watered, but God gave the growth."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 16:12')">1 Corinthians 16:12</span> — Paul urged "our brother Apollos" to visit; he would come when he had opportunity.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="stephen">
+            <span class="section-kicker">The First Martyr — Acts 7:59-60</span>
+            <h2>Stephen</h2>
+            <h3>Story</h3>
+            <p>When the Greek-speaking widows in the Jerusalem church were being overlooked in the daily distribution of food, the apostles asked the church to choose "seven men of good repute, full of the Spirit and of wisdom" to oversee it, so that they could devote themselves "to prayer and to the ministry of the word" (Acts 6:3-4). All seven have Greek names. The first chosen was "Stephen, a man full of faith and of the Holy Spirit" (Acts 6:5). These men are often called the first deacons, though Acts does not use that title for them.</p>
+            <p>Stephen did not stay behind the tables. "Full of grace and power," he did great wonders and signs, and when members of the Hellenistic synagogues debated him, "they could not withstand the wisdom and the Spirit with which he was speaking" (Acts 6:8-10). False witnesses accused him of speaking against the temple and the law, and the council "saw that his face was like the face of an angel" (Acts 6:15). His defense in Acts 7 is the longest speech in the book: a sweep through Israel's history showing that God was never confined to one land or one building, and that Israel had always resisted the messengers God sent, from Joseph and Moses to the Righteous One they had just killed. Enraged, they rushed at him. Stephen, "full of the Holy Spirit, gazed into heaven and saw the glory of God, and Jesus standing at the right hand of God" (Acts 7:55). As the stones fell he prayed, "Lord Jesus, receive my spirit," and, "Lord, do not hold this sin against them" (Acts 7:59-60). A young man named Saul stood by, holding the coats.</p>
+            <h3>Legacy and Lessons</h3>
+            <p>Stephen was the church's first martyr, and his death became a turning point. The persecution that followed scattered the believers through Judea and Samaria, and "those who were scattered went about preaching the word" (Acts 8:4). His prayers echo Jesus' own words from the cross, and his forgiveness of his killers surely lodged in Saul's memory; years later Paul confessed, "when the blood of Stephen your witness was being shed, I myself was standing by and approving" (Acts 22:20). Stephen shows that no task in the church is beneath a Spirit-filled person, that faithfulness may cost everything, and that Jesus stands to welcome His witnesses home.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'uXfMtdO8a6k')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/uXfMtdO8a6k/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 6:8-15 - Wisdom and the Spirit<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'JktTHxl21SY')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/JktTHxl21SY/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 7:30-60 - Stephen Sees Jesus: Part 2<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 6:5')">Acts 6:5</span> — They chose "Stephen, a man full of faith and of the Holy Spirit."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 6:8')">Acts 6:8</span> — Stephen, full of grace and power, was doing great wonders and signs among the people.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 7:55-56')">Acts 7:55-56</span> — "Behold, I see the heavens opened, and the Son of Man standing at the right hand of God."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 7:59-60')">Acts 7:59-60</span> — "Lord Jesus, receive my spirit... Lord, do not hold this sin against them."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 8:4')">Acts 8:4</span> — Those who were scattered went about preaching the word.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="philip-the-evangelist">
+            <span class="section-kicker">One of the Seven — Acts 21:8</span>
+            <h2>Philip the Evangelist</h2>
+            <h3>Story</h3>
+            <p>This Philip is not the apostle Philip but the second of the seven chosen to serve the Jerusalem church (Acts 6:5). When persecution broke out after Stephen's death, Philip "went down to the city of Samaria and proclaimed to them the Christ" (Acts 8:5). Samaritans and Jews had despised each other for centuries, yet the crowds listened with one accord, unclean spirits were driven out, the lame were healed, and "there was much joy in that city" (Acts 8:8). Men and women believed and were baptized, and Peter and John came from Jerusalem to confirm the work.</p>
+            <p>Then an angel sent Philip away from a citywide revival to a desert road. There he met an Ethiopian official, the treasurer of Queen Candace, riding home from worship in Jerusalem and reading Isaiah 53. "Do you understand what you are reading?" Philip asked. "How can I, unless someone guides me?" And "beginning with this Scripture he told him the good news about Jesus" (Acts 8:30-35). The Ethiopian was baptized on the spot and "went on his way rejoicing," and the Spirit carried Philip away to preach in the coastal towns as far as Caesarea. About twenty years later Luke and Paul stayed in his home there, where he is called "Philip the evangelist, who was one of the seven." He had "four unmarried daughters, who prophesied" (Acts 21:8-9).</p>
+            <h3>Legacy and Lessons</h3>
+            <p>Philip is the only person in the New Testament called "the evangelist," and he lived up to it. He took the gospel across the Samaritan divide and to a man from Africa, stepping by stages toward "the end of the earth." He was equally ready to preach to crowds or to sit beside one seeking man, and he started where that man was, in the Scripture already open in his lap. His life is a picture of an evangelist's heart: available, obedient to the Spirit's leading, and always ready to point people from the Scriptures to Jesus. And his home, decades later, was still a place where the faith was being handed on.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'p-WCqrssI8k')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/p-WCqrssI8k/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 8:26-40 - Led by the Spirit to One<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 8:5-8')">Acts 8:5-8</span> — Philip proclaimed the Christ in Samaria, and there was much joy in that city.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 8:29-31')">Acts 8:29-31</span> — "Do you understand what you are reading?" "How can I, unless someone guides me?"</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 8:35')">Acts 8:35</span> — Beginning with this Scripture, Philip told him the good news about Jesus.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 21:8-9')">Acts 21:8-9</span> — "Philip the evangelist, who was one of the seven," and his four daughters who prophesied.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="lydia">
+            <span class="section-kicker">First Convert in Europe — Acts 16:14</span>
+            <h2>Lydia</h2>
+            <h3>Story</h3>
+            <p>After the Holy Spirit closed other doors and Paul saw a vision of a man of Macedonia calling, "Come over to Macedonia and help us," Paul, Silas, Timothy and Luke crossed into Europe and came to Philippi, a Roman colony (Acts 16:9-12). There seems to have been no synagogue, so on the Sabbath they went to the riverside where they expected to find a place of prayer and spoke to the women gathered there. "One who heard us was a woman named Lydia, from the city of Thyatira, a seller of purple goods, who was a worshiper of God. The Lord opened her heart to pay attention to what was said by Paul" (Acts 16:14).</p>
+            <p>Purple dye was a luxury product, and Thyatira was known for it, so Lydia was likely a businesswoman of some means. She was a Gentile "worshiper of God," already seeking the God of Israel. She was baptized with her household and immediately opened her home: "If you have judged me to be faithful to the Lord, come to my house and stay," and, Luke adds, "she prevailed upon us" (Acts 16:15). After Paul and Silas were beaten, jailed and released, they went straight to Lydia's house, where the believers were gathered (Acts 16:40). Her home seems to have become the first meeting place of the church at Philippi.</p>
+            <h3>Legacy and Lessons</h3>
+            <p>Lydia's conversion is a clear example of God's initiative in salvation: Paul spoke, but "the Lord opened her heart." Her response was faith, baptism and hospitality, all at once. The church she helped begin became one of Paul's most generous and beloved congregations, the church he thanked for its "partnership in the gospel from the first day until now" (Philippians 1:5). It began with a small prayer meeting by a river and one woman who opened her heart and then her door.</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 16:9-10')">Acts 16:9-10</span> — A man of Macedonia urged Paul, "Come over to Macedonia and help us."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 16:14')">Acts 16:14</span> — "The Lord opened her heart to pay attention to what was said by Paul."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 16:15')">Acts 16:15</span> — "If you have judged me to be faithful to the Lord, come to my house and stay."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 16:40')">Acts 16:40</span> — Released from prison, Paul and Silas visited Lydia and encouraged the brothers.</li>
+                <li><span class="verse-ref" onclick="showVerse('Philippians 1:3-5')">Philippians 1:3-5</span> — Paul thanks God for the Philippians' partnership in the gospel from the first day.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="james-brother-of-jesus">
+            <span class="section-kicker">Pillar of the Jerusalem Church — Galatians 2:9</span>
+            <h2>James the Brother of Jesus</h2>
+            <h3>Story</h3>
+            <p>James grew up in the same Nazareth home as Jesus. The townspeople knew Jesus as "the carpenter, the son of Mary and brother of James and Joses and Judas and Simon" (Mark 6:3). Protestants generally understand these as younger children of Mary and Joseph; Roman Catholic and Orthodox Christians understand them as cousins or step-brothers. During Jesus' ministry, "not even his brothers believed in him" (John 7:5). Everything changed after the resurrection: Paul records that the risen Lord "appeared to James" (1 Corinthians 15:7), and by the time the believers waited in the upper room for the Spirit, Jesus' brothers were among them, praying (Acts 1:14).</p>
+            <p>James rose to become the leading elder of the Jerusalem church. When Peter escaped from prison he said, "Tell these things to James and to the brothers" (Acts 12:17). Paul names him with Peter and John as one of the "pillars" (Galatians 2:9). At the Jerusalem Council, after Peter, Barnabas and Paul had spoken, James gave the decisive judgment, citing Amos to show that God had always planned to gather Gentiles: "my judgment is that we should not trouble those of the Gentiles who turn to God" (Acts 15:13-19). When Paul arrived in Jerusalem for the last time, he reported to James and all the elders (Acts 21:18). He is very likely the James who wrote the letter of James, which opens not with his family tie but with "James, a servant of God and of the Lord Jesus Christ" (James 1:1); his brother Jude calls himself "a servant of Jesus Christ and brother of James" (Jude 1). The Jewish historian Josephus records that James was put to death by stoning in Jerusalem around AD 62, and later tradition remembered him as "James the Just" for his prayerful, righteous life.</p>
+            <h3>Legacy and Lessons</h3>
+            <p>James's conversion is one of the quiet evidences for the resurrection. It is very hard to persuade a man that his own brother is the Lord, and James, once a skeptic, ended as a leader willing to die for that faith. He held together a church under strain, Jewish believers zealous for the law and Gentile converts free from it, and steered it toward grace without needless offence. His letter insists that saving faith shows itself in life: "faith by itself, if it does not have works, is dead" (James 2:17). And his humility in calling himself a servant rather than a brother of the Lord says much about the man.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'FjM760kJtm4')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/FjM760kJtm4/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Did Jesus have brothers and sisters? | GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'qn-hLHWwRYY')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/qn-hLHWwRYY/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Book of James Summary: A Complete Animated Overview<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('John 7:5')">John 7:5</span> — "For not even his brothers believed in him."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 15:7')">1 Corinthians 15:7</span> — "Then he appeared to James, then to all the apostles."</li>
+                <li><span class="verse-ref" onclick="showVerse('Galatians 2:9')">Galatians 2:9</span> — James, Cephas and John, who seemed to be pillars, gave Paul and Barnabas the right hand of fellowship.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 15:19')">Acts 15:19</span> — "My judgment is that we should not trouble those of the Gentiles who turn to God."</li>
+                <li><span class="verse-ref" onclick="showVerse('James 1:1')">James 1:1</span> — "James, a servant of God and of the Lord Jesus Christ."</li>
+            </ul>
+        </div>
+
+        <footer class="site-links" style="text-align:center;padding:20px 16px;font-size:0.75rem;color:var(--text-faint);line-height:1.8;border-top:1px solid var(--rule-warm);margin-top:32px;">
+            <p><a href="about.html" style="color:var(--text-faint);">How this site is made</a> &middot; <a href="privacy.html" style="color:var(--text-faint);">Privacy</a> &middot; <a href="contact.html?page=leaders-of-the-early-church" style="color:var(--text-faint);">Contact</a></p>
+        </footer>
+        </main>
+    <script src="site/script.js?v=674ddbcc"></script>
+    <script src="site/i18n.js?v=644dc605"></script>
+    <script src="site/search.js?v=f2726bdb"></script>
+    <script>
+        function loadYT(el,id){el.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen style="width:100%;height:100%;position:absolute;top:0;left:0;border-radius:10px;"></iframe>';el.style.position='relative';}
+    </script>
+    <div class="verse-popup-overlay" id="verseOverlay" onclick="closeVerse()"></div>
+    <div class="verse-popup" id="versePopup">
+        <button class="popup-close" onclick="closeVerse()">&times;</button>
+        <div class="popup-ref" id="popupRef"></div>
+        <div class="popup-text" id="popupText"></div>
+    </div>
+    <script>
+    function showVerse(passage) {
+        var overlay = document.getElementById('verseOverlay');
+        var popup = document.getElementById('versePopup');
+        var refEl = document.getElementById('popupRef');
+        var textEl = document.getElementById('popupText');
+        refEl.textContent = passage;
+        textEl.innerHTML = '<span class="popup-loading">Loading verse...</span>';
+        overlay.classList.add('show');
+        popup.classList.add('show');
+        fetch('https://esv-proxy.cloudflare-dust598.workers.dev/?q=' + encodeURIComponent(passage))
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+            if (data.passages && data.passages[0]) {
+                textEl.innerHTML = data.passages[0];
+            } else {
+                textEl.innerHTML = '<em>Could not load this passage.</em>';
+            }
+        })
+        .catch(function() {
+            textEl.innerHTML = '<em>Unable to fetch verse. Try again later.</em>';
+        });
+    }
+    function closeVerse() {
+        document.getElementById('verseOverlay').classList.remove('show');
+        document.getElementById('versePopup').classList.remove('show');
+    }
+    </script>
+</body>
+</html>

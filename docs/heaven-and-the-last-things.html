@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="site/apple-touch-icon.png"><meta name="theme-color" content="#4b3f72">
+    <title>Heaven, Hell &amp; the Last Things — Bible Study</title>
+    <!-- seo -->
+    <meta name="description" content="What the Bible teaches about the last things: death and the intermediate state, the resurrection of the body, Christ&#x27;s return, the final judgment, heaven and hell, the main views of the millennium, and the new heavens and new earth.">
+    <link rel="canonical" href="https://bible.nrc.macdwellings.com/heaven-and-the-last-things.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bible Study">
+    <meta property="og:title" content="Heaven, Hell &amp; the Last Things — Bible Study">
+    <meta property="og:description" content="What the Bible teaches about the last things: death and the intermediate state, the resurrection of the body, Christ&#x27;s return, the final judgment, heaven and hell, the main views of the millennium, and the new heavens and new earth.">
+    <meta property="og:url" content="https://bible.nrc.macdwellings.com/heaven-and-the-last-things.html">
+    <meta property="og:image" content="https://bible.nrc.macdwellings.com/site/share/heaven-and-the-last-things.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- /seo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site/style.css?v=fe7cadbc">
+    <style>
+        .topic-hero { position: relative; overflow: hidden; border: none; border-radius: var(--radius-lg); padding: 48px 36px; text-align: center; margin-bottom: 24px; box-shadow: var(--shadow-sm); }
+        .topic-hero h1 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 2.2rem; color: #fff; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); margin-bottom: 8px; }
+        .topic-hero .subtitle { font-family: 'Inter', sans-serif; font-size: 0.9rem; font-weight: 600; color: var(--banner-gold); letter-spacing: 1.4px; text-transform: uppercase; }
+
+        .back-link { display: inline-block; margin-bottom: 20px; font-size: 0.88rem; color: #4b3f72; text-decoration: none; font-weight: 600; transition: color 0.2s; }
+        .back-link:hover { color: #352b55; }
+        .back-link i { margin-right: 6px; }
+
+        .jump-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 6px; margin-bottom: 24px; }
+        .jump-card { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 8px; padding: 8px 10px; text-align: center; font-size: 0.76rem; font-weight: 600; color: #4b3f72; text-decoration: none; transition: background 0.15s, transform 0.15s; }
+        .jump-card:hover { background: var(--bg-tint); transform: translateY(-1px); }
+
+        .section-block { background: var(--bg-card, #fff); border: 1px solid var(--border-light, var(--border-light)); border-radius: 12px; padding: 28px 32px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); margin-bottom: 24px; scroll-margin-top: 76px; }
+        .section-block h2 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 1.35rem; color: #4b3f72; margin-bottom: 4px; }
+        .section-block .section-kicker { display: block; font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: var(--text-faint); margin-bottom: 6px; }
+        .section-block h3 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.95rem; color: #4b3f72; margin: 20px 0 12px; }
+        .section-block h4 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.88rem; color: #4b3f72; margin: 18px 0 10px; }
+        .section-block p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 14px; }
+        .section-block p:last-child { margin-bottom: 0; }
+
+        .verse-list { list-style: none; padding: 0; margin: 0; }
+        .verse-list li { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border-light); }
+        .verse-list li:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+        .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-bottom: 20px; }
+        .video-grid:last-child { margin-bottom: 0; }
+
+        .verse-ref { color: #4b3f72; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; font-weight: 600; }
+        .verse-ref:hover { color: #352b55; }
+        .verse-popup-overlay { display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.4); z-index:9998; }
+        .verse-popup-overlay.show { display:block; }
+        .verse-popup { display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:var(--bg-card); border-radius:12px; padding:24px 28px; max-width:500px; width:90%; max-height:70vh; overflow-y:auto; box-shadow:0 16px 48px rgba(0,0,0,0.2); z-index:9999; }
+        .verse-popup.show { display:block; }
+        .verse-popup .popup-ref { font-family:'Poppins','Inter',sans-serif; font-size:1rem; color:#4b3f72; margin-bottom:12px; font-weight:700; }
+        .verse-popup .popup-text { font-family:'Merriweather',serif; font-size:0.92rem; line-height:1.9; color:var(--ink-deep); }
+        .verse-popup .popup-close { position:absolute; top:12px; right:16px; background:none; border:none; font-size:1.3rem; cursor:pointer; color:var(--text-faint); }
+        .verse-popup .popup-loading { font-size:0.85rem; color:var(--text-faint); font-style:italic; }
+
+        @media (max-width: 768px) { .topic-hero h1 { font-size: 1.6rem; } .topic-hero { padding: 28px 16px; } .section-block { padding: 20px 16px; } .video-grid { grid-template-columns: 1fr; } }
+        /* lighter accent so headings and links stay readable on the dark theme */
+        @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .back-link, :root:not([data-theme="light"]) .jump-card, :root:not([data-theme="light"]) .section-block h2, :root:not([data-theme="light"]) .section-block h3, :root:not([data-theme="light"]) .section-block h4, :root:not([data-theme="light"]) .verse-ref, :root:not([data-theme="light"]) .verse-popup .popup-ref { color: #bcb2e0; } }
+        :root[data-theme="dark"] .back-link, :root[data-theme="dark"] .jump-card, :root[data-theme="dark"] .section-block h2, :root[data-theme="dark"] .section-block h3, :root[data-theme="dark"] .section-block h4, :root[data-theme="dark"] .verse-ref, :root[data-theme="dark"] .verse-popup .popup-ref { color: #bcb2e0; }
+
+    </style>
+</head>
+<body>
+    <main class="main-content" style="margin-left:auto; margin-right:auto; max-width:1100px; margin-top:0;">
+
+        <div class="topic-hero">
+            <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M18 56V31A14 14 0 0 1 46 31V56"/><path d="M26 56V37A6 6 0 0 1 38 37V56"/><path d="M10 56H54"/><path d="M32 11V5"/><path d="M19 17L15 13"/><path d="M45 17L49 13"/><path d="M13 29H7"/><path d="M51 29H57"/></svg></div>
+            <p class="subtitle">Topical Study</p>
+            <h1>Heaven, Hell &amp; the Last Things</h1>
+        </div>
+
+        <a href="topical-studies.html" class="back-link"><i class="fas fa-arrow-left"></i>All Subjects</a>
+
+        <nav class="jump-grid">
+            <a href="#overview" class="jump-card">Overview</a>
+            <a href="#death-and-the-intermediate-state" class="jump-card">Death &amp; After</a>
+            <a href="#resurrection-of-the-body" class="jump-card">Resurrection</a>
+            <a href="#christs-return" class="jump-card">Christ's Return</a>
+            <a href="#judgment" class="jump-card">Judgment</a>
+            <a href="#heaven" class="jump-card">Heaven</a>
+            <a href="#hell" class="jump-card">Hell</a>
+            <a href="#the-millennium" class="jump-card">The Millennium</a>
+            <a href="#new-heavens-and-new-earth" class="jump-card">New Creation</a>
+            <a href="#living-in-light-of-eternity" class="jump-card">Living for Eternity</a>
+        </nav>
+
+        <div class="section-block" id="overview">
+            <span class="section-kicker">The Foundation</span>
+            <h2>Where History Is Going</h2>
+            <p>Theologians call the study of the last things <em>eschatology</em>, from the Greek word for "last." It covers what happens to a person at death, and what will happen to the whole world when Jesus Christ returns: the resurrection of the dead, the final judgment, the eternal destinies of heaven and hell, and the renewal of all creation. These are not side topics for the curious. The Bible begins with God creating the heavens and the earth (Genesis 1:1) and ends with John seeing "a new heaven and a new earth" (Revelation 21:1). Everything in between is moving somewhere, and the last things tell us where.</p>
+            <p>The Christian hope is not vague optimism. It rests on something that has already happened. When Jesus rose bodily from the grave, the future broke into the present. Paul calls the risen Christ "the firstfruits of those who have fallen asleep" (1 Corinthians 15:20), the first sheaf of a harvest that is certain to follow. Because He was raised, His people will be raised. Because He ascended, He will come again "in the same way" (Acts 1:11). Because God raised Him, He has "fixed a day on which he will judge the world in righteousness" by that same Man (Acts 17:31).</p>
+            <h3>What Christians Agree On, and Where They Differ</h3>
+            <p>Bible-believing Christians across the centuries have confessed the same core hope, summed up in the old creeds: Christ "will come again to judge the living and the dead," and we look for "the resurrection of the body and the life everlasting." Every evangelical tradition affirms that Jesus will return personally, visibly and bodily; that all the dead will be raised; that every person will stand before God's judgment; that those who belong to Christ will live with Him forever; that those who reject Him will face eternal separation from Him; and that God will make all things new.</p>
+            <p>Within that shared hope there are real disagreements among faithful believers, especially over the timing and order of events: the meaning of the thousand years in Revelation 20, whether believers will be "raptured" before, during or after a final time of tribulation, and how literally to read the symbolic visions of Daniel and Revelation. This page sets out the main views fairly where they differ, without choosing among them. David Guzik's counsel fits well here: hold the clear things firmly, hold the debated details with humility, and never let a chart of future events crowd out the Person we are waiting for. Prophecy was given less to satisfy curiosity than to produce hope, holiness and readiness (1 John 3:2-3).</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'Zy2AQlK6C5k')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/Zy2AQlK6C5k/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Learn Where Heaven and Earth Overlap<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'ooOe8t3E1vE')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/ooOe8t3E1vE/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Decoding the End Times: 12 Questions From Matthew 24<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 15:20')">1 Corinthians 15:20</span> — Christ has been raised from the dead, the firstfruits of those who have fallen asleep.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 1:11')">Acts 1:11</span> — "This Jesus, who was taken up from you into heaven, will come in the same way as you saw him go into heaven."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 17:31')">Acts 17:31</span> — God has fixed a day on which He will judge the world in righteousness by the Man He raised from the dead.</li>
+                <li><span class="verse-ref" onclick="showVerse('Titus 2:13')">Titus 2:13</span> — We are waiting for our blessed hope, the appearing of the glory of our great God and Savior Jesus Christ.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 John 3:2-3')">1 John 3:2-3</span> — When He appears we shall be like Him, and everyone who hopes in Him purifies himself.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="death-and-the-intermediate-state">
+            <span class="section-kicker">The Last Enemy — What Happens When We Die</span>
+            <h2>Death and the Intermediate State</h2>
+            <h3>What Death Is</h3>
+            <p>Scripture never treats death as natural or friendly. It entered the world through sin (Genesis 2:17; Romans 5:12), and Paul calls it "the last enemy to be destroyed" (1 Corinthians 15:26). Death is the tearing apart of what God joined together, the body returning to dust while the spirit returns to God who gave it (Ecclesiastes 12:7). "It is appointed for man to die once, and after that comes judgment" (Hebrews 9:27). There is no second try at life and no reincarnation; this life is where our eternal direction is settled.</p>
+            <h3>Between Death and Resurrection</h3>
+            <p>The "intermediate state" is the Bible's answer to the question of where believers are now, between their death and the resurrection at Christ's return. The answer is clear: they are consciously with the Lord. Jesus told the dying thief, "Today you will be with me in paradise" (Luke 23:43). Paul said he would "rather be away from the body and at home with the Lord" (2 Corinthians 5:8), and that to "depart and be with Christ" is "far better" (Philippians 1:23). In Revelation the souls of the martyrs speak, wait and are comforted beneath the heavenly altar (Revelation 6:9-11). When the New Testament calls the death of believers "sleep" (1 Thessalonians 4:13-14), it is describing how death looks from the outside, peaceful and temporary, not teaching that the soul is unconscious. The unbelieving dead are also conscious, but not at rest. In Jesus' account of the rich man and Lazarus, Lazarus is carried by angels to "Abraham's side" and comforted, while the rich man is "in Hades, being in torment," with "a great chasm" fixed between them (Luke 16:22-26).</p>
+            <h3>Comfort and Limits</h3>
+            <p>The intermediate state is wonderful but incomplete. It is life with Christ without the body, and the Bible's final hope is not disembodied souls in the clouds but the resurrection. So believers grieve the death of those they love, but "not... as others do who have no hope" (1 Thessalonians 4:13). Scripture does not teach a purgatory where believers must be purified before entering God's presence, because Christ's sacrifice is complete. Nor does it encourage contact with the dead (Deuteronomy 18:10-12). What it gives instead is enough: the believer who dies is absent from the body and present with the Lord.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'tEblU_JqgDY')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/tEblU_JqgDY/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Do believers immediately go to heaven when they die?  |  GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'5SVX8c9lJe0')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/5SVX8c9lJe0/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">What does it mean that “to die is gain” in Philippians 1:21?  |  GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'noyc9dYIVbg')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/noyc9dYIVbg/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Luke 16:19-31 - Witness of Hades<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 9:27')">Hebrews 9:27</span> — It is appointed for man to die once, and after that comes judgment.</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 23:43')">Luke 23:43</span> — "Truly, I say to you, today you will be with me in paradise."</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Corinthians 5:8')">2 Corinthians 5:8</span> — We would rather be away from the body and at home with the Lord.</li>
+                <li><span class="verse-ref" onclick="showVerse('Philippians 1:21-23')">Philippians 1:21-23</span> — To live is Christ, and to die is gain; to depart and be with Christ is far better.</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 16:22-26')">Luke 16:22-26</span> — Lazarus is comforted at Abraham's side while the rich man is in anguish in Hades, with a great chasm between.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Thessalonians 4:13-14')">1 Thessalonians 4:13-14</span> — We do not grieve as others do who have no hope, for God will bring with Jesus those who have fallen asleep.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="resurrection-of-the-body">
+            <span class="section-kicker">The Christian Hope — Raised Like Jesus</span>
+            <h2>The Resurrection of the Body</h2>
+            <h3>What the Bible Promises</h3>
+            <p>God does not save souls and discard bodies. He made us embodied creatures and called His creation "very good," and He will redeem the whole person. The Old Testament already glimpsed it: "Many of those who sleep in the dust of the earth shall awake, some to everlasting life, and some to shame and everlasting contempt" (Daniel 12:2); Job expected to see God "in my flesh" (Job 19:26). Jesus made it plain: "An hour is coming when all who are in the tombs will hear his voice and come out, those who have done good to the resurrection of life, and those who have done evil to the resurrection of judgment" (John 5:28-29). Everyone will be raised. The question is to what.</p>
+            <h3>What the New Body Will Be Like</h3>
+            <p>The pattern is Jesus' own resurrection body. It was the same body that died, bearing the nail marks, able to be touched and to eat fish (Luke 24:39-43), and yet transformed, no longer subject to death, decay or weakness. Paul compares the change to a seed and the plant that grows from it: "What is sown is perishable; what is raised is imperishable. It is sown in dishonor; it is raised in glory. It is sown in weakness; it is raised in power. It is sown a natural body; it is raised a spiritual body" (1 Corinthians 15:42-44). "Spiritual" does not mean made of spirit rather than matter; it means a body fully alive by and suited to the Holy Spirit. Christ "will transform our lowly body to be like his glorious body" (Philippians 3:21).</p>
+            <h3>Victory Over Death</h3>
+            <p>The resurrection happens at Christ's return, "in a moment, in the twinkling of an eye, at the last trumpet," when the dead are raised imperishable and the living are changed (1 Corinthians 15:51-52). Then the old promise will be kept: "Death is swallowed up in victory. O death, where is your victory? O death, where is your sting?" (1 Corinthians 15:54-55, quoting Isaiah 25:8 and Hosea 13:14). This is why Christian funerals can be full of hope and why what we do with our bodies matters now (1 Corinthians 6:13-14). Jesus' words to Martha are the heart of it: "I am the resurrection and the life. Whoever believes in me, though he die, yet shall he live" (John 11:25).</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'1y9tiUZ05oM')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/1y9tiUZ05oM/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">1 Corinthians 15:20-58 – The Glory of The Resurrection<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'6mgpixu8JB8')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/6mgpixu8JB8/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">1 Corinthians 15 | Victory Over Death | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('John 5:28-29')">John 5:28-29</span> — All who are in the tombs will hear His voice and come out, to the resurrection of life or of judgment.</li>
+                <li><span class="verse-ref" onclick="showVerse('John 11:25-26')">John 11:25-26</span> — "I am the resurrection and the life. Whoever believes in me, though he die, yet shall he live."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 15:42-44')">1 Corinthians 15:42-44</span> — Sown perishable, raised imperishable; sown in weakness, raised in power.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 15:51-55')">1 Corinthians 15:51-55</span> — We shall all be changed in the twinkling of an eye; death is swallowed up in victory.</li>
+                <li><span class="verse-ref" onclick="showVerse('Philippians 3:20-21')">Philippians 3:20-21</span> — Our citizenship is in heaven, and the Savior will transform our lowly body to be like His glorious body.</li>
+                <li><span class="verse-ref" onclick="showVerse('Daniel 12:2')">Daniel 12:2</span> — Those who sleep in the dust shall awake, some to everlasting life and some to everlasting contempt.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="christs-return">
+            <span class="section-kicker">The Blessed Hope — The Second Coming</span>
+            <h2>Christ's Return</h2>
+            <h3>The Promise</h3>
+            <p>The return of Jesus is mentioned hundreds of times in the New Testament, and it is the hinge on which all the other last things turn. Jesus promised it Himself: "I will come again and will take you to myself, that where I am you may be also" (John 14:3). The angels at the ascension repeated it (Acts 1:11). His coming will be personal, not merely a spiritual influence; visible, "they will see the Son of Man coming on the clouds of heaven with power and great glory" (Matthew 24:30); and glorious, nothing like the hiddenness of His first coming. "The Lord himself will descend from heaven with a cry of command, with the voice of an archangel, and with the sound of the trumpet of God. And the dead in Christ will rise first. Then we who are alive... will be caught up together with them in the clouds to meet the Lord in the air, and so we will always be with the Lord" (1 Thessalonians 4:16-17).</p>
+            <h3>When?</h3>
+            <p>Jesus was emphatic that no one can set the date: "concerning that day and hour no one knows, not even the angels of heaven, nor the Son, but the Father only" (Matthew 24:36). He did give signs, deception, wars, persecution, the gospel preached to all nations (Matthew 24:4-14), but He gave them to keep His people faithful and alert, not to feed speculation. Every generation that has tried to name the day has been wrong. The apparent delay is not slowness but mercy: the Lord "is patient toward you, not wishing that any should perish, but that all should reach repentance" (2 Peter 3:9).</p>
+            <h3>The Rapture Question</h3>
+            <p>Evangelicals agree that believers will be "caught up" to meet the Lord (the Latin word behind "rapture"), but they differ on when this happens in relation to a final period of tribulation. <strong>Pre-tribulation</strong> teachers, including David Guzik and many dispensationalists, see the church taken to be with Christ before the tribulation, pointing to promises that believers are not destined for wrath (1 Thessalonians 5:9; Revelation 3:10). <strong>Mid-tribulation</strong> and <strong>pre-wrath</strong> views place it partway through, before God's outpoured wrath. <strong>Post-tribulation</strong> teachers see one return at the end, with believers caught up to meet the Lord and return with Him, as citizens went out to welcome an arriving king. Many amillennial and postmillennial Christians share this last view. Sincere believers hold each position, and all of them agree on what matters most: He is coming, and we must be ready.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'IpTIoAUtmR8')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/IpTIoAUtmR8/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">1 Thessalonians 4:15 - 5:11 - Caught Up, Always With The Lord<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'tcXayy50-0M')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/tcXayy50-0M/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Luke 21:5-38 - Witness of the Return of Jesus<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'rUKQ6cKmio0')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/rUKQ6cKmio0/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Matthew 24-25 | End Time Prophesies | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('John 14:2-3')">John 14:2-3</span> — "I go to prepare a place for you... I will come again and will take you to myself."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 24:30')">Matthew 24:30</span> — They will see the Son of Man coming on the clouds of heaven with power and great glory.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Thessalonians 4:16-17')">1 Thessalonians 4:16-17</span> — The Lord will descend with a shout; the dead in Christ will rise, and we will always be with the Lord.</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 24:36')">Matthew 24:36</span> — Of that day and hour no one knows but the Father only.</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 24:44')">Matthew 24:44</span> — You must be ready, for the Son of Man is coming at an hour you do not expect.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Peter 3:9')">2 Peter 3:9</span> — The Lord is not slow but patient, not wishing that any should perish.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="judgment">
+            <span class="section-kicker">The Day of Accounting — Every Life Before God</span>
+            <h2>Judgment</h2>
+            <h3>A Real Day of Reckoning</h3>
+            <p>The Bible insists that history will end in justice. God "has fixed a day on which he will judge the world in righteousness" (Acts 17:31), and the Judge will be Jesus Himself, the One the Father has given "all judgment" (John 5:22). Nothing will be hidden, every secret will be brought to light (Ecclesiastes 12:14; Romans 2:16), and every wrong that seemed to go unpunished in this life will be answered. This is good news for the oppressed and the reason the Bible can tell believers not to take revenge: "leave it to the wrath of God" (Romans 12:19).</p>
+            <h3>The Great White Throne</h3>
+            <p>John saw "a great white throne and him who was seated on it," and "the dead, great and small, standing before the throne," judged "according to what they had done," while "another book was opened, which is the book of life" (Revelation 20:11-12). Jesus described the same scene as a shepherd separating sheep from goats (Matthew 25:31-46). Judgment by works is fair and exact, but by that standard no one can stand (Romans 3:23). The only hope is to have one's name written in the Lamb's book of life, which is why the one who believes in Christ "does not come into judgment, but has passed from death to life" (John 5:24). "There is therefore now no condemnation for those who are in Christ Jesus" (Romans 8:1).</p>
+            <h3>The Judgment Seat of Christ</h3>
+            <p>Believers will also give an account, not to determine whether they are saved, but to receive what is due for how they lived: "we must all appear before the judgment seat of Christ, so that each one may receive what is due for what he has done in the body, whether good or evil" (2 Corinthians 5:10). Paul pictures each believer's work tested by fire; what was built of gold, silver and precious stones survives and is rewarded, while what was built of wood, hay and straw burns up, "though he himself will be saved, but only as through fire" (1 Corinthians 3:12-15). Many interpreters see a distinct judgment of believers' works (often called the <em>bema</em>, after the Greek word for judgment seat); others see one general judgment with different aspects. Either way, grace secures our standing and faithfulness matters to our Master, who longs to say, "Well done, good and faithful servant" (Matthew 25:21).</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'FRfL4bW-e6Y')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/FRfL4bW-e6Y/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">What is the Great White Throne Judgment?  |  GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'AxIuCFBqb8A')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/AxIuCFBqb8A/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">2 Corinthians 5:1-11 – Our Eternal Destiny<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'7O70kYfss_E')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/7O70kYfss_E/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Boldness In The Day Of Judgment - 1 John 4:17<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 17:31')">Acts 17:31</span> — God will judge the world in righteousness by the Man He appointed and raised from the dead.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 20:11-12')">Revelation 20:11-12</span> — The dead, great and small, stood before the great white throne, and the book of life was opened.</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 25:31-32')">Matthew 25:31-32</span> — The Son of Man will sit on His glorious throne and separate the nations as a shepherd separates sheep from goats.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Corinthians 5:10')">2 Corinthians 5:10</span> — We must all appear before the judgment seat of Christ.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 3:13-15')">1 Corinthians 3:13-15</span> — Each one's work will be tested by fire; some will be rewarded, others saved only as through fire.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 8:1')">Romans 8:1</span> — There is therefore now no condemnation for those who are in Christ Jesus.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="heaven">
+            <span class="section-kicker">The Presence of God — Our Home with Him</span>
+            <h2>Heaven</h2>
+            <h3>God's Dwelling Place</h3>
+            <p>In Scripture "heaven" can mean the sky, but above all it means the place where God's presence is most fully known, where His will is perfectly done (Matthew 6:10) and where Christ now sits at the Father's right hand (Colossians 3:1). From the beginning God's purpose was to dwell with His people. Eden was a garden-sanctuary where heaven and earth met; the tabernacle and temple were pictures of that meeting; Jesus was "God with us"; and the Bible ends with heaven and earth joined forever: "Behold, the dwelling place of God is with man" (Revelation 21:3).</p>
+            <h3>What Makes Heaven Heaven</h3>
+            <p>The heart of heaven is not streets of gold but the presence of God Himself. "In your presence there is fullness of joy; at your right hand are pleasures forevermore" (Psalm 16:11). Jesus' promise was not merely a place but Himself: "that where I am you may be also" (John 14:3). The greatest promise of all is in Revelation 22:4: "They will see his face." What heaven removes is just as precious: no more tears, death, mourning, crying or pain (Revelation 21:4), no more curse or night (Revelation 22:3-5), no more sin in us or around us. And it will be full of people "from every nation, from all tribes and peoples and languages" worshiping the Lamb (Revelation 7:9).</p>
+            <h3>Not Floating on Clouds</h3>
+            <p>Popular pictures of heaven as an endless, bodiless church service miss the Bible's picture. Believers who die now go to be with Christ in heaven, but our final home is the renewed earth, with resurrected bodies, real community, meaningful work and worship. Scripture speaks of God's servants serving Him and reigning forever (Revelation 22:3, 5), of a feast (Revelation 19:9), of a city with the glory and honor of the nations brought into it (Revelation 21:24-26). Heaven is not less real than this world but more. As Guzik often notes, we will know one another, and we will finally be what God made us to be.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'0neOOvUnBcs')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/0neOOvUnBcs/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Just Perfect - Revelation 22:3-5<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('John 14:2-3')">John 14:2-3</span> — In My Father's house are many rooms; I go to prepare a place for you.</li>
+                <li><span class="verse-ref" onclick="showVerse('Psalm 16:11')">Psalm 16:11</span> — In Your presence there is fullness of joy; at Your right hand are pleasures forevermore.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 7:9-10')">Revelation 7:9-10</span> — A great multitude from every nation stands before the throne and before the Lamb.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 21:3-4')">Revelation 21:3-4</span> — God will dwell with His people and wipe away every tear from their eyes.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 22:3-5')">Revelation 22:3-5</span> — His servants will worship Him; they will see His face, and they will reign forever.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="hell">
+            <span class="section-kicker">The Sober Warning — Separation from God</span>
+            <h2>Hell</h2>
+            <h3>Jesus' Own Teaching</h3>
+            <p>No one in Scripture spoke about hell more often or more plainly than Jesus, and He spoke of it because He loved people enough to warn them. The word He used, <em>Gehenna</em>, was the name of the Valley of Hinnom outside Jerusalem, once a place of child sacrifice and later a byword for God's judgment (Jeremiah 7:31-32). He described it as a place "where their worm does not die and the fire is not quenched" (Mark 9:48, quoting Isaiah 66:24), as "outer darkness" with "weeping and gnashing of teeth" (Matthew 8:12), and as "the eternal fire prepared for the devil and his angels" (Matthew 25:41). He said, "do not fear those who kill the body but cannot kill the soul. Rather fear him who can destroy both soul and body in hell" (Matthew 10:28). Hades, where the rich man was in torment, is the holding place of the unbelieving dead before the final judgment; the final state is "the lake of fire," which "is the second death" (Revelation 20:14-15).</p>
+            <h3>What Hell Is</h3>
+            <p>Hell is, above all, being shut out from God, the source of every good thing: "eternal destruction, away from the presence of the Lord and from the glory of his might" (2 Thessalonians 1:9). Fire and darkness are vivid images, perhaps not literal in every detail, but the reality they point to is not less terrible than the images. It is also just. Hell is not God losing His temper but God giving people what they have chosen and what sin deserves, against an infinitely holy God. C. S. Lewis's line is often quoted: the doors of hell are locked on the inside. And it is not God's desire for anyone: "I have no pleasure in the death of the wicked, but that the wicked turn from his way and live" (Ezekiel 33:11).</p>
+            <h3>How Long?</h3>
+            <p>The historic teaching of the church, and the view held by most evangelicals, including David Guzik, is that hell is eternal conscious punishment. Jesus set "eternal punishment" side by side with "eternal life" in the same sentence (Matthew 25:46), and Revelation speaks of torment "day and night forever and ever" (Revelation 20:10; 14:11). A minority of evangelicals hold to <strong>annihilationism</strong> (or conditional immortality), the view that the unsaved are finally destroyed and cease to exist after just punishment, reading words like "destroy" and "eternal destruction" as permanent ending. Most evangelical scholars find that view hard to square with Matthew 25:46, but it is held by some within the evangelical world. Universalism, the idea that all will finally be saved, contradicts Jesus' plain warnings and is rejected by evangelicals. The right response to hell is not speculation but gratitude that Jesus bore God's judgment for sinners, and urgency in telling others.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'Zpw-o0d_QB0')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/Zpw-o0d_QB0/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">How is eternity in hell a fair punishment for sin?  |  GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 10:28')">Matthew 10:28</span> — Fear Him who can destroy both soul and body in hell.</li>
+                <li><span class="verse-ref" onclick="showVerse('Mark 9:47-48')">Mark 9:47-48</span> — Better to enter the kingdom maimed than to be thrown into hell, where the fire is not quenched.</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 25:41')">Matthew 25:41</span> — "Depart from me, you cursed, into the eternal fire prepared for the devil and his angels."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 25:46')">Matthew 25:46</span> — These will go away into eternal punishment, but the righteous into eternal life.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Thessalonians 1:9')">2 Thessalonians 1:9</span> — The punishment of eternal destruction, away from the presence of the Lord.</li>
+                <li><span class="verse-ref" onclick="showVerse('Ezekiel 33:11')">Ezekiel 33:11</span> — God has no pleasure in the death of the wicked, but that the wicked turn and live.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="the-millennium">
+            <span class="section-kicker">Revelation 20 — Three Main Views</span>
+            <h2>The Millennium</h2>
+            <h3>The Passage</h3>
+            <p>"Millennium" is Latin for "a thousand years," and the phrase appears six times in Revelation 20:1-7. John sees Satan seized, bound and thrown into the pit "so that he might not deceive the nations any longer, until the thousand years were ended." He sees thrones and the souls of the faithful, who "came to life and reigned with Christ for a thousand years," and he calls this "the first resurrection." After the thousand years Satan is released, gathers the nations for a last rebellion, and is thrown into the lake of fire, followed by the great white throne judgment. How this chapter relates to the return of Christ in Revelation 19 is one of the most debated questions in the study of the last things. Faithful, Bible-believing Christians hold each of the views below; none of them is a test of orthodoxy.</p>
+            <h3>Premillennialism</h3>
+            <p>Premillennialists believe Christ returns <em>before</em> the millennium and reigns on the earth for a long period (many take the thousand years literally) before the final judgment and new creation. They read Revelation 20 as following Revelation 19 in sequence and see it fulfilling Old Testament promises of a peaceful, righteous earthly kingdom (Isaiah 2:2-4; 11:6-9). <strong>Historic premillennialism</strong>, held by several early church fathers such as Irenaeus and by modern scholars like George Eldon Ladd, generally sees the church going through the tribulation and one people of God. <strong>Dispensational premillennialism</strong>, widespread among American evangelicals and taught by David Guzik and Calvary Chapel, keeps a clearer distinction between Israel and the church, usually holds a pre-tribulation rapture, and expects God to fulfill His national promises to Israel in the millennial kingdom.</p>
+            <h3>Amillennialism</h3>
+            <p>Amillennialists (the name means "no millennium," though "realized millennium" is more accurate) believe the thousand years is a symbolic number for the whole period between Christ's first and second comings. Satan was bound at the cross so that he cannot stop the gospel going to the nations (Matthew 12:29; Colossians 2:15), and believers who have died now reign with Christ in heaven. At the end of this age Christ returns once, raises all the dead, judges everyone, and brings in the new heavens and new earth. Augustine, the Reformers and many Reformed and Lutheran churches have held this view, which reads Revelation as a series of parallel visions rather than a strict timeline.</p>
+            <h3>Postmillennialism</h3>
+            <p>Postmillennialists believe Christ returns <em>after</em> the millennium, a long era in which the gospel, through the Spirit's work, spreads so widely that most of the world is converted and society is deeply influenced by Christian faith. They point to Jesus' parables of the mustard seed and leaven (Matthew 13:31-33), the promise that "the earth shall be full of the knowledge of the LORD as the waters cover the sea" (Isaiah 11:9), and Christ's commission to disciple the nations. Jonathan Edwards and many Puritans and nineteenth-century evangelicals held this view, and it has had a revival among some Reformed Christians.</p>
+            <h3>Holding It Well</h3>
+            <p>All three views agree that Christ will return personally, that Satan will be finally defeated, that there will be a resurrection and judgment, and that God will make all things new. They differ on sequence and on how to read apocalyptic symbols. Study the passages, hold your convictions with charity, and remember the blessing John attaches to this chapter: "Blessed and holy is the one who shares in the first resurrection! Over such the second death has no power" (Revelation 20:6).</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'0UUpleVUfqo')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/0UUpleVUfqo/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Revelation 20 | The Defeat of Satan and Death | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Revelation 20:1-3')">Revelation 20:1-3</span> — An angel seizes Satan and binds him for a thousand years so that he might not deceive the nations.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 20:4-6')">Revelation 20:4-6</span> — The faithful came to life and reigned with Christ a thousand years; this is the first resurrection.</li>
+                <li><span class="verse-ref" onclick="showVerse('Isaiah 11:6-9')">Isaiah 11:6-9</span> — The wolf shall dwell with the lamb, and the earth shall be full of the knowledge of the LORD.</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 13:31-33')">Matthew 13:31-33</span> — The kingdom of heaven is like a mustard seed and like leaven that works through all the dough.</li>
+                <li><span class="verse-ref" onclick="showVerse('Colossians 2:15')">Colossians 2:15</span> — At the cross Christ disarmed the rulers and authorities and triumphed over them.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="new-heavens-and-new-earth">
+            <span class="section-kicker">All Things New — The Final State</span>
+            <h2>The New Heavens and New Earth</h2>
+            <h3>Creation Renewed</h3>
+            <p>The Bible's final hope is not escape from creation but the renewal of creation. Isaiah heard God say, "For behold, I create new heavens and a new earth, and the former things shall not be remembered or come into mind" (Isaiah 65:17). Paul says creation itself, now "subjected to futility," waits "with eager longing" to "be set free from its bondage to corruption and obtain the freedom of the glory of the children of God" (Romans 8:19-21). Peter describes a purging fire in which "the heavens will be set on fire and dissolved," yet his point is what follows: "according to his promise we are waiting for new heavens and a new earth in which righteousness dwells" (2 Peter 3:12-13). Many interpreters understand this as a renewal through judgment, like the resurrection of a body, rather than God throwing away His world and starting from nothing.</p>
+            <h3>The New Jerusalem</h3>
+            <p>John saw "the holy city, new Jerusalem, coming down out of heaven from God" (Revelation 21:2). Heaven comes down; the whole city is shaped like the Most Holy Place (Revelation 21:16), because the entire new creation will be filled with God's presence and there is no temple in it, "for its temple is the Lord God the Almighty and the Lamb" (Revelation 21:22). The river of the water of life and the tree of life are there (Revelation 22:1-2), Eden restored and surpassed. What was lost in Genesis 3 is regained, and more: "No longer will there be anything accursed" (Revelation 22:3).</p>
+            <h3>The End That Is a Beginning</h3>
+            <p>The One on the throne says, "Behold, I am making all things new" (Revelation 21:5). Death, the last enemy, is gone. The redeemed, in resurrected bodies, live forever in the unveiled presence of God, serving, reigning and worshiping in a world without sin or sorrow. The story that began in a garden ends in a garden-city, and the end is really a beginning. As C. S. Lewis put it at the close of his Narnia books, all of life here was only the cover and title page; now begins the great story that goes on forever.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'icH-Y0Vpn9g')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/icH-Y0Vpn9g/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Revelation 21-22 | The New Creation | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'nA6dIgPiJJs')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/nA6dIgPiJJs/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Abide: Come, Lord Jesus: Revelation 22:1-21<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Isaiah 65:17')">Isaiah 65:17</span> — "Behold, I create new heavens and a new earth, and the former things shall not be remembered."</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 8:19-21')">Romans 8:19-21</span> — Creation waits to be set free from its bondage to corruption.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Peter 3:13')">2 Peter 3:13</span> — We are waiting for new heavens and a new earth in which righteousness dwells.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 21:1-5')">Revelation 21:1-5</span> — A new heaven and a new earth; God dwells with man, and He makes all things new.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 22:1-5')">Revelation 22:1-5</span> — The river of life, the tree of life, no more curse, and His servants will see His face.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="living-in-light-of-eternity">
+            <span class="section-kicker">Practical Hope — Ready and Waiting</span>
+            <h2>Living in Light of Eternity</h2>
+            <h3>Hope That Changes Today</h3>
+            <p>The New Testament never teaches the last things just to inform us. Almost every passage about the future ends with a "therefore." After describing the coming dissolution of the present world, Peter asks, "what sort of people ought you to be in lives of holiness and godliness?" (2 Peter 3:11). After the resurrection chapter Paul says, "Therefore... be steadfast, immovable, always abounding in the work of the Lord, knowing that in the Lord your labor is not in vain" (1 Corinthians 15:58). John says that everyone who hopes to see Christ "purifies himself as he is pure" (1 John 3:3).</p>
+            <h3>Five Ways to Live Toward Eternity</h3>
+            <p><strong>Be ready.</strong> Jesus' parables of the ten virgins and the talents (Matthew 25) teach watchfulness and faithful use of what He has entrusted to us; "you also must be ready" (Matthew 24:44). The first readiness is to be sure you belong to Him by faith. <strong>Set your mind above.</strong> "Seek the things that are above, where Christ is" (Colossians 3:1-2), and store up treasure in heaven rather than on earth (Matthew 6:19-21). <strong>Suffer with perspective.</strong> Present troubles are "light momentary affliction" compared with "an eternal weight of glory beyond all comparison" (2 Corinthians 4:17-18). <strong>Grieve with hope.</strong> Christians weep at gravesides, but they comfort one another with the promise that "we will always be with the Lord" (1 Thessalonians 4:17-18). <strong>Speak with urgency and love.</strong> If judgment and hell are real, and Christ is the only way of rescue, the gospel is the most important news anyone can hear (2 Corinthians 5:10-11, 20).</p>
+            <h3>Come, Lord Jesus</h3>
+            <p>Moses prayed, "So teach us to number our days that we may get a heart of wisdom" (Psalm 90:12). Life is short, and eternity is long. Yet the believer's outlook is not dread but longing. The last prayer in the Bible, after Jesus says, "Surely I am coming soon," is simple: "Amen. Come, Lord Jesus!" (Revelation 22:20). For those who know Him, the last things are not something to fear but the day we finally see the One we love.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'uCOycIMyJZM')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/uCOycIMyJZM/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">What is Eternal Life?<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'2JuPIovW-iQ')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/2JuPIovW-iQ/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">2 Peter 3 | God is Never Late | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('2 Peter 3:11-12')">2 Peter 3:11-12</span> — What sort of people ought you to be in lives of holiness and godliness, waiting for the day of God?</li>
+                <li><span class="verse-ref" onclick="showVerse('Colossians 3:1-4')">Colossians 3:1-4</span> — Set your minds on things above; when Christ appears, you will appear with Him in glory.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Corinthians 4:17-18')">2 Corinthians 4:17-18</span> — Light momentary affliction is preparing for us an eternal weight of glory.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 15:58')">1 Corinthians 15:58</span> — Be steadfast, immovable, always abounding in the work of the Lord; your labor is not in vain.</li>
+                <li><span class="verse-ref" onclick="showVerse('Psalm 90:12')">Psalm 90:12</span> — Teach us to number our days that we may get a heart of wisdom.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 22:20')">Revelation 22:20</span> — "Surely I am coming soon." Amen. Come, Lord Jesus!</li>
+            </ul>
+        </div>
+
+        <footer class="site-links" style="text-align:center;padding:20px 16px;font-size:0.75rem;color:var(--text-faint);line-height:1.8;border-top:1px solid var(--rule-warm);margin-top:32px;">
+            <p><a href="about.html" style="color:var(--text-faint);">How this site is made</a> &middot; <a href="privacy.html" style="color:var(--text-faint);">Privacy</a> &middot; <a href="contact.html?page=heaven-and-the-last-things" style="color:var(--text-faint);">Contact</a></p>
+        </footer>
+        </main>
+    <script src="site/script.js?v=674ddbcc"></script>
+    <script src="site/i18n.js?v=644dc605"></script>
+    <script src="site/search.js?v=f2726bdb"></script>
+    <script>
+        function loadYT(el,id){el.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen style="width:100%;height:100%;position:absolute;top:0;left:0;border-radius:10px;"></iframe>';el.style.position='relative';}
+    </script>
+    <div class="verse-popup-overlay" id="verseOverlay" onclick="closeVerse()"></div>
+    <div class="verse-popup" id="versePopup">
+        <button class="popup-close" onclick="closeVerse()">&times;</button>
+        <div class="popup-ref" id="popupRef"></div>
+        <div class="popup-text" id="popupText"></div>
+    </div>
+    <script>
+    function showVerse(passage) {
+        var overlay = document.getElementById('verseOverlay');
+        var popup = document.getElementById('versePopup');
+        var refEl = document.getElementById('popupRef');
+        var textEl = document.getElementById('popupText');
+        refEl.textContent = passage;
+        textEl.innerHTML = '<span class="popup-loading">Loading verse...</span>';
+        overlay.classList.add('show');
+        popup.classList.add('show');
+        fetch('https://esv-proxy.cloudflare-dust598.workers.dev/?q=' + encodeURIComponent(passage))
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+            if (data.passages && data.passages[0]) {
+                textEl.innerHTML = data.passages[0];
+            } else {
+                textEl.innerHTML = '<em>Could not load this passage.</em>';
+            }
+        })
+        .catch(function() {
+            textEl.innerHTML = '<em>Unable to fetch verse. Try again later.</em>';
+        });
+    }
+    function closeVerse() {
+        document.getElementById('verseOverlay').classList.remove('show');
+        document.getElementById('versePopup').classList.remove('show');
+    }
+    </script>
+</body>
+</html>
