@@ -4,14 +4,22 @@ This file is identical in both repositories. It is the contract any person or AI
 assistant should follow when changing either one. If you are an assistant
 picking up work here, read this before editing.
 
+> **Current state, Dec 2026.** Since Nov 2026 New River is Jeremy's personal copy
+> and carries bible-study's exact look: same palette, fonts, nav, splash, page
+> titles and app name ("Bible Study"). What still differs: the tighter video allow
+> list and the New River Church sermon overlay (`docs/newriver-videos.json`), the
+> app icons and favicon (bible-study's icons in black and white, `make_bw_icons.py`)
+> and the domain. Passages below that describe a black New River palette, the dove
+> logo or "New River Bible Study" branding are history, kept for the record.
+
 ## The invariant
 
 **New River is bible-study with a different palette, a tighter set of video
 sources, and its own church's sermons. Nothing else differs.**
 
 Every page, every tab, every study note is the same on both sites. Videos are
-the one content difference, and it is deliberate: bible-study allows 13 sources,
-New River allows 6. Anything else that differs is drift and should be corrected,
+the one content difference, and it is deliberate: bible-study allows 28 sources,
+New River allows 21 (Dec 2026; see `video_sources.py`). Anything else that differs is drift and should be corrected,
 not preserved.
 
 This replaced an earlier and wrong reading. New River once carried 688 videos
@@ -232,7 +240,7 @@ ones listed above, plus the share cards in `docs/site/share/` (see below).
 
 ## Adding videos
 
-**General videos** (any of the 13 allowed sources) go in the chapter HTML in
+**General videos** (any of the allowed sources in `BIBLE_STUDY_ALLOW`) go in the chapter HTML in
 **bible-study**, then reach New River through a sync. They appear on both sites.
 
 **New River Church videos** go only in
@@ -415,10 +423,14 @@ pull`/`git push`, which always worked.
 in `.automation/` and reports uploads not seen before. Which channels get
 watched is decided entirely by those files, so one script serves both repos:
 
-- `bible-study` watches **13 general channels**: DavidGuzikEnduringWord,
+- `bible-study` watches **27 general channels** (Dec 2026): DavidGuzikEnduringWord,
   SpokenGospel, 2BeLikeChrist, GotQuestions, TheDailyDevo, BibleProject,
   MikeWinger, TheBeatAllenParr, BrandonRobbinsMinistry, ImpactVideoMinistries,
-  TheChosen, GiveMeAnAnswer, WesHuff. Approved videos go into the chapter HTML
+  TheChosen, GiveMeAnAnswer, WesHuff, plus CalvaryChurchSkipHeitzig,
+  LigonierMinistries, DesiringGod, TheBibleRecap, SeanMcDowell,
+  TestifyApologetics, TruthForLifeAlistairBegg, PaulDavidTripp, CCEF,
+  FocusOnTheFamily, FamilyLife, ChipIngramLivingOnTheEdge, Crossway and
+  GospelInLife. Cross Examined is allowed but deliberately not watched. Approved videos go into the chapter HTML
   here and reach New River through a sync, subject to New River's tighter allow
   list.
 
@@ -1384,8 +1396,12 @@ not a quota to enforce across the book.
 the prophet", "he wants them DESTROYED", "always DOWNWARD". Write sentence case,
 and normalize any you meet.
 
-What is left is **179 pages carrying 282 distinct shouted words**, down from 413
-pages and 1,115 words, the rest having been fixed as each book was folded. The
+Re-measured 22 Dec 2026: what is left in the Authorship tab is **15 pages and
+37 words**, and they are legitimate, not shouting: quoted inscriptions ("THE KING
+OF THE JEWS", "MYSTERY, BABYLON THE GREAT", "KING OF KINGS AND LORD OF LORDS",
+"TO THE UNKNOWN GOD"), JEHOVAH where a translation prints it, and the LXX, BSB
+and WEB abbreviations. The paragraph below is the earlier state (179 pages and
+282 words, down from 413 pages and 1,115), kept for the record. The
 survivors are all in `Author:` and `Historical Context:` bodies, which the folds
 preserved verbatim by design rather than rewriting. Commonest are `KING`, `FINAL`,
 `PRIEST`, `FOREVER`, `REJECTED`, `WHERE`, `INTERNAL`, `RESTORATION`.

@@ -1,5 +1,5 @@
 {
-  "upstream_commit": "c8c2c71b0d72774b9760ddd0054de08263e5f137 More trusted video sources for topic and life pages, with a first backfill",
+  "upstream_commit": "aa23d121de43b37239c7e626ee1fab5d040cdcbe Cleanup: search links, Marriage & Family layout, articles, guide files",
   "upstream_fingerprints": {},
   "style_css_v": "fe7cadbc",
   "script_js_v": "1fbbf481"
