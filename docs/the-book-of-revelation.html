@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="site/apple-touch-icon.png"><meta name="theme-color" content="#33337a">
+    <title>The Book of Revelation — Bible Study</title>
+    <!-- seo -->
+    <meta name="description" content="The Book of Revelation section by section: how to read it, the risen Christ, the letters to the seven churches, the throne room and the Lamb, the seals and the four horsemen, the trumpets, the dragon and the mark of the beast, the bowls and Babylon, Christ&#x27;s return, the thousand years, and the new creation.">
+    <link rel="canonical" href="https://bible.nrc.macdwellings.com/the-book-of-revelation.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bible Study">
+    <meta property="og:title" content="The Book of Revelation — Bible Study">
+    <meta property="og:description" content="The Book of Revelation section by section: how to read it, the risen Christ, the letters to the seven churches, the throne room and the Lamb, the seals and the four horsemen, the trumpets, the dragon and the mark of the beast, the bowls and Babylon, Christ&#x27;s return, the thousand years, and the new creation.">
+    <meta property="og:url" content="https://bible.nrc.macdwellings.com/the-book-of-revelation.html">
+    <meta property="og:image" content="https://bible.nrc.macdwellings.com/site/share/default.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- /seo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site/style.css?v=fb24a2e6">
+    <style>
+        .topic-hero { position: relative; overflow: hidden; border: none; border-radius: var(--radius-lg); padding: 48px 36px; text-align: center; margin-bottom: 24px; box-shadow: var(--shadow-sm); }
+        .topic-hero h1 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 2.2rem; color: #fff; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); margin-bottom: 8px; }
+        .topic-hero .subtitle { font-family: 'Inter', sans-serif; font-size: 0.9rem; font-weight: 600; color: var(--banner-gold); letter-spacing: 1.4px; text-transform: uppercase; }
+
+        .back-link { display: inline-block; margin-bottom: 20px; font-size: 0.88rem; color: #33337a; text-decoration: none; font-weight: 600; transition: color 0.2s; }
+        .back-link:hover { color: #24245a; }
+        .back-link i { margin-right: 6px; }
+
+        .jump-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 6px; margin-bottom: 24px; }
+        .jump-card { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 8px; padding: 8px 10px; text-align: center; font-size: 0.76rem; font-weight: 600; color: #33337a; text-decoration: none; transition: background 0.15s, transform 0.15s; }
+        .jump-card:hover { background: var(--bg-tint); transform: translateY(-1px); }
+
+        .section-block { background: var(--bg-card, #fff); border: 1px solid var(--border-light, var(--border-light)); border-radius: 12px; padding: 28px 32px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); margin-bottom: 24px; scroll-margin-top: 76px; }
+        .section-block h2 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 1.35rem; color: #33337a; margin-bottom: 4px; }
+        .section-block .section-kicker { display: block; font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: var(--text-faint); margin-bottom: 6px; }
+        .section-block h3 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.95rem; color: #33337a; margin: 20px 0 12px; }
+        .section-block h4 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.88rem; color: #33337a; margin: 18px 0 10px; }
+        .section-block p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 14px; }
+        .section-block p:last-child { margin-bottom: 0; }
+
+        .verse-list { list-style: none; padding: 0; margin: 0; }
+        .verse-list li { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border-light); }
+        .verse-list li:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+        .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-bottom: 20px; }
+        .video-grid:last-child { margin-bottom: 0; }
+
+        .verse-ref { color: #33337a; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; font-weight: 600; }
+        .verse-ref:hover { color: #24245a; }
+        .verse-popup-overlay { display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.4); z-index:9998; }
+        .verse-popup-overlay.show { display:block; }
+        .verse-popup { display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:var(--bg-card); border-radius:12px; padding:24px 28px; max-width:500px; width:90%; max-height:70vh; overflow-y:auto; box-shadow:0 16px 48px rgba(0,0,0,0.2); z-index:9999; }
+        .verse-popup.show { display:block; }
+        .verse-popup .popup-ref { font-family:'Poppins','Inter',sans-serif; font-size:1rem; color:#33337a; margin-bottom:12px; font-weight:700; }
+        .verse-popup .popup-text { font-family:'Merriweather',serif; font-size:0.92rem; line-height:1.9; color:var(--ink-deep); }
+        .verse-popup .popup-close { position:absolute; top:12px; right:16px; background:none; border:none; font-size:1.3rem; cursor:pointer; color:var(--text-faint); }
+        .verse-popup .popup-loading { font-size:0.85rem; color:var(--text-faint); font-style:italic; }
+
+        @media (max-width: 768px) { .topic-hero h1 { font-size: 1.6rem; } .topic-hero { padding: 28px 16px; } .section-block { padding: 20px 16px; } .video-grid { grid-template-columns: 1fr; } }
+        /* lighter accent so headings and links stay readable on the dark theme */
+        @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .back-link, :root:not([data-theme="light"]) .jump-card, :root:not([data-theme="light"]) .section-block h2, :root:not([data-theme="light"]) .section-block h3, :root:not([data-theme="light"]) .section-block h4, :root:not([data-theme="light"]) .verse-ref, :root:not([data-theme="light"]) .verse-popup .popup-ref { color: #b4b4ee; } }
+        :root[data-theme="dark"] .back-link, :root[data-theme="dark"] .jump-card, :root[data-theme="dark"] .section-block h2, :root[data-theme="dark"] .section-block h3, :root[data-theme="dark"] .section-block h4, :root[data-theme="dark"] .verse-ref, :root[data-theme="dark"] .verse-popup .popup-ref { color: #b4b4ee; }
+
+    </style>
+</head>
+<body>
+    <main class="main-content" style="margin-left:auto; margin-right:auto; max-width:1100px; margin-top:0;">
+
+        <div class="topic-hero">
+            <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 46L10 26L22 35L32 20L42 35L54 26L50 46Z"/><path d="M14 54H50"/><circle cx="8" cy="15" r="1.6"/><circle cx="16" cy="10" r="1.6"/><circle cx="24" cy="7" r="1.6"/><circle cx="32" cy="6" r="1.6"/><circle cx="40" cy="7" r="1.6"/><circle cx="48" cy="10" r="1.6"/><circle cx="56" cy="15" r="1.6"/></svg></div>
+            <p class="subtitle">Topical Study</p>
+            <h1>The Book of Revelation</h1>
+        </div>
+
+        <a href="topical-studies.html" class="back-link"><i class="fas fa-arrow-left"></i>All Subjects</a>
+
+        <nav class="jump-grid">
+            <a href="#overview" class="jump-card">Overview</a>
+            <a href="#how-to-read-revelation" class="jump-card">How to Read</a>
+            <a href="#risen-christ" class="jump-card">Risen Christ</a>
+            <a href="#seven-churches" class="jump-card">Seven Churches</a>
+            <a href="#throne-room" class="jump-card">Throne Room</a>
+            <a href="#four-horsemen" class="jump-card">Four Horsemen</a>
+            <a href="#seven-trumpets" class="jump-card">Trumpets</a>
+            <a href="#mark-of-the-beast" class="jump-card">The Beast</a>
+            <a href="#bowls-and-babylon" class="jump-card">Bowls &amp; Babylon</a>
+            <a href="#return-of-the-king" class="jump-card">Christ Returns</a>
+            <a href="#thousand-years" class="jump-card">1,000 Years</a>
+            <a href="#all-things-new" class="jump-card">All Things New</a>
+            <a href="#revelation-and-christ" class="jump-card">Christ in Revelation</a>
+        </nav>
+
+        <div class="section-block" id="overview">
+            <span class="section-kicker">The Foundation</span>
+            <h2>The Revelation of Jesus Christ</h2>
+            <h3>What Kind of Book Is This?</h3>
+            <p>Revelation opens by telling us what it is about: "The revelation of Jesus Christ, which God gave him to show to his servants the things that must soon take place" (Revelation 1:1). The word <em>revelation</em> translates the Greek <em>apokalypsis</em>, an unveiling. The book is not a puzzle God set to keep His people guessing. It is a curtain pulled back so suffering believers can see who really rules the world and how the story ends.</p>
+            <p>It is also three kinds of writing at once. It is an <strong>apocalypse</strong>, using vivid symbols the way Daniel, Ezekiel and Zechariah did. It is a <strong>prophecy</strong>, carrying a blessing for those who read it aloud, hear it and keep it (1:3). And it is a <strong>letter</strong>, addressed "to the seven churches that are in Asia" (1:4), real congregations in what is now western Turkey. Keeping all three in view keeps us from reading it as either a coded timetable or a book of vague poetry.</p>
+            <h3>Author, Date and Setting</h3>
+            <p>The writer calls himself simply John, "your brother and partner in the tribulation and the kingdom and the patient endurance that are in Jesus," exiled on "the island called Patmos on account of the word of God and the testimony of Jesus" (1:9). Early Christian writers such as Justin Martyr and Irenaeus identified him as the apostle John. Most evangelical scholars date the book to about AD 95, near the end of the emperor Domitian's reign, when pressure to honour Caesar as lord was rising; a minority date it to the late 60s, under Nero.</p>
+            <h3>A Book of Hope</h3>
+            <p>The churches John wrote to were small, poor in places, slandered, tempted to compromise and in some cases already burying martyrs. Revelation tells them that the Lamb who was slain is on the throne, that evil is real but limited, that God hears the cries of His people, and that history ends not in chaos but in a wedding and a city where "death shall be no more" (21:4). It is the only book of the Bible that promises a blessing simply for reading it, and its last word is an invitation: "Come, Lord Jesus!" (22:20). For the wider teaching on the end, see <a href="heaven-and-the-last-things.html" style="color:var(--accent-link);">Heaven, Hell &amp; the Last Things</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'5nvVVcYD-0w')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="5nvVVcYD-0w"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Book of Revelation Summary: A Complete Animated Overview (Part 1)<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Revelation 1:1')">Revelation 1:1</span> — The revelation of Jesus Christ, which God gave him to show to his servants the things that must soon take place.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 1:3')">Revelation 1:3</span> — Blessed is the one who reads aloud the words of this prophecy, and blessed are those who hear, and who keep what is written in it.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 1:9')">Revelation 1:9</span> — I, John, your brother and partner in the tribulation and the kingdom and the patient endurance that are in Jesus, was on the island called Patmos.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="how-to-read-revelation">
+            <span class="section-kicker">Approach</span>
+            <h2>How to Read Revelation</h2>
+            <h3>Four Main Views</h3>
+            <p>Faithful Christians have read Revelation in several ways, and it helps to know them. The <strong>preterist</strong> view sees most of the book as fulfilled in the first centuries, in the fall of Jerusalem in AD 70 or the judgment of pagan Rome. The <strong>historicist</strong> view, common among the Reformers, reads it as a map of church history from John's day to Christ's return. The <strong>futurist</strong> view, widely held among evangelicals today, places most of chapters 4-22 in a period still ahead, just before Christ returns. The <strong>idealist</strong> view reads the visions as pictures of the ongoing battle between Christ and evil in every age.</p>
+            <p>Each view sees something true. The book spoke directly to its first readers, it has comforted the church in every century, it describes real future events, and its symbols fit patterns that repeat throughout history. Many careful readers combine these insights, and this study does not press one end-times scheme. Where Bible-believing Christians differ, we note the main options and keep the focus where the book keeps it.</p>
+            <h3>Common Ground</h3>
+            <p>Whatever view they hold, evangelical readers agree on the main things Revelation teaches: Jesus Christ is risen, reigning and coming again bodily and visibly (1:7); God is sovereign over history and over every power that sets itself against Him; His people will suffer but must stay faithful, and they conquer "by the blood of the Lamb and by the word of their testimony" (12:11); evil will be judged completely; and God will make a new heaven and a new earth where He dwells with His people forever.</p>
+            <h3>Reading the Symbols</h3>
+            <p>Most of Revelation's images come from the Old Testament: the son of man from Daniel 7, the living creatures from Ezekiel 1, the lampstands from Zechariah 4, the plagues from Exodus, Babylon from Isaiah and Jeremiah. Revelation sometimes explains its own symbols (the seven lampstands "are the seven churches," 1:20; the dragon is "that ancient serpent, who is called the devil and Satan," 12:9). Numbers carry meaning, especially seven, which signals completeness. A good rule is to ask what an image meant to a first-century Christian who knew the Old Testament before asking what it might mean in tomorrow's news. Jesus warned that "concerning that day and hour no one knows" (Matthew 24:36), so Revelation is given to make us faithful, not to let us set dates.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'c3_XU_BDbD0')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="c3_XU_BDbD0"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Does the Bible Predict the End of the World? - BibleProject Podcast on Apocalypse<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Revelation 1:20')">Revelation 1:20</span> — The seven stars are the angels of the seven churches, and the seven lampstands are the seven churches.</li>
+                <li><span class="verse-ref" onclick="showVerse('Daniel 7:13-14')">Daniel 7:13-14</span> — With the clouds of heaven there came one like a son of man... and to him was given dominion and glory and a kingdom.</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 24:36')">Matthew 24:36</span> — But concerning that day and hour no one knows, not even the angels of heaven, nor the Son, but the Father only.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="risen-christ">
+            <span class="section-kicker">Revelation 1</span>
+            <h2>The Vision of the Risen Christ</h2>
+            <h3>What John Saw</h3>
+            <p>On the Lord's day John heard a voice like a trumpet and turned to see "seven golden lampstands, and in the midst of the lampstands one like a son of man" (1:12-13). The description gathers Old Testament images of God Himself and applies them to Jesus: a long robe and golden sash like a priest, hair "white, like white wool, like snow" like the Ancient of Days in Daniel 7, eyes "like a flame of fire," feet like burnished bronze, a voice "like the roar of many waters," a two-edged sword from His mouth and a face "like the sun shining in full strength" (1:13-16).</p>
+            <p>John, who had leaned on Jesus at the Last Supper, "fell at his feet as though dead." Then the same Jesus laid His right hand on him and said, "Fear not, I am the first and the last, and the living one. I died, and behold I am alive forevermore, and I have the keys of Death and Hades" (1:17-18).</p>
+            <h3>Why It Comes First</h3>
+            <p>Before the churches hear a word of correction, and before anyone sees a beast or a bowl of wrath, they see Christ walking among the lampstands. He is not distant from His struggling churches; He is present with them, holding their leaders in His right hand. Every later vision is to be read in this light. The One who holds the keys of death is the One who says "Fear not."</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'7yw0BanV8O4')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="7yw0BanV8O4"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Revelation 1 | Jesus the King and Priest | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Revelation 1:7')">Revelation 1:7</span> — Behold, he is coming with the clouds, and every eye will see him, even those who pierced him.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 1:8')">Revelation 1:8</span> — "I am the Alpha and the Omega," says the Lord God, "who is and who was and who is to come, the Almighty."</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 1:17-18')">Revelation 1:17-18</span> — Fear not, I am the first and the last, and the living one. I died, and behold I am alive forevermore, and I have the keys of Death and Hades.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="seven-churches">
+            <span class="section-kicker">Revelation 2-3</span>
+            <h2>The Letters to the Seven Churches</h2>
+            <h3>The Pattern of the Letters</h3>
+            <p>Chapters 2 and 3 hold seven short letters from the risen Christ to seven real churches, listed in the order a messenger would travel the road from Ephesus. Most follow the same shape: a title of Christ drawn from the vision of chapter 1, "I know your works," praise, rebuke, a call to repent, a promise "to the one who conquers," and the refrain "He who has an ear, let him hear what the Spirit says to the churches." That refrain, plural every time, means each letter is for every church. Some readers also see the seven as stages of church history, but their first meaning is to the congregations named, and through them to us.</p>
+            <h3>Ephesus: The Church That Lost Its First Love</h3>
+            <p>Ephesus was hardworking, patient and doctrinally careful; it had tested false apostles and "found them to be false" (2:2). "But I have this against you, that you have abandoned the love you had at first" (2:4). Jesus' remedy is to remember, repent and "do the works you did at first" (2:5). Truth without love is not enough. The promise: to eat of the tree of life in the paradise of God (2:7).</p>
+            <h3>Smyrna: Faithful in Suffering</h3>
+            <p>Smyrna and Philadelphia are the two churches that receive no rebuke. Smyrna was poor, slandered and facing prison: "I know your tribulation and your poverty (but you are rich)" (2:9). Jesus does not promise escape. He says, "Do not fear what you are about to suffer... Be faithful unto death, and I will give you the crown of life" (2:10), and He introduces Himself as the One "who died and came to life" (2:8). The one who conquers "will not be hurt by the second death" (2:11).</p>
+            <h3>Pergamum: Faithful but Compromising</h3>
+            <p>Pergamum lived "where Satan's throne is," a centre of emperor worship and pagan temples, and had held fast even when Antipas was martyred (2:13). Yet some there held "the teaching of Balaam," eating food sacrificed to idols and practising sexual immorality (2:14), blending in with the culture's worship to avoid its pressure. Christ comes with "the sharp two-edged sword" of His word and calls them to repent, promising hidden manna and a white stone with a new name (2:16-17).</p>
+            <h3>Thyatira: Love That Tolerated Sin</h3>
+            <p>Thyatira was growing: "your latter works exceed the first" (2:19). But it tolerated a self-styled prophetess Jesus calls "Jezebel," who led believers into immorality and idolatry (2:20). Loving churches can still be too tolerant. Jesus, "who searches mind and heart" (2:23), lays no other burden on the faithful but to "hold fast what you have until I come" (2:25), and promises them authority over the nations and "the morning star" (2:28), a title Jesus later takes for Himself (22:16).</p>
+            <h3>Sardis: A Reputation for Life</h3>
+            <p>Sardis looked healthy: "You have the reputation of being alive, but you are dead" (3:1). Its city was famous for a citadel that fell twice when its guards failed to keep watch, and Jesus says, "Wake up... If you will not wake up, I will come like a thief" (3:2-3). Even there a few "have not soiled their garments" and will walk with Him in white, and He promises never to blot their names out of the book of life (3:4-5).</p>
+            <h3>Philadelphia: An Open Door</h3>
+            <p>Philadelphia was weak but faithful: "I know that you have but little power, and yet you have kept my word and have not denied my name" (3:8). The One "who has the key of David" sets before them "an open door, which no one is able to shut" (3:7-8), promises to keep them "from the hour of trial that is coming on the whole world" (3:10), and will make the one who conquers "a pillar in the temple of my God" (3:12). Faithfulness, not strength, is what Christ looks for.</p>
+            <h3>Laodicea: Lukewarm</h3>
+            <p>Laodicea was a wealthy banking town known for wool and eye medicine, with a water supply piped in lukewarm, unlike the hot springs of nearby Hierapolis or the cold water of Colossae. "I know your works: you are neither cold nor hot... because you are lukewarm, and neither hot nor cold, I will spit you out of my mouth" (3:15-16). The church said, "I am rich, I have prospered, and I need nothing," not realizing it was "wretched, pitiable, poor, blind, and naked" (3:17). Yet this sternest letter holds the tenderest invitation: "Those whom I love, I reprove and discipline... Behold, I stand at the door and knock. If anyone hears my voice and opens the door, I will come in to him and eat with him, and he with me" (3:19-20). For more on the church, see <a href="the-church.html" style="color:var(--accent-link);">The Church</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'6nBr7FFH48M')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="6nBr7FFH48M"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Revelation 2-3 | Letters to Seven Churches | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'GQPhlbLv3hY')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="GQPhlbLv3hY"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">What do the seven churches in Revelation stand for?  |  GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'_142V4h7V6E')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="_142V4h7V6E"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">A Warning... and What Happened Later - Acts 20:29-30 + Revelation 2:4<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Revelation 2:4-5')">Revelation 2:4-5</span> — I have this against you, that you have abandoned the love you had at first. Remember therefore from where you have fallen; repent.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 2:10')">Revelation 2:10</span> — Be faithful unto death, and I will give you the crown of life.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 3:8')">Revelation 3:8</span> — Behold, I have set before you an open door, which no one is able to shut.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 3:15-16')">Revelation 3:15-16</span> — You are neither cold nor hot... because you are lukewarm, and neither hot nor cold, I will spit you out of my mouth.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 3:20')">Revelation 3:20</span> — Behold, I stand at the door and knock. If anyone hears my voice and opens the door, I will come in to him and eat with him, and he with me.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="throne-room">
+            <span class="section-kicker">Revelation 4-5</span>
+            <h2>The Throne Room and the Lamb</h2>
+            <h3>The Throne at the Centre</h3>
+            <p>Before any judgment falls on the earth, John is called up through an open door into heaven and sees a throne, and One seated on it (4:1-2). Around Him are twenty-four elders and four living creatures who "never cease to say, 'Holy, holy, holy, is the Lord God Almighty, who was and is and is to come!'" (4:8). The elders cast their crowns before Him: "Worthy are you, our Lord and God, to receive glory and honor and power, for you created all things" (4:11). Whatever happens on earth in the chapters that follow, this throne is never shaken.</p>
+            <h3>The Lion Who Is a Lamb</h3>
+            <p>In the right hand of the One on the throne is a scroll sealed with seven seals, and no one is found worthy to open it. John weeps. Then an elder says, "Weep no more; behold, the Lion of the tribe of Judah, the Root of David, has conquered" (5:5). John turns to see the Lion and sees instead "a Lamb standing, as though it had been slain" (5:6). This is the heart of the whole book: Christ conquers by His sacrifice. The new song explains why He alone is worthy: "for you were slain, and by your blood you ransomed people for God from every tribe and language and people and nation" (5:9).</p>
+            <h3>Worship That Widens</h3>
+            <p>The worship spreads in rings, from the living creatures and elders, to myriads of angels crying "Worthy is the Lamb who was slain" (5:12), to every creature in heaven and on earth (5:13). The Lamb receives the same worship as the One on the throne. Revelation gives no clearer picture of the deity of Christ. For more on the worship of heaven, see <a href="worship.html" style="color:var(--accent-link);">Worship</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'cnBbfDxfZSg')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="cnBbfDxfZSg"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Revelation 4-5 | The Lamb on the Throne | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Revelation 4:8')">Revelation 4:8</span> — Holy, holy, holy, is the Lord God Almighty, who was and is and is to come!</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 4:11')">Revelation 4:11</span> — Worthy are you, our Lord and God, to receive glory and honor and power, for you created all things.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 5:9')">Revelation 5:9</span> — You were slain, and by your blood you ransomed people for God from every tribe and language and people and nation.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 5:12')">Revelation 5:12</span> — Worthy is the Lamb who was slain, to receive power and wealth and wisdom and might and honor and glory and blessing!</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="four-horsemen">
+            <span class="section-kicker">Revelation 6:1-8:5</span>
+            <h2>The Seven Seals and the Four Horsemen</h2>
+            <h3>The Four Horsemen</h3>
+            <p>Only the Lamb can open the scroll, and as He breaks each seal something is released on the earth. The first four seals bring four riders, each summoned by a living creature's "Come!" A <strong>white horse</strong> whose rider has a bow and a crown goes out "conquering, and to conquer" (6:2). A <strong>red horse</strong> takes peace from the earth "so that people should slay one another" (6:4). A <strong>black horse</strong> carries scales, and a voice announces famine prices: "A quart of wheat for a denarius" (6:6), a day's wage for a day's bread. A <strong>pale horse</strong> carries Death, with Hades following, given authority over a fourth of the earth "to kill with sword and with famine and with pestilence and by wild beasts" (6:8).</p>
+            <p>The riders echo Zechariah's horses (Zechariah 1 and 6) and the judgments of sword, famine, pestilence and wild beasts in Ezekiel 14:21. They match the troubles Jesus said would mark the age before His return: wars, famines and earthquakes, "but the end is not yet" (Matthew 24:6-7). Readers differ on whether the first rider is a false messiah, military conquest in general or, as some older interpreters held, the gospel going out; most see conquest and the deception that comes with it, since the other three bring only harm. Futurists place the horsemen in a coming tribulation; others see them as the pattern of the whole age. Either way, the decisive point is in the repeated phrase "was given" and "was permitted": the riders ride only when the Lamb opens the seal and only as far as God allows.</p>
+            <h3>The Cry of the Martyrs</h3>
+            <p>At the fifth seal John sees under the altar "the souls of those who had been slain for the word of God" crying, "O Sovereign Lord, holy and true, how long before you will judge and avenge our blood?" (6:9-10). They are given white robes and told to rest a little longer. God has not forgotten His suffering people. At the sixth seal the universe itself shakes, and the powerful of the earth hide, crying to the mountains to hide them "from the wrath of the Lamb, for the great day of their wrath has come, and who can stand?" (6:16-17).</p>
+            <h3>An Interlude: Sealed and Safe</h3>
+            <p>Chapter 7 answers that question. Before harm comes, God's servants are sealed on their foreheads (7:3), and John sees "a great multitude that no one could number, from every nation, from all tribes and peoples and languages, standing before the throne and before the Lamb," crying, "Salvation belongs to our God who sits on the throne, and to the Lamb!" (7:9-10). Who can stand? Those the Lamb has redeemed. When the seventh seal is opened there is "silence in heaven for about half an hour" (8:1), and the prayers of the saints rise before God like incense (8:3-4).</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'xJpWTiNohOg')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="xJpWTiNohOg"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Revelation 6:1-8:5 | Breaking the Seals | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'Je1sEeWyWO4')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="Je1sEeWyWO4"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Who are the Four Horsemen of the Apocalypse?<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Revelation 6:1-2')">Revelation 6:1-2</span> — When the Lamb opened one of the seven seals... behold, a white horse! And its rider had a bow, and a crown was given to him.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 6:8')">Revelation 6:8</span> — Behold, a pale horse! And its rider's name was Death, and Hades followed him.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 6:10')">Revelation 6:10</span> — O Sovereign Lord, holy and true, how long before you will judge and avenge our blood on those who dwell on the earth?</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 7:9-10')">Revelation 7:9-10</span> — A great multitude that no one could number, from every nation... crying out with a loud voice, "Salvation belongs to our God who sits on the throne, and to the Lamb!"</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="seven-trumpets">
+            <span class="section-kicker">Revelation 8:6-11:19</span>
+            <h2>The Seven Trumpets</h2>
+            <h3>Warnings Like the Plagues of Egypt</h3>
+            <p>Seven angels blow seven trumpets, and the judgments that follow recall the plagues on Egypt: hail and fire, water turned to blood, darkness, and locusts (8:7-9:11). They strike a third of the earth, the sea, the rivers and the sky, more than the seals but still partial. Trumpets in Scripture sound alarms, and these are warnings meant to call people to repentance. Sadly, "the rest of mankind... did not repent of the works of their hands" (9:20).</p>
+            <h3>The Little Scroll and the Two Witnesses</h3>
+            <p>Between the sixth and seventh trumpets comes another pause. John eats a little scroll that is sweet in his mouth and bitter in his stomach (10:9-10), as God's word of salvation and judgment is to those who carry it. Then two witnesses prophesy in sackcloth, are killed, and are raised and taken up to heaven (11:3-12). Interpreters debate whether they are two future individuals or a picture of the witnessing church, but the message is the same: God's witnesses may be silenced for a time, but not forever.</p>
+            <h3>The Kingdom Has Come</h3>
+            <p>The seventh trumpet brings no new plague but an announcement: "The kingdom of the world has become the kingdom of our Lord and of his Christ, and he shall reign forever and ever" (11:15). Revelation often shows the end before it shows the struggle that leads there, so that God's people know the outcome while they endure. For more, see <a href="kingdom-of-god.html" style="color:var(--accent-link);">The Kingdom of God</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'PO5fBlKuBqE')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="PO5fBlKuBqE"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Revelation 8:6-11:19 | Seven Trumpets | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'DObTB5YyfOA')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="DObTB5YyfOA"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">What are the seven trumpets of Revelation? | GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Revelation 8:1')">Revelation 8:1</span> — When the Lamb opened the seventh seal, there was silence in heaven for about half an hour.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 11:15')">Revelation 11:15</span> — The kingdom of the world has become the kingdom of our Lord and of his Christ, and he shall reign forever and ever.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="mark-of-the-beast">
+            <span class="section-kicker">Revelation 12-14</span>
+            <h2>The Woman, the Dragon and the Beasts</h2>
+            <h3>The War Behind History</h3>
+            <p>Chapter 12 pulls back the curtain on the conflict behind all the others. A woman clothed with the sun gives birth to a male child "who is to rule all the nations with a rod of iron" (12:5), and a great red dragon waits to devour Him. The child is caught up to God's throne; the dragon is thrown down from heaven, identified as "that ancient serpent, who is called the devil and Satan, the deceiver of the whole world" (12:9). The woman is best understood as God's faithful people, from whom the Messiah came. Heaven celebrates the decisive victory: "they have conquered him by the blood of the Lamb and by the word of their testimony, for they loved not their lives even unto death" (12:11). Defeated but furious, the dragon goes off "to make war on the rest of her offspring," those who "hold to the testimony of Jesus" (12:17). For more on the enemy and his limits, see <a href="angels-and-demons.html" style="color:var(--accent-link);">Angels, Demons &amp; Spiritual Warfare</a>.</p>
+            <h3>The Two Beasts</h3>
+            <p>The dragon works through two agents. A beast rises from the sea, combining the leopard, bear and lion of Daniel 7, receiving the dragon's authority and demanding worship (13:1-8). A second beast rises from the earth, later called "the false prophet" (19:20), performing signs and urging everyone to worship the first beast (13:11-15). Together with the dragon they form a counterfeit of the Father, the Son and the Spirit: political power that claims divine honour, and religious propaganda that serves it. To John's first readers the sea beast looked very much like imperial Rome and its emperor cult. Many interpreters also see in it a final antichrist still to come, and the pattern recurs wherever a state or ruler demands the loyalty that belongs to God alone.</p>
+            <h3>The Mark of the Beast and 666</h3>
+            <p>The second beast "causes all, both small and great, both rich and poor, both free and slave, to be marked on the right hand or the forehead, so that no one can buy or sell unless he has the mark, that is, the name of the beast or the number of its name" (13:16-17). Then John adds, "This calls for wisdom: let the one who has understanding calculate the number of the beast, for it is the number of a man, and his number is 666" (13:18).</p>
+            <p>Read in context, the mark is the opposite of the seal God places on His servants' foreheads (7:3; 14:1). Hand and forehead recall Deuteronomy 6:8, where God's people were to bind His words "as a sign on your hand" and "between your eyes": what you do and what you think. The mark identifies those who belong to the beast, just as God's seal identifies those who belong to Him. For Christians in Asia, refusing to honour Caesar could cost them their trade guild, their customers and their livelihood. That is exactly the pressure the letters to Pergamum and Thyatira describe.</p>
+            <p>Ancient readers knew that Greek and Hebrew letters doubled as numbers, and many have noted that the Hebrew letters of "Nero Caesar" add to 666; others see in six, falling short of seven three times over, the stamp of a creature trying to be God and failing. Over the centuries many confident identifications of the beast and its mark with particular rulers, technologies or systems have proved wrong. Scripture does not tell us to fear accidentally receiving the mark. It is a matter of worship and allegiance, and those whose names are written "in the book of life of the Lamb who was slain" (13:8) are kept by Him.</p>
+            <h3>What It Means for Believers Now</h3>
+            <p>The call of these chapters is not to decode but to endure: "Here is a call for the endurance and faith of the saints" (13:10), and again, "Here is a call for the endurance of the saints, those who keep the commandments of God and their faith in Jesus" (14:12). Chapter 14 sets the two sides side by side: the Lamb on Mount Zion with those who bear His name, and a solemn warning that whoever worships the beast and receives its mark "will drink the wine of God's wrath" (14:9-10). Every generation of Christians must decide whom it will worship when the culture demands a different loyalty. Revelation tells us to give that loyalty to the Lamb.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'CnOg4TTVmGw')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="CnOg4TTVmGw"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Revelation 12-13 | The Dragon and the Beasts | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'OtK_3eLZ3L0')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="OtK_3eLZ3L0"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Revelation Overview: What's the Deal with 666?<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'S83MEnjNhSE')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="S83MEnjNhSE"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Who is the beast of Revelation? | GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Revelation 12:11')">Revelation 12:11</span> — They have conquered him by the blood of the Lamb and by the word of their testimony, for they loved not their lives even unto death.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 13:8')">Revelation 13:8</span> — Everyone whose name has not been written from the foundation of the world in the book of life of the Lamb who was slain.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 13:16-18')">Revelation 13:16-18</span> — No one can buy or sell unless he has the mark... This calls for wisdom... his number is 666.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 14:12')">Revelation 14:12</span> — Here is a call for the endurance of the saints, those who keep the commandments of God and their faith in Jesus.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="bowls-and-babylon">
+            <span class="section-kicker">Revelation 15-18</span>
+            <h2>The Seven Bowls and the Fall of Babylon</h2>
+            <h3>The Bowls of Wrath</h3>
+            <p>Seven angels pour out seven bowls, the last and fullest judgments, "for with them the wrath of God is finished" (15:1). Unlike the partial seals and trumpets, the bowls strike the whole earth: sores, the sea and rivers turned to blood, scorching heat, darkness on the beast's throne, the drying of the Euphrates and the gathering at Armageddon, and a final earthquake (16:1-21). Even here Jesus breaks in with a word for His people: "Behold, I am coming like a thief! Blessed is the one who stays awake" (16:15). The bowls show that God's judgment is just: those who shed the blood of the saints are given blood to drink (16:6).</p>
+            <h3>Babylon the Great</h3>
+            <p>Chapters 17-18 describe Babylon as a prostitute riding the beast and as a great trading city that grows rich on luxury and even on "slaves, that is, human souls" (18:13). To first readers she was Rome; in every age she is the seductive world system that offers comfort and prosperity in exchange for compromise. She falls in a single hour, and the merchants who profited mourn while heaven rejoices. The call to God's people is the same as the call to Pergamum and Thyatira: "Come out of her, my people, lest you take part in her sins" (18:4).</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'ECROBlrJyWE')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="ECROBlrJyWE"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Revelation 14-16 | The Blood of Martyrs | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'4dV6vCrbTjk')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="4dV6vCrbTjk"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">What are the seven bowls / vials of Revelation? | GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Revelation 16:15')">Revelation 16:15</span> — Behold, I am coming like a thief! Blessed is the one who stays awake.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 18:4')">Revelation 18:4</span> — Come out of her, my people, lest you take part in her sins, lest you share in her plagues.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="return-of-the-king">
+            <span class="section-kicker">Revelation 19</span>
+            <h2>The Return of the King</h2>
+            <h3>The Marriage of the Lamb</h3>
+            <p>When Babylon falls, heaven erupts: "Hallelujah! For the Lord our God the Almighty reigns. Let us rejoice and exult and give him the glory, for the marriage of the Lamb has come, and his Bride has made herself ready" (19:6-7). The prostitute is replaced by the Bride, the church, clothed in fine linen given to her (19:8). "Blessed are those who are invited to the marriage supper of the Lamb" (19:9).</p>
+            <h3>The Rider on the White Horse</h3>
+            <p>Then heaven opens and John sees another white horse. Its rider "is called Faithful and True, and in righteousness he judges and makes war" (19:11). His robe is dipped in blood, His name is "The Word of God," and on His robe and thigh is written "King of kings and Lord of lords" (19:13, 16). This is Christ returning in glory. The battle is not long: the beast and the false prophet are captured and thrown into the lake of fire, and the rest are struck down by the sword from His mouth (19:20-21). Christ wins by His word. For more on His return, see <a href="heaven-and-the-last-things.html" style="color:var(--accent-link);">Heaven, Hell &amp; the Last Things</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'cXVg0K8G1AU')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="cXVg0K8G1AU"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Revelation 17-19 | Two Brides | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'oLR1HnxVmiE')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="oLR1HnxVmiE"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Revelation Overview: Jesus' Wedding Day<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Revelation 19:6-7')">Revelation 19:6-7</span> — Hallelujah! For the Lord our God the Almighty reigns... for the marriage of the Lamb has come, and his Bride has made herself ready.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 19:11')">Revelation 19:11</span> — Then I saw heaven opened, and behold, a white horse! The one sitting on it is called Faithful and True.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 19:16')">Revelation 19:16</span> — On his robe and on his thigh he has a name written, King of kings and Lord of lords.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="thousand-years">
+            <span class="section-kicker">Revelation 20</span>
+            <h2>The Thousand Years and the Final Judgment</h2>
+            <h3>The Thousand Years</h3>
+            <p>An angel binds Satan for a thousand years "so that he might not deceive the nations any longer" (20:3), and those who were faithful to Jesus "came to life and reigned with Christ for a thousand years" (20:4). This passage, the only place Scripture speaks of the thousand years, has produced three main views among Bible-believing Christians. <strong>Premillennialists</strong> believe Christ returns before a literal earthly reign. <strong>Amillennialists</strong> see the thousand years as the present age, in which Christ reigns from heaven and Satan is restrained from stopping the gospel. <strong>Postmillennialists</strong> expect the gospel to bring a long era of Christian influence before Christ returns. Godly scholars have held each view, and none of them is a test of faithfulness.</p>
+            <h3>Satan's Final Defeat</h3>
+            <p>All agree on what follows. Satan is released for a short time, gathers the nations for one last rebellion, and is defeated at once: "the devil who had deceived them was thrown into the lake of fire and sulfur where the beast and the false prophet were" (20:10). The enemy who appeared in Eden ends here, judged forever.</p>
+            <h3>The Great White Throne</h3>
+            <p>Then comes the final judgment. "I saw a great white throne and him who was seated on it... And I saw the dead, great and small, standing before the throne, and books were opened. Then another book was opened, which is the book of life. And the dead were judged by what was written in the books, according to what they had done" (20:11-12). Death and Hades themselves are thrown into the lake of fire, and "if anyone's name was not found written in the book of life, he was thrown into the lake of fire" (20:15). Revelation is honest about judgment, but it never leaves the reader without hope: the book of life belongs to the Lamb who was slain (13:8), and its last chapter is an invitation to come.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'0UUpleVUfqo')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="0UUpleVUfqo"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Revelation 20 | The Defeat of Satan and Death | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Revelation 20:4')">Revelation 20:4</span> — They came to life and reigned with Christ for a thousand years.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 20:6')">Revelation 20:6</span> — Blessed and holy is the one who shares in the first resurrection! Over such the second death has no power.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 20:12')">Revelation 20:12</span> — The dead were judged by what was written in the books, according to what they had done.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="all-things-new">
+            <span class="section-kicker">Revelation 21-22</span>
+            <h2>All Things New</h2>
+            <h3>A New Heaven and a New Earth</h3>
+            <p>"Then I saw a new heaven and a new earth, for the first heaven and the first earth had passed away, and the sea was no more" (21:1). The Bible's story began with a garden and ends with a garden city. The new Jerusalem comes down out of heaven "prepared as a bride adorned for her husband," and a voice from the throne announces what the whole Bible has been moving toward: "Behold, the dwelling place of God is with man. He will dwell with them, and they will be his people, and God himself will be with them as their God. He will wipe away every tear from their eyes, and death shall be no more, neither shall there be mourning, nor crying, nor pain anymore, for the former things have passed away" (21:2-4).</p>
+            <h3>The City and the Garden</h3>
+            <p>The city is a perfect cube like the Most Holy Place of the temple, because God's presence now fills everything; John sees no temple in it, "for its temple is the Lord God the Almighty and the Lamb" (21:22). Through it flows "the river of the water of life," and on its banks grows "the tree of life," whose leaves are "for the healing of the nations" (22:1-2). What Adam lost is restored and more. "No longer will there be anything accursed... They will see his face, and his name will be on their foreheads" (22:3-4). For the full story of God dwelling with His people, see <a href="tabernacle-and-temple.html" style="color:var(--accent-link);">The Tabernacle &amp; Temple</a> and <a href="creation-and-the-fall.html" style="color:var(--accent-link);">Creation &amp; the Fall</a>.</p>
+            <h3>"I Am Making All Things New"</h3>
+            <p>The One on the throne says, "Behold, I am making all things new" (21:5). Not all new things, as if this world were thrown away, but all things made new: a renewed creation, resurrected bodies and a redeemed people. And the offer is free: "To the thirsty I will give from the spring of the water of life without payment" (21:6).</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'icH-Y0Vpn9g')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="icH-Y0Vpn9g"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Revelation 21-22 | The New Creation | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'tDOeQZwjm50')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="tDOeQZwjm50"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">NO MORE TEARS - Revelation 21:4<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Revelation 21:3-4')">Revelation 21:3-4</span> — Behold, the dwelling place of God is with man... He will wipe away every tear from their eyes, and death shall be no more.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 21:5')">Revelation 21:5</span> — Behold, I am making all things new.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 22:1-2')">Revelation 22:1-2</span> — The river of the water of life, bright as crystal, flowing from the throne of God and of the Lamb... The leaves of the tree were for the healing of the nations.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 22:4')">Revelation 22:4</span> — They will see his face, and his name will be on their foreheads.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="revelation-and-christ">
+            <span class="section-kicker">The Centre of the Book</span>
+            <h2>Revelation and Christ</h2>
+            <h3>The Names of Jesus in Revelation</h3>
+            <p>Revelation is "the revelation of Jesus Christ" from its first verse, and it gives Him more titles than almost any other book: the faithful witness, the firstborn of the dead and the ruler of kings on earth (1:5); the first and the last, the living one (1:17-18); the Amen, the faithful and true witness (3:14); the Lion of the tribe of Judah and the Root of David (5:5); the Lamb, used nearly thirty times; Faithful and True, the Word of God, King of kings and Lord of lords (19:11-16); the Alpha and the Omega (22:13); "the root and the descendant of David, the bright morning star" (22:16). For more, see <a href="names-of-jesus.html" style="color:var(--accent-link);">Names of Jesus</a>.</p>
+            <h3>Conquering Through the Lamb</h3>
+            <p>The book's great surprise is that God's victory comes through the slain Lamb, and His people share it the same way, by faithful witness rather than force. Seven times Jesus promises blessing "to the one who conquers," and the conquering is defined in 12:11: by the blood of the Lamb, by the word of testimony, and by not loving our lives even unto death. Revelation is not given to frighten Christians but to make them brave.</p>
+            <h3>"Come, Lord Jesus"</h3>
+            <p>The book ends with invitations. "The Spirit and the Bride say, 'Come.' And let the one who hears say, 'Come.' And let the one who is thirsty come; let the one who desires take the water of life without price" (22:17). Then Jesus speaks a last time: "Surely I am coming soon." And the church answers for every generation since, "Amen. Come, Lord Jesus!" (22:20).</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'nA6dIgPiJJs')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="nA6dIgPiJJs"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Abide: Come, Lord Jesus: Revelation 22:1-21<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'UwG4sOu7m64')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="UwG4sOu7m64"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Revelation Overview: We Conquer Through Death<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Revelation 1:5-6')">Revelation 1:5-6</span> — To him who loves us and has freed us from our sins by his blood and made us a kingdom, priests to his God and Father, to him be glory and dominion forever and ever.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 22:13')">Revelation 22:13</span> — I am the Alpha and the Omega, the first and the last, the beginning and the end.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 22:17')">Revelation 22:17</span> — Let the one who is thirsty come; let the one who desires take the water of life without price.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 22:20')">Revelation 22:20</span> — "Surely I am coming soon." Amen. Come, Lord Jesus!</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="related-studies">
+            <h2>Related Studies</h2>
+            <p style="margin:0;line-height:1.9;"><a href="heaven-and-the-last-things.html" style="color:var(--accent-link);font-weight:600;">Heaven, Hell &amp; the Last Things</a> &middot; <a href="angels-and-demons.html" style="color:var(--accent-link);font-weight:600;">Angels, Demons &amp; Spiritual Warfare</a> &middot; <a href="the-church.html" style="color:var(--accent-link);font-weight:600;">The Church</a></p>
+        </div>
+        <footer class="site-links" style="text-align:center;padding:20px 16px;font-size:0.75rem;color:var(--text-faint);line-height:1.8;border-top:1px solid var(--rule-warm);margin-top:32px;">
+            <p><a href="about.html" style="color:var(--text-faint);">How this site is made</a> &middot; <a href="privacy.html" style="color:var(--text-faint);">Privacy</a> &middot; <a href="contact.html?page=the-book-of-revelation" style="color:var(--text-faint);">Contact</a></p>
+        </footer>
+        </main>
+    <script src="site/script.js?v=d1887deb"></script>
+    <script src="site/i18n.js?v=644dc605"></script>
+    <script src="site/search.js?v=f2726bdb"></script>
+    <script>
+        function loadYT(el,id){el.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen style="width:100%;height:100%;position:absolute;top:0;left:0;border-radius:10px;"></iframe>';el.style.position='relative';}
+    </script>
+    <div class="verse-popup-overlay" id="verseOverlay" onclick="closeVerse()"></div>
+    <div class="verse-popup" id="versePopup">
+        <button class="popup-close" onclick="closeVerse()">&times;</button>
+        <div class="popup-ref" id="popupRef"></div>
+        <div class="popup-text" id="popupText"></div>
+    </div>
+    <script>
+    function showVerse(passage) {
+        var overlay = document.getElementById('verseOverlay');
+        var popup = document.getElementById('versePopup');
+        var refEl = document.getElementById('popupRef');
+        var textEl = document.getElementById('popupText');
+        refEl.textContent = passage;
+        textEl.innerHTML = '<span class="popup-loading">Loading verse...</span>';
+        overlay.classList.add('show');
+        popup.classList.add('show');
+        fetch('https://esv-proxy.cloudflare-dust598.workers.dev/?q=' + encodeURIComponent(passage))
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+            if (data.passages && data.passages[0]) {
+                textEl.innerHTML = data.passages[0];
+            } else {
+                textEl.innerHTML = '<em>Could not load this passage.</em>';
+            }
+        })
+        .catch(function() {
+            textEl.innerHTML = '<em>Unable to fetch verse. Try again later.</em>';
+        });
+    }
+    function closeVerse() {
+        document.getElementById('verseOverlay').classList.remove('show');
+        document.getElementById('versePopup').classList.remove('show');
+    }
+    </script>
+</body>
+</html>

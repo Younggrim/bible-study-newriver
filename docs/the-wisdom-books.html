@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="site/apple-touch-icon.png"><meta name="theme-color" content="#2e6a6a">
+    <title>The Wisdom Books — Bible Study</title>
+    <!-- seo -->
+    <meta name="description" content="The Wisdom Books of the Bible: Job&#x27;s suffering and God&#x27;s answer from the whirlwind, the Psalms as Israel&#x27;s prayer book, the fear of the LORD in Proverbs, Ecclesiastes and a time for everything, the Song of Songs, and Christ the wisdom of God.">
+    <link rel="canonical" href="https://bible.nrc.macdwellings.com/the-wisdom-books.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bible Study">
+    <meta property="og:title" content="The Wisdom Books — Bible Study">
+    <meta property="og:description" content="The Wisdom Books of the Bible: Job&#x27;s suffering and God&#x27;s answer from the whirlwind, the Psalms as Israel&#x27;s prayer book, the fear of the LORD in Proverbs, Ecclesiastes and a time for everything, the Song of Songs, and Christ the wisdom of God.">
+    <meta property="og:url" content="https://bible.nrc.macdwellings.com/the-wisdom-books.html">
+    <meta property="og:image" content="https://bible.nrc.macdwellings.com/site/share/default.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- /seo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site/style.css?v=fb24a2e6">
+    <style>
+        .topic-hero { position: relative; overflow: hidden; border: none; border-radius: var(--radius-lg); padding: 48px 36px; text-align: center; margin-bottom: 24px; box-shadow: var(--shadow-sm); }
+        .topic-hero h1 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 2.2rem; color: #fff; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); margin-bottom: 8px; }
+        .topic-hero .subtitle { font-family: 'Inter', sans-serif; font-size: 0.9rem; font-weight: 600; color: var(--banner-gold); letter-spacing: 1.4px; text-transform: uppercase; }
+
+        .back-link { display: inline-block; margin-bottom: 20px; font-size: 0.88rem; color: #2e6a6a; text-decoration: none; font-weight: 600; transition: color 0.2s; }
+        .back-link:hover { color: #1f5050; }
+        .back-link i { margin-right: 6px; }
+
+        .jump-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 6px; margin-bottom: 24px; }
+        .jump-card { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 8px; padding: 8px 10px; text-align: center; font-size: 0.76rem; font-weight: 600; color: #2e6a6a; text-decoration: none; transition: background 0.15s, transform 0.15s; }
+        .jump-card:hover { background: var(--bg-tint); transform: translateY(-1px); }
+
+        .section-block { background: var(--bg-card, #fff); border: 1px solid var(--border-light, var(--border-light)); border-radius: 12px; padding: 28px 32px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); margin-bottom: 24px; scroll-margin-top: 76px; }
+        .section-block h2 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 1.35rem; color: #2e6a6a; margin-bottom: 4px; }
+        .section-block .section-kicker { display: block; font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: var(--text-faint); margin-bottom: 6px; }
+        .section-block h3 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.95rem; color: #2e6a6a; margin: 20px 0 12px; }
+        .section-block h4 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.88rem; color: #2e6a6a; margin: 18px 0 10px; }
+        .section-block p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 14px; }
+        .section-block p:last-child { margin-bottom: 0; }
+
+        .verse-list { list-style: none; padding: 0; margin: 0; }
+        .verse-list li { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border-light); }
+        .verse-list li:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+        .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-bottom: 20px; }
+        .video-grid:last-child { margin-bottom: 0; }
+
+        .verse-ref { color: #2e6a6a; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; font-weight: 600; }
+        .verse-ref:hover { color: #1f5050; }
+        .verse-popup-overlay { display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.4); z-index:9998; }
+        .verse-popup-overlay.show { display:block; }
+        .verse-popup { display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:var(--bg-card); border-radius:12px; padding:24px 28px; max-width:500px; width:90%; max-height:70vh; overflow-y:auto; box-shadow:0 16px 48px rgba(0,0,0,0.2); z-index:9999; }
+        .verse-popup.show { display:block; }
+        .verse-popup .popup-ref { font-family:'Poppins','Inter',sans-serif; font-size:1rem; color:#2e6a6a; margin-bottom:12px; font-weight:700; }
+        .verse-popup .popup-text { font-family:'Merriweather',serif; font-size:0.92rem; line-height:1.9; color:var(--ink-deep); }
+        .verse-popup .popup-close { position:absolute; top:12px; right:16px; background:none; border:none; font-size:1.3rem; cursor:pointer; color:var(--text-faint); }
+        .verse-popup .popup-loading { font-size:0.85rem; color:var(--text-faint); font-style:italic; }
+
+        @media (max-width: 768px) { .topic-hero h1 { font-size: 1.6rem; } .topic-hero { padding: 28px 16px; } .section-block { padding: 20px 16px; } .video-grid { grid-template-columns: 1fr; } }
+        /* lighter accent so headings and links stay readable on the dark theme */
+        @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .back-link, :root:not([data-theme="light"]) .jump-card, :root:not([data-theme="light"]) .section-block h2, :root:not([data-theme="light"]) .section-block h3, :root:not([data-theme="light"]) .section-block h4, :root:not([data-theme="light"]) .verse-ref, :root:not([data-theme="light"]) .verse-popup .popup-ref { color: #9fd6d6; } }
+        :root[data-theme="dark"] .back-link, :root[data-theme="dark"] .jump-card, :root[data-theme="dark"] .section-block h2, :root[data-theme="dark"] .section-block h3, :root[data-theme="dark"] .section-block h4, :root[data-theme="dark"] .verse-ref, :root[data-theme="dark"] .verse-popup .popup-ref { color: #9fd6d6; }
+
+    </style>
+</head>
+<body>
+    <main class="main-content" style="margin-left:auto; margin-right:auto; max-width:1100px; margin-top:0;">
+
+        <div class="topic-hero">
+            <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 42H46C46 49 38 54 27 54S8 49 8 42Z"/><path d="M46 42L56 36"/><path d="M8 44C3 43 3 36 9 37"/><path d="M57 32C53 28 55 23 58 18C61 23 62 28 57 32Z"/><path d="M27 42V36"/><path d="M14 30L18 34"/><path d="M40 30L36 34"/><path d="M27 26V31"/></svg></div>
+            <p class="subtitle">Topical Study</p>
+            <h1>The Wisdom Books</h1>
+        </div>
+
+        <a href="topical-studies.html" class="back-link"><i class="fas fa-arrow-left"></i>All Subjects</a>
+
+        <nav class="jump-grid">
+            <a href="#overview" class="jump-card">Overview</a>
+            <a href="#jobs-losses" class="jump-card">Job's Losses</a>
+            <a href="#job-and-his-friends" class="jump-card">The Friends</a>
+            <a href="#elihu" class="jump-card">Elihu</a>
+            <a href="#god-answers-job" class="jump-card">The Whirlwind</a>
+            <a href="#job-restored" class="jump-card">Job Restored</a>
+            <a href="#the-book-of-psalms" class="jump-card">Psalms</a>
+            <a href="#psalms-that-point-to-christ" class="jump-card">Psalms of Christ</a>
+            <a href="#the-fear-of-the-lord" class="jump-card">Lady Wisdom</a>
+            <a href="#living-the-proverbs" class="jump-card">The Proverbs</a>
+            <a href="#vanity-under-the-sun" class="jump-card">Under the Sun</a>
+            <a href="#a-time-for-everything" class="jump-card">A Time for Everything</a>
+            <a href="#fear-god-and-keep-his-commandments" class="jump-card">The Conclusion</a>
+            <a href="#song-of-songs" class="jump-card">Song of Songs</a>
+            <a href="#wisdom-fulfilled-in-christ" class="jump-card">Fulfilled in Christ</a>
+        </nav>
+
+        <div class="section-block" id="overview">
+            <span class="section-kicker">The Foundation</span>
+            <h2>Wisdom for Living in God's World</h2>
+            <h3>What Biblical Wisdom Is</h3>
+            <p>Five books in the middle of the Old Testament, Job, Psalms, Proverbs, Ecclesiastes and the Song of Songs, are often grouped as the Wisdom Books or the Poetical Books. They tell fewer stories than the books around them. Instead they think, pray, argue, sing and teach about how life works under God. In Scripture, wisdom is not mainly cleverness or a high IQ. It is skill for living: knowing how to speak, work, love, suffer, worship and choose well in a world God made and governs.</p>
+            <p>That skill has a starting point. "The fear of the LORD is the beginning of wisdom, and the knowledge of the Holy One is insight" (Proverbs 9:10). The fear of the LORD is reverent awe and trust that takes God seriously as Creator, Judge and Redeemer. Wisdom begins on our knees, not in our own cleverness, and Job reaches the same conclusion: "the fear of the Lord, that is wisdom, and to turn away from evil is understanding" (Job 28:28).</p>
+            <h3>Hebrew Poetry</h3>
+            <p>Most of these books are poetry, and Hebrew poetry works differently from English verse. Its basic building block is parallelism rather than rhyme: a second line echoes, sharpens, contrasts or completes the first. "A soft answer turns away wrath, but a harsh word stirs up anger" (Proverbs 15:1) sets two lines side by side so that each explains the other. Reading these books well means slowing down, noticing the pairs, and letting images do their work.</p>
+            <h3>Christ, the Wisdom of God</h3>
+            <p>The Wisdom Books do not stand on their own. The New Testament calls Christ "the power of God and the wisdom of God" (1 Corinthians 1:24), the one "in whom are hidden all the treasures of wisdom and knowledge" (Colossians 2:3). Job longs for a mediator, the Psalms sing of the anointed King, Proverbs pictures wisdom present at creation, Ecclesiastes exposes the emptiness of life without God, and the Song celebrates a love as strong as death. Each one leaves a question or a longing that Jesus answers. For the book of Psalms in worship, see <a href="worship.html#the-psalms" style="color:var(--accent-link);">The Psalms</a> in Worship.</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Proverbs 9:10')">Proverbs 9:10</span> — "The fear of the LORD is the beginning of wisdom, and the knowledge of the Holy One is insight."</li>
+                <li><span class="verse-ref" onclick="showVerse('Job 28:28')">Job 28:28</span> — "Behold, the fear of the Lord, that is wisdom, and to turn away from evil is understanding."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 1:24')">1 Corinthians 1:24</span> — Christ the power of God and the wisdom of God.</li>
+                <li><span class="verse-ref" onclick="showVerse('Colossians 2:3')">Colossians 2:3</span> — In Christ "are hidden all the treasures of wisdom and knowledge."</li>
+                <li><span class="verse-ref" onclick="showVerse('James 1:5')">James 1:5</span> — "If any of you lacks wisdom, let him ask God, who gives generously to all without reproach."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="jobs-losses">
+            <span class="section-kicker">Job — Job 1-2</span>
+            <h2>Job's Losses and the Heavenly Court</h2>
+            <h3>The Story</h3>
+            <p>Job lived in the land of Uz, probably in the age of the patriarchs, a wealthy man with ten children whom God Himself describes as "a blameless and upright man, who fears God and turns away from evil" (Job 1:8). The book then lifts the curtain on a scene Job never saw. Before the LORD, Satan challenges Job's motives: "Does Job fear God for no reason?" (1:9). Take away the blessings, he claims, and Job "will curse you to your face" (1:11). God permits the test, but sets its limits.</p>
+            <p>In one day raiders, fire and a great wind took Job's flocks, his servants and all ten of his children. Job tore his robe, fell on the ground and worshiped: "Naked I came from my mother's womb, and naked shall I return. The LORD gave, and the LORD has taken away; blessed be the name of the LORD" (1:21). When a second test struck his body with sores, and his wife urged him to "curse God and die," he answered, "Shall we receive good from God, and shall we not receive evil?" (2:9-10). Three friends came and sat with him in silence for seven days, "for they saw that his suffering was very great" (2:13).</p>
+            <h3>Lessons</h3>
+            <p>The opening chapters answer the reader's question that Job never had answered: his suffering was not punishment. It was the setting for a contest over whether God is worth loving for Himself and not just for His gifts. Satan is real but on a leash; he can do nothing God does not allow. And Job's first response shows faith at its clearest: worship that does not depend on circumstances. The friends' first week of silent presence is still one of the best pictures of comfort in Scripture. Their trouble began when they started to explain.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'xQwnH8th_fs')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="xQwnH8th_fs"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Book of Job Summary: A Complete Animated Overview<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'uMi4rKqH-hs')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="uMi4rKqH-hs"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Job 1-2 | God on Trial | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'OrAfdoq7xcs')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="OrAfdoq7xcs"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Job 1:1-19 - Behind the Curtain<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Job 1:8')">Job 1:8</span> — "Have you considered my servant Job, that there is none like him on the earth, a blameless and upright man?"</li>
+                <li><span class="verse-ref" onclick="showVerse('Job 1:9')">Job 1:9</span> — Satan asks, "Does Job fear God for no reason?"</li>
+                <li><span class="verse-ref" onclick="showVerse('Job 1:21')">Job 1:21</span> — "The LORD gave, and the LORD has taken away; blessed be the name of the LORD."</li>
+                <li><span class="verse-ref" onclick="showVerse('Job 2:10')">Job 2:10</span> — "Shall we receive good from God, and shall we not receive evil?"</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="job-and-his-friends">
+            <span class="section-kicker">Job — Job 3-31</span>
+            <h2>Job and His Friends</h2>
+            <h3>The Debate</h3>
+            <p>When Job finally spoke, he cursed the day he was born (Job 3). What follows is a long poetic debate in three rounds. Eliphaz, Bildad and Zophar take turns, and Job answers each. Their argument rests on one principle, stated in Eliphaz's first speech: "Who that was innocent ever perished? Or where were the upright cut off? As I have seen, those who plow iniquity and sow trouble reap the same" (4:7-8). If Job is suffering this much, he must have sinned this much, and the way out is to confess it.</p>
+            <p>Job refuses, because he knows it is not true. He grieves, protests and at times speaks rashly, but he will not lie about his life to make their theology work. In his darkness he reaches for things he cannot yet see: an arbiter "who might lay his hand on us both" (9:33), and finally a bold hope, "I know that my Redeemer lives, and at the last he will stand upon the earth. And after my skin has been thus destroyed, yet in my flesh I shall see God" (19:25-26). Chapter 28 pauses to ask where wisdom can be found, and chapter 31 closes Job's defense with a searching account of a godly life.</p>
+            <h3>Why the Friends Were Wrong</h3>
+            <p>The friends said many true things about God's power and justice. Their mistake was turning a general truth, that God judges sin and the way of the wicked ends in ruin, into a rigid formula that reads every trouble as a verdict on someone's sin. Jesus rejected the same reasoning about a man born blind (John 9:2-3). At the end of the book God says plainly that the friends "have not spoken of me what is right, as my servant Job has" (42:7). Their theology was too small for God's ways and too cruel for a hurting friend. For more on this, see <a href="suffering.html" style="color:var(--accent-link);">Suffering</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'ex7Fcu6atlg')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="ex7Fcu6atlg"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Job 4-7 - The Analysis Begins<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'ZX2hxQKeHEY')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="ZX2hxQKeHEY"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Job 18-21 - I Know My Redeemer Lives<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'V6TUd84YjsA')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="V6TUd84YjsA"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Job 18-21 | I Know My Redeemer Lives | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Job 4:7-8')">Job 4:7-8</span> — "Who that was innocent ever perished? ... Those who plow iniquity and sow trouble reap the same."</li>
+                <li><span class="verse-ref" onclick="showVerse('Job 9:32-33')">Job 9:32-33</span> — "There is no arbiter between us, who might lay his hand on us both."</li>
+                <li><span class="verse-ref" onclick="showVerse('Job 19:25-26')">Job 19:25-26</span> — "For I know that my Redeemer lives, and at the last he will stand upon the earth."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Timothy 2:5')">1 Timothy 2:5</span> — "There is one mediator between God and men, the man Christ Jesus."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="elihu">
+            <span class="section-kicker">Job — Job 32-37</span>
+            <h2>Elihu</h2>
+            <p>When the three friends fell silent, a younger man named Elihu, who had been listening, spoke up. He "burned with anger at Job because he justified himself rather than God," and at the friends "because they had found no answer, although they had declared Job to be in the wrong" (Job 32:2-3). Over six chapters he argues that God speaks to people through suffering to warn and refine them, not only to punish them, and he ends with a hymn to God's majesty in the storm, preparing the way for the whirlwind.</p>
+            <p>Interpreters weigh Elihu differently. He comes nearer the truth than the friends, since suffering can be God's discipline and teacher, and God does not rebuke him at the end. But he is also brash and long-winded, and he still does not know what the reader knows about chapters 1-2. The lesson is a humble one: even a better explanation is not the same as God's own voice.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'D2YWnck1MDM')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="D2YWnck1MDM"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Job 32-37 - Elihu - Young, Brash, and Almost Right<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'dH_lN5rkDsw')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="dH_lN5rkDsw"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Job 32-37 | Young and Angry Elihu | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Job 32:2-3')">Job 32:2-3</span> — Elihu was angry with Job "because he justified himself rather than God," and with the friends because "they had found no answer."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="god-answers-job">
+            <span class="section-kicker">Job — Job 38-41</span>
+            <h2>God Answers Job from the Whirlwind</h2>
+            <h3>The Story</h3>
+            <p>Job had asked again and again for a hearing with God. Now he gets one, though not the one he expected. "Then the LORD answered Job out of the whirlwind and said: 'Who is this that darkens counsel by words without knowledge? Dress for action like a man; I will question you, and you make it known to me. Where were you when I laid the foundation of the earth? Tell me, if you have understanding'" (Job 38:1-4).</p>
+            <p>What follows is a tour of creation: the sea held behind its doors, the dawn, the snow and the storm, the stars, the lioness and the raven, the mountain goat, the wild donkey, the ostrich, the warhorse and the hawk. God never mentions the heavenly court or explains Job's suffering. He asks questions Job cannot answer, and Job lays his hand on his mouth: "Behold, I am of small account; what shall I answer you?" (40:4). A second speech presents Behemoth and Leviathan, mighty creatures no human can tame, which God made and rules with ease, and asks, "Will you even put me in the wrong? Will you condemn me that you may be in the right?" (40:8).</p>
+            <h3>Lessons</h3>
+            <p>God's answer is Himself. Job is not told why, but he is shown who: a Creator so wise and powerful that a man who cannot run the weather is in no position to put Him on trial. That is not a brush-off. The God who cares for the raven's young and the wild goat giving birth in the hills is not careless with His servant. When we cannot see the reason for our suffering, we can still look at the One who holds it, and find that knowing Him is enough to trust Him.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'I76aVf0cJ6A')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="I76aVf0cJ6A"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Job 38-39 - When God Came in a Whirlwind<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'7VwEwqg5WNM')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="7VwEwqg5WNM"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Job 38-40:14 | God Speaks from the Storm | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Job 38:1-2')">Job 38:1-2</span> — "Then the LORD answered Job out of the whirlwind and said: 'Who is this that darkens counsel by words without knowledge?'"</li>
+                <li><span class="verse-ref" onclick="showVerse('Job 38:4')">Job 38:4</span> — "Where were you when I laid the foundation of the earth? Tell me, if you have understanding."</li>
+                <li><span class="verse-ref" onclick="showVerse('Job 40:4')">Job 40:4</span> — "Behold, I am of small account; what shall I answer you? I lay my hand on my mouth."</li>
+                <li><span class="verse-ref" onclick="showVerse('Job 40:8')">Job 40:8</span> — "Will you even put me in the wrong? Will you condemn me that you may be in the right?"</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="job-restored">
+            <span class="section-kicker">Job — Job 42</span>
+            <h2>Job Restored</h2>
+            <p>Job's final answer is repentance, not for secret sins that caused his suffering, but for speaking beyond what he knew: "I have uttered what I did not understand, things too wonderful for me." Then comes the heart of the book: "I had heard of you by the hearing of the ear, but now my eye sees you; therefore I despise myself, and repent in dust and ashes" (Job 42:3, 5-6). He had lost everything and, in the end, gained a deeper knowledge of God.</p>
+            <p>God then rebukes the friends and tells them to offer sacrifices, and Job prays for the very men who had wounded him. "And the LORD restored the fortunes of Job, when he had prayed for his friends. And the LORD gave Job twice as much as he had before" (42:10). The restoration does not mean faith always ends in wealth in this life. It is a pointer to the end of the story for all who trust God. James draws the lesson: "You have heard of the steadfastness of Job, and you have seen the purpose of the Lord, how the Lord is compassionate and merciful" (James 5:11).</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'sIQmS90LbaE')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="sIQmS90LbaE"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Job 40-42 - Revelation, Repentance, and Restoration<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'u9My4AAD4jY')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="u9My4AAD4jY"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Job 42 | Job Repents | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Job 42:5-6')">Job 42:5-6</span> — "I had heard of you by the hearing of the ear, but now my eye sees you; therefore I despise myself, and repent in dust and ashes."</li>
+                <li><span class="verse-ref" onclick="showVerse('Job 42:10')">Job 42:10</span> — "The LORD restored the fortunes of Job, when he had prayed for his friends."</li>
+                <li><span class="verse-ref" onclick="showVerse('James 5:11')">James 5:11</span> — "You have heard of the steadfastness of Job, and you have seen the purpose of the Lord, how the Lord is compassionate and merciful."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="the-book-of-psalms">
+            <span class="section-kicker">Psalms</span>
+            <h2>The Book of Psalms</h2>
+            <h3>Israel's Prayer Book</h3>
+            <p>The Psalms are 150 songs and prayers written over about a thousand years, from Moses (Psalm 90) through David, who wrote nearly half of them, to the exile and return (Psalm 137, 126). They were Israel's hymnbook in the temple, and they have been the church's prayer book ever since. Where most of the Bible is God speaking to us, the Psalms are inspired words for us to speak back to God.</p>
+            <p>The book is arranged in five smaller books (Psalms 1-41, 42-72, 73-89, 90-106 and 107-150), each closing with a blessing, perhaps echoing the five books of Moses. Psalm 1 stands at the door: "Blessed is the man who walks not in the counsel of the wicked ... but his delight is in the law of the LORD, and on his law he meditates day and night" (Psalm 1:1-2). Psalm 2 introduces the LORD's anointed King, and the whole collection moves from lament toward praise until it ends, "Let everything that has breath praise the LORD!" (150:6).</p>
+            <h3>Kinds of Psalms</h3>
+            <p><strong>Laments</strong> are the most common kind. They pour out complaint, ask God for help and usually turn to trust: "How long, O LORD? Will you forget me forever?" (13:1). <strong>Hymns of praise</strong> celebrate who God is and what He has made and done. <strong>Thanksgiving psalms</strong> remember a specific rescue. <strong>Royal psalms</strong> speak of the king in David's line and look beyond him to the Messiah. <strong>Wisdom psalms</strong>, like Psalms 1, 37 and 119, teach the two ways of life. And the <strong>imprecatory psalms</strong>, which call down judgment on enemies, are honest cries for justice handed over to God rather than taken into our own hands. The Psalms teach us that every feeling can be brought to God in prayer. For their place in worship, see <a href="worship.html#the-psalms" style="color:var(--accent-link);">The Psalms</a> in Worship.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'j9phNEaPrv8')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="j9phNEaPrv8"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Book of Psalms Summary: A Complete Animated Overview<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'E7k01kfBx6Y')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="E7k01kfBx6Y"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Psalm 1<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Psalm 1:1-2')">Psalm 1:1-2</span> — "Blessed is the man ... his delight is in the law of the LORD, and on his law he meditates day and night."</li>
+                <li><span class="verse-ref" onclick="showVerse('Psalm 13:1')">Psalm 13:1</span> — "How long, O LORD? Will you forget me forever? How long will you hide your face from me?"</li>
+                <li><span class="verse-ref" onclick="showVerse('Psalm 23:1')">Psalm 23:1</span> — "The LORD is my shepherd; I shall not want."</li>
+                <li><span class="verse-ref" onclick="showVerse('Psalm 150:6')">Psalm 150:6</span> — "Let everything that has breath praise the LORD! Praise the LORD!"</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="psalms-that-point-to-christ">
+            <span class="section-kicker">Psalms</span>
+            <h2>Psalms That Point to Christ</h2>
+            <p>After His resurrection Jesus told His disciples that "everything written about me in the Law of Moses and the Prophets and the Psalms must be fulfilled" (Luke 24:44). The New Testament quotes the Psalms more than almost any other book, and many of those quotations are about Jesus.</p>
+            <p>Psalm 2 presents the King God installs on Zion, to whom He says, "You are my Son; today I have begotten you" (Psalm 2:7), words echoed at Jesus' baptism and applied to His resurrection (Acts 13:33). Psalm 16 voices a confidence that "you will not abandon my soul to Sheol, or let your holy one see corruption" (16:10), which Peter preached as a prophecy of the resurrection (Acts 2:25-31). Psalm 22 begins with the cry Jesus prayed from the cross, "My God, my God, why have you forsaken me?" (22:1), and goes on to describe mocking, pierced hands and feet and lots cast for clothing, before turning to worldwide praise. Psalm 110, the psalm the New Testament quotes most, has David hear the LORD say to his Lord, "Sit at my right hand, until I make your enemies your footstool" (110:1), and calls Him a priest forever after the order of Melchizedek. Jesus Himself used this psalm to show that the Messiah is more than David's son (Matthew 22:41-46). For more, see <a href="prophecy-and-fulfillment.html#crucifixion" style="color:var(--accent-link);">the crucifixion</a> and <a href="prophecy-and-fulfillment.html#resurrection" style="color:var(--accent-link);">the resurrection</a> in Prophecy &amp; Fulfillment.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'5wHOF0_pyQo')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="5wHOF0_pyQo"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Psalm 22 - The Servant of God Forsaken, Rescued, and Triumphant<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'2u4fluEMF8Y')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="2u4fluEMF8Y"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Psalm 110 - Messiah, Priest, Conquering King<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'YVDgtnCgjCo')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="YVDgtnCgjCo"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Psalm 110 | The Priest-King Like Melchizedek | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Luke 24:44')">Luke 24:44</span> — "Everything written about me in the Law of Moses and the Prophets and the Psalms must be fulfilled."</li>
+                <li><span class="verse-ref" onclick="showVerse('Psalm 2:7')">Psalm 2:7</span> — "The LORD said to me, 'You are my Son; today I have begotten you.'"</li>
+                <li><span class="verse-ref" onclick="showVerse('Psalm 16:10')">Psalm 16:10</span> — "You will not abandon my soul to Sheol, or let your holy one see corruption."</li>
+                <li><span class="verse-ref" onclick="showVerse('Psalm 22:1')">Psalm 22:1</span> — "My God, my God, why have you forsaken me?"</li>
+                <li><span class="verse-ref" onclick="showVerse('Psalm 110:1')">Psalm 110:1</span> — "The LORD says to my Lord: 'Sit at my right hand, until I make your enemies your footstool.'"</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="the-fear-of-the-lord">
+            <span class="section-kicker">Proverbs — Proverbs 1-9</span>
+            <h2>The Fear of the LORD and Lady Wisdom</h2>
+            <h3>A Father's Call</h3>
+            <p>Proverbs opens with its purpose and its motto: "The fear of the LORD is the beginning of knowledge; fools despise wisdom and instruction" (Proverbs 1:7). The first nine chapters are not short sayings but longer speeches, mostly from a father to his son, urging him to choose wisdom before life's decisions are made for him. They warn against violent companions, the adulterous woman, laziness and pride, and they hold out wisdom's rewards. The best known lines sum up the call: "Trust in the LORD with all your heart, and do not lean on your own understanding. In all your ways acknowledge him, and he will make straight your paths" (3:5-6).</p>
+            <h3>Two Women Calling</h3>
+            <p>Proverbs pictures wisdom as a noble woman crying out in the streets and inviting the simple to her feast, while Folly, loud and seductive, calls from her own doorway with an invitation that leads to death (Proverbs 8-9). In Proverbs 8 Lady Wisdom says she was with God before creation: "When he established the heavens, I was there ... then I was beside him, like a master workman, and I was daily his delight" (8:27, 30). This is poetry, wisdom personified rather than a second person beside God, but the New Testament reaches for the same language to describe the eternal Son through whom all things were made (John 1:1-3; Colossians 1:15-17). The choice between the two voices is the choice every person makes.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'AzmYV8GNAIM')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="AzmYV8GNAIM"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Book of Proverbs Summary: A Complete Animated Overview<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'2EmDwGWeT3U')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="2EmDwGWeT3U"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Proverbs 1:1-7 | The Fear of the Lord | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'rBH-HYK6lfA')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="rBH-HYK6lfA"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Proverbs 5-9 | Lady Wisdom and Madame Folly | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Proverbs 1:7')">Proverbs 1:7</span> — "The fear of the LORD is the beginning of knowledge; fools despise wisdom and instruction."</li>
+                <li><span class="verse-ref" onclick="showVerse('Proverbs 3:5-6')">Proverbs 3:5-6</span> — "Trust in the LORD with all your heart, and do not lean on your own understanding."</li>
+                <li><span class="verse-ref" onclick="showVerse('Proverbs 8:30')">Proverbs 8:30</span> — "Then I was beside him, like a master workman, and I was daily his delight."</li>
+                <li><span class="verse-ref" onclick="showVerse('Proverbs 9:10')">Proverbs 9:10</span> — "The fear of the LORD is the beginning of wisdom."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="living-the-proverbs">
+            <span class="section-kicker">Proverbs — Proverbs 10-31</span>
+            <h2>Living the Proverbs</h2>
+            <h3>Wisdom for Ordinary Life</h3>
+            <p>From chapter 10 the book changes to short, two-line sayings, most of them from Solomon, with later collections from Hezekiah's men, Agur and King Lemuel, and a closing portrait of the woman of strength (Proverbs 31). They cover the ordinary stuff of life. On <strong>words</strong>: "A soft answer turns away wrath, but a harsh word stirs up anger" (15:1). On <strong>work</strong>: "A slack hand causes poverty, but the hand of the diligent makes rich" (10:4). On <strong>money</strong>: "Honor the LORD with your wealth and with the firstfruits of all your produce" (3:9). On <strong>friendship</strong>: "Iron sharpens iron, and one man sharpens another" (27:17). On <strong>family</strong>: "Train up a child in the way he should go; even when he is old he will not depart from it" (22:6).</p>
+            <h3>Principles, Not Promises</h3>
+            <p>A proverb states how life generally works in God's world. It is not a guarantee that covers every case. Proverbs itself makes the point by placing two sayings side by side: "Answer not a fool according to his folly, lest you be like him yourself. Answer a fool according to his folly, lest he be wise in his own eyes" (26:4-5). Both are true, and wisdom knows which one fits the moment. So Proverbs 22:6 is wise counsel for parents, not a promise that every child raised well will never wander, and diligence usually brings provision, though Job and Ecclesiastes remind us that life does not always run to the rule. Reading the proverbs well takes the very wisdom they teach. For a related study, see <a href="parenting.html" style="color:var(--accent-link);">Parenting</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'bPy_lntt2rM')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="bPy_lntt2rM"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Proverbs 10-12 | How to Read the Book of Proverbs | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'5KrHFkAn2Ns')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="5KrHFkAn2Ns"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Proverbs 10 Explained – The Destinies &amp; Lives of the Wicked &amp; the Wise<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Proverbs 15:1')">Proverbs 15:1</span> — "A soft answer turns away wrath, but a harsh word stirs up anger."</li>
+                <li><span class="verse-ref" onclick="showVerse('Proverbs 10:4')">Proverbs 10:4</span> — "A slack hand causes poverty, but the hand of the diligent makes rich."</li>
+                <li><span class="verse-ref" onclick="showVerse('Proverbs 27:17')">Proverbs 27:17</span> — "Iron sharpens iron, and one man sharpens another."</li>
+                <li><span class="verse-ref" onclick="showVerse('Proverbs 26:4-5')">Proverbs 26:4-5</span> — "Answer not a fool according to his folly ... Answer a fool according to his folly."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="vanity-under-the-sun">
+            <span class="section-kicker">Ecclesiastes — Ecclesiastes 1-2</span>
+            <h2>Vanity Under the Sun</h2>
+            <p>Ecclesiastes is the voice of "the Preacher," traditionally Solomon, looking back on a life that tried everything. It begins with a cry: "Vanity of vanities, says the Preacher, vanity of vanities! All is vanity. What does man gain by all the toil at which he toils under the sun?" (Ecclesiastes 1:2-3). The Hebrew word translated "vanity," hebel, means breath or vapor: something fleeting that you cannot hold or keep.</p>
+            <p>The Preacher tested wisdom, pleasure, building projects, wealth, music and accomplishment. "Whatever my eyes desired I did not keep from them," he says, yet when he looked at all he had done, "all was vanity and a striving after wind, and there was nothing to be gained under the sun" (2:10-11). The phrase "under the sun" is the key. It describes life viewed only from this world, without God in the picture. Ecclesiastes is honest enough to say that such a life cannot satisfy, which clears the ground for the joy and meaning that come only from God's hand (2:24-25).</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'lrsQ1tc-2wk')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="lrsQ1tc-2wk"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Book of Ecclesiastes Summary: A Complete Animated Overview<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'I6IxHJULT8o')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="I6IxHJULT8o"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Ecclesiastes 1 - The Vanity of Life<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Ecclesiastes 1:2-3')">Ecclesiastes 1:2-3</span> — "Vanity of vanities! All is vanity. What does man gain by all the toil at which he toils under the sun?"</li>
+                <li><span class="verse-ref" onclick="showVerse('Ecclesiastes 2:11')">Ecclesiastes 2:11</span> — "All was vanity and a striving after wind, and there was nothing to be gained under the sun."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="a-time-for-everything">
+            <span class="section-kicker">Ecclesiastes — Ecclesiastes 3</span>
+            <h2>A Time for Everything</h2>
+            <h3>The Poem</h3>
+            <p>"For everything there is a season, and a time for every matter under heaven: a time to be born, and a time to die; a time to plant, and a time to pluck up what is planted ... a time to weep, and a time to laugh; a time to mourn, and a time to dance ... a time to keep silence, and a time to speak; a time to love, and a time to hate; a time for war, and a time for peace" (Ecclesiastes 3:1-8). Fourteen pairs of opposites cover the whole of human life, from birth to death and everything between.</p>
+            <h3>What It Means</h3>
+            <p>The poem is not mainly advice to pick the right moment. It is a confession that our times are set by God and not by us. We do not choose when we are born, when we lose someone, or when the season changes. Then the Preacher adds one of the Bible's most beautiful lines: "He has made everything beautiful in its time. Also, he has put eternity into man's heart, yet so that he cannot find out what God has done from the beginning to the end" (3:11). We feel the weight of forever but cannot see the whole picture. The fitting response is to receive each day as God's gift, "to be joyful and to do good as long as they live" (3:12), and to rest in the fact that "whatever God does endures forever" (3:14). For seasons of loss and of waiting, see <a href="grief-and-loss.html" style="color:var(--accent-link);">Grief &amp; Loss</a> and <a href="waiting-and-uncertainty.html" style="color:var(--accent-link);">Waiting &amp; Uncertainty</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'6LelYzS4OFw')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="6LelYzS4OFw"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Ecclesiastes 2-3 - Time, Eternity, and Despair<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'xxCI6D87AnA')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="xxCI6D87AnA"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Ecclesiastes 2-3:15 | Eat, Drink, and Find Enjoyment in Your Work | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Ecclesiastes 3:1')">Ecclesiastes 3:1</span> — "For everything there is a season, and a time for every matter under heaven."</li>
+                <li><span class="verse-ref" onclick="showVerse('Ecclesiastes 3:4')">Ecclesiastes 3:4</span> — "A time to weep, and a time to laugh; a time to mourn, and a time to dance."</li>
+                <li><span class="verse-ref" onclick="showVerse('Ecclesiastes 3:11')">Ecclesiastes 3:11</span> — "He has made everything beautiful in its time. Also, he has put eternity into man's heart."</li>
+                <li><span class="verse-ref" onclick="showVerse('Ecclesiastes 3:14')">Ecclesiastes 3:14</span> — "Whatever God does endures forever; nothing can be added to it, nor anything taken from it."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="fear-god-and-keep-his-commandments">
+            <span class="section-kicker">Ecclesiastes — Ecclesiastes 12</span>
+            <h2>Fear God and Keep His Commandments</h2>
+            <p>The book closes with a call to the young: "Remember also your Creator in the days of your youth, before the evil days come" (Ecclesiastes 12:1), followed by a haunting poem about old age and death, when "the dust returns to the earth as it was, and the spirit returns to God who gave it" (12:7). Then comes the conclusion the whole book has been driving toward: "The end of the matter; all has been heard. Fear God and keep his commandments, for this is the whole duty of man. For God will bring every deed into judgment, with every secret thing, whether good or evil" (12:13-14).</p>
+            <p>Life under the sun is fleeting, but life is not meaningless, because God is real and He will judge. That turns Ecclesiastes from despair into wisdom. The vapor of our days matters because it is lived before Him. The New Testament completes the thought: in Christ our labor "is not in vain" (1 Corinthians 15:58), because death itself has been defeated.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'EZ7omYq7ABg')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="EZ7omYq7ABg"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Ecclesiastes 12 | Is Everything Meaningless? | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'eqixTLppoLU')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="eqixTLppoLU"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Ecclesiastes 10-12 - Folly and Wisdom<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Ecclesiastes 12:1')">Ecclesiastes 12:1</span> — "Remember also your Creator in the days of your youth."</li>
+                <li><span class="verse-ref" onclick="showVerse('Ecclesiastes 12:13-14')">Ecclesiastes 12:13-14</span> — "Fear God and keep his commandments, for this is the whole duty of man."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="song-of-songs">
+            <span class="section-kicker">Song of Songs</span>
+            <h2>The Song of Songs</h2>
+            <p>The Song of Songs, "which is Solomon's" (Song of Solomon 1:1), is a series of love poems between a bride and her beloved. It celebrates the delight, longing and faithfulness of love between a husband and wife without embarrassment. Its presence in Scripture tells us that God made romantic and physical love within marriage good, something to be received with gratitude rather than shame. Its refrain also guards that gift: "I adjure you, O daughters of Jerusalem ... that you not stir up or awaken love until it pleases" (2:7). Love has its proper time and place, and that place is covenant marriage.</p>
+            <p>The Song's climax praises love's strength: "Set me as a seal upon your heart ... for love is strong as death ... Many waters cannot quench love, neither can floods drown it" (8:6-7). Jews and Christians have long heard in it an echo of a greater love as well, God's love for His people. Paul says marriage itself is a picture of "Christ and the church" (Ephesians 5:32), so the Song points beyond itself to the Bridegroom who loved His bride to death and beyond it. "My beloved is mine, and I am his" (2:16) is first a husband and wife's joy and, in Christ, every believer's security. For more, see <a href="marriage-and-family.html" style="color:var(--accent-link);">Marriage &amp; Family</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'4KC7xE4fgOw')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="4KC7xE4fgOw"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Song of Songs Summary: A Complete Animated Overview<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'FH4kaV5D5dM')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="FH4kaV5D5dM"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Song of Songs: The Bible Explained<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Song of Solomon 2:7')">Song of Solomon 2:7</span> — "That you not stir up or awaken love until it pleases."</li>
+                <li><span class="verse-ref" onclick="showVerse('Song of Solomon 2:16')">Song of Solomon 2:16</span> — "My beloved is mine, and I am his."</li>
+                <li><span class="verse-ref" onclick="showVerse('Song of Solomon 8:6-7')">Song of Solomon 8:6-7</span> — "Love is strong as death ... Many waters cannot quench love, neither can floods drown it."</li>
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 5:31-32')">Ephesians 5:31-32</span> — "This mystery is profound, and I am saying that it refers to Christ and the church."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="wisdom-fulfilled-in-christ">
+            <span class="section-kicker">The Fulfillment</span>
+            <h2>Wisdom Fulfilled in Christ</h2>
+            <p>Each of the Wisdom Books leaves a longing that only Jesus satisfies. Job cried out for an arbiter who could lay his hand on God and man; "there is one mediator between God and men, the man Christ Jesus" (1 Timothy 2:5), and Job's Redeemer does live. The Psalms sing of a King and a suffering servant who would be forsaken and raised; Jesus prayed their words on the cross and fulfilled them on Easter morning. Proverbs pictures wisdom beside God at creation; John says that through the Word "all things were made" (John 1:3). Ecclesiastes shows that life under the sun is vapor; Jesus came from above to give life that does not fade. And the Song's love stronger than death finds its fullest meaning in the love of Christ for His church.</p>
+            <p>Jesus said of Himself, "something greater than Solomon is here" (Matthew 12:42). He is not only wise; He "became to us wisdom from God, righteousness and sanctification and redemption" (1 Corinthians 1:30). To fear the LORD and walk in wisdom, then, is finally to know, trust and follow Him.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'k8P-x34iYRE')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="k8P-x34iYRE"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Proverbs 8<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 12:42')">Matthew 12:42</span> — "Something greater than Solomon is here."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 1:30')">1 Corinthians 1:30</span> — Christ Jesus "became to us wisdom from God, righteousness and sanctification and redemption."</li>
+                <li><span class="verse-ref" onclick="showVerse('Colossians 2:3')">Colossians 2:3</span> — "In whom are hidden all the treasures of wisdom and knowledge."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="related-studies">
+            <h2>Related Studies</h2>
+            <p style="margin:0;line-height:1.9;"><a href="suffering.html" style="color:var(--accent-link);font-weight:600;">Suffering</a> &middot; <a href="worship.html" style="color:var(--accent-link);font-weight:600;">Worship</a> &middot; <a href="knowing-gods-will.html" style="color:var(--accent-link);font-weight:600;">Knowing God's Will</a></p>
+        </div>
+        <footer class="site-links" style="text-align:center;padding:20px 16px;font-size:0.75rem;color:var(--text-faint);line-height:1.8;border-top:1px solid var(--rule-warm);margin-top:32px;">
+            <p><a href="about.html" style="color:var(--text-faint);">How this site is made</a> &middot; <a href="privacy.html" style="color:var(--text-faint);">Privacy</a> &middot; <a href="contact.html?page=the-wisdom-books" style="color:var(--text-faint);">Contact</a></p>
+        </footer>
+        </main>
+    <script src="site/script.js?v=d1887deb"></script>
+    <script src="site/i18n.js?v=644dc605"></script>
+    <script src="site/search.js?v=f2726bdb"></script>
+    <script>
+        function loadYT(el,id){el.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen style="width:100%;height:100%;position:absolute;top:0;left:0;border-radius:10px;"></iframe>';el.style.position='relative';}
+    </script>
+    <div class="verse-popup-overlay" id="verseOverlay" onclick="closeVerse()"></div>
+    <div class="verse-popup" id="versePopup">
+        <button class="popup-close" onclick="closeVerse()">&times;</button>
+        <div class="popup-ref" id="popupRef"></div>
+        <div class="popup-text" id="popupText"></div>
+    </div>
+    <script>
+    function showVerse(passage) {
+        var overlay = document.getElementById('verseOverlay');
+        var popup = document.getElementById('versePopup');
+        var refEl = document.getElementById('popupRef');
+        var textEl = document.getElementById('popupText');
+        refEl.textContent = passage;
+        textEl.innerHTML = '<span class="popup-loading">Loading verse...</span>';
+        overlay.classList.add('show');
+        popup.classList.add('show');
+        fetch('https://esv-proxy.cloudflare-dust598.workers.dev/?q=' + encodeURIComponent(passage))
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+            if (data.passages && data.passages[0]) {
+                textEl.innerHTML = data.passages[0];
+            } else {
+                textEl.innerHTML = '<em>Could not load this passage.</em>';
+            }
+        })
+        .catch(function() {
+            textEl.innerHTML = '<em>Unable to fetch verse. Try again later.</em>';
+        });
+    }
+    function closeVerse() {
+        document.getElementById('verseOverlay').classList.remove('show');
+        document.getElementById('versePopup').classList.remove('show');
+    }
+    </script>
+</body>
+</html>

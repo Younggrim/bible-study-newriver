@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="site/apple-touch-icon.png"><meta name="theme-color" content="#4a5a6a">
+    <title>Return from Exile — Bible Study</title>
+    <!-- seo -->
+    <meta name="description" content="The return from exile in Ezra, Nehemiah, Esther, Haggai, Zechariah and Malachi: Cyrus&#x27;s decree, the second temple, Esther&#x27;s courage, Ezra the scribe, Nehemiah&#x27;s prayer and the rebuilt wall, revival under the Word, and the silent years before Christ.">
+    <link rel="canonical" href="https://bible.nrc.macdwellings.com/return-from-exile.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bible Study">
+    <meta property="og:title" content="Return from Exile — Bible Study">
+    <meta property="og:description" content="The return from exile in Ezra, Nehemiah, Esther, Haggai, Zechariah and Malachi: Cyrus&#x27;s decree, the second temple, Esther&#x27;s courage, Ezra the scribe, Nehemiah&#x27;s prayer and the rebuilt wall, revival under the Word, and the silent years before Christ.">
+    <meta property="og:url" content="https://bible.nrc.macdwellings.com/return-from-exile.html">
+    <meta property="og:image" content="https://bible.nrc.macdwellings.com/site/share/default.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- /seo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site/style.css?v=fb24a2e6">
+    <style>
+        .topic-hero { position: relative; overflow: hidden; border: none; border-radius: var(--radius-lg); padding: 48px 36px; text-align: center; margin-bottom: 24px; box-shadow: var(--shadow-sm); }
+        .topic-hero h1 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 2.2rem; color: #fff; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); margin-bottom: 8px; }
+        .topic-hero .subtitle { font-family: 'Inter', sans-serif; font-size: 0.9rem; font-weight: 600; color: var(--banner-gold); letter-spacing: 1.4px; text-transform: uppercase; }
+
+        .back-link { display: inline-block; margin-bottom: 20px; font-size: 0.88rem; color: #4a5a6a; text-decoration: none; font-weight: 600; transition: color 0.2s; }
+        .back-link:hover { color: #354352; }
+        .back-link i { margin-right: 6px; }
+
+        .jump-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 6px; margin-bottom: 24px; }
+        .jump-card { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 8px; padding: 8px 10px; text-align: center; font-size: 0.76rem; font-weight: 600; color: #4a5a6a; text-decoration: none; transition: background 0.15s, transform 0.15s; }
+        .jump-card:hover { background: var(--bg-tint); transform: translateY(-1px); }
+
+        .section-block { background: var(--bg-card, #fff); border: 1px solid var(--border-light, var(--border-light)); border-radius: 12px; padding: 28px 32px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); margin-bottom: 24px; scroll-margin-top: 76px; }
+        .section-block h2 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 1.35rem; color: #4a5a6a; margin-bottom: 4px; }
+        .section-block .section-kicker { display: block; font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: var(--text-faint); margin-bottom: 6px; }
+        .section-block h3 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.95rem; color: #4a5a6a; margin: 20px 0 12px; }
+        .section-block h4 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.88rem; color: #4a5a6a; margin: 18px 0 10px; }
+        .section-block p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 14px; }
+        .section-block p:last-child { margin-bottom: 0; }
+
+        .verse-list { list-style: none; padding: 0; margin: 0; }
+        .verse-list li { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border-light); }
+        .verse-list li:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+        .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-bottom: 20px; }
+        .video-grid:last-child { margin-bottom: 0; }
+
+        .verse-ref { color: #4a5a6a; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; font-weight: 600; }
+        .verse-ref:hover { color: #354352; }
+        .verse-popup-overlay { display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.4); z-index:9998; }
+        .verse-popup-overlay.show { display:block; }
+        .verse-popup { display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:var(--bg-card); border-radius:12px; padding:24px 28px; max-width:500px; width:90%; max-height:70vh; overflow-y:auto; box-shadow:0 16px 48px rgba(0,0,0,0.2); z-index:9999; }
+        .verse-popup.show { display:block; }
+        .verse-popup .popup-ref { font-family:'Poppins','Inter',sans-serif; font-size:1rem; color:#4a5a6a; margin-bottom:12px; font-weight:700; }
+        .verse-popup .popup-text { font-family:'Merriweather',serif; font-size:0.92rem; line-height:1.9; color:var(--ink-deep); }
+        .verse-popup .popup-close { position:absolute; top:12px; right:16px; background:none; border:none; font-size:1.3rem; cursor:pointer; color:var(--text-faint); }
+        .verse-popup .popup-loading { font-size:0.85rem; color:var(--text-faint); font-style:italic; }
+
+        @media (max-width: 768px) { .topic-hero h1 { font-size: 1.6rem; } .topic-hero { padding: 28px 16px; } .section-block { padding: 20px 16px; } .video-grid { grid-template-columns: 1fr; } }
+        /* lighter accent so headings and links stay readable on the dark theme */
+        @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .back-link, :root:not([data-theme="light"]) .jump-card, :root:not([data-theme="light"]) .section-block h2, :root:not([data-theme="light"]) .section-block h3, :root:not([data-theme="light"]) .section-block h4, :root:not([data-theme="light"]) .verse-ref, :root:not([data-theme="light"]) .verse-popup .popup-ref { color: #b4c4d4; } }
+        :root[data-theme="dark"] .back-link, :root[data-theme="dark"] .jump-card, :root[data-theme="dark"] .section-block h2, :root[data-theme="dark"] .section-block h3, :root[data-theme="dark"] .section-block h4, :root[data-theme="dark"] .verse-ref, :root[data-theme="dark"] .verse-popup .popup-ref { color: #b4c4d4; }
+
+    </style>
+</head>
+<body>
+    <main class="main-content" style="margin-left:auto; margin-right:auto; max-width:1100px; margin-top:0;">
+
+        <div class="topic-hero">
+            <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 56H56"/><path d="M12 56V30H52V56"/><path d="M12 30V24H20V30"/><path d="M28 30V24H36V30"/><path d="M44 30V24H52V30"/><path d="M26 56V46A6 6 0 0 1 38 46V56"/><path d="M32 6V18"/><path d="M26 12L32 6L38 12"/></svg></div>
+            <p class="subtitle">Topical Study</p>
+            <h1>Return from Exile</h1>
+        </div>
+
+        <a href="topical-studies.html" class="back-link"><i class="fas fa-arrow-left"></i>All Subjects</a>
+
+        <nav class="jump-grid">
+            <a href="#overview" class="jump-card">Overview</a>
+            <a href="#cyrus-decree" class="jump-card">Cyrus's Decree</a>
+            <a href="#rebuilding-the-temple" class="jump-card">The Temple</a>
+            <a href="#haggai-and-zechariah" class="jump-card">Haggai &amp; Zechariah</a>
+            <a href="#esther" class="jump-card">Esther</a>
+            <a href="#ezra-the-scribe" class="jump-card">Ezra</a>
+            <a href="#nehemiahs-prayer" class="jump-card">Nehemiah's Prayer</a>
+            <a href="#nehemiah-rebuilds-the-wall" class="jump-card">The Wall</a>
+            <a href="#reading-of-the-law" class="jump-card">Revival</a>
+            <a href="#nehemiahs-final-reforms" class="jump-card">Final Reforms</a>
+            <a href="#malachi-and-the-silent-years" class="jump-card">Malachi</a>
+            <a href="#restoration-in-christ" class="jump-card">In Christ</a>
+        </nav>
+
+        <div class="section-block" id="overview">
+            <span class="section-kicker">The Foundation</span>
+            <h2>Coming Home to God</h2>
+            <h3>Why the Exile Happened</h3>
+            <p>The books of Kings and Chronicles end in ruins. For generations God had warned His people through the prophets that idolatry and injustice would cost them the land, and for generations they would not listen. The Chronicler sums it up: "The LORD, the God of their fathers, sent persistently to them by his messengers, because he had compassion on his people and on his dwelling place. But they kept mocking the messengers of God" (2 Chronicles 36:15-16). In 586 BC the Babylonians burned Solomon's temple, broke down the walls of Jerusalem and carried the people away to Babylon.</p>
+            <p>The exile was judgment, but it was never the end of the story. Through Jeremiah God had set a limit on it before it began: "When seventy years are completed for Babylon, I will visit you, and I will fulfill to you my promise and bring you back to this place" (Jeremiah 29:10). Daniel, reading Jeremiah in Babylon, understood that the seventy years were nearly over and prayed for his people (Daniel 9:2).</p>
+            <h3>The Books of the Return</h3>
+            <p>Six books tell what happened next. Ezra and Nehemiah, which were one book in the Hebrew Bible, follow three waves of return: Zerubbabel and the first exiles who rebuilt the temple (538-516 BC), Ezra the scribe who taught the Law (458 BC), and Nehemiah who rebuilt the walls (445 BC). Esther takes place between the first and second waves, among the Jews who stayed in Persia. The prophets Haggai and Zechariah preached to the temple builders, and Malachi spoke to the next generation, whose worship had gone cold. Their message runs through every page: God keeps His word, even when His people do not, and He is not finished with them. For the prophets of this period, see <a href="the-prophets.html" style="color:var(--accent-link);">The Prophets</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'MkETkRv9tG8')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="MkETkRv9tG8"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Books of Ezra-Nehemiah Summary: A Complete Animated Overview<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'bszz_ReGfXQ')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="bszz_ReGfXQ"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Ezra &amp;amp; Nehemiah: The Bible Explained<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('2 Chronicles 36:15-16')">2 Chronicles 36:15-16</span> — The LORD sent persistently to them by his messengers, because he had compassion on his people.</li>
+                <li><span class="verse-ref" onclick="showVerse('Jeremiah 29:10-11')">Jeremiah 29:10-11</span> — "When seventy years are completed for Babylon, I will visit you, and I will fulfill to you my promise and bring you back to this place."</li>
+                <li><span class="verse-ref" onclick="showVerse('Daniel 9:2')">Daniel 9:2</span> — Daniel perceived in the books the number of years, according to the word of the LORD to Jeremiah: seventy years.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="cyrus-decree">
+            <span class="section-kicker">Ezra 1-2; Isaiah 44:28-45:1</span>
+            <h2>Cyrus's Decree</h2>
+            <h3>The Story</h3>
+            <p>In 539 BC Cyrus the Persian took Babylon, and in his first year he issued a decree that changed everything for the exiles. Ezra opens by telling us who was really behind it: "that the word of the LORD by the mouth of Jeremiah might be fulfilled, the LORD stirred up the spirit of Cyrus king of Persia" (Ezra 1:1). Cyrus invited any Jew who wished to go home to "rebuild the house of the LORD, the God of Israel" and even returned the gold and silver vessels Nebuchadnezzar had taken from the temple (Ezra 1:3, 7-11).</p>
+            <p>More than a century and a half earlier Isaiah had named Cyrus as the one God would use: "who says of Cyrus, 'He is my shepherd, and he shall fulfill all my purpose'; saying of Jerusalem, 'She shall be built,' and of the temple, 'Your foundation shall be laid'" (Isaiah 44:28). About fifty thousand people made the long journey back under Zerubbabel, a descendant of David, and Jeshua the high priest (Ezra 2).</p>
+            <h3>Lessons</h3>
+            <p>God rules the hearts of kings. A pagan emperor pursuing his own policy of resettling conquered peoples was, without knowing it, carrying out a promise God had made through His prophets. The return also tested the people. Many Jews had built comfortable lives in Babylon and stayed there. Going home meant leaving security for a ruined city, and only those "whose spirit God had stirred" went (Ezra 1:5). Following God's word still often means choosing the harder road because He has called us to it.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'QbvVIcHv5CM')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="QbvVIcHv5CM"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Ezra 1 | A New Exodus | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Ezra 1:1')">Ezra 1:1</span> — That the word of the LORD by the mouth of Jeremiah might be fulfilled, the LORD stirred up the spirit of Cyrus king of Persia.</li>
+                <li><span class="verse-ref" onclick="showVerse('Isaiah 44:28')">Isaiah 44:28</span> — "Who says of Cyrus, 'He is my shepherd, and he shall fulfill all my purpose.'"</li>
+                <li><span class="verse-ref" onclick="showVerse('Proverbs 21:1')">Proverbs 21:1</span> — The king's heart is a stream of water in the hand of the LORD; he turns it wherever he will.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="rebuilding-the-temple">
+            <span class="section-kicker">Ezra 3-6</span>
+            <h2>Rebuilding the Altar and the Temple</h2>
+            <h3>The Story</h3>
+            <p>The returned exiles did first things first. Before a single wall stood, they rebuilt the altar on its old foundation and offered the daily sacrifices, "for fear was on them because of the peoples of the lands" (Ezra 3:3). Worship came before safety. In the second year they laid the foundation of the temple, and the ceremony produced one of the most moving scenes in the Old Testament. The people sang, "For he is good, for his steadfast love endures forever toward Israel," and shouted for joy, but the old men who remembered Solomon's temple wept aloud, "so that the people could not distinguish the sound of the joyful shout from the sound of the people's weeping" (Ezra 3:11-13).</p>
+            <p>Then opposition came. The people of the land offered to help, were refused because they did not share Israel's faith, and turned to fighting the work instead: they "discouraged the people of Judah and made them afraid to build" (Ezra 4:4), hiring counselors and writing to the Persian court. The building stopped for about sixteen years. It restarted under the preaching of Haggai and Zechariah, a search of the royal archives turned up Cyrus's original decree, and King Darius ordered the work funded instead of halted. The temple was finished in 516 BC, and the returned exiles "celebrated the dedication of this house of God with joy" (Ezra 6:16). For how this temple fits the whole biblical story, see <a href="tabernacle-and-temple.html#second-temple" style="color:var(--accent-link);">The Second Temple</a>.</p>
+            <h3>Lessons</h3>
+            <p>Small beginnings are not failures. The second temple was plain next to Solomon's, and those who remembered the first one grieved. But God was in it, and it was this temple, later rebuilt by Herod, that Jesus would walk into. Opposition, too, is to be expected whenever God's people take up His work. It slowed the builders and discouraged them, but it could not cancel what God had decreed.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'dvm-9tnofa4')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="dvm-9tnofa4"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Ezra 2-3 | Unmet Expectations | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'zdov3mcT3r0')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="zdov3mcT3r0"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Ezra 4-6 | Blended Beliefs | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'qmNppDxpMR4')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="qmNppDxpMR4"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Building New Foundations - Ezra 3<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Ezra 3:11')">Ezra 3:11</span> — "For he is good, for his steadfast love endures forever toward Israel."</li>
+                <li><span class="verse-ref" onclick="showVerse('Ezra 4:4')">Ezra 4:4</span> — The people of the land discouraged the people of Judah and made them afraid to build.</li>
+                <li><span class="verse-ref" onclick="showVerse('Ezra 6:16')">Ezra 6:16</span> — The returned exiles celebrated the dedication of this house of God with joy.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="haggai-and-zechariah">
+            <span class="section-kicker">Ezra 5:1-2; Haggai; Zechariah</span>
+            <h2>Haggai and Zechariah Stir the Builders</h2>
+            <p>When the work had stalled for years, God sent two prophets in 520 BC. Haggai was blunt. The people said it was not yet time to build God's house, but they had found time to finish their own: "Is it a time for you yourselves to dwell in your paneled houses, while this house lies in ruins?" (Haggai 1:4). Their harvests were poor and their wages leaked away because they had put themselves first. The leaders and people listened, and within weeks the work began again. To those discouraged by how modest the new temple looked, Haggai brought a promise: "The latter glory of this house shall be greater than the former" (Haggai 2:9).</p>
+            <p>Zechariah encouraged the same builders with visions of God's care for Jerusalem and of a coming King. To Zerubbabel, facing a mountain of opposition with few resources, God said, "Not by might, nor by power, but by my Spirit, says the LORD of hosts" (Zechariah 4:6). Zechariah also looked beyond the temple to the Messiah, the King coming "humble and mounted on a donkey" (Zechariah 9:9). See <a href="the-prophets.html#haggai" style="color:var(--accent-link);">Haggai</a> and <a href="the-prophets.html#zechariah" style="color:var(--accent-link);">Zechariah</a> in The Prophets.</p>
+            <p>The lesson is as current as ever: delayed obedience is disobedience, and the priorities of our time and money show what we really treasure. Yet God does not only rebuke. He encourages the weak, promises His presence ("I am with you," Haggai 1:13), and supplies by His Spirit what human strength cannot.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'juPvv_xcX-U')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="juPvv_xcX-U"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Book of Haggai Summary: A Complete Animated Overview<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'TZplNlW24eA')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="TZplNlW24eA"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Haggai 1-2:9 | Build My House | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'iu12XtRrmd4')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="iu12XtRrmd4"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Not By Might - Zechariah 4:6<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Haggai 1:4')">Haggai 1:4</span> — "Is it a time for you yourselves to dwell in your paneled houses, while this house lies in ruins?"</li>
+                <li><span class="verse-ref" onclick="showVerse('Haggai 2:9')">Haggai 2:9</span> — "The latter glory of this house shall be greater than the former, says the LORD of hosts."</li>
+                <li><span class="verse-ref" onclick="showVerse('Zechariah 4:6')">Zechariah 4:6</span> — "Not by might, nor by power, but by my Spirit, says the LORD of hosts."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="esther">
+            <span class="section-kicker">Esther 1-10</span>
+            <h2>Esther: For Such a Time as This</h2>
+            <h3>The Story</h3>
+            <p>Not every Jew went home. The book of Esther is set in Susa, the Persian capital, in the reign of Ahasuerus (Xerxes I, 486-465 BC). A young Jewish orphan named Esther, raised by her cousin Mordecai, became queen without revealing her people. When Haman, the king's proud chief official, was enraged that Mordecai would not bow to him, he obtained a royal decree to destroy every Jew in the empire on a single day chosen by lot, the <em>pur</em>.</p>
+            <p>Mordecai urged Esther to go to the king, though appearing uninvited could cost her life: "If you keep silent at this time, relief and deliverance will rise for the Jews from another place, but you and your father's house will perish. And who knows whether you have not come to the kingdom for such a time as this?" (Esther 4:14). Esther asked the Jews of Susa to fast with her for three days and answered, "Then I will go to the king, though it is against the law, and if I perish, I perish" (Esther 4:16). Through a sleepless night, a reread chronicle and a banquet, everything turned. Haman was hanged on the gallows he had built for Mordecai, and on the day appointed for the Jews' destruction "the reverse occurred" (Esther 9:1). The feast of Purim still remembers that deliverance; see <a href="feasts-of-israel.html#purim" style="color:var(--accent-link);">Purim</a> in Feasts of Israel.</p>
+            <h3>Lessons</h3>
+            <p>Esther famously never mentions the name of God, yet His hand is on every page. The timing of a queen's rise, a king's insomnia and the fall of a lot all work together to preserve the people through whom the Messiah would come. That is how God often works in our lives too: not with fire from heaven, but through ordinary events that only later show His providence. Esther's question is ours as well. Wherever God has placed us, He may have placed us there for a reason, and faithfulness may require courage. For more on Esther herself, see <a href="women-of-the-bible.html#esther" style="color:var(--accent-link);">Esther</a> in Women of the Bible.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'JydNSlufRIs')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="JydNSlufRIs"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Book of Esther Summary: A Complete Animated Overview<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'oc8gLFpVedI')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="oc8gLFpVedI"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Esther 2:19-4:17 | Such a Time As This | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'q3tIfl6iT9k')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="q3tIfl6iT9k"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">The Story of Esther<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Esther 4:14')">Esther 4:14</span> — "Who knows whether you have not come to the kingdom for such a time as this?"</li>
+                <li><span class="verse-ref" onclick="showVerse('Esther 4:16')">Esther 4:16</span> — "Then I will go to the king, though it is against the law, and if I perish, I perish."</li>
+                <li><span class="verse-ref" onclick="showVerse('Esther 9:1')">Esther 9:1</span> — On the very day when the enemies of the Jews hoped to gain the mastery over them, the reverse occurred.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="ezra-the-scribe">
+            <span class="section-kicker">Ezra 7-10</span>
+            <h2>Ezra the Scribe</h2>
+            <h3>The Story</h3>
+            <p>Almost sixty years after the temple was finished, a priest and scribe named Ezra led a second group home in 458 BC, with the blessing of King Artaxerxes. Ezra's life is summed up in one verse: "For Ezra had set his heart to study the Law of the LORD, and to do it and to teach his statutes and rules in Israel" (Ezra 7:10). The order matters. He studied the Word, then obeyed it, and only then taught it.</p>
+            <p>His faith showed on the road. Having told the king that God's hand was on those who sought Him, Ezra "was ashamed to ask the king for a band of soldiers," so the company fasted and prayed for a safe journey, "and he listened to our entreaty" (Ezra 8:22-23). In Jerusalem Ezra found that many, including leaders, had married into the surrounding peoples and taken up their ways, the same compromise that had led to idolatry before the exile. He tore his garments and prayed, "O my God, I am ashamed and blush to lift my face to you" (Ezra 9:6), confessing the people's sin as his own. The people responded with deep and costly repentance.</p>
+            <h3>Lessons</h3>
+            <p>Ezra is a model for anyone who handles God's Word: let it shape your heart and your life before you try to shape others with it. His prayer also shows the right response to sin among God's people. He did not stand above them pointing fingers. He grieved, identified with them, and brought them to God.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'BsPSwuSxN1I')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="BsPSwuSxN1I"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Ezra 7-10 | Becoming Faithful to God Alone | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Ezra 7:10')">Ezra 7:10</span> — Ezra had set his heart to study the Law of the LORD, and to do it and to teach his statutes and rules in Israel.</li>
+                <li><span class="verse-ref" onclick="showVerse('Ezra 8:22-23')">Ezra 8:22-23</span> — "The hand of our God is for good on all who seek him." So we fasted and implored our God for this, and he listened to our entreaty.</li>
+                <li><span class="verse-ref" onclick="showVerse('Ezra 9:6')">Ezra 9:6</span> — "O my God, I am ashamed and blush to lift my face to you, my God, for our iniquities have risen higher than our heads."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="nehemiahs-prayer">
+            <span class="section-kicker">Nehemiah 1:1-2:8</span>
+            <h2>Nehemiah's Prayer</h2>
+            <p>Nehemiah was cupbearer to Artaxerxes in Susa, a trusted servant close to the king. In 445 BC news reached him that Jerusalem's wall was broken down and its gates burned, and the survivors were "in great trouble and shame." His response was prayer: "I sat down and wept and mourned for days, and I continued fasting and praying before the God of heaven" (Nehemiah 1:4). He worshiped God as "the great and awesome God who keeps covenant and steadfast love," confessed the people's sins, including his own family's ("Even I and my father's house have sinned," 1:6), and pleaded God's promise to gather His scattered people when they returned to Him (1:8-9).</p>
+            <p>He prayed for about four months before the opening came. When the king noticed his sad face and asked, "What are you requesting?" Nehemiah writes, "So I prayed to the God of heaven. And I said to the king..." (Nehemiah 2:4-5). Long, patient prayer had prepared him for a split-second arrow prayer in the moment that mattered. The king granted his request, with letters and timber for the work, "for the good hand of my God was upon me" (2:8).</p>
+            <p>Nehemiah teaches us to carry burdens to God before we try to carry them ourselves, to build our requests on God's character and promises, and to keep praying in the middle of ordinary conversations. For more great prayers of Scripture, see <a href="prayers-in-the-bible.html" style="color:var(--accent-link);">Prayers in the Bible</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'QmX0qzxciAo')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="QmX0qzxciAo"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Nehemiah 1:1-2:8 | Home with God | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Nehemiah 1:4')">Nehemiah 1:4</span> — I sat down and wept and mourned for days, and I continued fasting and praying before the God of heaven.</li>
+                <li><span class="verse-ref" onclick="showVerse('Nehemiah 1:5-6')">Nehemiah 1:5-6</span> — "O LORD God of heaven, the great and awesome God who keeps covenant and steadfast love... let your ear be attentive."</li>
+                <li><span class="verse-ref" onclick="showVerse('Nehemiah 2:4')">Nehemiah 2:4</span> — Then the king said to me, "What are you requesting?" So I prayed to the God of heaven.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="nehemiah-rebuilds-the-wall">
+            <span class="section-kicker">Nehemiah 2:9-6:19</span>
+            <h2>Nehemiah Rebuilds the Wall</h2>
+            <h3>The Story</h3>
+            <p>Nehemiah arrived in Jerusalem, inspected the ruined walls quietly by night, and then called the people to the task: "You see the trouble we are in, how Jerusalem lies in ruins with its gates burned. Come, let us build the wall of Jerusalem." They answered, "Let us rise up and build" (Nehemiah 2:17-18). Chapter 3 lists the builders section by section: priests, goldsmiths, perfumers, rulers and their daughters, each family repairing the stretch nearest their own house.</p>
+            <p>Opposition came at once, led by Sanballat the Horonite, a leader in Samaria, Tobiah the Ammonite official, and Geshem the Arab. First they mocked ("if a fox goes up on it he will break down their stone wall," 4:3), then they plotted an attack. Nehemiah prayed and posted guards: "Do not be afraid of them. Remember the Lord, who is great and awesome, and fight for your brothers" (4:14). From then on, "each labored on the work with one hand and held his weapon with the other" (4:17). When trouble broke out inside the community, with wealthy Jews charging interest and taking the land of the poor, Nehemiah confronted it and set his own example of generosity (Nehemiah 5). Finally his enemies tried to lure him away and to frighten him with false reports, but he refused: "I am doing a great work and I cannot come down" (6:3).</p>
+            <p>"So the wall was finished on the twenty-fifth day of the month Elul, in fifty-two days," and even the enemies "perceived that this work had been accomplished with the help of our God" (Nehemiah 6:15-16).</p>
+            <h3>Lessons</h3>
+            <p>Nehemiah joined prayer and practical action without setting them against each other: he prayed and set a guard. God's work is shared work, with everyone taking a part, often the part nearest home. And it always draws opposition, from outside mockery, from inside injustice, and from distractions that look reasonable. Faithfulness means staying on the wall God has given us.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'3AqRH-0N8mo')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="3AqRH-0N8mo"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Nehemiah 2:9-4:23 | Safe in His Walls | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'fOcUyTLyUMU')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="fOcUyTLyUMU"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">When Enemies Try To Stop The Work - Nehemiah 4<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'zeMwq8S9iko')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="zeMwq8S9iko"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Discernment and How to Get It - Nehemiah 6:1-4<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Nehemiah 2:17-18')">Nehemiah 2:17-18</span> — "Come, let us build the wall of Jerusalem." And they said, "Let us rise up and build."</li>
+                <li><span class="verse-ref" onclick="showVerse('Nehemiah 4:14')">Nehemiah 4:14</span> — "Do not be afraid of them. Remember the Lord, who is great and awesome."</li>
+                <li><span class="verse-ref" onclick="showVerse('Nehemiah 4:17')">Nehemiah 4:17</span> — Each labored on the work with one hand and held his weapon with the other.</li>
+                <li><span class="verse-ref" onclick="showVerse('Nehemiah 6:3')">Nehemiah 6:3</span> — "I am doing a great work and I cannot come down."</li>
+                <li><span class="verse-ref" onclick="showVerse('Nehemiah 6:15-16')">Nehemiah 6:15-16</span> — The wall was finished in fifty-two days, and they perceived that this work had been accomplished with the help of our God.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="reading-of-the-law">
+            <span class="section-kicker">Nehemiah 8-10</span>
+            <h2>The Reading of the Law and Revival</h2>
+            <h3>The Story</h3>
+            <p>With the wall finished, the people gathered "as one man" in the square before the Water Gate and asked Ezra to bring out the Book of the Law. He read from early morning until midday, standing on a wooden platform, while the Levites helped the crowd follow: "They read from the book, from the Law of God, clearly, and they gave the sense, so that the people understood the reading" (Nehemiah 8:8). As they understood, they wept. But Nehemiah and Ezra told them that this was a holy day for celebrating God's grace: "Do not be grieved, for the joy of the LORD is your strength" (8:10). They kept the Feast of Booths with great rejoicing for the first time in that way since the days of Joshua.</p>
+            <p>Later in the month they gathered again to fast and confess, and the Levites led a long prayer retelling Israel's story, a history of human failure met again and again by God's faithfulness: "But you are a God ready to forgive, gracious and merciful, slow to anger and abounding in steadfast love, and did not forsake them" (9:17). The leaders then signed a covenant to keep God's law, guard the Sabbath, refuse mixed marriages, and support the temple (Nehemiah 10).</p>
+            <h3>Lessons</h3>
+            <p>Real revival begins with the Word of God, read clearly and explained so that people understand it. Conviction of sin is right, but it is not the end; God's Word leads His people from tears to joy, because the joy that comes from God is what gives strength to obey. Honest confession also remembers God's faithfulness more than our failures.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'uMeiY-f5aU0')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="uMeiY-f5aU0"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Nehemiah 8-10 | God's Word Makes Us Holy | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                
+                <div class="yt-facade" onclick="loadYT(this,'Tqud3IQxrVE')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="Tqud3IQxrVE"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">The Spirit and the Word - Nehemiah 8:4-6<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Nehemiah 8:8')">Nehemiah 8:8</span> — They read from the book, from the Law of God, clearly, and they gave the sense, so that the people understood the reading.</li>
+                <li><span class="verse-ref" onclick="showVerse('Nehemiah 8:10')">Nehemiah 8:10</span> — "Do not be grieved, for the joy of the LORD is your strength."</li>
+                <li><span class="verse-ref" onclick="showVerse('Nehemiah 9:17')">Nehemiah 9:17</span> — "You are a God ready to forgive, gracious and merciful, slow to anger and abounding in steadfast love."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="nehemiahs-final-reforms">
+            <span class="section-kicker">Nehemiah 11-13</span>
+            <h2>Nehemiah's Final Reforms</h2>
+            <p>The book does not end on a high note. After the wall was dedicated with two great choirs marching on top of it (Nehemiah 12), Nehemiah returned to Persia for a time. When he came back he found many of the covenant promises already broken. The priest Eliashib had given Tobiah, the old enemy, a room in the temple storerooms. The Levites had not been paid and had gone back to their fields. Merchants were trading in Jerusalem on the Sabbath, and some Jews had again married outside the faith, so that their children could not speak the language of Judah.</p>
+            <p>Nehemiah acted decisively: he threw Tobiah's furniture out of the temple, restored the Levites, shut the city gates on the Sabbath, and confronted the compromise. Four times he prays, "Remember me, O my God" (13:14, 22, 29, 31). The ending is honest. Even after revival, reform, signed covenants and rebuilt walls, the human heart drifts. The people needed more than a restored city and a renewed law. They needed new hearts, which is exactly what the prophets had promised God would one day give.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'DVx1TJ2iLPI')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="DVx1TJ2iLPI"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Nehemiah 11-13 | Living in God's City | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Nehemiah 13:14')">Nehemiah 13:14</span> — "Remember me, O my God, concerning this, and do not wipe out my good deeds that I have done for the house of my God."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="malachi-and-the-silent-years">
+            <span class="section-kicker">Malachi; c. 430 BC to the birth of Christ</span>
+            <h2>Malachi and the Silent Years</h2>
+            <p>Malachi, probably preaching around Nehemiah's time, is the last voice of Old Testament prophecy. His hearers had a temple and a walled city, but their faith had gone tired and cynical. They offered blemished animals, kept back their tithes, divorced their wives, and asked, "Where is the God of justice?" Malachi answered their complaints one by one, beginning with God's love: "I have loved you," says the LORD (Malachi 1:2).</p>
+            <p>He also pointed ahead. "Behold, I send my messenger, and he will prepare the way before me. And the Lord whom you seek will suddenly come to his temple" (Malachi 3:1). For those who feared God, "the sun of righteousness shall rise with healing in its wings" (4:2). The Old Testament ends with a promise: "Behold, I will send you Elijah the prophet before the great and awesome day of the LORD comes" (4:5). Then about four hundred years passed with no new prophetic word. During those years Persia gave way to Greece, the Maccabees revolted, and Rome took control. The promise waited until an angel told Zechariah the priest that his son John would go before the Lord "in the spirit and power of Elijah" (Luke 1:17). See <a href="the-prophets.html#malachi" style="color:var(--accent-link);">Malachi</a> in The Prophets.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'HPGShWZ4Jvk')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="HPGShWZ4Jvk"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Book of Malachi Summary: A Complete Animated Overview<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'GliKfPlkTgo')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="GliKfPlkTgo"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Malachi 2:17-4:6 | The Sun of Justice | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Malachi 3:1')">Malachi 3:1</span> — "Behold, I send my messenger, and he will prepare the way before me. And the Lord whom you seek will suddenly come to his temple."</li>
+                <li><span class="verse-ref" onclick="showVerse('Malachi 4:2')">Malachi 4:2</span> — For you who fear my name, the sun of righteousness shall rise with healing in its wings.</li>
+                <li><span class="verse-ref" onclick="showVerse('Malachi 4:5-6')">Malachi 4:5-6</span> — "Behold, I will send you Elijah the prophet before the great and awesome day of the LORD comes."</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 1:16-17')">Luke 1:16-17</span> — He will go before him in the spirit and power of Elijah, to make ready for the Lord a people prepared.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="restoration-in-christ">
+            <span class="section-kicker">The Return Fulfilled</span>
+            <h2>Return and Restoration in Christ</h2>
+            <p>The return from exile was real, but it was only partial. The people came home, yet they were still under foreign kings. The temple stood, but there is no record that the glory cloud filled it, as it had filled Solomon's. The city had walls, but hearts still wandered. The prophets had promised far more: a new covenant written on the heart (Jeremiah 31:31-34), a new spirit (Ezekiel 36:26), and a King from David's line. The returnees were living in the first installment of a promise that was still to come.</p>
+            <p>That promise came in Jesus. Zerubbabel, the governor who led the first return, appears in the family line of Christ (Matthew 1:12-13). Haggai's promise that the latter glory of the house would be greater than the former was fulfilled when the Lord Himself came to His temple, as Malachi said He would. Jesus spoke of the temple of His body: "Destroy this temple, and in three days I will raise it up" (John 2:19-21). Through His death and resurrection He brings people home from a deeper exile, the separation from God caused by sin, "so that we might receive adoption as sons" (Galatians 4:4-5).</p>
+            <p>For Christians the story of the return is also a pattern of God's grace. God disciplines, but He does not abandon. He keeps every promise on His timetable. He rebuilds ruins, often from small beginnings. He calls His people back to His Word. And He is bringing all who trust in Christ to a city whose walls will never fall again. For how Jesus fulfills the temple, see <a href="tabernacle-and-temple.html#christ-the-true-temple" style="color:var(--accent-link);">Christ the True Temple</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'o-I0dUFeu8w')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="o-I0dUFeu8w"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">The Desire Of All Nations - Haggai 2:7-8<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('John 2:19-21')">John 2:19-21</span> — "Destroy this temple, and in three days I will raise it up." But he was speaking about the temple of his body.</li>
+                <li><span class="verse-ref" onclick="showVerse('Galatians 4:4-5')">Galatians 4:4-5</span> — When the fullness of time had come, God sent forth his Son... so that we might receive adoption as sons.</li>
+                <li><span class="verse-ref" onclick="showVerse('Haggai 2:9')">Haggai 2:9</span> — "The latter glory of this house shall be greater than the former."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="related-studies">
+            <h2>Related Studies</h2>
+            <p style="margin:0;line-height:1.9;"><a href="the-prophets.html" style="color:var(--accent-link);font-weight:600;">The Prophets</a> &middot; <a href="prayers-in-the-bible.html" style="color:var(--accent-link);font-weight:600;">Prayers in the Bible</a> &middot; <a href="tabernacle-and-temple.html" style="color:var(--accent-link);font-weight:600;">The Tabernacle &amp; Temple</a></p>
+        </div>
+        <footer class="site-links" style="text-align:center;padding:20px 16px;font-size:0.75rem;color:var(--text-faint);line-height:1.8;border-top:1px solid var(--rule-warm);margin-top:32px;">
+            <p><a href="about.html" style="color:var(--text-faint);">How this site is made</a> &middot; <a href="privacy.html" style="color:var(--text-faint);">Privacy</a> &middot; <a href="contact.html?page=return-from-exile" style="color:var(--text-faint);">Contact</a></p>
+        </footer>
+        </main>
+    <script src="site/script.js?v=d1887deb"></script>
+    <script src="site/i18n.js?v=644dc605"></script>
+    <script src="site/search.js?v=f2726bdb"></script>
+    <script>
+        function loadYT(el,id){el.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen style="width:100%;height:100%;position:absolute;top:0;left:0;border-radius:10px;"></iframe>';el.style.position='relative';}
+    </script>
+    <div class="verse-popup-overlay" id="verseOverlay" onclick="closeVerse()"></div>
+    <div class="verse-popup" id="versePopup">
+        <button class="popup-close" onclick="closeVerse()">&times;</button>
+        <div class="popup-ref" id="popupRef"></div>
+        <div class="popup-text" id="popupText"></div>
+    </div>
+    <script>
+    function showVerse(passage) {
+        var overlay = document.getElementById('verseOverlay');
+        var popup = document.getElementById('versePopup');
+        var refEl = document.getElementById('popupRef');
+        var textEl = document.getElementById('popupText');
+        refEl.textContent = passage;
+        textEl.innerHTML = '<span class="popup-loading">Loading verse...</span>';
+        overlay.classList.add('show');
+        popup.classList.add('show');
+        fetch('https://esv-proxy.cloudflare-dust598.workers.dev/?q=' + encodeURIComponent(passage))
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+            if (data.passages && data.passages[0]) {
+                textEl.innerHTML = data.passages[0];
+            } else {
+                textEl.innerHTML = '<em>Could not load this passage.</em>';
+            }
+        })
+        .catch(function() {
+            textEl.innerHTML = '<em>Unable to fetch verse. Try again later.</em>';
+        });
+    }
+    function closeVerse() {
+        document.getElementById('verseOverlay').classList.remove('show');
+        document.getElementById('versePopup').classList.remove('show');
+    }
+    </script>
+</body>
+</html>
