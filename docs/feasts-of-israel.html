@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="site/apple-touch-icon.png"><meta name="theme-color" content="#8a5a1f">
+    <title>Feasts of Israel — Bible Study</title>
+    <!-- seo -->
+    <meta name="description" content="The feasts of Israel: the Sabbath, Passover, Unleavened Bread, Firstfruits, Pentecost, Trumpets, the Day of Atonement and Booths, plus Purim and Hanukkah, and how each points to Christ.">
+    <link rel="canonical" href="https://bible.nrc.macdwellings.com/feasts-of-israel.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bible Study">
+    <meta property="og:title" content="Feasts of Israel — Bible Study">
+    <meta property="og:description" content="The feasts of Israel: the Sabbath, Passover, Unleavened Bread, Firstfruits, Pentecost, Trumpets, the Day of Atonement and Booths, plus Purim and Hanukkah, and how each points to Christ.">
+    <meta property="og:url" content="https://bible.nrc.macdwellings.com/feasts-of-israel.html">
+    <meta property="og:image" content="https://bible.nrc.macdwellings.com/site/share/feasts-of-israel.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- /seo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site/style.css?v=fe7cadbc">
+    <style>
+        .topic-hero { position: relative; overflow: hidden; border: none; border-radius: var(--radius-lg); padding: 48px 36px; text-align: center; margin-bottom: 24px; box-shadow: var(--shadow-sm); }
+        .topic-hero h1 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 2.2rem; color: #fff; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); margin-bottom: 8px; }
+        .topic-hero .subtitle { font-family: 'Inter', sans-serif; font-size: 0.9rem; font-weight: 600; color: var(--banner-gold); letter-spacing: 1.4px; text-transform: uppercase; }
+
+        .back-link { display: inline-block; margin-bottom: 20px; font-size: 0.88rem; color: #8a5a1f; text-decoration: none; font-weight: 600; transition: color 0.2s; }
+        .back-link:hover { color: #5e3d12; }
+        .back-link i { margin-right: 6px; }
+
+        .jump-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 6px; margin-bottom: 24px; }
+        .jump-card { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 8px; padding: 8px 10px; text-align: center; font-size: 0.76rem; font-weight: 600; color: #8a5a1f; text-decoration: none; transition: background 0.15s, transform 0.15s; }
+        .jump-card:hover { background: var(--bg-tint); transform: translateY(-1px); }
+
+        .section-block { background: var(--bg-card, #fff); border: 1px solid var(--border-light, var(--border-light)); border-radius: 12px; padding: 28px 32px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); margin-bottom: 24px; scroll-margin-top: 76px; }
+        .section-block h2 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 1.35rem; color: #8a5a1f; margin-bottom: 4px; }
+        .section-block .section-kicker { display: block; font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: var(--text-faint); margin-bottom: 6px; }
+        .section-block h3 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.95rem; color: #8a5a1f; margin: 20px 0 12px; }
+        .section-block h4 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.88rem; color: #8a5a1f; margin: 18px 0 10px; }
+        .section-block p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 14px; }
+        .section-block p:last-child { margin-bottom: 0; }
+
+        .verse-list { list-style: none; padding: 0; margin: 0; }
+        .verse-list li { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border-light); }
+        .verse-list li:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+        .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-bottom: 20px; }
+        .video-grid:last-child { margin-bottom: 0; }
+
+        .verse-ref { color: #8a5a1f; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; font-weight: 600; }
+        .verse-ref:hover { color: #5e3d12; }
+        .verse-popup-overlay { display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.4); z-index:9998; }
+        .verse-popup-overlay.show { display:block; }
+        .verse-popup { display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:var(--bg-card); border-radius:12px; padding:24px 28px; max-width:500px; width:90%; max-height:70vh; overflow-y:auto; box-shadow:0 16px 48px rgba(0,0,0,0.2); z-index:9999; }
+        .verse-popup.show { display:block; }
+        .verse-popup .popup-ref { font-family:'Poppins','Inter',sans-serif; font-size:1rem; color:#8a5a1f; margin-bottom:12px; font-weight:700; }
+        .verse-popup .popup-text { font-family:'Merriweather',serif; font-size:0.92rem; line-height:1.9; color:var(--ink-deep); }
+        .verse-popup .popup-close { position:absolute; top:12px; right:16px; background:none; border:none; font-size:1.3rem; cursor:pointer; color:var(--text-faint); }
+        .verse-popup .popup-loading { font-size:0.85rem; color:var(--text-faint); font-style:italic; }
+
+        @media (max-width: 768px) { .topic-hero h1 { font-size: 1.6rem; } .topic-hero { padding: 28px 16px; } .section-block { padding: 20px 16px; } .video-grid { grid-template-columns: 1fr; } }
+        /* lighter accent so headings and links stay readable on the dark theme */
+        @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .back-link, :root:not([data-theme="light"]) .jump-card, :root:not([data-theme="light"]) .section-block h2, :root:not([data-theme="light"]) .section-block h3, :root:not([data-theme="light"]) .section-block h4, :root:not([data-theme="light"]) .verse-ref, :root:not([data-theme="light"]) .verse-popup .popup-ref { color: #e0b77a; } }
+        :root[data-theme="dark"] .back-link, :root[data-theme="dark"] .jump-card, :root[data-theme="dark"] .section-block h2, :root[data-theme="dark"] .section-block h3, :root[data-theme="dark"] .section-block h4, :root[data-theme="dark"] .verse-ref, :root[data-theme="dark"] .verse-popup .popup-ref { color: #e0b77a; }
+
+    </style>
+</head>
+<body>
+    <main class="main-content" style="margin-left:auto; margin-right:auto; max-width:1100px; margin-top:0;">
+
+        <div class="topic-hero">
+            <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 46C20 53 36 51 45 39C51 31 53 22 51 11"/><path d="M17 40C25 44 35 42 41 34C46 27 47 19 46 12"/><path d="M10 46L17 40"/><path d="M51 11L46 12"/><path d="M24 45L27 39"/><path d="M33 43L34 37"/><path d="M20 9A8 8 0 1 0 29 21A6.5 6.5 0 0 1 20 9Z"/><path d="M10 56H54"/></svg></div>
+            <p class="subtitle">Topical Study</p>
+            <h1>Feasts of Israel</h1>
+        </div>
+
+        <a href="topical-studies.html" class="back-link"><i class="fas fa-arrow-left"></i>All Subjects</a>
+
+        <nav class="jump-grid">
+            <a href="#overview" class="jump-card">Overview</a>
+            <a href="#sabbath" class="jump-card">Sabbath</a>
+            <a href="#passover" class="jump-card">Passover</a>
+            <a href="#unleavened-bread" class="jump-card">Unleavened Bread</a>
+            <a href="#firstfruits" class="jump-card">Firstfruits</a>
+            <a href="#pentecost" class="jump-card">Pentecost</a>
+            <a href="#trumpets" class="jump-card">Trumpets</a>
+            <a href="#day-of-atonement" class="jump-card">Day of Atonement</a>
+            <a href="#booths" class="jump-card">Booths</a>
+            <a href="#purim" class="jump-card">Purim</a>
+            <a href="#hanukkah" class="jump-card">Hanukkah</a>
+        </nav>
+
+        <div class="section-block" id="overview">
+            <span class="section-kicker">The Foundation</span>
+            <h2>The LORD's Appointed Times</h2>
+            <h3>What the Feasts Were</h3>
+            <p>Israel's year was built around a calendar God Himself gave. Leviticus 23 opens, "These are the appointed feasts of the LORD that you shall proclaim as holy convocations; they are my appointed feasts" (Leviticus 23:2). The word translated "appointed feasts" (<em>moedim</em>) means set times or appointments: fixed meetings between God and His people. Not every one of them was a party. The Day of Atonement was a solemn fast. But each was holy time, set apart from ordinary work so that Israel would stop, gather, remember what God had done and look forward to what He had promised.</p>
+            <p>Leviticus 23 lists the weekly Sabbath first, then seven yearly feasts in the order they fall. Four come in the spring: Passover, Unleavened Bread, Firstfruits and the Feast of Weeks (later called Pentecost). Three come in the autumn, in the seventh month: Trumpets, the Day of Atonement and Booths (Tabernacles). The calendar followed the farming year, from the first barley in spring to the final ingathering of fruit and grapes in the fall, so every harvest was a reminder that the land and its crops were the LORD's gift. Three of the feasts were pilgrim festivals: "Three times a year all your males shall appear before the LORD your God at the place that he will choose: at the Feast of Unleavened Bread, at the Feast of Weeks, and at the Feast of Booths" (Deuteronomy 16:16).</p>
+            <h3>Shadows of Christ</h3>
+            <p>The New Testament reads these feasts as more than history lessons. Paul tells the Colossians not to let anyone judge them "with regard to a festival or a new moon or a Sabbath. These are a shadow of the things to come, but the substance belongs to Christ" (Colossians 2:16-17), and Hebrews says the law has "but a shadow of the good things to come" (Hebrews 10:1). A shadow is real, but it is not the thing itself. It has the outline of the body that casts it. David Guzik and many others have noted how the spring feasts line up with Jesus' first coming: He died at Passover, lay in the tomb during Unleavened Bread, rose on the day of Firstfruits and poured out the Spirit at Pentecost. Many interpreters see the autumn feasts as pointing ahead to what is still to come: the trumpet of His return, the final cleansing of His people, and God dwelling with them forever.</p>
+            <p>Some of those connections are stated plainly in Scripture (Christ "our Passover lamb," Christ "the firstfruits," Christ as the High Priest of the Day of Atonement). Others are reasonable inferences, and it is wise to hold them a little more loosely. Two later celebrations are also included here because the Bible mentions them: Purim, set up in the book of Esther, and Hanukkah, the Feast of Dedication that Jesus attended in John 10. Neither was commanded through Moses. Christians are not required to keep any of these feasts (Romans 14:5-6; Colossians 2:16), but studying them shows how carefully God prepared the world for His Son. For other Old Testament pictures of Jesus, see <a href="types-of-christ.html" style="color:var(--accent-link);">Types of Christ</a>; for the covenant these feasts belonged to, see <a href="covenants.html" style="color:var(--accent-link);">Covenants</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'uIjAIVlUJXo')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/uIjAIVlUJXo/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">How Each Biblical Feast Points To Jesus – Leviticus Chapter 23<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'LPq1A-P6LOk')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/LPq1A-P6LOk/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Leviticus 23-24 | Holy Time | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'bENwXZplHks')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/bENwXZplHks/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Exodus 23:14-17 - The Law and the Feasts<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'yXistMzcXFM')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/yXistMzcXFM/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Numbers 28-30 | Holy Time | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Leviticus 23:2')">Leviticus 23:2</span> — "These are the appointed feasts of the LORD that you shall proclaim as holy convocations; they are my appointed feasts."</li>
+                <li><span class="verse-ref" onclick="showVerse('Deuteronomy 16:16')">Deuteronomy 16:16</span> — Three times a year all Israel's men were to appear before the LORD: at Unleavened Bread, Weeks and Booths.</li>
+                <li><span class="verse-ref" onclick="showVerse('Colossians 2:16-17')">Colossians 2:16-17</span> — Festivals, new moons and Sabbaths "are a shadow of the things to come, but the substance belongs to Christ."</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 10:1')">Hebrews 10:1</span> — The law has but a shadow of the good things to come instead of the true form of these realities.</li>
+            </ul>
+        </div>
+        <div class="section-block" id="sabbath">
+            <span class="section-kicker">Weekly — Leviticus 23:3</span>
+            <h2>The Sabbath</h2>
+            <h3>In Scripture</h3>
+            <p>Before any yearly feast, Leviticus 23 names the weekly Sabbath: "Six days shall work be done, but on the seventh day is a Sabbath of solemn rest, a holy convocation" (Leviticus 23:3). Its roots go back to creation, when God "rested on the seventh day from all his work that he had done. So God blessed the seventh day and made it holy" (Genesis 2:2-3). God did not rest because He was tired. He rested as a king rests on his throne when his work is finished, and He invited His people to share that rest.</p>
+            <p>The fourth commandment grounds the Sabbath in creation (Exodus 20:8-11). When Moses repeats it in Deuteronomy, he grounds it in redemption as well: "You shall remember that you were a slave in the land of Egypt, and the LORD your God brought you out from there" (Deuteronomy 5:15). Slaves never get a day off. A free people does. The Sabbath was a weekly reminder that Israel's life did not depend on endless labor but on God's provision, and it extended rest to servants, foreigners and even animals. It was also the sign of the covenant between the LORD and Israel (Exodus 31:13-17). By Jesus' day the religious leaders had surrounded it with so many rules that it had become a burden instead of a gift.</p>
+            <h3>Fulfilled in Christ</h3>
+            <p>Jesus deliberately healed on the Sabbath and declared, "The Sabbath was made for man, not man for the Sabbath. So the Son of Man is lord even of the Sabbath" (Mark 2:27-28). He offered what the Sabbath pictured: "Come to me, all who labor and are heavy laden, and I will give you rest" (Matthew 11:28). Hebrews 4 explains that the rest Israel entered under Joshua was not the final one: "there remains a Sabbath rest for the people of God, for whoever has entered God's rest has also rested from his works as God did from his" (Hebrews 4:9-10). In Christ we stop working to earn our standing with God and rest in His finished work.</p>
+            <p>The early church gathered on the first day of the week, the day of the resurrection (Acts 20:7; 1 Corinthians 16:2), which John calls "the Lord's day" (Revelation 1:10). Faithful Christians differ on how the Sabbath command carries over. Some see the Lord's Day as the Christian Sabbath; others see the Sabbath as fulfilled in Christ, with a weekly day of rest and worship kept as wisdom rather than law. Paul's counsel applies either way: "Each one should be fully convinced in his own mind" (Romans 14:5). What no believer should lose is the gift itself: a regular, unhurried rhythm of rest, worship and trust.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'wj69iufhzhw')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/wj69iufhzhw/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">How is Jesus our Sabbath Rest? | GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'WFqKuspv_1E')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/WFqKuspv_1E/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Jesus Gives Rest - Hebrews 4:1-10<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'wh7uaLlxT5I')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/wh7uaLlxT5I/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Matthew 12 | Jesus and the Sabbath | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Genesis 2:2-3')">Genesis 2:2-3</span> — God rested on the seventh day from all His work, and blessed the seventh day and made it holy.</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 20:8')">Exodus 20:8</span> — "Remember the Sabbath day, to keep it holy."</li>
+                <li><span class="verse-ref" onclick="showVerse('Deuteronomy 5:15')">Deuteronomy 5:15</span> — Remember that you were a slave in Egypt and the LORD brought you out; therefore keep the Sabbath.</li>
+                <li><span class="verse-ref" onclick="showVerse('Mark 2:27-28')">Mark 2:27-28</span> — "The Sabbath was made for man, not man for the Sabbath. So the Son of Man is lord even of the Sabbath."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 11:28')">Matthew 11:28</span> — "Come to me, all who labor and are heavy laden, and I will give you rest."</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 4:9-10')">Hebrews 4:9-10</span> — There remains a Sabbath rest for the people of God.</li>
+            </ul>
+        </div>
+        <div class="section-block" id="passover">
+            <span class="section-kicker">Spring Feast — Nisan 14 — Leviticus 23:5</span>
+            <h2>Passover</h2>
+            <h3>In Scripture</h3>
+            <p>Passover remembered the night God brought Israel out of Egypt. Each household chose a male lamb a year old and without blemish, killed it at twilight on the fourteenth day of the first month, put its blood on the doorposts and lintel, and ate it roasted with unleavened bread and bitter herbs, dressed to travel (Exodus 12:1-11). That night the LORD struck the firstborn of Egypt, but He made a promise to every house under the blood: "when I see the blood, I will pass over you, and no plague will befall you to destroy you" (Exodus 12:13). Not one bone of the lamb was to be broken (Exodus 12:46).</p>
+            <p>Passover was meant to be taught. When children asked, "What do you mean by this service?" parents were to answer, "It is the sacrifice of the LORD's Passover, for he passed over the houses of the people of Israel in Egypt" (Exodus 12:26-27). It was the birthday of the nation and the defining picture of redemption in the Old Testament: rescue from judgment and slavery through the blood of a substitute. Faithful kings like Hezekiah and Josiah led great Passover celebrations when they called the nation back to God (2 Chronicles 30; 35).</p>
+            <h3>Fulfilled in Christ</h3>
+            <p>John the Baptist introduced Jesus as "the Lamb of God, who takes away the sin of the world!" (John 1:29). Jesus chose Passover as the time of His death. At the Passover meal with His disciples He said, "I have earnestly desired to eat this Passover with you before I suffer," then took the bread and the cup and gave them new meaning: "This is my body, which is given for you... This cup that is poured out for you is the new covenant in my blood" (Luke 22:15-20). The Lord's Supper grows directly out of the Passover table.</p>
+            <p>John notes that the soldiers did not break Jesus' legs on the cross, "that the Scripture might be fulfilled: 'Not one of his bones will be broken'" (John 19:36), and Paul says it outright: "Christ, our Passover lamb, has been sacrificed" (1 Corinthians 5:7). As the lamb's blood sheltered every house that trusted God's word, Christ's blood shelters everyone who trusts in Him from the judgment their sins deserve, and sets them free to belong to God. For more on this picture, see <a href="types-of-christ.html#passover-lamb" style="color:var(--accent-link);">The Passover Lamb</a> in Types of Christ.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'Tp8PlvPm4N0')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/Tp8PlvPm4N0/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Exodus 11-12:36 - I AM Your Passover<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'RLKNy5zuS5g')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/RLKNy5zuS5g/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">When I See The Blood - Exodus 12:13<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'Rtn48HGpNXg')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/Rtn48HGpNXg/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">What is the Passover Lamb? | GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Exodus 12:13')">Exodus 12:13</span> — "When I see the blood, I will pass over you, and no plague will befall you to destroy you."</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 12:26-27')">Exodus 12:26-27</span> — "It is the sacrifice of the LORD's Passover, for he passed over the houses of the people of Israel in Egypt."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 1:29')">John 1:29</span> — "Behold, the Lamb of God, who takes away the sin of the world!"</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 22:19-20')">Luke 22:19-20</span> — "This is my body, which is given for you... This cup that is poured out for you is the new covenant in my blood."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 19:36')">John 19:36</span> — "Not one of his bones will be broken."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 5:7')">1 Corinthians 5:7</span> — "For Christ, our Passover lamb, has been sacrificed."</li>
+            </ul>
+        </div>
+        <div class="section-block" id="unleavened-bread">
+            <span class="section-kicker">Spring Feast — Nisan 15–21 — Leviticus 23:6-8</span>
+            <h2>Unleavened Bread</h2>
+            <h3>In Scripture</h3>
+            <p>The Feast of Unleavened Bread began the day after Passover and ran for seven days, with holy assemblies on the first and seventh (Leviticus 23:6-8). On the first day every family removed leaven from the house, and for a week no one ate anything leavened (Exodus 12:15). It looked back to the night of the exodus, when Israel "baked unleavened cakes of the dough that they had brought out of Egypt, for it was not leavened, because they were thrust out of Egypt and could not wait" (Exodus 12:39). Passover and Unleavened Bread were so closely joined that the whole week came to be called by either name (Luke 22:1).</p>
+            <p>Leaven is a small lump of old, fermented dough that works its way through a whole batch. Throughout Scripture it most often stands for the way sin and false teaching spread. Jesus warned, "Beware of the leaven of the Pharisees and Sadducees" (Matthew 16:6), meaning their teaching (Matthew 16:12), and Paul warned that "a little leaven leavens the whole lump" (1 Corinthians 5:6). The feast taught that a people redeemed by the blood must leave their old life behind.</p>
+            <h3>Fulfilled in Christ</h3>
+            <p>Jesus is the sinless One, the true Bread from heaven: "I am the bread of life; whoever comes to me shall not hunger" (John 6:35). Many teachers note that His body lay in the tomb during this feast, untouched by decay (Acts 2:27, 31). Paul draws the line from Passover to holy living directly: "Cleanse out the old leaven that you may be a new lump, as you really are unleavened. For Christ, our Passover lamb, has been sacrificed. Let us therefore celebrate the festival, not with the old leaven, the leaven of malice and evil, but with the unleavened bread of sincerity and truth" (1 Corinthians 5:7-8).</p>
+            <p>Notice the order. Israel was not told to remove the leaven so that the lamb would be killed for them. The lamb came first, and the cleansing followed. In the same way, believers do not put away sin in order to be saved; they put it away because they have been saved, and because Christ has already made them "unleavened" in God's sight. Paul calls the whole Christian life a festival kept with sincerity and truth.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'0xrrmvkdGAU')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/0xrrmvkdGAU/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Exodus 12:37-13:22 - I AM Your Freedom<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Leviticus 23:6')">Leviticus 23:6</span> — On the fifteenth day of the same month is the Feast of Unleavened Bread; for seven days you shall eat unleavened bread.</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 12:39')">Exodus 12:39</span> — They baked unleavened cakes, because they were thrust out of Egypt and could not wait.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 5:6')">1 Corinthians 5:6</span> — "Do you not know that a little leaven leavens the whole lump?"</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 5:7-8')">1 Corinthians 5:7-8</span> — Celebrate the festival "with the unleavened bread of sincerity and truth."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 6:35')">John 6:35</span> — "I am the bread of life; whoever comes to me shall not hunger."</li>
+            </ul>
+        </div>
+        <div class="section-block" id="firstfruits">
+            <span class="section-kicker">Spring Feast — During Unleavened Bread — Leviticus 23:9-14</span>
+            <h2>Firstfruits</h2>
+            <h3>In Scripture</h3>
+            <p>Once Israel was in the land, the first sheaf of the barley harvest belonged to God: "you shall bring the sheaf of the firstfruits of your harvest to the priest, and he shall wave the sheaf before the LORD, so that you may be accepted. On the day after the Sabbath the priest shall wave it" (Leviticus 23:10-11). No one was to eat from the new crop until that offering had been made (Leviticus 23:14). The first part of the harvest was given to God as a pledge that the whole harvest was His, and as a promise that more was on the way.</p>
+            <p>Jewish interpreters in later times disagreed about which Sabbath "the day after the Sabbath" meant, the weekly Sabbath or the first holy day of Unleavened Bread, so the exact date was debated. Either way, Firstfruits fell within the Passover week, and it began the fifty-day count to the Feast of Weeks.</p>
+            <h3>Fulfilled in Christ</h3>
+            <p>Jesus rose from the dead on the first day of the week, the day after the Sabbath, during the Passover season (Matthew 28:1). Paul uses this feast's own language to explain the resurrection: "But in fact Christ has been raised from the dead, the firstfruits of those who have fallen asleep... But each in his own order: Christ the firstfruits, then at his coming those who belong to Christ" (1 Corinthians 15:20, 23).</p>
+            <p>The point of firstfruits is that more is coming. Jesus' resurrection is not a lone exception but the first sheaf of a great harvest. Because He was raised, everyone who belongs to Him will be raised with a body like His. Believers already have "the firstfruits of the Spirit" as a foretaste while we wait "for adoption as sons, the redemption of our bodies" (Romans 8:23), and James says God brought us forth by the word of truth "that we should be a kind of firstfruits of his creatures" (James 1:18).</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'xSM6wlEybJw')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/xSM6wlEybJw/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Firstfruits of the Resurrection - 1 Corinthians 15:20-23<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Leviticus 23:10-11')">Leviticus 23:10-11</span> — Bring the sheaf of the firstfruits to the priest; on the day after the Sabbath he shall wave it before the LORD.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 15:20')">1 Corinthians 15:20</span> — "Christ has been raised from the dead, the firstfruits of those who have fallen asleep."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 15:23')">1 Corinthians 15:23</span> — "Christ the firstfruits, then at his coming those who belong to Christ."</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 8:23')">Romans 8:23</span> — We who have the firstfruits of the Spirit wait eagerly for the redemption of our bodies.</li>
+            </ul>
+        </div>
+        <div class="section-block" id="pentecost">
+            <span class="section-kicker">Spring Feast — Fifty Days Later — Leviticus 23:15-22</span>
+            <h2>Pentecost (Weeks)</h2>
+            <h3>In Scripture</h3>
+            <p>Israel counted seven full weeks from the day of Firstfruits, "fifty days to the day after the seventh Sabbath," and then presented a new grain offering (Leviticus 23:15-16). That is why it was called the Feast of Weeks (<em>Shavuot</em>), and why Greek-speaking Jews later called it Pentecost, from the word for "fiftieth." It celebrated the wheat harvest. Unusually, the two loaves waved before the LORD were "baked with leaven, as firstfruits to the LORD" (Leviticus 23:17). The same passage reminded farmers not to reap to the edges of their fields but to leave the gleanings "for the poor and for the sojourner" (Leviticus 23:22), which is the law that let Ruth glean in Boaz's field.</p>
+            <p>Israel arrived at Mount Sinai in the third month after leaving Egypt (Exodus 19:1), roughly the season of this feast, and in later centuries Jewish tradition came to remember Shavuot as the anniversary of the giving of the law. Scripture itself does not make that link, but it is worth knowing for what happened next.</p>
+            <h3>Fulfilled in Christ</h3>
+            <p>Fifty days after Jesus rose, "when the day of Pentecost arrived," the disciples were together in Jerusalem, crowded with pilgrims from every nation, when the Holy Spirit came with the sound of a rushing wind and tongues as of fire, "and they were all filled with the Holy Spirit" (Acts 2:1-4). Peter preached Christ crucified and risen, "and there were added that day about three thousand souls" (Acts 2:41). Many have noticed the contrast with Sinai, where about three thousand fell after the golden calf (Exodus 32:28): the letter kills, but the Spirit gives life (2 Corinthians 3:6).</p>
+            <p>Pentecost was the first great harvest after the firstfruits of the resurrection. Some commentators see the two leavened loaves as a picture of the church: not sinless, yet accepted by God, and eventually made up of Jews and Gentiles together. Whether or not that detail was intended, the larger pattern is clear. The risen Christ poured out His Spirit (Acts 2:33), fulfilling Joel's promise (Joel 2:28-32), and the harvest of the nations began. For more on the Spirit's work, see <a href="gifts-of-the-holy-spirit.html" style="color:var(--accent-link);">Gifts of the Holy Spirit</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'dmnrHiek-_M')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/dmnrHiek-_M/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 1-2 | Pentecost | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'x3qeD8FgtD0')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/x3qeD8FgtD0/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 2:1-4 - All Filled with the Holy Spirit<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Leviticus 23:15-16')">Leviticus 23:15-16</span> — Count seven full weeks, fifty days, then present a new grain offering to the LORD.</li>
+                <li><span class="verse-ref" onclick="showVerse('Leviticus 23:17')">Leviticus 23:17</span> — Two loaves baked with leaven, as firstfruits to the LORD.</li>
+                <li><span class="verse-ref" onclick="showVerse('Leviticus 23:22')">Leviticus 23:22</span> — Leave the edges of the field and the gleanings for the poor and the sojourner.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 2:1-4')">Acts 2:1-4</span> — When the day of Pentecost arrived... they were all filled with the Holy Spirit.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 2:41')">Acts 2:41</span> — "There were added that day about three thousand souls."</li>
+            </ul>
+        </div>
+        <div class="section-block" id="trumpets">
+            <span class="section-kicker">Autumn Feast — Tishri 1 — Leviticus 23:23-25</span>
+            <h2>Trumpets</h2>
+            <h3>In Scripture</h3>
+            <p>The autumn feasts opened on the first day of the seventh month with "a day of solemn rest, a memorial proclaimed with blast of trumpets, a holy convocation" (Leviticus 23:24). Numbers 29:1 calls it a day for blowing trumpets. Trumpets, and especially the ram's horn (<em>shofar</em>), were used throughout Israel's life to gather the people, sound the alarm for battle, announce a king and mark the appointed feasts, as a reminder before God (Numbers 10:1-10). The seventh month was the most sacred of the year, and this blast called Israel to get ready, because ten days later came the Day of Atonement.</p>
+            <p>In later Judaism this day became Rosh Hashanah, the civil New Year, and the ten days that follow it are kept as days of repentance. The Old Testament itself says little more about the feast, and there is no single New Testament passage that explains it. When Ezra read the law to the returned exiles on the first day of the seventh month, the people wept, and they were told, "the joy of the LORD is your strength" (Nehemiah 8:2, 9-10).</p>
+            <h3>Pointing to Christ</h3>
+            <p>The spring feasts were fulfilled at Christ's first coming in the very order Leviticus gives them. Many Bible teachers believe the autumn feasts point to events still ahead, and Trumpets fits naturally with the trumpet that announces His return: "the Lord himself will descend from heaven with a cry of command, with the voice of an archangel, and with the sound of the trumpet of God. And the dead in Christ will rise first" (1 Thessalonians 4:16). Paul speaks of the "last trumpet" at which "the dead will be raised imperishable, and we shall be changed" (1 Corinthians 15:52), and Jesus said He will send His angels "with a loud trumpet call" to gather His elect (Matthew 24:31).</p>
+            <p>This is a connection drawn by inference rather than one Scripture spells out, so it should be held with humility, and it gives no help in setting dates (Matthew 24:36). But the feast's message is plain enough: God's trumpet calls His people to wake up, repent and be ready, because the King is coming.</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Leviticus 23:24')">Leviticus 23:24</span> — A day of solemn rest, a memorial proclaimed with blast of trumpets, a holy convocation.</li>
+                <li><span class="verse-ref" onclick="showVerse('Numbers 10:10')">Numbers 10:10</span> — At your appointed feasts you shall blow the trumpets; they shall be a reminder of you before your God.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Thessalonians 4:16')">1 Thessalonians 4:16</span> — The Lord himself will descend from heaven with the sound of the trumpet of God.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 15:52')">1 Corinthians 15:52</span> — "For the trumpet will sound, and the dead will be raised imperishable, and we shall be changed."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 24:31')">Matthew 24:31</span> — He will send out his angels with a loud trumpet call, and they will gather his elect.</li>
+            </ul>
+        </div>
+        <div class="section-block" id="day-of-atonement">
+            <span class="section-kicker">Autumn Fast — Tishri 10 — Leviticus 16; 23:26-32</span>
+            <h2>Day of Atonement</h2>
+            <h3>In Scripture</h3>
+            <p>The Day of Atonement (<em>Yom Kippur</em>) was the most solemn day of Israel's year. It was a fast, not a feast: the people were to "afflict" themselves, which meant humbling themselves and going without food, and do no work (Leviticus 23:27-28). On this one day only, the high priest entered the Most Holy Place behind the veil, "and he but once a year, and not without taking blood" (Hebrews 9:7). Leviticus 16 describes the ritual in detail. He first offered a bull for his own sins, then took two goats. One was sacrificed as a sin offering and its blood sprinkled on the mercy seat over the ark. Over the other he laid both hands and confessed "all the iniquities of the people of Israel," and that goat was led away into the wilderness, bearing their sins far away (Leviticus 16:21-22).</p>
+            <p>The purpose of the day is summed up in one verse: "For on this day shall atonement be made for you to cleanse you. You shall be clean before the LORD from all your sins" (Leviticus 16:30). Yet it had to be repeated every year, a reminder that the problem of sin had not been finally solved (Hebrews 10:1-4).</p>
+            <h3>Fulfilled in Christ</h3>
+            <p>Hebrews explains this day more fully than any other feast. Jesus is the great High Priest who needed no offering for Himself, and "when Christ appeared as a high priest of the good things that have come, then through the greater and more perfect tent (not made with hands, that is, not of this creation) he entered once for all into the holy places, not by means of the blood of goats and calves but by means of his own blood, thus securing an eternal redemption" (Hebrews 9:11-12). He is both goats in one: the sacrifice whose blood covers our sin before God, and the sin-bearer who carries it away, "as far as the east is from the west" (Psalm 103:12; Isaiah 53:6).</p>
+            <p>When Jesus died, the curtain of the temple was torn in two from top to bottom (Matthew 27:51), and now every believer may "enter the holy places by the blood of Jesus" with confidence (Hebrews 10:19-22). What the high priest did once a year, and could never finish, Christ did once for all and finished. For more, see <a href="types-of-christ.html#scapegoat" style="color:var(--accent-link);">The Scapegoat</a> in Types of Christ.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'4Ej3vWjoglk')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/4Ej3vWjoglk/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">The Day of Atonement Fulfilled In Christ – Leviticus Chapter 16<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'ey2Hnz1qW7c')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/ey2Hnz1qW7c/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Leviticus 16 | The Day of Atonement | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Leviticus 16:21-22')">Leviticus 16:21-22</span> — Aaron confessed over the live goat all the iniquities of Israel, and the goat bore them into the wilderness.</li>
+                <li><span class="verse-ref" onclick="showVerse('Leviticus 16:30')">Leviticus 16:30</span> — "On this day shall atonement be made for you to cleanse you. You shall be clean before the LORD from all your sins."</li>
+                <li><span class="verse-ref" onclick="showVerse('Leviticus 23:27')">Leviticus 23:27</span> — The tenth day of the seventh month is the Day of Atonement; you shall afflict yourselves.</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 9:11-12')">Hebrews 9:11-12</span> — Christ entered once for all into the holy places by means of His own blood, securing an eternal redemption.</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 10:19-20')">Hebrews 10:19-20</span> — We have confidence to enter the holy places by the blood of Jesus, by the new and living way.</li>
+            </ul>
+        </div>
+        <div class="section-block" id="booths">
+            <span class="section-kicker">Autumn Feast — Tishri 15–22 — Leviticus 23:33-43</span>
+            <h2>Booths (Tabernacles)</h2>
+            <h3>In Scripture</h3>
+            <p>Five days after the Day of Atonement came the most joyful week of the year: "On the fifteenth day of this seventh month and for seven days is the Feast of Booths to the LORD" (Leviticus 23:34), followed by a closing assembly on the eighth day. Families built shelters of branches and lived in them for the week, "that your generations may know that I made the people of Israel dwell in booths when I brought them out of the land of Egypt" (Leviticus 23:42-43). It was also the Feast of Ingathering at the end of the harvest, and God commanded joy: "you shall rejoice in your feast," sons and daughters, servants, Levites, foreigners, orphans and widows together (Deuteronomy 16:14-15).</p>
+            <p>Solomon dedicated the temple at this feast (1 Kings 8:2), and after the exile, when Nehemiah's generation rediscovered it in the law, they kept it with "very great rejoicing" (Nehemiah 8:14-17). By Jesus' time two customs had been added: each morning priests poured water from the Pool of Siloam at the altar, and at night great lamps were lit in the temple courts so that, according to later Jewish writings, all Jerusalem glowed. Zechariah foresaw a day when the nations would go up "to worship the King, the LORD of hosts, and to keep the Feast of Booths" (Zechariah 14:16).</p>
+            <h3>Fulfilled in Christ</h3>
+            <p>John's Gospel sets some of Jesus' greatest words at this feast. "On the last day of the feast, the great day, Jesus stood up and cried out, 'If anyone thirsts, let him come to me and drink'" (John 7:37-38), promising rivers of living water, which John explains as the Spirit (John 7:39). Soon after, still in the temple, He said, "I am the light of the world" (John 8:12). Against the backdrop of the water and the lamps, Jesus was claiming to be what the feast celebrated.</p>
+            <p>Booths also remembered God dwelling among His people in the wilderness in the tabernacle. John writes that "the Word became flesh and dwelt among us" (John 1:14), using a word that literally means He pitched His tent among us. The feast's final fulfillment is still ahead, when the great harvest is gathered in and a loud voice says, "Behold, the dwelling place of God is with man. He will dwell with them" (Revelation 21:3). Then no one will need a temporary shelter again.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'1NRfgxfhOO4')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/1NRfgxfhOO4/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">John 7 | Jesus at the Feast of Booths | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Leviticus 23:42-43')">Leviticus 23:42-43</span> — Dwell in booths for seven days, that your generations may know I made Israel dwell in booths.</li>
+                <li><span class="verse-ref" onclick="showVerse('Deuteronomy 16:14-15')">Deuteronomy 16:14-15</span> — You shall rejoice in your feast... you will be altogether joyful.</li>
+                <li><span class="verse-ref" onclick="showVerse('John 7:37-38')">John 7:37-38</span> — "If anyone thirsts, let him come to me and drink."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 1:14')">John 1:14</span> — "The Word became flesh and dwelt among us."</li>
+                <li><span class="verse-ref" onclick="showVerse('Zechariah 14:16')">Zechariah 14:16</span> — The nations shall go up year after year to worship the King and to keep the Feast of Booths.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 21:3')">Revelation 21:3</span> — "Behold, the dwelling place of God is with man. He will dwell with them."</li>
+            </ul>
+        </div>
+        <div class="section-block" id="purim">
+            <span class="section-kicker">Later Feast — Adar 14–15 — Esther 9</span>
+            <h2>Purim</h2>
+            <h3>In Scripture</h3>
+            <p>Purim was not given through Moses. It began in Persia in the fifth century BC and is recorded in the book of Esther. Haman, the king's chief official, plotted to destroy every Jew in the empire and cast lots, called <em>pur</em>, to choose the day (Esther 3:7). Mordecai urged Queen Esther to plead for her people, "And who knows whether you have not come to the kingdom for such a time as this?" (Esther 4:14). She risked her life by going to the king uninvited, Haman's plot was exposed, and on the very day set for their destruction the tables were turned and the Jews defended themselves against their enemies (Esther 9:1).</p>
+            <p>Mordecai then wrote to the Jews of every province, telling them to keep the fourteenth and fifteenth of Adar each year "as the days on which the Jews got relief from their enemies, and as the month that had been turned for them from sorrow into gladness and from mourning into a holiday," with feasting, gifts of food to one another and gifts to the poor (Esther 9:20-22). "Therefore they called these days Purim, after the term Pur" (Esther 9:26). To this day the book of Esther is read aloud at Purim.</p>
+            <h3>Pointing to Christ</h3>
+            <p>Purim is not presented in Scripture as a prophecy or a type with a stated fulfillment, and it is better not to force one. What it does show is God's hidden providence. His name never appears in Esther, yet every "coincidence" in the story, from a sleepless king to a well-timed banquet, served to preserve the people through whom the Messiah would come. Had Haman succeeded, there would have been no Bethlehem.</p>
+            <p>The story also echoes the gospel. A people under a sentence of death were saved because one of their own went before the king at the risk of her life to plead for them. Esther was willing to perish (Esther 4:16); Jesus actually did, and now lives to intercede for us (Hebrews 7:25). And the great reversal of Purim, sorrow turned to gladness and the enemy's plan turned back on himself, is a small picture of the cross, where the worst that evil could do became the means of our rescue.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'DzeglzamkNw')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/DzeglzamkNw/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Esther 8-10 | A Morally Ambiguous Ending | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'rdNS9Pqd1Zc')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/rdNS9Pqd1Zc/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Esther 9 Summary: 5 Minute Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">2BeLikeChrist</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Esther 3:7')">Esther 3:7</span> — They cast Pur (that is, they cast lots) before Haman, day after day and month after month.</li>
+                <li><span class="verse-ref" onclick="showVerse('Esther 4:14')">Esther 4:14</span> — "And who knows whether you have not come to the kingdom for such a time as this?"</li>
+                <li><span class="verse-ref" onclick="showVerse('Esther 9:22')">Esther 9:22</span> — The month was turned for them from sorrow into gladness and from mourning into a holiday.</li>
+                <li><span class="verse-ref" onclick="showVerse('Esther 9:26-28')">Esther 9:26-28</span> — They called these days Purim, and resolved they should be remembered in every generation.</li>
+            </ul>
+        </div>
+        <div class="section-block" id="hanukkah">
+            <span class="section-kicker">Later Feast — Kislev 25 — John 10:22</span>
+            <h2>Hanukkah (Dedication)</h2>
+            <h3>History</h3>
+            <p>Hanukkah, meaning "dedication," also was not commanded through Moses. It arose in the period between the Old and New Testaments. In 167 BC the Syrian Greek king Antiochus IV Epiphanes outlawed Jewish worship, stopped the daily sacrifices and defiled the temple in Jerusalem with pagan sacrifice. Daniel had foretold a ruler whose forces would "profane the temple and fortress, and shall take away the regular burnt offering," but added, "the people who know their God shall stand firm and take action" (Daniel 11:31-32), and conservative interpreters widely see Antiochus there. A revolt led by the Maccabee family recaptured Jerusalem, and in December 164 BC the temple was cleansed and rededicated with an eight-day celebration, as recorded in 1 Maccabees 4. The familiar story of a single day's oil burning for eight days comes from much later rabbinic tradition, not from the earliest accounts.</p>
+            <p>The New Testament mentions the feast once: "At that time the Feast of Dedication took place at Jerusalem. It was winter, and Jesus was walking in the temple, in the colonnade of Solomon" (John 10:22-23). Its inclusion in the Gospel shows that Jesus went up to Jerusalem for it, though nothing in the passage commands Christians to keep it.</p>
+            <h3>Pointing to Christ</h3>
+            <p>John places one of Jesus' clearest claims at this feast. While the crowds remembered the dedication of a temple once defiled, Jesus spoke of Himself as the one "whom the Father consecrated and sent into the world" (John 10:36), using the same idea of being set apart, and declared, "I and the Father are one" (John 10:30). The temple the Maccabees cleansed would be destroyed again in AD 70, but Jesus had already said, "Destroy this temple, and in three days I will raise it up," speaking "about the temple of his body" (John 2:19-21).</p>
+            <p>Hanukkah remembers faithful people who refused to bow to idols at the cost of their lives, and a God who preserved His people and His worship. Its deepest fulfillment is in Jesus, the true Temple, where God and people meet, wholly dedicated to the Father and never defiled. Through Him believers themselves become God's temple (1 Corinthians 3:16), set apart for His glory.</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Daniel 11:31-32')">Daniel 11:31-32</span> — Forces shall profane the temple and take away the regular burnt offering, but the people who know their God shall stand firm.</li>
+                <li><span class="verse-ref" onclick="showVerse('John 10:22-23')">John 10:22-23</span> — "At that time the Feast of Dedication took place at Jerusalem. It was winter."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 10:36')">John 10:36</span> — Him "whom the Father consecrated and sent into the world."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 2:19-21')">John 2:19-21</span> — "Destroy this temple, and in three days I will raise it up." He was speaking about the temple of his body.</li>
+            </ul>
+        </div>
+
+        <footer class="site-links" style="text-align:center;padding:20px 16px;font-size:0.75rem;color:var(--text-faint);line-height:1.8;border-top:1px solid var(--rule-warm);margin-top:32px;">
+            <p><a href="about.html" style="color:var(--text-faint);">How this site is made</a> &middot; <a href="privacy.html" style="color:var(--text-faint);">Privacy</a> &middot; <a href="contact.html?page=feasts-of-israel" style="color:var(--text-faint);">Contact</a></p>
+        </footer>
+        </main>
+    <script src="site/script.js?v=674ddbcc"></script>
+    <script src="site/i18n.js?v=644dc605"></script>
+    <script src="site/search.js?v=f2726bdb"></script>
+    <script>
+        function loadYT(el,id){el.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen style="width:100%;height:100%;position:absolute;top:0;left:0;border-radius:10px;"></iframe>';el.style.position='relative';}
+    </script>
+    <div class="verse-popup-overlay" id="verseOverlay" onclick="closeVerse()"></div>
+    <div class="verse-popup" id="versePopup">
+        <button class="popup-close" onclick="closeVerse()">&times;</button>
+        <div class="popup-ref" id="popupRef"></div>
+        <div class="popup-text" id="popupText"></div>
+    </div>
+    <script>
+    function showVerse(passage) {
+        var overlay = document.getElementById('verseOverlay');
+        var popup = document.getElementById('versePopup');
+        var refEl = document.getElementById('popupRef');
+        var textEl = document.getElementById('popupText');
+        refEl.textContent = passage;
+        textEl.innerHTML = '<span class="popup-loading">Loading verse...</span>';
+        overlay.classList.add('show');
+        popup.classList.add('show');
+        fetch('https://esv-proxy.cloudflare-dust598.workers.dev/?q=' + encodeURIComponent(passage))
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+            if (data.passages && data.passages[0]) {
+                textEl.innerHTML = data.passages[0];
+            } else {
+                textEl.innerHTML = '<em>Could not load this passage.</em>';
+            }
+        })
+        .catch(function() {
+            textEl.innerHTML = '<em>Unable to fetch verse. Try again later.</em>';
+        });
+    }
+    function closeVerse() {
+        document.getElementById('verseOverlay').classList.remove('show');
+        document.getElementById('versePopup').classList.remove('show');
+    }
+    </script>
+</body>
+</html>
