@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="site/apple-touch-icon.png"><meta name="theme-color" content="#2a5a78">
+    <title>The Church &amp; Its Ordinances — Bible Study</title>
+    <!-- seo -->
+    <meta name="description" content="What the Bible teaches about the church: the body and bride of Christ, the household and temple of God, elders and deacons, gathering and discipline, baptism and the Lord&#x27;s Supper, and the mission Christ gave His people.">
+    <link rel="canonical" href="https://bible.nrc.macdwellings.com/the-church.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bible Study">
+    <meta property="og:title" content="The Church &amp; Its Ordinances — Bible Study">
+    <meta property="og:description" content="What the Bible teaches about the church: the body and bride of Christ, the household and temple of God, elders and deacons, gathering and discipline, baptism and the Lord&#x27;s Supper, and the mission Christ gave His people.">
+    <meta property="og:url" content="https://bible.nrc.macdwellings.com/the-church.html">
+    <meta property="og:image" content="https://bible.nrc.macdwellings.com/site/share/the-church.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- /seo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site/style.css?v=fe7cadbc">
+    <style>
+        .topic-hero { position: relative; overflow: hidden; border: none; border-radius: var(--radius-lg); padding: 48px 36px; text-align: center; margin-bottom: 24px; box-shadow: var(--shadow-sm); }
+        .topic-hero h1 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 2.2rem; color: #fff; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); margin-bottom: 8px; }
+        .topic-hero .subtitle { font-family: 'Inter', sans-serif; font-size: 0.9rem; font-weight: 600; color: var(--banner-gold); letter-spacing: 1.4px; text-transform: uppercase; }
+
+        .back-link { display: inline-block; margin-bottom: 20px; font-size: 0.88rem; color: #2a5a78; text-decoration: none; font-weight: 600; transition: color 0.2s; }
+        .back-link:hover { color: #1c3e54; }
+        .back-link i { margin-right: 6px; }
+
+        .jump-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 6px; margin-bottom: 24px; }
+        .jump-card { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 8px; padding: 8px 10px; text-align: center; font-size: 0.76rem; font-weight: 600; color: #2a5a78; text-decoration: none; transition: background 0.15s, transform 0.15s; }
+        .jump-card:hover { background: var(--bg-tint); transform: translateY(-1px); }
+
+        .section-block { background: var(--bg-card, #fff); border: 1px solid var(--border-light, var(--border-light)); border-radius: 12px; padding: 28px 32px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); margin-bottom: 24px; scroll-margin-top: 76px; }
+        .section-block h2 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 1.35rem; color: #2a5a78; margin-bottom: 4px; }
+        .section-block .section-kicker { display: block; font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: var(--text-faint); margin-bottom: 6px; }
+        .section-block h3 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.95rem; color: #2a5a78; margin: 20px 0 12px; }
+        .section-block h4 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.88rem; color: #2a5a78; margin: 18px 0 10px; }
+        .section-block p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 14px; }
+        .section-block p:last-child { margin-bottom: 0; }
+
+        .verse-list { list-style: none; padding: 0; margin: 0; }
+        .verse-list li { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border-light); }
+        .verse-list li:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+        .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-bottom: 20px; }
+        .video-grid:last-child { margin-bottom: 0; }
+
+        .verse-ref { color: #2a5a78; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; font-weight: 600; }
+        .verse-ref:hover { color: #1c3e54; }
+        .verse-popup-overlay { display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.4); z-index:9998; }
+        .verse-popup-overlay.show { display:block; }
+        .verse-popup { display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:var(--bg-card); border-radius:12px; padding:24px 28px; max-width:500px; width:90%; max-height:70vh; overflow-y:auto; box-shadow:0 16px 48px rgba(0,0,0,0.2); z-index:9999; }
+        .verse-popup.show { display:block; }
+        .verse-popup .popup-ref { font-family:'Poppins','Inter',sans-serif; font-size:1rem; color:#2a5a78; margin-bottom:12px; font-weight:700; }
+        .verse-popup .popup-text { font-family:'Merriweather',serif; font-size:0.92rem; line-height:1.9; color:var(--ink-deep); }
+        .verse-popup .popup-close { position:absolute; top:12px; right:16px; background:none; border:none; font-size:1.3rem; cursor:pointer; color:var(--text-faint); }
+        .verse-popup .popup-loading { font-size:0.85rem; color:var(--text-faint); font-style:italic; }
+
+        @media (max-width: 768px) { .topic-hero h1 { font-size: 1.6rem; } .topic-hero { padding: 28px 16px; } .section-block { padding: 20px 16px; } .video-grid { grid-template-columns: 1fr; } }
+        /* lighter accent so headings and links stay readable on the dark theme */
+        @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .back-link, :root:not([data-theme="light"]) .jump-card, :root:not([data-theme="light"]) .section-block h2, :root:not([data-theme="light"]) .section-block h3, :root:not([data-theme="light"]) .section-block h4, :root:not([data-theme="light"]) .verse-ref, :root:not([data-theme="light"]) .verse-popup .popup-ref { color: #93c2de; } }
+        :root[data-theme="dark"] .back-link, :root[data-theme="dark"] .jump-card, :root[data-theme="dark"] .section-block h2, :root[data-theme="dark"] .section-block h3, :root[data-theme="dark"] .section-block h4, :root[data-theme="dark"] .verse-ref, :root[data-theme="dark"] .verse-popup .popup-ref { color: #93c2de; }
+
+    </style>
+</head>
+<body>
+    <main class="main-content" style="margin-left:auto; margin-right:auto; max-width:1100px; margin-top:0;">
+
+        <div class="topic-hero">
+            <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4V13"/><path d="M28 8H36"/><path d="M22 26L32 13L42 26"/><path d="M14 56V34L32 22L50 34V56"/><path d="M27 56V45A5 5 0 0 1 37 45V56"/><path d="M8 56H56"/><path d="M20 40H24V46H20Z"/><path d="M40 40H44V46H40Z"/></svg></div>
+            <p class="subtitle">Topical Study</p>
+            <h1>The Church &amp; Its Ordinances</h1>
+        </div>
+
+        <a href="topical-studies.html" class="back-link"><i class="fas fa-arrow-left"></i>All Subjects</a>
+
+        <nav class="jump-grid">
+            <a href="#overview" class="jump-card">Overview</a>
+            <a href="#body-of-christ" class="jump-card">Body of Christ</a>
+            <a href="#bride-of-christ" class="jump-card">Bride of Christ</a>
+            <a href="#household-of-god" class="jump-card">Household</a>
+            <a href="#temple-and-priesthood" class="jump-card">Temple &amp; Priests</a>
+            <a href="#elders-and-pastors" class="jump-card">Elders</a>
+            <a href="#deacons" class="jump-card">Deacons</a>
+            <a href="#gathering-and-worship" class="jump-card">Gathering</a>
+            <a href="#church-discipline" class="jump-card">Discipline</a>
+            <a href="#baptism" class="jump-card">Baptism</a>
+            <a href="#lords-supper" class="jump-card">Lord's Supper</a>
+            <a href="#great-commission" class="jump-card">Mission</a>
+        </nav>
+
+        <div class="section-block" id="overview">
+            <span class="section-kicker">The Foundation</span>
+            <h2>The People Christ Is Building</h2>
+            <p>The first time Jesus speaks of the church, He speaks of it as His own project: "I will build my church, and the gates of hell shall not prevail against it" (Matthew 16:18). The Greek word is <em>ekklesia</em>, an assembly of people called out and gathered together. In ordinary Greek it could describe a town meeting, and the Greek Old Testament used it for the congregation of Israel gathered before the LORD. In the New Testament it never means a building. The church is people: those whom God has called to Himself through the gospel, joined to Christ and to one another by the Holy Spirit.</p>
+            <h3>Universal and Local</h3>
+            <p>Scripture uses the word in two ways. Sometimes it means the whole company of believers in every place and age, the church of which Christ is the head and which He "obtained with his own blood" (Acts 20:28; Ephesians 1:22-23). More often it means a particular congregation: the church at Corinth, the church in Philippi, even the church that met in the house of Prisca and Aquila (Romans 16:3-5). The two belong together. Every true believer belongs to the universal church, and the New Testament expects every believer to live out that belonging in a local body, under its care and sharing in its life. A Christian with no church was a category the apostles did not imagine.</p>
+            <h3>Pictures and Practices</h3>
+            <p>The New Testament never gives one tidy definition of the church. Instead it gives pictures, each showing a different side of the same reality: a body with Christ as its head, a bride He loves and is preparing, a household where God is Father, and a temple built of living stones. Alongside the pictures it describes how the church lives: shepherded by elders and served by deacons, gathering to hear the Word and pray, caring enough to correct and restore, marking its members with baptism, remembering Christ at His table, and carrying His message to the nations. This page takes those in turn.</p>
+            <p>Christians have disagreed on some of these matters for centuries, especially on baptism, the Lord's Supper, and how churches are governed. Where they do, this page sets out the main views held by Bible-believing Christians without choosing among them. The core is shared: the church belongs to Jesus, is built on His finished work, and exists for His glory. For the gifts the Spirit gives to build up the church, see <a href="gifts-of-the-holy-spirit.html" style="color:var(--accent-link);">Gifts of the Holy Spirit</a>; for the men and women who led the first congregations, see <a href="leaders-of-the-early-church.html" style="color:var(--accent-link);">Leaders of the Early Church</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'pXPrrhB0V4o')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/pXPrrhB0V4o/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">What does “upon this rock I will build my church” mean in Matthew 16:18?  |  GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 16:18')">Matthew 16:18</span> — "On this rock I will build my church, and the gates of hell shall not prevail against it."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 20:28')">Acts 20:28</span> — Care for the church of God, which He obtained with His own blood.</li>
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 1:22-23')">Ephesians 1:22-23</span> — God gave Christ as head over all things to the church, which is His body.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 2:42')">Acts 2:42</span> — They devoted themselves to the apostles' teaching and the fellowship, to the breaking of bread and the prayers.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Timothy 3:15')">1 Timothy 3:15</span> — The household of God, which is the church of the living God, a pillar and buttress of the truth.</li>
+            </ul>
+        </div>
+        <div class="section-block" id="body-of-christ">
+            <span class="section-kicker">Picture of the Church — 1 Corinthians 12</span>
+            <h2>The Body of Christ</h2>
+            <h3>In Scripture</h3>
+            <p>Paul's favorite picture of the church is a body. "Just as the body is one and has many members, and all the members of the body, though many, are one body, so it is with Christ. For in one Spirit we were all baptized into one body—Jews or Greeks, slaves or free" (1 Corinthians 12:12-13). The point cuts two ways. There is real unity: one body, one Spirit, one Lord, with no room for ranking believers by background or status. And there is real diversity: an eye is not a hand, and the body would be a monster if it were all one organ. "The members do not all have the same function" (Romans 12:4), and each one is needed.</p>
+            <p>Christ is the head (Ephesians 1:22-23; Colossians 1:18). The body takes its direction and its life from Him, and it grows as each part does its work: "from whom the whole body, joined and held together by every joint with which it is equipped, when each part is working properly, makes the body grow so that it builds itself up in love" (Ephesians 4:16).</p>
+            <h3>What It Means for Us</h3>
+            <p>In Corinth some believers felt unimportant ("Because I am not a hand, I do not belong to the body") and others felt self-sufficient ("I have no need of you"). Paul answers both (1 Corinthians 12:15-21). No Christian is spare, and no Christian is enough on their own. The less visible members are often the most essential, and "if one member suffers, all suffer together; if one member is honored, all rejoice together" (12:26). A hand cut off from the body does not stay healthy for long. Belonging to a local church, using your gifts there and letting others serve you, is simply what it means to be a member.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'dEJYv5w5Rl4')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/dEJYv5w5Rl4/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">1 Corinthians 12:12-31 – Diversity and Unity in the Gifts of the Spirit<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 12:12-13')">1 Corinthians 12:12-13</span> — One body with many members; in one Spirit we were all baptized into one body.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 12:27')">1 Corinthians 12:27</span> — "Now you are the body of Christ and individually members of it."</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 12:4-5')">Romans 12:4-5</span> — Though many, we are one body in Christ, and individually members one of another.</li>
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 4:15-16')">Ephesians 4:15-16</span> — Grow up into Christ the head; the body builds itself up in love as each part works properly.</li>
+                <li><span class="verse-ref" onclick="showVerse('Colossians 1:18')">Colossians 1:18</span> — He is the head of the body, the church.</li>
+            </ul>
+        </div>
+        <div class="section-block" id="bride-of-christ">
+            <span class="section-kicker">Picture of the Church — Ephesians 5</span>
+            <h2>The Bride of Christ</h2>
+            <h3>In Scripture</h3>
+            <p>The Old Testament often describes the LORD as Israel's husband and her idolatry as unfaithfulness (Hosea 2; Isaiah 54:5). The New Testament takes up that picture and applies it to Christ and the church. Paul tells husbands to love their wives "as Christ loved the church and gave himself up for her, that he might sanctify her... so that he might present the church to himself in splendor, without spot or wrinkle" (Ephesians 5:25-27). He tells the Corinthians, "I betrothed you to one husband, to present you as a pure virgin to Christ" (2 Corinthians 11:2). The Bible ends with a wedding: "the marriage of the Lamb has come, and his Bride has made herself ready" (Revelation 19:7), and the new Jerusalem comes down "prepared as a bride adorned for her husband" (Revelation 21:2).</p>
+            <h3>What It Means for Us</h3>
+            <p>The bride picture speaks of love more than of function. Christ did not merely organize the church; He gave Himself for her. That should shape how believers think of a church that is still far from spotless. Christ is not finished with her, and His work is to cleanse and beautify, not to discard. It also calls for faithfulness. The betrothal period is a time of waiting and of keeping oneself for the coming Bridegroom, and Paul's "divine jealousy" was that the Corinthians not be led away to "another Jesus" (2 Corinthians 11:2-4). The church's hope is not that it will make itself impressive, but that its Lord will come for it.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'cXVg0K8G1AU')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/cXVg0K8G1AU/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Revelation 17-19 | Two Brides | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 5:25-27')">Ephesians 5:25-27</span> — Christ loved the church and gave Himself up for her, to present her without spot or wrinkle.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Corinthians 11:2')">2 Corinthians 11:2</span> — "I betrothed you to one husband, to present you as a pure virgin to Christ."</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 19:7')">Revelation 19:7</span> — The marriage of the Lamb has come, and His Bride has made herself ready.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 21:2')">Revelation 21:2</span> — The holy city, new Jerusalem, prepared as a bride adorned for her husband.</li>
+            </ul>
+        </div>
+        <div class="section-block" id="household-of-god">
+            <span class="section-kicker">Picture of the Church — Ephesians 2</span>
+            <h2>The Family and Household of God</h2>
+            <h3>In Scripture</h3>
+            <p>The most common New Testament name for believers is not "Christians" but "brothers." Those who receive Christ are given "the right to become children of God" (John 1:12), and by adoption they cry "Abba! Father!" (Romans 8:15). That makes fellow believers family. Jesus said, "Whoever does the will of God, he is my brother and sister and mother" (Mark 3:35). Paul tells Gentile believers they are "no longer strangers and aliens, but... fellow citizens with the saints and members of the household of God" (Ephesians 2:19), and he calls the church "the household of God, which is the church of the living God, a pillar and buttress of the truth" (1 Timothy 3:15).</p>
+            <h3>What It Means for Us</h3>
+            <p>Family language shapes how believers treat one another. Paul tells Timothy to encourage an older man "as you would a father, younger men as brothers, older women as mothers, younger women as sisters, in all purity" (1 Timothy 5:1-2). The family looks after its own: "let us do good to everyone, and especially to those who are of the household of faith" (Galatians 6:10). The early believers shared possessions so that "there was not a needy person among them" (Acts 4:34). For people with no family, or a broken one, this is not a small thing. God "settles the solitary in a home" (Psalm 68:6), and very often the home He gives is a church family.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'SdVdvxDanj4')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/SdVdvxDanj4/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">1 Timothy 5 - How to Treat People in the Church<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 2:19')">Ephesians 2:19</span> — Fellow citizens with the saints and members of the household of God.</li>
+                <li><span class="verse-ref" onclick="showVerse('Mark 3:35')">Mark 3:35</span> — "Whoever does the will of God, he is my brother and sister and mother."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Timothy 5:1-2')">1 Timothy 5:1-2</span> — Treat older men as fathers, younger men as brothers, older women as mothers, younger women as sisters.</li>
+                <li><span class="verse-ref" onclick="showVerse('Galatians 6:10')">Galatians 6:10</span> — Do good to everyone, especially to those of the household of faith.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 8:15')">Romans 8:15</span> — You have received the Spirit of adoption, by whom we cry, "Abba! Father!"</li>
+            </ul>
+        </div>
+        <div class="section-block" id="temple-and-priesthood">
+            <span class="section-kicker">Picture of the Church — 1 Peter 2</span>
+            <h2>A Holy Temple and Priesthood</h2>
+            <h3>In Scripture</h3>
+            <p>In the Old Testament God's presence dwelt in the tabernacle and then the temple, and only priests could serve at the altar. In the New Testament God's people themselves become His dwelling. "Do you not know that you are God's temple and that God's Spirit dwells in you?" Paul asks the whole Corinthian church (1 Corinthians 3:16). Believers are being built together on "the foundation of the apostles and prophets, Christ Jesus himself being the cornerstone... into a dwelling place for God by the Spirit" (Ephesians 2:20-22). Peter adds the priesthood: "you yourselves like living stones are being built up as a spiritual house, to be a holy priesthood, to offer spiritual sacrifices acceptable to God through Jesus Christ" (1 Peter 2:5).</p>
+            <p>Peter then gives the church Israel's titles from Exodus 19:6: "you are a chosen race, a royal priesthood, a holy nation, a people for his own possession, that you may proclaim the excellencies of him who called you out of darkness into his marvelous light" (1 Peter 2:9).</p>
+            <h3>What It Means for Us</h3>
+            <p>This is the heart of what the Reformers called the priesthood of all believers. Every Christian has direct access to God through Christ, the one great High Priest (Hebrews 4:14-16), and every Christian has priestly work to do: offering praise, doing good and sharing (Hebrews 13:15-16), presenting their own lives as living sacrifices (Romans 12:1), and declaring God's excellencies to others. The church does not need a building to be holy ground. Wherever believers gather in Jesus' name, He is among them (Matthew 18:20). That also means holiness matters. A temple is meant to be kept clean, and Paul warns that "if anyone destroys God's temple, God will destroy him" (1 Corinthians 3:17).</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'eAb8X4M2Dls')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/eAb8X4M2Dls/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">1 Peter 2:4-3:7 | We are Living Temples | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('1 Peter 2:5')">1 Peter 2:5</span> — Like living stones, built up as a spiritual house, to be a holy priesthood.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Peter 2:9')">1 Peter 2:9</span> — A chosen race, a royal priesthood, a holy nation, a people for His own possession.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 3:16')">1 Corinthians 3:16</span> — "Do you not know that you are God's temple and that God's Spirit dwells in you?"</li>
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 2:20-22')">Ephesians 2:20-22</span> — Christ Jesus the cornerstone; built together into a dwelling place for God by the Spirit.</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 13:15-16')">Hebrews 13:15-16</span> — Offer up a sacrifice of praise, and do not neglect to do good and to share.</li>
+            </ul>
+        </div>
+        <div class="section-block" id="elders-and-pastors">
+            <span class="section-kicker">Leadership — 1 Timothy 3; Titus 1; 1 Peter 5</span>
+            <h2>Elders and Pastors</h2>
+            <h3>In Scripture</h3>
+            <p>From the start the apostles made sure each congregation had leaders. On their first journey Paul and Barnabas "appointed elders for them in every church, with prayer and fasting" (Acts 14:23), and Paul left Titus in Crete to "appoint elders in every town" (Titus 1:5). The New Testament uses three words for this one role. <em>Elder</em> (presbyteros) stresses maturity, <em>overseer</em> (episkopos, sometimes translated "bishop") stresses responsibility, and <em>shepherd</em> or <em>pastor</em> (poimen) stresses care. They are used of the same people: Paul calls for the Ephesian elders and tells them the Holy Spirit has made them overseers "to care for the church of God" (Acts 20:17, 28), and Peter tells elders to "shepherd the flock of God" (1 Peter 5:1-2).</p>
+            <p>The qualifications in 1 Timothy 3:1-7 and Titus 1:5-9 are almost entirely about character: above reproach, faithful in marriage, self-controlled, hospitable, not violent or quarrelsome, not a lover of money, managing his household well, not a recent convert, well thought of by outsiders. Only one is a skill: "able to teach." Christ gives such leaders "to equip the saints for the work of ministry, for building up the body of Christ" (Ephesians 4:11-12), not to do all the ministry themselves. They are to lead "not domineering over those in your charge, but being examples to the flock," answerable to "the chief Shepherd" (1 Peter 5:3-4).</p>
+            <h3>Questions Christians Answer Differently</h3>
+            <p><strong>How churches are governed.</strong> Bible-believing churches organize in three broad ways. In <em>episcopal</em> churches (Anglican, Methodist and others) bishops oversee groups of congregations. In <em>presbyterian</em> or elder-led churches, a body of elders governs each church, often joined to regional assemblies. In <em>congregational</em> churches (many Baptist and independent churches) final authority rests with the gathered members, usually with elders or a pastor leading. Each appeals to New Testament patterns, and the New Testament describes leaders more than it prescribes a single structure.</p>
+            <p><strong>Women and the office of elder.</strong> Evangelicals also differ on whether the office of elder or pastor is open to women. <em>Complementarians</em> hold that men and women are equal in worth and gifting but that Scripture reserves the office of elder and authoritative teaching in the church to qualified men, citing 1 Timothy 2:12 ("I do not permit a woman to teach or to exercise authority over a man") and the "husband of one wife" requirement. <em>Egalitarians</em> hold that all roles are open to gifted women, reading 1 Timothy 2 as addressing a particular situation in Ephesus and pointing to Galatians 3:28, Phoebe the "servant" (or deacon) of the church at Cenchreae (Romans 16:1), and Priscilla, who with Aquila taught Apollos (Acts 18:26). Both sides affirm that women and men alike are gifted by the Spirit and called to serve.</p>
+            <h3>What It Means for Us</h3>
+            <p>Hebrews tells believers to "obey your leaders and submit to them, for they are keeping watch over your souls, as those who will have to give an account" and to make their work a joy rather than a burden (Hebrews 13:17). Godly leaders deserve honor, support and prayer (1 Thessalonians 5:12-13; 1 Timothy 5:17). And because the standard is character, every believer can aim at the same qualities, whether or not they ever hold an office.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'gyw2tqF0Jik')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/gyw2tqF0Jik/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">1 Timothy 3 - Qualifications for Leaders<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'TNUDznRDOgU')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/TNUDznRDOgU/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Titus 1 | Godly Elders | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'HUzb-Ai2drU')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/HUzb-Ai2drU/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">1 Peter 5 - For Shepherds and Sheep<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 14:23')">Acts 14:23</span> — They appointed elders in every church and, with prayer and fasting, committed them to the Lord.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 20:28')">Acts 20:28</span> — The Holy Spirit has made you overseers, to care for the church of God.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Timothy 3:1-2')">1 Timothy 3:1-2</span> — If anyone aspires to the office of overseer, he desires a noble task; he must be above reproach.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Peter 5:2-4')">1 Peter 5:2-4</span> — Shepherd the flock of God... not domineering, but being examples to the flock.</li>
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 4:11-12')">Ephesians 4:11-12</span> — Christ gave shepherds and teachers to equip the saints for the work of ministry.</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 13:17')">Hebrews 13:17</span> — Your leaders are keeping watch over your souls, as those who will have to give an account.</li>
+            </ul>
+        </div>
+        <div class="section-block" id="deacons">
+            <span class="section-kicker">Service — Acts 6; 1 Timothy 3</span>
+            <h2>Deacons</h2>
+            <h3>In Scripture</h3>
+            <p>The word <em>deacon</em> simply means "servant," and every Christian is called to serve. But the New Testament also speaks of deacons as a recognized role alongside the overseers (Philippians 1:1; 1 Timothy 3:8-13). Many see its pattern in Acts 6. When the Greek-speaking widows were being overlooked in the daily distribution of food, the apostles said it was not right for them to leave the ministry of the word to wait on tables. They asked the church to "pick out from among you seven men of good repute, full of the Spirit and of wisdom, whom we will appoint to this duty. But we will devote ourselves to prayer and to the ministry of the word" (Acts 6:3-4). The problem was solved, "and the word of God continued to increase" (6:7). Two of the seven, Stephen and Philip, went on to powerful preaching ministries (see <a href="leaders-of-the-early-church.html#stephen" style="color:var(--accent-link);">Leaders of the Early Church</a>).</p>
+            <p>Paul's qualifications for deacons, like those for elders, are about character: "dignified, not double-tongued, not addicted to much wine, not greedy for dishonest gain," holding the faith with a clear conscience, tested first, faithful at home (1 Timothy 3:8-12). Teaching is not required, which suggests the role is practical service and care rather than oversight. Christians differ on whether verse 11 speaks of deacons' wives or of women deacons, and Phoebe is called a <em>diakonos</em> of her church (Romans 16:1).</p>
+            <h3>What It Means for Us</h3>
+            <p>Acts 6 shows that practical needs are spiritual matters. Feeding widows fairly required men full of the Spirit and wisdom, and doing it well freed the word to spread. Paul promises that "those who serve well as deacons gain a good standing for themselves and also great confidence in the faith" (1 Timothy 3:13). Jesus Himself "came not to be served but to serve" (Mark 10:45), so no ministry is too small for those who follow Him.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'OhsTQFQoplo')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/OhsTQFQoplo/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 6:1-7 - Church Problems<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 6:3-4')">Acts 6:3-4</span> — Pick out seven men of good repute, full of the Spirit and of wisdom... we will devote ourselves to prayer and the word.</li>
+                <li><span class="verse-ref" onclick="showVerse('Philippians 1:1')">Philippians 1:1</span> — To all the saints in Christ Jesus at Philippi, with the overseers and deacons.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Timothy 3:8-10')">1 Timothy 3:8-10</span> — Deacons must be dignified, not double-tongued... tested first, then let them serve.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Timothy 3:13')">1 Timothy 3:13</span> — Those who serve well as deacons gain a good standing and great confidence in the faith.</li>
+                <li><span class="verse-ref" onclick="showVerse('Mark 10:45')">Mark 10:45</span> — The Son of Man came not to be served but to serve, and to give His life as a ransom for many.</li>
+            </ul>
+        </div>
+        <div class="section-block" id="gathering-and-worship">
+            <span class="section-kicker">Life Together — Acts 2:42; Hebrews 10</span>
+            <h2>Gathering and Worship</h2>
+            <h3>In Scripture</h3>
+            <p>The first description of church life comes right after Pentecost: "they devoted themselves to the apostles' teaching and the fellowship, to the breaking of bread and the prayers" (Acts 2:42). Those four marks have shaped Christian gatherings ever since. They met in the temple courts and in homes, ate together "with glad and generous hearts," praised God, and "the Lord added to their number day by day those who were being saved" (2:46-47). Very early they began to meet on the first day of the week, the day of the resurrection (Acts 20:7; 1 Corinthians 16:2).</p>
+            <p>The New Testament fills in the picture. The Scriptures are to be read publicly, preached and taught (1 Timothy 4:13; 2 Timothy 4:2). Believers are to "let the word of Christ dwell in you richly, teaching and admonishing one another in all wisdom, singing psalms and hymns and spiritual songs" (Colossians 3:16). Prayers are offered "for all people" (1 Timothy 2:1). Everyone brings something: "a hymn, a lesson, a revelation" and all of it is to be done "for building up" and "decently and in order" (1 Corinthians 14:26, 40).</p>
+            <h3>What It Means for Us</h3>
+            <p>Hebrews treats gathering as a necessity, not an extra: "let us consider how to stir up one another to love and good works, not neglecting to meet together, as is the habit of some, but encouraging one another, and all the more as you see the Day drawing near" (Hebrews 10:24-25). The reason given is other people. Believers gather not only to receive but to encourage, and a missing member leaves a gap. Styles of worship differ widely between churches, and Scripture leaves much freedom there. What matters is that the Word is central, Christ is exalted, and the gathering builds up the body.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'kNS93UzVoIk')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/kNS93UzVoIk/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 2:37-47 - Radical Response<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'WCFBoOJqgEE')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/WCFBoOJqgEE/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Jesus’ New and Living Way - Hebrews 10:19-25<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 2:42')">Acts 2:42</span> — The apostles' teaching, the fellowship, the breaking of bread and the prayers.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 2:46-47')">Acts 2:46-47</span> — Day by day, attending the temple together and breaking bread in their homes, praising God.</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 10:24-25')">Hebrews 10:24-25</span> — Stir up one another to love and good works, not neglecting to meet together.</li>
+                <li><span class="verse-ref" onclick="showVerse('Colossians 3:16')">Colossians 3:16</span> — Let the word of Christ dwell in you richly, singing psalms and hymns and spiritual songs.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 14:26')">1 Corinthians 14:26</span> — When you come together, each one has a hymn, a lesson... Let all things be done for building up.</li>
+            </ul>
+        </div>
+        <div class="section-block" id="church-discipline">
+            <span class="section-kicker">Care and Correction — Matthew 18; Galatians 6</span>
+            <h2>Church Discipline and Restoration</h2>
+            <h3>In Scripture</h3>
+            <p>Jesus gave His followers a pattern for dealing with sin between believers. "If your brother sins against you, go and tell him his fault, between you and him alone. If he listens to you, you have gained your brother." If not, take one or two others; if he still refuses, "tell it to the church"; and if he refuses to listen even to the church, "let him be to you as a Gentile and a tax collector" (Matthew 18:15-17). The goal is stated at the first step: to gain a brother. The circle widens only as far as it must, and the final step treats the unrepentant person as an outsider who needs the gospel again.</p>
+            <p>Paul applies the same principles. When a man in Corinth was living openly with his father's wife and the church was proud of its tolerance, Paul told them to remove him from their fellowship, so that "his spirit may be saved in the day of the Lord" (1 Corinthians 5:1-5). Church discipline concerns "those inside the church," not outsiders: "God judges those outside" (5:12-13). And it is meant to end in restoration. In 2 Corinthians Paul writes of a disciplined man who had repented: "this punishment by the majority is enough, so you should rather turn to forgive and comfort him... reaffirm your love for him" (2 Corinthians 2:6-8).</p>
+            <h3>The Spirit of It</h3>
+            <p>"Brothers, if anyone is caught in any transgression, you who are spiritual should restore him in a spirit of gentleness. Keep watch on yourself, lest you too be tempted" (Galatians 6:1). The word <em>restore</em> was used of setting a broken bone. Discipline in the church is not about winning, shaming or controlling people. It is love that refuses to watch a brother or sister walk away from Christ without a word, carried out humbly by people who know they need grace too. Most of it is quiet and private: a friend speaking the truth in love. Formal steps are a last resort for serious, persistent, unrepentant sin, and they always leave the door open to come home.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'n2F2DHMY6L8')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/n2F2DHMY6L8/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Agreement in Prayer - Matthew 18:15-20<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'7nfKhvpzpIQ')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/7nfKhvpzpIQ/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">1 Corinthians 5 – Confronting Immorality in the Church<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 18:15')">Matthew 18:15</span> — Go and tell him his fault between you and him alone; if he listens, you have gained your brother.</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 18:16-17')">Matthew 18:16-17</span> — Take one or two others; if he refuses to listen, tell it to the church.</li>
+                <li><span class="verse-ref" onclick="showVerse('Galatians 6:1')">Galatians 6:1</span> — You who are spiritual should restore him in a spirit of gentleness.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 5:12-13')">1 Corinthians 5:12-13</span> — Is it not those inside the church whom you are to judge? God judges those outside.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Corinthians 2:6-8')">2 Corinthians 2:6-8</span> — Turn to forgive and comfort him... reaffirm your love for him.</li>
+            </ul>
+        </div>
+        <div class="section-block" id="baptism">
+            <span class="section-kicker">Ordinance — Matthew 28:19; Romans 6</span>
+            <h2>Baptism</h2>
+            <h3>In Scripture</h3>
+            <p>Jesus commanded His disciples to make disciples of all nations, "baptizing them in the name of the Father and of the Son and of the Holy Spirit" (Matthew 28:19). From Pentecost on, baptism followed faith closely. Peter told the crowd, "Repent and be baptized every one of you in the name of Jesus Christ for the forgiveness of your sins," and about three thousand were baptized that day (Acts 2:38, 41). Philip baptized the Ethiopian official by the road (Acts 8:38), and the Philippian jailer "was baptized at once, he and all his family" (Acts 16:33).</p>
+            <p>Baptism is a picture of union with Christ. "All of us who have been baptized into Christ Jesus were baptized into his death. We were buried therefore with him by baptism into death, in order that, just as Christ was raised from the dead... we too might walk in newness of life" (Romans 6:3-4; see Colossians 2:12). It marks a person publicly as belonging to Jesus and to His people. Evangelicals agree that baptism does not save apart from faith: the thief on the cross was promised paradise without it (Luke 23:43), and when Peter says that baptism "now saves you," he immediately explains: "not as a removal of dirt from the body but as an appeal to God for a good conscience, through the resurrection of Jesus Christ" (1 Peter 3:21). Yet it is not optional for a disciple. It is Christ's command and the first step of open obedience.</p>
+            <h3>Questions Christians Answer Differently</h3>
+            <p><strong>Who should be baptized?</strong> <em>Believer's baptism</em> (credobaptism), held by Baptists and many others, baptizes only those who personally profess faith. Its supporters note that every clear New Testament baptism follows repentance and belief, and that baptism is the believer's public confession. <em>Infant baptism</em> (paedobaptism), held by Presbyterian, Reformed, Anglican, Lutheran, Methodist and other traditions, also baptizes the children of believers. Its supporters see baptism as the sign of the new covenant, as circumcision was of the old (Colossians 2:11-12), point to the household baptisms in Acts, and note Peter's words, "the promise is for you and for your children" (Acts 2:39). Both sides baptize adult converts on profession of faith.</p>
+            <p><strong>How should it be done?</strong> Many churches practice immersion, noting that the Greek word means to dip or plunge and that immersion pictures burial and resurrection most vividly. Others pour or sprinkle water, seeing the cleansing and the pouring out of the Spirit as the main picture. The Scripture does not settle every detail, and faithful believers hold these views in good conscience. What all share is the conviction that baptism points away from ourselves to Christ, who died and rose again.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'BqKIROGSGAQ')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/BqKIROGSGAQ/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">What is Baptism? / What is the Importance of Christian Baptism? | GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'rTyTiOBjGzw')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/rTyTiOBjGzw/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Does Acts 2:38 teach that baptism is necessary for salvation?  |  GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 28:19')">Matthew 28:19</span> — Make disciples of all nations, baptizing them in the name of the Father, Son and Holy Spirit.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 2:38')">Acts 2:38</span> — "Repent and be baptized every one of you in the name of Jesus Christ."</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 6:3-4')">Romans 6:3-4</span> — Buried with Him by baptism into death, so we too might walk in newness of life.</li>
+                <li><span class="verse-ref" onclick="showVerse('Colossians 2:12')">Colossians 2:12</span> — Buried with Him in baptism, and raised with Him through faith in the powerful working of God.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 12:13')">1 Corinthians 12:13</span> — In one Spirit we were all baptized into one body.</li>
+            </ul>
+        </div>
+        <div class="section-block" id="lords-supper">
+            <span class="section-kicker">Ordinance — 1 Corinthians 11</span>
+            <h2>The Lord's Supper</h2>
+            <h3>In Scripture</h3>
+            <p>On the night He was betrayed, at the Passover meal, Jesus took bread, gave thanks, broke it and said, "This is my body, which is for you. Do this in remembrance of me." After supper He took the cup: "This cup is the new covenant in my blood. Do this, as often as you drink it, in remembrance of me" (1 Corinthians 11:23-25; Matthew 26:26-28). The church has kept this meal ever since, under several names: the Lord's Supper, Communion (from "participation" in 1 Corinthians 10:16), the breaking of bread (Acts 2:42), and the Eucharist (from the Greek for "giving thanks").</p>
+            <p>The Supper looks in several directions at once. It looks back to the cross in remembrance. It looks up in communion with the living Christ: "the cup of blessing that we bless, is it not a participation in the blood of Christ?" (1 Corinthians 10:16). It looks around at the church: "because there is one bread, we who are many are one body" (10:17). And it looks forward: "as often as you eat this bread and drink the cup, you proclaim the Lord's death until he comes" (11:26). Jesus said He would not drink of the fruit of the vine again until He drinks it new in His Father's kingdom (Matthew 26:29).</p>
+            <h3>Questions Christians Answer Differently</h3>
+            <p>Christians have long differed on how Christ is present in the Supper. The <em>memorial</em> view, associated with Zwingli and held by many Baptist and free churches, sees the meal chiefly as a remembrance and proclamation of Christ's death, with Christ present by His Spirit among His people as at any gathering. The <em>spiritual presence</em> view of Calvin and the Reformed tradition holds that believers truly feed on Christ by faith through the Spirit, though His body is in heaven. The Lutheran view holds that Christ's body and blood are truly present "in, with and under" the bread and wine. (Roman Catholics hold the further doctrine of transubstantiation, which Protestant traditions reject.) Churches also differ on how often to take it, from weekly to quarterly.</p>
+            <h3>What It Means for Us</h3>
+            <p>Paul warned the Corinthians, whose meals had become divided and selfish, that whoever eats "in an unworthy manner will be guilty concerning the body and blood of the Lord. Let a person examine himself, then, and so eat" (1 Corinthians 11:27-28). Commentators such as David Guzik point out that the warning is about eating in an unworthy <em>manner</em>, not about being unworthy people: no one is worthy, which is why we come. The call is to come honestly, confessing sin, reconciled with brothers and sisters, and discerning that this is the Lord's table and His body.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'BubuFQKdyVg')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/BubuFQKdyVg/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">1 Corinthians 11:17-34 – How to Take Communion<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'vitLms8o1us')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/vitLms8o1us/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">What does the Bible say about communion? | GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 11:23-26')">1 Corinthians 11:23-26</span> — "This is my body, which is for you. Do this in remembrance of me."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 26:26-28')">Matthew 26:26-28</span> — "This is my blood of the covenant, which is poured out for many for the forgiveness of sins."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 10:16-17')">1 Corinthians 10:16-17</span> — Is it not a participation in the body of Christ? Because there is one bread, we who are many are one body.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 11:27-28')">1 Corinthians 11:27-28</span> — Let a person examine himself, then, and so eat of the bread and drink of the cup.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 2:42')">Acts 2:42</span> — They devoted themselves to... the breaking of bread and the prayers.</li>
+            </ul>
+        </div>
+        <div class="section-block" id="great-commission">
+            <span class="section-kicker">Mission — Matthew 28:18-20; Acts 1:8</span>
+            <h2>The Great Commission and Mission</h2>
+            <h3>In Scripture</h3>
+            <p>Before He ascended, the risen Jesus gave His church its marching orders. "All authority in heaven and on earth has been given to me. Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe all that I have commanded you. And behold, I am with you always, to the end of the age" (Matthew 28:18-20). In Acts He adds the power and the map: "you will receive power when the Holy Spirit has come upon you, and you will be my witnesses in Jerusalem and in all Judea and Samaria, and to the end of the earth" (Acts 1:8). The rest of Acts follows that map, from Jerusalem to Rome.</p>
+            <p>The command is to make disciples, not merely converts: people baptized into Christ and taught to obey Him. Paul shows why it matters: "How are they to believe in him of whom they have never heard? And how are they to hear without someone preaching?" (Romans 10:14). And Scripture shows where it ends: "a great multitude that no one could number, from every nation, from all tribes and peoples and languages, standing before the throne and before the Lamb" (Revelation 7:9).</p>
+            <h3>What It Means for Us</h3>
+            <p>Mission is not a program for a few specialists but the reason the church is still on earth. Every believer is a witness where God has placed them, and every church sends and supports some to go further, as the church at Antioch sent Paul and Barnabas (Acts 13:1-3). The church also shows the gospel by how it lives: "By this all people will know that you are my disciples, if you have love for one another" (John 13:35). Above all, the work rests on Jesus' authority and His presence. The Commission begins with "all authority" and ends with "I am with you always," so the church goes not in its own strength but in His.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 28:19-20')">Matthew 28:19-20</span> — Go and make disciples of all nations... I am with you always, to the end of the age.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 1:8')">Acts 1:8</span> — You will be my witnesses in Jerusalem, Judea, Samaria, and to the end of the earth.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 10:14')">Romans 10:14</span> — How are they to hear without someone preaching?</li>
+                <li><span class="verse-ref" onclick="showVerse('John 13:35')">John 13:35</span> — By this all people will know that you are my disciples, if you have love for one another.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 7:9')">Revelation 7:9</span> — A great multitude from every nation, tribe, people and language before the throne.</li>
+            </ul>
+        </div>
+
+        <footer class="site-links" style="text-align:center;padding:20px 16px;font-size:0.75rem;color:var(--text-faint);line-height:1.8;border-top:1px solid var(--rule-warm);margin-top:32px;">
+            <p><a href="about.html" style="color:var(--text-faint);">How this site is made</a> &middot; <a href="privacy.html" style="color:var(--text-faint);">Privacy</a> &middot; <a href="contact.html?page=the-church" style="color:var(--text-faint);">Contact</a></p>
+        </footer>
+        </main>
+    <script src="site/script.js?v=674ddbcc"></script>
+    <script src="site/i18n.js?v=644dc605"></script>
+    <script src="site/search.js?v=f2726bdb"></script>
+    <script>
+        function loadYT(el,id){el.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen style="width:100%;height:100%;position:absolute;top:0;left:0;border-radius:10px;"></iframe>';el.style.position='relative';}
+    </script>
+    <div class="verse-popup-overlay" id="verseOverlay" onclick="closeVerse()"></div>
+    <div class="verse-popup" id="versePopup">
+        <button class="popup-close" onclick="closeVerse()">&times;</button>
+        <div class="popup-ref" id="popupRef"></div>
+        <div class="popup-text" id="popupText"></div>
+    </div>
+    <script>
+    function showVerse(passage) {
+        var overlay = document.getElementById('verseOverlay');
+        var popup = document.getElementById('versePopup');
+        var refEl = document.getElementById('popupRef');
+        var textEl = document.getElementById('popupText');
+        refEl.textContent = passage;
+        textEl.innerHTML = '<span class="popup-loading">Loading verse...</span>';
+        overlay.classList.add('show');
+        popup.classList.add('show');
+        fetch('https://esv-proxy.cloudflare-dust598.workers.dev/?q=' + encodeURIComponent(passage))
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+            if (data.passages && data.passages[0]) {
+                textEl.innerHTML = data.passages[0];
+            } else {
+                textEl.innerHTML = '<em>Could not load this passage.</em>';
+            }
+        })
+        .catch(function() {
+            textEl.innerHTML = '<em>Unable to fetch verse. Try again later.</em>';
+        });
+    }
+    function closeVerse() {
+        document.getElementById('verseOverlay').classList.remove('show');
+        document.getElementById('versePopup').classList.remove('show');
+    }
+    </script>
+</body>
+</html>

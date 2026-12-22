@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="site/apple-touch-icon.png"><meta name="theme-color" content="#3d5a73">
+    <title>How We Got the Bible — Bible Study</title>
+    <!-- seo -->
+    <meta name="description" content="How we got the Bible: revelation and inspiration, inerrancy, the Old and New Testament canons, the Apocrypha, the manuscripts behind our text, English translations, and how to read Scripture well.">
+    <link rel="canonical" href="https://bible.nrc.macdwellings.com/how-we-got-the-bible.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bible Study">
+    <meta property="og:title" content="How We Got the Bible — Bible Study">
+    <meta property="og:description" content="How we got the Bible: revelation and inspiration, inerrancy, the Old and New Testament canons, the Apocrypha, the manuscripts behind our text, English translations, and how to read Scripture well.">
+    <meta property="og:url" content="https://bible.nrc.macdwellings.com/how-we-got-the-bible.html">
+    <meta property="og:image" content="https://bible.nrc.macdwellings.com/site/share/how-we-got-the-bible.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- /seo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site/style.css?v=fe7cadbc">
+    <style>
+        .topic-hero { position: relative; overflow: hidden; border: none; border-radius: var(--radius-lg); padding: 48px 36px; text-align: center; margin-bottom: 24px; box-shadow: var(--shadow-sm); }
+        .topic-hero h1 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 2.2rem; color: #fff; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); margin-bottom: 8px; }
+        .topic-hero .subtitle { font-family: 'Inter', sans-serif; font-size: 0.9rem; font-weight: 600; color: var(--banner-gold); letter-spacing: 1.4px; text-transform: uppercase; }
+
+        .back-link { display: inline-block; margin-bottom: 20px; font-size: 0.88rem; color: #3d5a73; text-decoration: none; font-weight: 600; transition: color 0.2s; }
+        .back-link:hover { color: #2a4052; }
+        .back-link i { margin-right: 6px; }
+
+        .jump-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 6px; margin-bottom: 24px; }
+        .jump-card { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 8px; padding: 8px 10px; text-align: center; font-size: 0.76rem; font-weight: 600; color: #3d5a73; text-decoration: none; transition: background 0.15s, transform 0.15s; }
+        .jump-card:hover { background: var(--bg-tint); transform: translateY(-1px); }
+
+        .section-block { background: var(--bg-card, #fff); border: 1px solid var(--border-light, var(--border-light)); border-radius: 12px; padding: 28px 32px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); margin-bottom: 24px; scroll-margin-top: 76px; }
+        .section-block h2 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 1.35rem; color: #3d5a73; margin-bottom: 4px; }
+        .section-block .section-kicker { display: block; font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: var(--text-faint); margin-bottom: 6px; }
+        .section-block h3 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.95rem; color: #3d5a73; margin: 20px 0 12px; }
+        .section-block h4 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.88rem; color: #3d5a73; margin: 18px 0 10px; }
+        .section-block p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 14px; }
+        .section-block p:last-child { margin-bottom: 0; }
+
+        .verse-list { list-style: none; padding: 0; margin: 0; }
+        .verse-list li { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border-light); }
+        .verse-list li:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+        .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-bottom: 20px; }
+        .video-grid:last-child { margin-bottom: 0; }
+
+        .verse-ref { color: #3d5a73; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; font-weight: 600; }
+        .verse-ref:hover { color: #2a4052; }
+        .verse-popup-overlay { display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.4); z-index:9998; }
+        .verse-popup-overlay.show { display:block; }
+        .verse-popup { display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:var(--bg-card); border-radius:12px; padding:24px 28px; max-width:500px; width:90%; max-height:70vh; overflow-y:auto; box-shadow:0 16px 48px rgba(0,0,0,0.2); z-index:9999; }
+        .verse-popup.show { display:block; }
+        .verse-popup .popup-ref { font-family:'Poppins','Inter',sans-serif; font-size:1rem; color:#3d5a73; margin-bottom:12px; font-weight:700; }
+        .verse-popup .popup-text { font-family:'Merriweather',serif; font-size:0.92rem; line-height:1.9; color:var(--ink-deep); }
+        .verse-popup .popup-close { position:absolute; top:12px; right:16px; background:none; border:none; font-size:1.3rem; cursor:pointer; color:var(--text-faint); }
+        .verse-popup .popup-loading { font-size:0.85rem; color:var(--text-faint); font-style:italic; }
+
+        @media (max-width: 768px) { .topic-hero h1 { font-size: 1.6rem; } .topic-hero { padding: 28px 16px; } .section-block { padding: 20px 16px; } .video-grid { grid-template-columns: 1fr; } }
+        /* lighter accent so headings and links stay readable on the dark theme */
+        @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .back-link, :root:not([data-theme="light"]) .jump-card, :root:not([data-theme="light"]) .section-block h2, :root:not([data-theme="light"]) .section-block h3, :root:not([data-theme="light"]) .section-block h4, :root:not([data-theme="light"]) .verse-ref, :root:not([data-theme="light"]) .verse-popup .popup-ref { color: #9fc0d8; } }
+        :root[data-theme="dark"] .back-link, :root[data-theme="dark"] .jump-card, :root[data-theme="dark"] .section-block h2, :root[data-theme="dark"] .section-block h3, :root[data-theme="dark"] .section-block h4, :root[data-theme="dark"] .verse-ref, :root[data-theme="dark"] .verse-popup .popup-ref { color: #9fc0d8; }
+
+    </style>
+</head>
+<body>
+    <main class="main-content" style="margin-left:auto; margin-right:auto; max-width:1100px; margin-top:0;">
+
+        <div class="topic-hero">
+            <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 10V54"/><path d="M50 10V54"/><path d="M10 10H18"/><path d="M10 54H18"/><path d="M46 10H54"/><path d="M46 54H54"/><path d="M14 15H50"/><path d="M14 49H50"/><path d="M21 24H43"/><path d="M21 30H43"/><path d="M21 36H43"/><path d="M21 42H35"/></svg></div>
+            <p class="subtitle">Topical Study</p>
+            <h1>How We Got the Bible</h1>
+        </div>
+
+        <a href="topical-studies.html" class="back-link"><i class="fas fa-arrow-left"></i>All Subjects</a>
+
+        <nav class="jump-grid">
+            <a href="#overview" class="jump-card">Overview</a>
+            <a href="#revelation-and-inspiration" class="jump-card">Inspiration</a>
+            <a href="#inerrancy-and-authority" class="jump-card">Inerrancy</a>
+            <a href="#old-testament-canon" class="jump-card">OT Canon</a>
+            <a href="#the-apocrypha" class="jump-card">Apocrypha</a>
+            <a href="#new-testament-canon" class="jump-card">NT Canon</a>
+            <a href="#old-testament-manuscripts" class="jump-card">OT Manuscripts</a>
+            <a href="#new-testament-manuscripts" class="jump-card">NT Manuscripts</a>
+            <a href="#translations" class="jump-card">Translations</a>
+            <a href="#reading-the-bible-well" class="jump-card">Reading Well</a>
+        </nav>
+
+        <div class="section-block" id="overview">
+            <span class="section-kicker">The Foundation</span>
+            <h2>From God's Mouth to Your Hands</h2>
+            <p>The Bible is not one book but a library: sixty-six books written over roughly fifteen hundred years by about forty human authors, among them shepherds, kings, priests, prophets, a tax collector, a doctor and a tentmaker. It was written in three languages (Hebrew, a little Aramaic, and Greek), on three continents, in nearly every kind of literature the ancient world knew: history, law, poetry, proverbs, prophecy, letters and apocalyptic vision. Yet it tells one story, from creation and the fall, through God's promises to Abraham and Israel, to their fulfillment in Jesus Christ and the new creation still to come.</p>
+            <p>How did those writings become the book on your shelf or your phone? Christians answer in two ways at once, and both matter. The first is theological: God spoke, and He caused His word to be written down (Exodus 24:4; Jeremiah 36:2), so that "all Scripture is breathed out by God" (2 Timothy 3:16). The second is historical: those writings were copied by hand for centuries, recognized and gathered by God's people, and eventually translated into hundreds of languages. The historical process did not make the Bible God's Word; it is the way God preserved and delivered a Word He had already given.</p>
+            <h3>The Questions This Study Answers</h3>
+            <p>This page walks through that journey in order. It begins with <strong>revelation and inspiration</strong> (how God made Himself known and how Scripture came from Him) and <strong>inerrancy and authority</strong> (why evangelicals believe the Bible is fully trustworthy). It then looks at the <strong>canon</strong>, the question of which books belong in the Bible, for the Old Testament, the Apocrypha and the New Testament. Next come the <strong>manuscripts</strong>, the ancient copies behind our text and what scholars do with their differences, and the <strong>translations</strong> that bring that text into English. It closes with <strong>reading the Bible well</strong>, because the point of knowing how we got the Bible is to hear God through it.</p>
+            <p>A word on numbers: figures for manuscripts and variants are estimates that change as new copies are catalogued, so they are given here as approximations. The case for trusting Scripture does not rest on any single statistic, and it is better to be careful than impressive. For the Bible's own big story, see <a href="the-gospel.html" style="color:var(--accent-link);">The Gospel</a> and <a href="covenants.html" style="color:var(--accent-link);">Covenants of the Bible</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'ak06MSETeo4')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/ak06MSETeo4/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">What is the Bible? [Animated Explainer]<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('2 Timothy 3:16-17')">2 Timothy 3:16-17</span> — All Scripture is breathed out by God and profitable for teaching, reproof, correction and training in righteousness.</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 1:1-2')">Hebrews 1:1-2</span> — God spoke long ago by the prophets, but in these last days He has spoken to us by His Son.</li>
+                <li><span class="verse-ref" onclick="showVerse('Isaiah 40:8')">Isaiah 40:8</span> — "The grass withers, the flower fades, but the word of our God will stand forever."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 24:35')">Matthew 24:35</span> — "Heaven and earth will pass away, but my words will not pass away."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="revelation-and-inspiration">
+            <span class="section-kicker">God Speaks — 2 Timothy 3:16</span>
+            <h2>Revelation and Inspiration</h2>
+            <h3>Revelation</h3>
+            <p>Christianity begins with the conviction that God has made Himself known. Theologians speak of <em>general revelation</em>, what all people can know of God through creation and conscience (Psalm 19:1; Romans 1:20; 2:14-15), and <em>special revelation</em>, God's direct words and acts in history: speaking to the patriarchs, giving the law at Sinai, sending the prophets, and above all coming in person. "Long ago, at many times and in many ways, God spoke to our fathers by the prophets, but in these last days he has spoken to us by his Son" (Hebrews 1:1-2). Scripture is the written, permanent form of that special revelation, given so that what God said and did would not be lost or distorted.</p>
+            <h3>Inspiration</h3>
+            <p>Paul's word in 2 Timothy 3:16 is <em>theopneustos</em>, literally "God-breathed." The point is not that God breathed extra life into human writings, but that Scripture is breathed <em>out</em> by God: it originates with Him. Peter describes the process from the human side: "no prophecy was ever produced by the will of man, but men spoke from God as they were carried along by the Holy Spirit" (2 Peter 1:21). The picture is of a ship carried by the wind. The authors were genuinely active (Luke researched carefully and wrote an "orderly account," Luke 1:1-4), and their vocabulary, personalities and situations show on every page. Yet the Spirit so guided them that what they wrote is exactly what God intended to say.</p>
+            <p>Evangelicals usually describe this as <strong>verbal, plenary inspiration</strong>: verbal, because inspiration extends to the words and not just the ideas (Jesus built arguments on a single word or tense, John 10:34-35; Matthew 22:32); plenary, because it covers all of Scripture, not only its spiritual or doctrinal parts. It is not mechanical dictation. Except in a few places where God says "write this," the authors wrote as themselves. Inspiration is also distinct from <em>illumination</em>, the Spirit's present work of helping believers understand and receive what He once inspired.</p>
+            <h3>The New Testament as Scripture</h3>
+            <p>The apostles knew their teaching carried the same authority. Paul thanked God that the Thessalonians received his message "not as the word of men but as what it really is, the word of God" (1 Thessalonians 2:13). Peter places Paul's letters alongside "the other Scriptures" (2 Peter 3:15-16), and Paul quotes Luke's Gospel ("The laborer deserves his wages," Luke 10:7) next to Deuteronomy and calls both "the Scripture" (1 Timothy 5:18). Jesus had promised that the Spirit would bring His words to the apostles' remembrance and guide them into all the truth (John 14:26; 16:13).</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'xiEkJaFzkvg')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/xiEkJaFzkvg/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">What does it mean that the Bible is inspired? | GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('2 Timothy 3:16-17')">2 Timothy 3:16-17</span> — All Scripture is breathed out by God, that the man of God may be complete, equipped for every good work.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Peter 1:20-21')">2 Peter 1:20-21</span> — No prophecy was produced by the will of man, but men spoke from God as they were carried along by the Holy Spirit.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Thessalonians 2:13')">1 Thessalonians 2:13</span> — They accepted the apostles' message not as the word of men but as what it really is, the word of God.</li>
+                <li><span class="verse-ref" onclick="showVerse('John 14:26')">John 14:26</span> — The Holy Spirit would teach the apostles all things and bring to their remembrance all Jesus had said.</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 24:4')">Exodus 24:4</span> — Moses wrote down all the words of the LORD.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="inerrancy-and-authority">
+            <span class="section-kicker">Trustworthy — John 17:17</span>
+            <h2>Inerrancy and Authority</h2>
+            <h3>What Inerrancy Means</h3>
+            <p>If Scripture is breathed out by God, "who never lies" (Titus 1:2), it follows that what it affirms is true. That is the doctrine of <strong>inerrancy</strong>: the Bible, in its original writings and properly interpreted, is without error in all that it affirms, whether about God, salvation, history or the world. Closely related is <strong>infallibility</strong>, that Scripture will never fail or mislead in what it teaches. Jesus Himself held this view of the Old Testament: "Scripture cannot be broken" (John 10:35); "not an iota, not a dot, will pass from the Law until all is accomplished" (Matthew 5:18); and, in His prayer, "your word is truth" (John 17:17).</p>
+            <p>Inerrancy is often misunderstood, so its careful defenders add several qualifications. It applies to the original manuscripts (the "autographs"); copies and translations are trustworthy to the degree they reproduce them. It allows round numbers, ordinary descriptions such as "the sun rose," paraphrased quotations, and different but complementary accounts of the same event, as in the four Gospels. It does not mean every statement in the Bible is endorsed: Scripture accurately records the lies of Satan and the bad advice of Job's friends. And it requires reading each passage according to its genre, so that poetry is read as poetry and parables as parables.</p>
+            <p>In 1978 a large gathering of evangelical scholars produced the <em>Chicago Statement on Biblical Inerrancy</em>, a set of affirmations and denials that is still the most widely cited summary of the doctrine. Not every evangelical agrees with every phrase of it, and some prefer to speak mainly of infallibility, but the conviction behind it, that Scripture is wholly true because God is wholly true, is the historic position of the church.</p>
+            <h3>Authority and Sufficiency</h3>
+            <p>Because Scripture is God's Word, it carries God's authority. The Reformers summarized this as <em>sola Scriptura</em>: Scripture is the final authority over every tradition, council and teacher. That does not make tradition worthless. The creeds and the wisdom of the church are valuable guides, but they are judged by the Bible, not the reverse, just as the Bereans examined even Paul's preaching against the Scriptures (Acts 17:11). Scripture is also <strong>sufficient</strong>: it contains everything we need to know for salvation and for a life that pleases God (2 Timothy 3:15-17), which is why Moses warned, "You shall not add to the word that I command you, nor take from it" (Deuteronomy 4:2).</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('John 17:17')">John 17:17</span> — "Sanctify them in the truth; your word is truth."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 10:35')">John 10:35</span> — "Scripture cannot be broken."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 5:18')">Matthew 5:18</span> — Not an iota, not a dot, will pass from the Law until all is accomplished.</li>
+                <li><span class="verse-ref" onclick="showVerse('Psalm 12:6')">Psalm 12:6</span> — The words of the LORD are pure words, like silver refined in a furnace, purified seven times.</li>
+                <li><span class="verse-ref" onclick="showVerse('Deuteronomy 4:2')">Deuteronomy 4:2</span> — "You shall not add to the word that I command you, nor take from it."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 17:11')">Acts 17:11</span> — The Bereans examined the Scriptures daily to see if these things were so.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="old-testament-canon">
+            <span class="section-kicker">The Hebrew Scriptures — Luke 24:44</span>
+            <h2>The Old Testament Canon</h2>
+            <h3>What "Canon" Means</h3>
+            <p>The word <em>canon</em> comes from a Greek word for a measuring rod or rule. Applied to Scripture, it means the list of books that are recognized as God's Word and therefore the rule for faith and life. The key word is <em>recognized</em>. Evangelicals hold that God determined the canon by inspiring certain books, and His people came to recognize and receive them. The church did not give these books their authority; it acknowledged the authority they already had.</p>
+            <h3>Jesus and the Old Testament</h3>
+            <p>By Jesus' day the Jewish Scriptures were an established body of writings that He and His opponents both treated as the authoritative Word of God, even when they disagreed about how to read them. Paul says the Jews "were entrusted with the oracles of God" (Romans 3:2). After His resurrection Jesus spoke of everything written about Him "in the Law of Moses and the Prophets and the Psalms" (Luke 24:44), which matches the three-part shape of the Hebrew Bible: the Law (<em>Torah</em>), the Prophets (<em>Nevi'im</em>) and the Writings (<em>Ketuvim</em>), with Psalms as the first and largest of the Writings. From those initials Jews still call their Bible the <em>Tanakh</em>.</p>
+            <p>Jesus also spoke of the blood of the righteous "from the blood of Abel to the blood of Zechariah" (Luke 11:51; Matthew 23:35). Many scholars see this as a span from the first murder in Genesis to the last one recorded in 2 Chronicles 24, which was the last book in the traditional Hebrew order, much as we might say "from Genesis to Malachi." The first-century Jewish historian Josephus described a fixed collection of twenty-two books (the same content as our thirty-nine, counted differently) and said no one had dared to add to them. The Protestant Old Testament contains exactly the books of the Hebrew Bible, arranged in a different order that follows the Greek and Latin tradition.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Luke 24:44')">Luke 24:44</span> — Everything written about Jesus in the Law of Moses and the Prophets and the Psalms must be fulfilled.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 3:2')">Romans 3:2</span> — The Jews were entrusted with the oracles of God.</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 11:51')">Luke 11:51</span> — "From the blood of Abel to the blood of Zechariah, who perished between the altar and the sanctuary."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 22:29')">Matthew 22:29</span> — "You are wrong, because you know neither the Scriptures nor the power of God."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="the-apocrypha">
+            <span class="section-kicker">Disputed Books</span>
+            <h2>The Apocrypha</h2>
+            <h3>What the Apocrypha Are</h3>
+            <p>Between the close of the Old Testament and the time of Christ, Jewish writers produced a number of other books, among them Tobit, Judith, the Wisdom of Solomon, Sirach (Ecclesiasticus), Baruch, 1 and 2 Maccabees, and additions to Esther and Daniel. Protestants call these the <strong>Apocrypha</strong> ("hidden" books); Roman Catholics call most of them the <strong>deuterocanonical</strong> books ("second canon"). They circulated in some manuscripts of the Septuagint, the Greek translation of the Old Testament used widely in the early church, which is why many Christians read them.</p>
+            <h3>Why Christians Disagree</h3>
+            <p>The <strong>Roman Catholic Church</strong> formally defined these books as Scripture at the Council of Trent in 1546, building on earlier regional councils and long use in the Latin church. The <strong>Eastern Orthodox</strong> churches also accept them, along with a few additional books, though they have been less precise about their status. The <strong>Protestant</strong> churches, following the Hebrew canon, do not accept them as Scripture. Their reasons include: they were never part of the Hebrew Bible that the Jews received; neither Jesus nor the apostles ever quote them as Scripture; 1 Maccabees itself notes that there was no prophet in Israel in its day (1 Maccabees 9:27); and early scholars such as Jerome, who translated the Latin Vulgate, distinguished them from the canonical books.</p>
+            <p>That said, the Reformers did not despise these books. Luther included them in his German Bible in a separate section, and the original 1611 King James Version printed them between the Testaments. The Anglican Thirty-Nine Articles say the church reads them "for example of life and instruction of manners" but does not use them to establish doctrine. 1 Maccabees in particular is a valuable history of the Jewish revolt that lies behind the Feast of Dedication (<a href="feasts-of-israel.html#hanukkah" style="color:var(--accent-link);">Hanukkah</a>). The Apocrypha should also be distinguished from later works sometimes called "lost books of the Bible," such as the Gnostic gospels of the second century and after, which no branch of the church has ever received as Scripture.</p>
+            <p>Jude's quotation of Enoch (Jude 14) is sometimes raised here. Quoting a true statement from a book does not make the whole book Scripture; Paul quotes pagan poets in the same way (Acts 17:28; Titus 1:12).</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Romans 3:2')">Romans 3:2</span> — The oracles of God were entrusted to the Jewish people.</li>
+                <li><span class="verse-ref" onclick="showVerse('Jude 14')">Jude 14</span> — Enoch, the seventh from Adam, prophesied, "Behold, the Lord comes with ten thousands of his holy ones."</li>
+                <li><span class="verse-ref" onclick="showVerse('Deuteronomy 4:2')">Deuteronomy 4:2</span> — "You shall not add to the word that I command you, nor take from it."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="new-testament-canon">
+            <span class="section-kicker">Received, Not Created</span>
+            <h2>The New Testament Canon</h2>
+            <h3>How the Books Were Recognized</h3>
+            <p>The New Testament books were written between about AD 45 and 95 and were read in the churches from the start. Paul told the Colossians to pass his letter on to Laodicea (Colossians 4:16), and Peter already speaks of Paul's letters as a known collection (2 Peter 3:16). By the middle of the second century, the four Gospels and Paul's letters were widely read alongside the Old Testament in Christian worship, and church leaders quoted them as Scripture. When the heretic Marcion (around AD 140) published a cut-down "Bible" of one edited Gospel and ten of Paul's letters, the church's response showed that it already recognized a wider body of apostolic writings.</p>
+            <h3>The Tests the Church Used</h3>
+            <p>As the church sifted genuine writings from later imitations, several questions guided it. <strong>Apostolicity:</strong> was the book written by an apostle or a close associate of the apostles (Mark with Peter, Luke with Paul)? <strong>Orthodoxy:</strong> did it agree with the faith "once for all delivered to the saints" (Jude 3)? <strong>Catholicity:</strong> was it received widely by churches across the Christian world, not just in one place? <strong>Antiquity and use:</strong> had it been read and relied on from the earliest days? Underneath all of these, Christians trusted that the Spirit would lead God's people to recognize His voice (John 10:27).</p>
+            <h3>Lists and Councils</h3>
+            <p>A handful of books (Hebrews, James, 2 Peter, 2 and 3 John, Jude and Revelation) were discussed longer, mainly over questions of authorship or limited circulation. A late second-century list known as the Muratorian Fragment (its date is debated) already includes most of the New Testament. In AD 367 Athanasius, bishop of Alexandria, listed exactly our twenty-seven books in his Easter letter, and North African councils at Hippo (393) and Carthage (397) affirmed the same list. Those councils did not create the canon or impose it on reluctant churches. They put in writing what the churches had already come to recognize through long use.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                
+                <div class="yt-facade" onclick="loadYT(this,'DDJI_f8bTUM')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/DDJI_f8bTUM/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">How and when was the canon of the Bible put together? | GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('2 Peter 3:15-16')">2 Peter 3:15-16</span> — Peter places Paul's letters alongside "the other Scriptures."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Timothy 5:18')">1 Timothy 5:18</span> — Paul quotes Deuteronomy and Luke's Gospel together as "the Scripture."</li>
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 2:20')">Ephesians 2:20</span> — The church is built on the foundation of the apostles and prophets, Christ Jesus Himself being the cornerstone.</li>
+                <li><span class="verse-ref" onclick="showVerse('Jude 3')">Jude 3</span> — Contend for the faith that was once for all delivered to the saints.</li>
+                <li><span class="verse-ref" onclick="showVerse('John 16:13')">John 16:13</span> — The Spirit of truth will guide you into all the truth.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="old-testament-manuscripts">
+            <span class="section-kicker">Copied With Care</span>
+            <h2>Old Testament Manuscripts</h2>
+            <h3>The Masoretic Text</h3>
+            <p>No original manuscript (autograph) of any biblical book survives; they were written on perishable materials and were read, copied and worn out. What we have are copies, and for the Old Testament the main line of them is the <strong>Masoretic Text</strong>, named for the Masoretes, Jewish scribes who worked from roughly the sixth to the tenth centuries AD. They preserved the consonantal Hebrew text they had received, added vowel points and accent marks so it would be read correctly, and kept detailed notes, even counting letters and words to guard against mistakes. The most important complete manuscript of their work, the Leningrad Codex, dates to about AD 1008, and it is the basis of most printed Hebrew Bibles today.</p>
+            <h3>The Dead Sea Scrolls</h3>
+            <p>Before 1947, our oldest Hebrew manuscripts were about a thousand years removed from the time of Christ. That year a Bedouin shepherd found jars of scrolls in a cave near Qumran, by the Dead Sea. Over the following decade, caves in the area yielded the remains of hundreds of scrolls, including more than two hundred biblical manuscripts, many of them fragmentary, copied roughly between the third century BC and the first century AD. Every book of the Old Testament except Esther is represented. The best known, the Great Isaiah Scroll, is about a thousand years older than the Leningrad Codex, yet the two agree to a remarkable degree, with most differences being matters of spelling and small wording changes. The scrolls also show that some variety existed in the text before it was standardized, and in a few places they help scholars restore a better reading. Overall they confirmed how carefully the Hebrew Bible had been transmitted.</p>
+            <h3>The Septuagint and Other Witnesses</h3>
+            <p>The <strong>Septuagint</strong> (often abbreviated LXX) is the Greek translation of the Old Testament made by Jewish scholars, beginning with the Law in the third century BC and continuing with the rest over the following generations. It was the Bible of Greek-speaking Jews and of the early church, and the New Testament authors often quote from it. Because it was translated from Hebrew manuscripts older than any we now possess, it is an important witness to the early text. Other witnesses include the Samaritan Pentateuch, early translations into Aramaic, Syriac and Latin, and quotations in ancient writers. Comparing all of them is how scholars confirm the text, and why modern translations occasionally include footnotes such as "Septuagint; Hebrew lacks."</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Isaiah 40:8')">Isaiah 40:8</span> — The grass withers, the flower fades, but the word of our God will stand forever.</li>
+                <li><span class="verse-ref" onclick="showVerse('Jeremiah 36:2')">Jeremiah 36:2</span> — "Take a scroll and write on it all the words that I have spoken to you."</li>
+                <li><span class="verse-ref" onclick="showVerse('Nehemiah 8:8')">Nehemiah 8:8</span> — They read from the Law of God clearly and gave the sense, so the people understood.</li>
+                <li><span class="verse-ref" onclick="showVerse('Psalm 12:6')">Psalm 12:6</span> — The words of the LORD are pure words, purified seven times.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="new-testament-manuscripts">
+            <span class="section-kicker">An Abundance of Witnesses</span>
+            <h2>New Testament Manuscripts</h2>
+            <h3>How Many and How Early</h3>
+            <p>The New Testament is the best-attested book of the ancient world. Scholars have catalogued nearly six thousand Greek manuscripts of all or part of it, from small fragments to complete Bibles, and the number keeps growing as new copies are found and listed. Add to that many thousands of early translations into Latin, Syriac, Coptic and other languages, and an enormous number of quotations in the writings of the early church fathers. By comparison, most classical works, such as the histories of Tacitus or the writings of Plato, survive in a few dozen to a few hundred copies, usually much later.</p>
+            <p>The earliest copies are papyri from Egypt, where the dry climate preserved them. A small fragment of John 18, known as P52, is often dated to the second century, within a few generations of John's Gospel. Larger papyri from around AD 200 preserve substantial parts of the Gospels and Paul's letters, including a collection of Paul's letters known as P46. From the fourth century come the great parchment codices, Codex Sinaiticus and Codex Vaticanus, which contain most or all of the Bible in Greek. (Exact dates for early papyri are debated by specialists, so they are given here in general terms.)</p>
+            <h3>Variants, Honestly Explained</h3>
+            <p>Hand copying always introduces differences, and with so many manuscripts, the total number of places where they differ is large, often estimated in the hundreds of thousands. That figure sounds alarming until you see what it counts. The great majority are spelling differences, word-order changes that do not affect meaning in Greek, or obvious slips such as a skipped or repeated word. A much smaller number affect meaning, and a smaller number still are both meaningful and seriously possible as the original reading. The two best-known longer passages in question, the ending of Mark (16:9-20) and the account of the woman caught in adultery (John 7:53-8:11), are openly marked in modern Bibles with notes explaining that the earliest manuscripts lack them.</p>
+            <p><strong>Textual criticism</strong> is the discipline of comparing the manuscripts to determine the original wording. Because there are so many early witnesses from different regions, a mistake in one copy is usually exposed by the others. Scholars across the spectrum of belief agree that the text of the New Testament is known with a high degree of confidence, and evangelical scholars add that no doctrine of the Christian faith depends on a disputed reading. The abundance of manuscripts is actually the reason we can be confident: the original wording has been preserved somewhere in the tradition, and we can see where the uncertainties are.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                
+                
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Luke 1:1-4')">Luke 1:1-4</span> — Luke followed all things closely and wrote an orderly account, so that readers may have certainty.</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 24:35')">Matthew 24:35</span> — "Heaven and earth will pass away, but my words will not pass away."</li>
+                <li><span class="verse-ref" onclick="showVerse('Isaiah 40:8')">Isaiah 40:8</span> — The word of our God will stand forever.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="translations">
+            <span class="section-kicker">Into Every Language</span>
+            <h2>Translations</h2>
+            <h3>The English Bible</h3>
+            <p>Translation is as old as the Bible's spread: the Septuagint rendered the Hebrew into Greek, and Jerome's Latin Vulgate (around AD 400) served the Western church for a thousand years. In the 1380s, followers of John Wycliffe produced the first complete English Bible, translated from the Latin. William Tyndale went back to the Greek and Hebrew, printed his English New Testament in 1526, and was executed for his work in 1536, reportedly praying, "Lord, open the King of England's eyes." A few years later an English Bible was placed in the churches by royal order, and much of Tyndale's wording lives on in the <strong>King James Version</strong> of 1611, which shaped the English language and remained the dominant English Bible for more than three centuries.</p>
+            <p>Since then, two things have prompted new translations. English has changed, so words like "let" (which once meant "hinder") and "conversation" (once "way of life") now mislead. And the discovery of many older manuscripts, together with advances in understanding Hebrew and Greek, has allowed translators to work from a more carefully established text. That is why modern versions sometimes differ from the KJV and include footnotes on manuscript differences.</p>
+            <h3>Word for Word or Thought for Thought</h3>
+            <p>Every translation balances two goals. <strong>Formal equivalence</strong> ("word for word") stays as close as possible to the structure and wording of the original; the ESV, NASB, KJV and ASV lean this way. <strong>Dynamic or functional equivalence</strong> ("thought for thought") aims to convey the meaning in natural modern English; the NLT is an example, and the NIV and CSB sit between the two. Paraphrases such as The Message go further still. No translation is perfectly literal, since languages do not map word for word, and each approach has strengths. A literal version is useful for close study; a readable one helps with longer reading and with hearing the flow of a book. Comparing several is one of the simplest ways to understand a passage better.</p>
+            <p>This site lets you switch between six English translations on every chapter: the <strong>ESV</strong> (English Standard Version), the <strong>BSB</strong> (Berean Standard Bible), the <strong>KJV</strong>, the <strong>ASV</strong> (American Standard Version of 1901), the <strong>NET</strong> (New English Translation, known for its extensive translators' notes) and the <strong>WEB</strong> (World English Bible). All of them are faithful translations; their differences are mostly differences of style and translation philosophy, not of doctrine.</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Nehemiah 8:8')">Nehemiah 8:8</span> — Ezra's helpers "gave the sense, so that the people understood the reading."</li>
+                <li><span class="verse-ref" onclick="showVerse('Psalm 119:105')">Psalm 119:105</span> — "Your word is a lamp to my feet and a light to my path."</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 4:12')">Hebrews 4:12</span> — The word of God is living and active, sharper than any two-edged sword.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="reading-the-bible-well">
+            <span class="section-kicker">Hearing God's Voice</span>
+            <h2>Reading the Bible Well</h2>
+            <h3>Ask the Spirit to Open Your Eyes</h3>
+            <p>Knowing how we got the Bible is meant to lead somewhere: to reading it with confidence and hearing God in it. Scripture itself says that understanding is a spiritual matter. "The natural person does not accept the things of the Spirit of God... because they are spiritually discerned" (1 Corinthians 2:14). The same Spirit who inspired the Word illumines it, so the first step in reading well is the psalmist's prayer: "Open my eyes, that I may behold wondrous things out of your law" (Psalm 119:18). Illumination does not add new revelation; it helps us see and embrace what is already there.</p>
+            <h3>Read in Context</h3>
+            <p>Most misreadings come from lifting a verse out of its setting. Read the whole paragraph, the chapter and, over time, the whole book. Ask who wrote it, to whom, when and why. Let clear passages help explain harder ones, since Scripture does not contradict itself. Pay attention to where a passage sits in the Bible's big story, before or after the cross, and ask how it points to Christ, as Jesus taught His disciples to do (Luke 24:27, 44). The study helps on each chapter of this site (summaries, authorship and background, commentary and maps) are there to supply exactly this kind of context.</p>
+            <h3>Respect the Genre</h3>
+            <p>The Bible contains many kinds of writing, and each is read on its own terms. Narrative tells what happened, and not everything it records is held up as an example. Law shows God's holiness and Israel's covenant life, and is fulfilled in Christ. Poetry speaks in images and parallel lines. Proverbs states general wisdom rather than guaranteed promises. Prophecy mixes near and far fulfillment and often uses vivid symbols. The Gospels are portraits of Jesus, the letters apply the gospel to real churches, and apocalyptic writing like Revelation uses symbolic visions. Recognizing the genre keeps us from forcing a poem into a science textbook or a parable into a history lesson.</p>
+            <h3>Read to Obey</h3>
+            <p>Finally, the Bible is not given only to be studied but to be lived. "Be doers of the word, and not hearers only" (James 1:22). Read regularly, read with others in the church, and come expecting the Lord to speak. A good place to start is one of the <a href="plans.html" style="color:var(--accent-link);">reading plans</a> on this site, or the <a href="spiritual-disciplines.html" style="color:var(--accent-link);">Spiritual Disciplines</a> study.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'oUXJ8Owes8E')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/oUXJ8Owes8E/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Writing Styles of the Bible &amp; Why They're Important to Understand<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Psalm 119:18')">Psalm 119:18</span> — "Open my eyes, that I may behold wondrous things out of your law."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 2:14')">1 Corinthians 2:14</span> — The things of the Spirit of God are spiritually discerned.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Timothy 2:15')">2 Timothy 2:15</span> — Present yourself to God as a worker who has no need to be ashamed, rightly handling the word of truth.</li>
+                <li><span class="verse-ref" onclick="showVerse('Psalm 119:105')">Psalm 119:105</span> — "Your word is a lamp to my feet and a light to my path."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 17:11')">Acts 17:11</span> — The Bereans received the word with eagerness, examining the Scriptures daily.</li>
+            </ul>
+        </div>
+
+        <footer class="site-links" style="text-align:center;padding:20px 16px;font-size:0.75rem;color:var(--text-faint);line-height:1.8;border-top:1px solid var(--rule-warm);margin-top:32px;">
+            <p><a href="about.html" style="color:var(--text-faint);">How this site is made</a> &middot; <a href="privacy.html" style="color:var(--text-faint);">Privacy</a> &middot; <a href="contact.html?page=how-we-got-the-bible" style="color:var(--text-faint);">Contact</a></p>
+        </footer>
+        </main>
+    <script src="site/script.js?v=674ddbcc"></script>
+    <script src="site/i18n.js?v=644dc605"></script>
+    <script src="site/search.js?v=f2726bdb"></script>
+    <script>
+        function loadYT(el,id){el.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen style="width:100%;height:100%;position:absolute;top:0;left:0;border-radius:10px;"></iframe>';el.style.position='relative';}
+    </script>
+    <div class="verse-popup-overlay" id="verseOverlay" onclick="closeVerse()"></div>
+    <div class="verse-popup" id="versePopup">
+        <button class="popup-close" onclick="closeVerse()">&times;</button>
+        <div class="popup-ref" id="popupRef"></div>
+        <div class="popup-text" id="popupText"></div>
+    </div>
+    <script>
+    function showVerse(passage) {
+        var overlay = document.getElementById('verseOverlay');
+        var popup = document.getElementById('versePopup');
+        var refEl = document.getElementById('popupRef');
+        var textEl = document.getElementById('popupText');
+        refEl.textContent = passage;
+        textEl.innerHTML = '<span class="popup-loading">Loading verse...</span>';
+        overlay.classList.add('show');
+        popup.classList.add('show');
+        fetch('https://esv-proxy.cloudflare-dust598.workers.dev/?q=' + encodeURIComponent(passage))
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+            if (data.passages && data.passages[0]) {
+                textEl.innerHTML = data.passages[0];
+            } else {
+                textEl.innerHTML = '<em>Could not load this passage.</em>';
+            }
+        })
+        .catch(function() {
+            textEl.innerHTML = '<em>Unable to fetch verse. Try again later.</em>';
+        });
+    }
+    function closeVerse() {
+        document.getElementById('verseOverlay').classList.remove('show');
+        document.getElementById('versePopup').classList.remove('show');
+    }
+    </script>
+</body>
+</html>

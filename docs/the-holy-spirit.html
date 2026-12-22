@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="site/apple-touch-icon.png"><meta name="theme-color" content="#9a3f1c">
+    <title>The Holy Spirit — Bible Study</title>
+    <!-- seo -->
+    <meta name="description" content="Who the Holy Spirit is and what He does: the Spirit in the Old Testament, Jesus&#x27; promise of the Helper, Pentecost, new birth, indwelling and sealing, being filled with the Spirit, conviction, assurance, and the warnings about grieving and blaspheming the Spirit.">
+    <link rel="canonical" href="https://bible.nrc.macdwellings.com/the-holy-spirit.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bible Study">
+    <meta property="og:title" content="The Holy Spirit — Bible Study">
+    <meta property="og:description" content="Who the Holy Spirit is and what He does: the Spirit in the Old Testament, Jesus&#x27; promise of the Helper, Pentecost, new birth, indwelling and sealing, being filled with the Spirit, conviction, assurance, and the warnings about grieving and blaspheming the Spirit.">
+    <meta property="og:url" content="https://bible.nrc.macdwellings.com/the-holy-spirit.html">
+    <meta property="og:image" content="https://bible.nrc.macdwellings.com/site/share/the-holy-spirit.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- /seo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site/style.css?v=fe7cadbc">
+    <style>
+        .topic-hero { position: relative; overflow: hidden; border: none; border-radius: var(--radius-lg); padding: 48px 36px; text-align: center; margin-bottom: 24px; box-shadow: var(--shadow-sm); }
+        .topic-hero h1 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 2.2rem; color: #fff; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); margin-bottom: 8px; }
+        .topic-hero .subtitle { font-family: 'Inter', sans-serif; font-size: 0.9rem; font-weight: 600; color: var(--banner-gold); letter-spacing: 1.4px; text-transform: uppercase; }
+
+        .back-link { display: inline-block; margin-bottom: 20px; font-size: 0.88rem; color: #9a3f1c; text-decoration: none; font-weight: 600; transition: color 0.2s; }
+        .back-link:hover { color: #6e2b12; }
+        .back-link i { margin-right: 6px; }
+
+        .jump-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 6px; margin-bottom: 24px; }
+        .jump-card { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 8px; padding: 8px 10px; text-align: center; font-size: 0.76rem; font-weight: 600; color: #9a3f1c; text-decoration: none; transition: background 0.15s, transform 0.15s; }
+        .jump-card:hover { background: var(--bg-tint); transform: translateY(-1px); }
+
+        .section-block { background: var(--bg-card, #fff); border: 1px solid var(--border-light, var(--border-light)); border-radius: 12px; padding: 28px 32px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); margin-bottom: 24px; scroll-margin-top: 76px; }
+        .section-block h2 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 1.35rem; color: #9a3f1c; margin-bottom: 4px; }
+        .section-block .section-kicker { display: block; font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: var(--text-faint); margin-bottom: 6px; }
+        .section-block h3 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.95rem; color: #9a3f1c; margin: 20px 0 12px; }
+        .section-block h4 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.88rem; color: #9a3f1c; margin: 18px 0 10px; }
+        .section-block p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 14px; }
+        .section-block p:last-child { margin-bottom: 0; }
+
+        .verse-list { list-style: none; padding: 0; margin: 0; }
+        .verse-list li { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border-light); }
+        .verse-list li:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+        .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-bottom: 20px; }
+        .video-grid:last-child { margin-bottom: 0; }
+
+        .verse-ref { color: #9a3f1c; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; font-weight: 600; }
+        .verse-ref:hover { color: #6e2b12; }
+        .verse-popup-overlay { display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.4); z-index:9998; }
+        .verse-popup-overlay.show { display:block; }
+        .verse-popup { display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:var(--bg-card); border-radius:12px; padding:24px 28px; max-width:500px; width:90%; max-height:70vh; overflow-y:auto; box-shadow:0 16px 48px rgba(0,0,0,0.2); z-index:9999; }
+        .verse-popup.show { display:block; }
+        .verse-popup .popup-ref { font-family:'Poppins','Inter',sans-serif; font-size:1rem; color:#9a3f1c; margin-bottom:12px; font-weight:700; }
+        .verse-popup .popup-text { font-family:'Merriweather',serif; font-size:0.92rem; line-height:1.9; color:var(--ink-deep); }
+        .verse-popup .popup-close { position:absolute; top:12px; right:16px; background:none; border:none; font-size:1.3rem; cursor:pointer; color:var(--text-faint); }
+        .verse-popup .popup-loading { font-size:0.85rem; color:var(--text-faint); font-style:italic; }
+
+        @media (max-width: 768px) { .topic-hero h1 { font-size: 1.6rem; } .topic-hero { padding: 28px 16px; } .section-block { padding: 20px 16px; } .video-grid { grid-template-columns: 1fr; } }
+        /* lighter accent so headings and links stay readable on the dark theme */
+        @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .back-link, :root:not([data-theme="light"]) .jump-card, :root:not([data-theme="light"]) .section-block h2, :root:not([data-theme="light"]) .section-block h3, :root:not([data-theme="light"]) .section-block h4, :root:not([data-theme="light"]) .verse-ref, :root:not([data-theme="light"]) .verse-popup .popup-ref { color: #f0a882; } }
+        :root[data-theme="dark"] .back-link, :root[data-theme="dark"] .jump-card, :root[data-theme="dark"] .section-block h2, :root[data-theme="dark"] .section-block h3, :root[data-theme="dark"] .section-block h4, :root[data-theme="dark"] .verse-ref, :root[data-theme="dark"] .verse-popup .popup-ref { color: #f0a882; }
+
+    </style>
+</head>
+<body>
+    <main class="main-content" style="margin-left:auto; margin-right:auto; max-width:1100px; margin-top:0;">
+
+        <div class="topic-hero">
+            <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 20C28 26 28 34 32 39C36 34 36 26 32 20Z"/><path d="M31 27C24 19 15 16 8 18C13 25 21 30 31 32"/><path d="M33 27C40 19 49 16 56 18C51 25 43 30 33 32"/><path d="M32 20L27 11"/><path d="M32 20V9"/><path d="M32 20L37 11"/><circle cx="32" cy="44" r="4.5"/><path d="M23 56L26 51"/><path d="M32 58V52"/><path d="M41 56L38 51"/></svg></div>
+            <p class="subtitle">Topical Study</p>
+            <h1>The Holy Spirit</h1>
+        </div>
+
+        <a href="topical-studies.html" class="back-link"><i class="fas fa-arrow-left"></i>All Subjects</a>
+
+        <nav class="jump-grid">
+            <a href="#overview" class="jump-card">Overview</a>
+            <a href="#old-testament" class="jump-card">In the Old Testament</a>
+            <a href="#the-promise" class="jump-card">The Promise</a>
+            <a href="#pentecost" class="jump-card">Pentecost</a>
+            <a href="#regeneration" class="jump-card">New Birth</a>
+            <a href="#indwelling-and-sealing" class="jump-card">Indwelling &amp; Sealing</a>
+            <a href="#filling-and-walking" class="jump-card">Filled &amp; Walking</a>
+            <a href="#conviction" class="jump-card">Conviction</a>
+            <a href="#prayer-and-assurance" class="jump-card">Prayer &amp; Assurance</a>
+            <a href="#grieving-and-quenching" class="jump-card">Grieving &amp; Quenching</a>
+            <a href="#blasphemy" class="jump-card">Blasphemy</a>
+        </nav>
+
+        <div class="section-block" id="overview">
+            <span class="section-kicker">The Foundation</span>
+            <h2>Who Is the Holy Spirit?</h2>
+            <h3>A Person, Not a Force</h3>
+            <p>Many people picture the Holy Spirit as an impersonal power, a kind of divine energy God switches on. Scripture speaks of Him very differently. Jesus calls Him "another Helper" (John 14:16), using the same kind of word for the Spirit that describes His own ministry to the disciples, and the Greek pronouns John uses refer to the Spirit as "he." The Spirit teaches (John 14:26), speaks (Acts 13:2), intercedes (Romans 8:26), distributes gifts "as he wills" (1 Corinthians 12:11), and can be lied to (Acts 5:3) and grieved (Ephesians 4:30). You cannot grieve electricity or lie to a wind. These are the actions and experiences of a person.</p>
+            <h3>Fully God</h3>
+            <p>The Spirit is also fully God. When Ananias lied to the Holy Spirit, Peter told him, "You have not lied to man but to God" (Acts 5:3-4). The Spirit has the attributes only God has: He is everywhere present (Psalm 139:7), He searches "even the depths of God" (1 Corinthians 2:10-11), and He gives life (John 6:63). Jesus commanded His disciples to baptize "in the name of the Father and of the Son and of the Holy Spirit" (Matthew 28:19), one name shared by three Persons. The church has always confessed Him as the third Person of the Trinity, equal with the Father and the Son, not a lesser being or a created power. See <a href="the-trinity.html" style="color:var(--accent-link);">The Trinity</a> for how Scripture holds the three Persons together as one God.</p>
+            <h3>What He Came to Do</h3>
+            <p>Jesus said the Spirit's great work would be to glorify Him: "He will glorify me, for he will take what is mine and declare it to you" (John 16:14). The Spirit does not draw attention to Himself. He brings people to new birth, joins them to Christ, lives in them, shapes them into His likeness, and equips them to serve. This page walks through that work. The gifts He gives the church have their own study in <a href="gifts-of-the-holy-spirit.html" style="color:var(--accent-link);">Gifts of the Holy Spirit</a>, and the character He grows in believers is traced in <a href="fruits-of-the-spirit.html" style="color:var(--accent-link);">Fruits of the Spirit</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'Fv3l-Dhsrs0')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/Fv3l-Dhsrs0/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Who is the Holy Spirit?<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+                
+                
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 28:19')">Matthew 28:19</span> — Make disciples, "baptizing them in the name of the Father and of the Son and of the Holy Spirit."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 5:3-4')">Acts 5:3-4</span> — Lying to the Holy Spirit is lying to God.</li>
+                <li><span class="verse-ref" onclick="showVerse('John 14:16-17')">John 14:16-17</span> — Jesus promises "another Helper," the Spirit of truth, who will be with His people forever.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 2:10-11')">1 Corinthians 2:10-11</span> — The Spirit searches everything, even the depths of God.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Corinthians 13:14')">2 Corinthians 13:14</span> — "The grace of the Lord Jesus Christ and the love of God and the fellowship of the Holy Spirit be with you all."</li>
+            </ul>
+        </div>
+        <div class="section-block" id="old-testament">
+            <span class="section-kicker">Before Pentecost — Genesis to Malachi</span>
+            <h2>The Spirit in the Old Testament</h2>
+            <h3>Creating and Giving Life</h3>
+            <p>The Spirit appears in the Bible's second verse: "the Spirit of God was hovering over the face of the waters" (Genesis 1:2). The Hebrew word <em>ruach</em> means spirit, breath and wind, and the Old Testament uses all three senses to show that life comes from God. "The Spirit of God has made me, and the breath of the Almighty gives me life," Elihu says (Job 33:4).</p>
+            <h3>Coming Upon Chosen Servants</h3>
+            <p>In the Old Testament the Spirit usually came upon particular people for particular tasks. He filled Bezalel with skill to build the tabernacle (Exodus 31:3), came upon judges such as Othniel, Gideon and Samson to deliver Israel, rested on the seventy elders who helped Moses, and "rushed upon David" from the day Samuel anointed him (1 Samuel 16:13). Prophets spoke as they were "carried along by the Holy Spirit" (2 Peter 1:21). The same chapter that tells of David's anointing also records that "the Spirit of the LORD departed from Saul" (1 Samuel 16:14), and after his sin David prayed, "take not your Holy Spirit from me" (Psalm 51:11). For most of Israel the Spirit's presence was something seen in a few leaders rather than shared by all.</p>
+            <h3>A Promise for All God's People</h3>
+            <p>Moses longed for more: "Would that all the LORD's people were prophets, that the LORD would put his Spirit on them!" (Numbers 11:29). The prophets promised that this would happen. God would give His people a new heart and put His own Spirit within them, causing them to walk in His ways (Ezekiel 36:26-27). He would breathe life into a valley of dry bones (Ezekiel 37). He would pour out His Spirit "on all flesh": sons and daughters, old and young, even servants (Joel 2:28-29). And the Messiah Himself would be the one on whom the Spirit rested in fullness (Isaiah 11:2; 61:1). These promises set the stage for everything that happens in the Gospels and Acts.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'4PHPVXWk7RY')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/4PHPVXWk7RY/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">A New Heart - Ezekiel 36:26<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'yVTYT6O8b58')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/yVTYT6O8b58/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Ezekiel 37 | The Valley of Dry Bones | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Genesis 1:2')">Genesis 1:2</span> — The Spirit of God was hovering over the face of the waters.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Samuel 16:13')">1 Samuel 16:13</span> — The Spirit of the LORD rushed upon David from that day forward.</li>
+                <li><span class="verse-ref" onclick="showVerse('Numbers 11:29')">Numbers 11:29</span> — Moses wished that all the LORD's people had His Spirit.</li>
+                <li><span class="verse-ref" onclick="showVerse('Ezekiel 36:26-27')">Ezekiel 36:26-27</span> — "I will give you a new heart... And I will put my Spirit within you."</li>
+                <li><span class="verse-ref" onclick="showVerse('Joel 2:28')">Joel 2:28</span> — "I will pour out my Spirit on all flesh."</li>
+                <li><span class="verse-ref" onclick="showVerse('Zechariah 4:6')">Zechariah 4:6</span> — "Not by might, nor by power, but by my Spirit, says the LORD of hosts."</li>
+            </ul>
+        </div>
+        <div class="section-block" id="the-promise">
+            <span class="section-kicker">The Upper Room — John 14-16</span>
+            <h2>The Promise of the Helper</h2>
+            <h3>Another Helper</h3>
+            <p>On the night before His death Jesus told His disciples He was leaving, and they were filled with sorrow. His answer was a promise: "I will ask the Father, and he will give you another Helper, to be with you forever, even the Spirit of truth" (John 14:16-17). The word translated Helper (<em>paraklētos</em>) describes one called alongside: a counselor, advocate, comforter and encourager. "Another" means another of the same kind. The Spirit would be to the disciples everything Jesus had been, and more, because He would not only be with them but in them.</p>
+            <h3>Better Than Having Jesus Beside Us</h3>
+            <p>Jesus even said, "it is to your advantage that I go away, for if I do not go away, the Helper will not come to you" (John 16:7). David Guzik notes how startling that must have sounded. While He walked the earth, Jesus could be in only one place at a time; by the Spirit He is present with every believer everywhere. The Spirit would teach them and "bring to your remembrance all that I have said to you" (John 14:26), which is part of how the Gospels came to be written. He would guide them "into all the truth" (John 16:13), testify about Jesus, and through them convict the world. He would make the risen Christ real to people who had never seen Him.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'HMiRd5iaV0c')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/HMiRd5iaV0c/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Prepared for the Spirit - John 14:15-31<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('John 14:16-17')">John 14:16-17</span> — The Father will give another Helper, the Spirit of truth, who dwells with you and will be in you.</li>
+                <li><span class="verse-ref" onclick="showVerse('John 14:26')">John 14:26</span> — The Helper will teach you all things and bring to your remembrance all that Jesus said.</li>
+                <li><span class="verse-ref" onclick="showVerse('John 15:26')">John 15:26</span> — The Spirit of truth, who proceeds from the Father, will bear witness about Jesus.</li>
+                <li><span class="verse-ref" onclick="showVerse('John 16:7')">John 16:7</span> — "It is to your advantage that I go away, for if I do not go away, the Helper will not come to you."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 16:13-14')">John 16:13-14</span> — The Spirit will guide you into all the truth, and He will glorify Jesus.</li>
+            </ul>
+        </div>
+        <div class="section-block" id="pentecost">
+            <span class="section-kicker">Jerusalem, About AD 30 — Acts 2</span>
+            <h2>Pentecost and the New Covenant</h2>
+            <h3>The Day the Promise Came</h3>
+            <p>After His resurrection Jesus told the disciples to wait in Jerusalem for "the promise of the Father," adding, "you will receive power when the Holy Spirit has come upon you, and you will be my witnesses" (Acts 1:4, 8). Ten days after His ascension, on the Feast of Weeks, the harvest festival fifty days after Passover, the promise arrived. A sound like a mighty rushing wind filled the house, tongues as of fire rested on each of them, "and they were all filled with the Holy Spirit and began to speak in other tongues as the Spirit gave them utterance" (Acts 2:4). Pilgrims from across the Roman world heard the mighty works of God in their own languages. Peter stood up and explained that this was what Joel had foretold, preached Christ crucified and risen, and about three thousand people were baptized that day. On the feast itself and how it points to Christ, see <a href="feasts-of-israel.html#pentecost" style="color:var(--accent-link);">Pentecost in Feasts of Israel</a>.</p>
+            <h3>Why It Matters</h3>
+            <p>Pentecost marks the start of the new covenant age that Jeremiah and Ezekiel had promised, when God would write His law on hearts and put His Spirit within His people. It is also something like the undoing of Babel: there, languages divided humanity; here, the gospel was heard in many languages and one new people was formed. In Acts the gift of the Spirit then reaches outward in stages: to Samaritans (Acts 8), to Gentiles in Cornelius's house (Acts 10), and to disciples of John in Ephesus (Acts 19), showing that Jews and Gentiles alike receive the same Spirit by faith in Christ. Peter's promise still stands: "Repent and be baptized every one of you in the name of Jesus Christ for the forgiveness of your sins, and you will receive the gift of the Holy Spirit" (Acts 2:38).</p>
+            <h3>Baptism in the Spirit: Where Christians Differ</h3>
+            <p>Bible-believing Christians understand "baptism in the Spirit" in different ways. Many evangelicals hold that every believer is baptized by the Spirit into Christ's body at conversion, pointing to 1 Corinthians 12:13, "in one Spirit we were all baptized into one body," and see later experiences as fresh fillings. Pentecostal and many charismatic Christians teach a distinct experience after conversion, often accompanied by speaking in tongues, and point to the patterns in Acts 8 and 19. Others in the Reformed and Wesleyan traditions have spoken of a later sealing or empowering without tying it to tongues. A related question is whether gifts such as tongues and prophecy continue today (continuationism) or ceased with the apostles (cessationism). Sincere, careful believers hold each view. What they share matters more: every Christian has the Spirit (Romans 8:9), and every Christian is commanded to keep being filled with Him (Ephesians 5:18).</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'x3qeD8FgtD0')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/x3qeD8FgtD0/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 2:1-4 - All Filled with the Holy Spirit<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'dmnrHiek-_M')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/dmnrHiek-_M/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 1-2 | Pentecost | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'NvZF9iu-h0w')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/NvZF9iu-h0w/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 2:14-36 - Peter's Spirit-Filled Preaching<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 1:8')">Acts 1:8</span> — "You will receive power when the Holy Spirit has come upon you, and you will be my witnesses."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 2:4')">Acts 2:4</span> — They were all filled with the Holy Spirit and began to speak in other tongues.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 2:16-17')">Acts 2:16-17</span> — Peter: this is what was uttered through the prophet Joel.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 2:38')">Acts 2:38</span> — Repent and be baptized, and you will receive the gift of the Holy Spirit.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 12:13')">1 Corinthians 12:13</span> — In one Spirit we were all baptized into one body.</li>
+            </ul>
+        </div>
+        <div class="section-block" id="regeneration">
+            <span class="section-kicker">The New Birth — John 3</span>
+            <h2>Regeneration: Born of the Spirit</h2>
+            <h3>You Must Be Born Again</h3>
+            <p>Nicodemus was a respected teacher of Israel, moral and religious, and Jesus told him he needed to start over: "unless one is born of water and the Spirit, he cannot enter the kingdom of God. That which is born of the flesh is flesh, and that which is born of the Spirit is spirit" (John 3:5-6). Commentators explain "water and the Spirit" in several ways, but many, Guzik among them, connect it with Ezekiel 36, where God promises to cleanse His people with clean water and put His Spirit within them. However the phrase is read, the point is plain: no one improves their way into God's kingdom. New life has to be given from above.</p>
+            <h3>The Spirit's Work, Not Ours</h3>
+            <p>Jesus compared the Spirit to the wind: you cannot see it or control it, but you see what it does (John 3:8). Regeneration is the Spirit's sovereign work of bringing a spiritually dead person to life, so that they turn to Christ in repentance and faith. Paul says God saved us "not because of works done by us in righteousness, but according to his own mercy, by the washing of regeneration and renewal of the Holy Spirit" (Titus 3:5). The result is a new creation (2 Corinthians 5:17): new desires, a new love for God and His Word, and a new ability to fight sin. Christians debate how regeneration and faith relate in order, but all agree that the new birth is God's gift and that it shows itself in a changed life.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'0z0y7jy8tLw')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/0z0y7jy8tLw/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">God the Son Revealed in Secret - John 3:1-21<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('John 3:5-6')">John 3:5-6</span> — Unless one is born of water and the Spirit, he cannot enter the kingdom of God.</li>
+                <li><span class="verse-ref" onclick="showVerse('John 3:8')">John 3:8</span> — The wind blows where it wishes... so it is with everyone who is born of the Spirit.</li>
+                <li><span class="verse-ref" onclick="showVerse('Titus 3:5')">Titus 3:5</span> — He saved us by the washing of regeneration and renewal of the Holy Spirit.</li>
+                <li><span class="verse-ref" onclick="showVerse('John 6:63')">John 6:63</span> — "It is the Spirit who gives life; the flesh is no help at all."</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Corinthians 5:17')">2 Corinthians 5:17</span> — If anyone is in Christ, he is a new creation.</li>
+            </ul>
+        </div>
+        <div class="section-block" id="indwelling-and-sealing">
+            <span class="section-kicker">Every Believer — Romans 8, Ephesians 1</span>
+            <h2>Indwelling and Sealing</h2>
+            <h3>God Living in His People</h3>
+            <p>The Spirit does not merely visit believers; He lives in them. "You are not in the flesh but in the Spirit, if in fact the Spirit of God dwells in you. Anyone who does not have the Spirit of Christ does not belong to him" (Romans 8:9). That verse means there are no Spirit-less Christians. Paul tells the Corinthians, who were far from mature, "your body is a temple of the Holy Spirit within you, whom you have from God" (1 Corinthians 6:19). In the Old Testament God's presence filled the tabernacle and the temple; now He makes His home in ordinary believers and in the church gathered together (1 Corinthians 3:16). That is the ground for holiness, and it is also enormous comfort: the believer is never alone.</p>
+            <h3>Sealed and Guaranteed</h3>
+            <p>When people hear the gospel and believe, Paul says, they are "sealed with the promised Holy Spirit, who is the guarantee of our inheritance until we acquire possession of it" (Ephesians 1:13-14). In the ancient world a seal marked ownership, authenticity and protection; a signet pressed into wax showed whose a thing was and that no one else had the right to open it. The word translated guarantee (<em>arrabōn</em>) was used for a down payment, the first installment that commits the buyer to pay the rest. The Spirit in us now is God's pledge that the full inheritance is coming. Believers are sealed "for the day of redemption" (Ephesians 4:30).</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Romans 8:9')">Romans 8:9</span> — Anyone who does not have the Spirit of Christ does not belong to Him.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 6:19')">1 Corinthians 6:19</span> — Your body is a temple of the Holy Spirit within you.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 3:16')">1 Corinthians 3:16</span> — You are God's temple, and God's Spirit dwells in you.</li>
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 1:13-14')">Ephesians 1:13-14</span> — Sealed with the promised Holy Spirit, the guarantee of our inheritance.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Corinthians 1:21-22')">2 Corinthians 1:21-22</span> — God has put His seal on us and given us His Spirit in our hearts as a guarantee.</li>
+            </ul>
+        </div>
+        <div class="section-block" id="filling-and-walking">
+            <span class="section-kicker">The Christian Life — Ephesians 5, Galatians 5</span>
+            <h2>Filled with the Spirit and Walking by the Spirit</h2>
+            <h3>Keep Being Filled</h3>
+            <p>Every believer has the Spirit, but not every believer is living under His control. Paul writes, "do not get drunk with wine, for that is debauchery, but be filled with the Spirit" (Ephesians 5:18). The comparison is deliberate: as wine can take over a person's speech and behavior, the Spirit is to govern ours, though in the opposite direction, toward self-control rather than its loss. The verb is a command and in the original is continuous: keep on being filled. In Acts the same people are filled more than once (Acts 2:4; 4:8, 31). Paul goes on to describe what a Spirit-filled life looks like: singing and making melody to the Lord, giving thanks always, and submitting to one another out of reverence for Christ (Ephesians 5:19-21).</p>
+            <h3>Walking by the Spirit</h3>
+            <p>Galatians puts the same truth in the language of walking: "walk by the Spirit, and you will not gratify the desires of the flesh" (Galatians 5:16). The believer lives with a real conflict between the flesh and the Spirit (Galatians 5:17), and the way to win it is not merely trying harder but walking step by step in dependence on the Spirit, in prayer, in the Word, and in obedience to what He shows. "If we live by the Spirit, let us also keep in step with the Spirit" (Galatians 5:25). The evidence is the character He grows: love, joy, peace, patience, kindness, goodness, faithfulness, gentleness and self-control. That character is explored in <a href="fruits-of-the-spirit.html" style="color:var(--accent-link);">Fruits of the Spirit</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                
+                <div class="yt-facade" onclick="loadYT(this,'91ZZR6izQXc')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/91ZZR6izQXc/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Galatians 5:13-18 - How to Live in the Liberty of Jesus<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 5:18')">Ephesians 5:18</span> — Do not get drunk with wine, but be filled with the Spirit.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 4:31')">Acts 4:31</span> — They were all filled with the Holy Spirit and continued to speak the word of God with boldness.</li>
+                <li><span class="verse-ref" onclick="showVerse('Galatians 5:16')">Galatians 5:16</span> — Walk by the Spirit, and you will not gratify the desires of the flesh.</li>
+                <li><span class="verse-ref" onclick="showVerse('Galatians 5:22-23')">Galatians 5:22-23</span> — The fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control.</li>
+                <li><span class="verse-ref" onclick="showVerse('Galatians 5:25')">Galatians 5:25</span> — If we live by the Spirit, let us also keep in step with the Spirit.</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 11:13')">Luke 11:13</span> — How much more will the heavenly Father give the Holy Spirit to those who ask Him!</li>
+            </ul>
+        </div>
+        <div class="section-block" id="conviction">
+            <span class="section-kicker">His Work in the World — John 16:8-11</span>
+            <h2>Conviction of Sin, Righteousness and Judgment</h2>
+            <h3>What Conviction Is</h3>
+            <p>Jesus said that when the Helper comes, "he will convict the world concerning sin and righteousness and judgment" (John 16:8). The word means to expose and prove guilty, as a prosecutor lays out evidence until the case is undeniable. Jesus explained each part: concerning sin, "because they do not believe in me"; concerning righteousness, "because I go to the Father," the Father's vindication of His Son; and concerning judgment, "because the ruler of this world is judged" (John 16:9-11). No preacher can argue anyone into the kingdom. When people come to see their sin and their need of Christ, it is the Spirit at work, as on the day of Pentecost, when the crowd was "cut to the heart" and asked, "what shall we do?" (Acts 2:37).</p>
+            <h3>Conviction in Believers</h3>
+            <p>The Spirit keeps on convicting believers too, not to condemn them but to lead them back to the Father. Conviction is specific, it leads to confession, and it ends in cleansing and peace. That is very different from the vague, crushing sense of condemnation that has no way out. For more on telling the two apart, see <a href="shame-and-guilt.html" style="color:var(--accent-link);">Shame &amp; Guilt</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'_sRf0Ri7GBA')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/_sRf0Ri7GBA/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Prepared for Advantage - John 16:5-33<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('John 16:8')">John 16:8</span> — The Helper will convict the world concerning sin and righteousness and judgment.</li>
+                <li><span class="verse-ref" onclick="showVerse('John 16:9-11')">John 16:9-11</span> — Sin, because they do not believe in Jesus; righteousness, because He goes to the Father; judgment, because the ruler of this world is judged.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 2:37')">Acts 2:37</span> — When they heard this they were cut to the heart.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Thessalonians 1:5')">1 Thessalonians 1:5</span> — The gospel came not only in word, but also in power and in the Holy Spirit and with full conviction.</li>
+            </ul>
+        </div>
+        <div class="section-block" id="prayer-and-assurance">
+            <span class="section-kicker">The Inner Life — Romans 8</span>
+            <h2>The Spirit's Help in Prayer and Assurance</h2>
+            <h3>The Spirit of Adoption</h3>
+            <p>Romans 8 is the great chapter on the Holy Spirit, and one of its richest gifts is assurance. "You did not receive the spirit of slavery to fall back into fear, but you have received the Spirit of adoption as sons, by whom we cry, 'Abba! Father!' The Spirit himself bears witness with our spirit that we are children of God" (Romans 8:15-16). The Spirit gives believers a family instinct toward God, the freedom to call Him Father, and an inner confidence that they belong to Him. That inner witness never stands alone; it agrees with the promises of Scripture and with the fruit the Spirit produces in a life (1 John 3:24).</p>
+            <h3>Help in Our Weakness</h3>
+            <p>Paul also says that "the Spirit helps us in our weakness. For we do not know what to pray for as we ought, but the Spirit himself intercedes for us with groanings too deep for words" (Romans 8:26). There are times of grief, confusion or exhaustion when a believer cannot find the words. Those are not wasted prayers. The Spirit carries them to the Father, and "he who searches hearts knows what is the mind of the Spirit, because the Spirit intercedes for the saints according to the will of God" (Romans 8:27). Christians are encouraged to pray "in the Spirit" at all times (Ephesians 6:18), relying on Him rather than on eloquence.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                
+                <div class="yt-facade" onclick="loadYT(this,'7sYhed0UMPE')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/7sYhed0UMPE/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Romans 8:12-39 – God's Grace is Greater than Anything &amp;amp; Everything<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Romans 8:14')">Romans 8:14</span> — All who are led by the Spirit of God are sons of God.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 8:15-16')">Romans 8:15-16</span> — The Spirit of adoption, by whom we cry, "Abba! Father!"</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 8:26')">Romans 8:26</span> — The Spirit helps us in our weakness and intercedes for us.</li>
+                <li><span class="verse-ref" onclick="showVerse('Galatians 4:6')">Galatians 4:6</span> — God has sent the Spirit of His Son into our hearts, crying, "Abba! Father!"</li>
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 6:18')">Ephesians 6:18</span> — Praying at all times in the Spirit, with all prayer and supplication.</li>
+            </ul>
+        </div>
+        <div class="section-block" id="grieving-and-quenching">
+            <span class="section-kicker">Warnings to Believers — Ephesians 4:30, 1 Thessalonians 5:19</span>
+            <h2>Grieving and Quenching the Spirit</h2>
+            <h3>Do Not Grieve the Spirit</h3>
+            <p>"Do not grieve the Holy Spirit of God, by whom you were sealed for the day of redemption" (Ephesians 4:30). Only a person who loves can be grieved. Paul places this command in the middle of instructions about speech and relationships: lying, unrighteous anger, stealing, corrupting talk, bitterness, wrath, slander and malice. The things that grieve the Spirit are often the ordinary sins of the tongue and the heart in how we treat one another. The remedy follows at once: "Be kind to one another, tenderhearted, forgiving one another, as God in Christ forgave you" (Ephesians 4:32). Notice too that the grieved Spirit has still sealed the believer for the day of redemption. The warning is from a loving Father to His children, not a threat to cast them out.</p>
+            <h3>Do Not Quench the Spirit</h3>
+            <p>"Do not quench the Spirit. Do not despise prophecies, but test everything; hold fast what is good" (1 Thessalonians 5:19-21). To quench is to put out a fire. In context Paul seems to be warning a church against shutting down the Spirit's work among them out of fear, cynicism or control. He also says to test everything. Christians can fail in both directions: by stifling the Spirit, or by accepting anything that claims to be from Him. The balance is openness to the Spirit together with careful testing against Scripture.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'UOgFS52CstE')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/UOgFS52CstE/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">What does it mean to grieve the Holy Spirit in Ephesians 4:30?  |  GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 4:30')">Ephesians 4:30</span> — Do not grieve the Holy Spirit of God, by whom you were sealed for the day of redemption.</li>
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 4:31-32')">Ephesians 4:31-32</span> — Put away bitterness and wrath; be kind, tenderhearted, forgiving.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Thessalonians 5:19-21')">1 Thessalonians 5:19-21</span> — Do not quench the Spirit... test everything; hold fast what is good.</li>
+                <li><span class="verse-ref" onclick="showVerse('Isaiah 63:10')">Isaiah 63:10</span> — They rebelled and grieved His Holy Spirit.</li>
+            </ul>
+        </div>
+        <div class="section-block" id="blasphemy">
+            <span class="section-kicker">The Unforgivable Sin — Matthew 12:22-32</span>
+            <h2>Blasphemy Against the Spirit</h2>
+            <h3>What Jesus Said</h3>
+            <p>After Jesus healed a demon-oppressed man who was blind and mute, the crowds wondered whether He might be the Son of David. The Pharisees answered that He cast out demons by Beelzebul, the prince of demons. Jesus showed how absurd that was and then gave a solemn warning: "every sin and blasphemy will be forgiven people, but the blasphemy against the Spirit will not be forgiven" (Matthew 12:31). Mark explains why He said it: "for they were saying, 'He has an unclean spirit'" (Mark 3:30). These men had seen the plain work of God's Spirit through Jesus and deliberately called it the work of Satan.</p>
+            <h3>What It Means and What It Does Not Mean</h3>
+            <p>Interpreters describe this sin in slightly different ways. Some limit it to that situation, rejecting Christ's miracles in His presence. Most evangelical teachers, Guzik among them, describe it more broadly as a settled, final rejection of the Spirit's testimony about Jesus. The Spirit is the one who brings people to Christ, so to reject Him finally is to refuse the only way of forgiveness. Either way, it is not a careless word spoken in anger, a doubt, or a sin committed before or after coming to faith. Jesus' own words begin with a vast promise: "every sin and blasphemy will be forgiven." Paul called himself a former blasphemer who received mercy (1 Timothy 1:13). The very fact that someone is troubled that they might have committed this sin is strong evidence that they have not, because the Spirit is still at work in their heart.</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 12:31-32')">Matthew 12:31-32</span> — Blasphemy against the Spirit will not be forgiven.</li>
+                <li><span class="verse-ref" onclick="showVerse('Mark 3:28-30')">Mark 3:28-30</span> — "All sins will be forgiven... but whoever blasphemes against the Holy Spirit never has forgiveness" — for they said, "He has an unclean spirit."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Timothy 1:13')">1 Timothy 1:13</span> — Paul was formerly a blasphemer, but he received mercy.</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 3:15')">Hebrews 3:15</span> — "Today, if you hear his voice, do not harden your hearts."</li>
+            </ul>
+        </div>
+
+        <footer class="site-links" style="text-align:center;padding:20px 16px;font-size:0.75rem;color:var(--text-faint);line-height:1.8;border-top:1px solid var(--rule-warm);margin-top:32px;">
+            <p><a href="about.html" style="color:var(--text-faint);">How this site is made</a> &middot; <a href="privacy.html" style="color:var(--text-faint);">Privacy</a> &middot; <a href="contact.html?page=the-holy-spirit" style="color:var(--text-faint);">Contact</a></p>
+        </footer>
+        </main>
+    <script src="site/script.js?v=674ddbcc"></script>
+    <script src="site/i18n.js?v=644dc605"></script>
+    <script src="site/search.js?v=f2726bdb"></script>
+    <script>
+        function loadYT(el,id){el.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen style="width:100%;height:100%;position:absolute;top:0;left:0;border-radius:10px;"></iframe>';el.style.position='relative';}
+    </script>
+    <div class="verse-popup-overlay" id="verseOverlay" onclick="closeVerse()"></div>
+    <div class="verse-popup" id="versePopup">
+        <button class="popup-close" onclick="closeVerse()">&times;</button>
+        <div class="popup-ref" id="popupRef"></div>
+        <div class="popup-text" id="popupText"></div>
+    </div>
+    <script>
+    function showVerse(passage) {
+        var overlay = document.getElementById('verseOverlay');
+        var popup = document.getElementById('versePopup');
+        var refEl = document.getElementById('popupRef');
+        var textEl = document.getElementById('popupText');
+        refEl.textContent = passage;
+        textEl.innerHTML = '<span class="popup-loading">Loading verse...</span>';
+        overlay.classList.add('show');
+        popup.classList.add('show');
+        fetch('https://esv-proxy.cloudflare-dust598.workers.dev/?q=' + encodeURIComponent(passage))
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+            if (data.passages && data.passages[0]) {
+                textEl.innerHTML = data.passages[0];
+            } else {
+                textEl.innerHTML = '<em>Could not load this passage.</em>';
+            }
+        })
+        .catch(function() {
+            textEl.innerHTML = '<em>Unable to fetch verse. Try again later.</em>';
+        });
+    }
+    function closeVerse() {
+        document.getElementById('verseOverlay').classList.remove('show');
+        document.getElementById('versePopup').classList.remove('show');
+    }
+    </script>
+</body>
+</html>

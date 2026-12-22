@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="site/apple-touch-icon.png"><meta name="theme-color" content="#8c2a3c">
+    <title>Words of Salvation — Bible Study</title>
+    <!-- seo -->
+    <meta name="description" content="The great words of salvation in the Bible: grace, faith, repentance, regeneration, justification, redemption, propitiation, reconciliation, forgiveness, adoption, sanctification, perseverance and glorification, and what each means for the believer.">
+    <link rel="canonical" href="https://bible.nrc.macdwellings.com/words-of-salvation.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bible Study">
+    <meta property="og:title" content="Words of Salvation — Bible Study">
+    <meta property="og:description" content="The great words of salvation in the Bible: grace, faith, repentance, regeneration, justification, redemption, propitiation, reconciliation, forgiveness, adoption, sanctification, perseverance and glorification, and what each means for the believer.">
+    <meta property="og:url" content="https://bible.nrc.macdwellings.com/words-of-salvation.html">
+    <meta property="og:image" content="https://bible.nrc.macdwellings.com/site/share/words-of-salvation.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- /seo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site/style.css?v=fe7cadbc">
+    <style>
+        .topic-hero { position: relative; overflow: hidden; border: none; border-radius: var(--radius-lg); padding: 48px 36px; text-align: center; margin-bottom: 24px; box-shadow: var(--shadow-sm); }
+        .topic-hero h1 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 2.2rem; color: #fff; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); margin-bottom: 8px; }
+        .topic-hero .subtitle { font-family: 'Inter', sans-serif; font-size: 0.9rem; font-weight: 600; color: var(--banner-gold); letter-spacing: 1.4px; text-transform: uppercase; }
+
+        .back-link { display: inline-block; margin-bottom: 20px; font-size: 0.88rem; color: #8c2a3c; text-decoration: none; font-weight: 600; transition: color 0.2s; }
+        .back-link:hover { color: #661e2c; }
+        .back-link i { margin-right: 6px; }
+
+        .jump-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 6px; margin-bottom: 24px; }
+        .jump-card { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 8px; padding: 8px 10px; text-align: center; font-size: 0.76rem; font-weight: 600; color: #8c2a3c; text-decoration: none; transition: background 0.15s, transform 0.15s; }
+        .jump-card:hover { background: var(--bg-tint); transform: translateY(-1px); }
+
+        .section-block { background: var(--bg-card, #fff); border: 1px solid var(--border-light, var(--border-light)); border-radius: 12px; padding: 28px 32px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); margin-bottom: 24px; scroll-margin-top: 76px; }
+        .section-block h2 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 1.35rem; color: #8c2a3c; margin-bottom: 4px; }
+        .section-block .section-kicker { display: block; font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: var(--text-faint); margin-bottom: 6px; }
+        .section-block h3 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.95rem; color: #8c2a3c; margin: 20px 0 12px; }
+        .section-block h4 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.88rem; color: #8c2a3c; margin: 18px 0 10px; }
+        .section-block p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 14px; }
+        .section-block p:last-child { margin-bottom: 0; }
+
+        .verse-list { list-style: none; padding: 0; margin: 0; }
+        .verse-list li { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border-light); }
+        .verse-list li:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+        .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-bottom: 20px; }
+        .video-grid:last-child { margin-bottom: 0; }
+
+        .verse-ref { color: #8c2a3c; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; font-weight: 600; }
+        .verse-ref:hover { color: #661e2c; }
+        .verse-popup-overlay { display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.4); z-index:9998; }
+        .verse-popup-overlay.show { display:block; }
+        .verse-popup { display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:var(--bg-card); border-radius:12px; padding:24px 28px; max-width:500px; width:90%; max-height:70vh; overflow-y:auto; box-shadow:0 16px 48px rgba(0,0,0,0.2); z-index:9999; }
+        .verse-popup.show { display:block; }
+        .verse-popup .popup-ref { font-family:'Poppins','Inter',sans-serif; font-size:1rem; color:#8c2a3c; margin-bottom:12px; font-weight:700; }
+        .verse-popup .popup-text { font-family:'Merriweather',serif; font-size:0.92rem; line-height:1.9; color:var(--ink-deep); }
+        .verse-popup .popup-close { position:absolute; top:12px; right:16px; background:none; border:none; font-size:1.3rem; cursor:pointer; color:var(--text-faint); }
+        .verse-popup .popup-loading { font-size:0.85rem; color:var(--text-faint); font-style:italic; }
+
+        @media (max-width: 768px) { .topic-hero h1 { font-size: 1.6rem; } .topic-hero { padding: 28px 16px; } .section-block { padding: 20px 16px; } .video-grid { grid-template-columns: 1fr; } }
+        /* lighter accent so headings and links stay readable on the dark theme */
+        @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .back-link, :root:not([data-theme="light"]) .jump-card, :root:not([data-theme="light"]) .section-block h2, :root:not([data-theme="light"]) .section-block h3, :root:not([data-theme="light"]) .section-block h4, :root:not([data-theme="light"]) .verse-ref, :root:not([data-theme="light"]) .verse-popup .popup-ref { color: #e8a1ae; } }
+        :root[data-theme="dark"] .back-link, :root[data-theme="dark"] .jump-card, :root[data-theme="dark"] .section-block h2, :root[data-theme="dark"] .section-block h3, :root[data-theme="dark"] .section-block h4, :root[data-theme="dark"] .verse-ref, :root[data-theme="dark"] .verse-popup .popup-ref { color: #e8a1ae; }
+
+    </style>
+</head>
+<body>
+    <main class="main-content" style="margin-left:auto; margin-right:auto; max-width:1100px; margin-top:0;">
+
+        <div class="topic-hero">
+            <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6V34"/><path d="M22 15H42"/><rect x="6" y="40" width="22" height="12" rx="6"/><rect x="36" y="40" width="22" height="12" rx="6"/><path d="M31 38L28 34"/><path d="M33 38L36 34"/></svg></div>
+            <p class="subtitle">Topical Study</p>
+            <h1>Words of Salvation</h1>
+        </div>
+
+        <a href="topical-studies.html" class="back-link"><i class="fas fa-arrow-left"></i>All Subjects</a>
+
+        <nav class="jump-grid">
+            <a href="#overview" class="jump-card">Overview</a>
+            <a href="#grace" class="jump-card">Grace</a>
+            <a href="#faith" class="jump-card">Faith</a>
+            <a href="#repentance" class="jump-card">Repentance</a>
+            <a href="#regeneration" class="jump-card">New Birth</a>
+            <a href="#justification" class="jump-card">Justification</a>
+            <a href="#redemption" class="jump-card">Redemption</a>
+            <a href="#propitiation" class="jump-card">Propitiation</a>
+            <a href="#reconciliation" class="jump-card">Reconciliation</a>
+            <a href="#forgiveness" class="jump-card">Forgiveness</a>
+            <a href="#adoption" class="jump-card">Adoption</a>
+            <a href="#sanctification" class="jump-card">Sanctification</a>
+            <a href="#perseverance-and-assurance" class="jump-card">Perseverance</a>
+            <a href="#glorification" class="jump-card">Glorification</a>
+        </nav>
+
+        <div class="section-block" id="overview">
+            <span class="section-kicker">The Foundation</span>
+            <h2>One Salvation, Many Pictures</h2>
+            <h3>Why So Many Words?</h3>
+            <p>Salvation is one great work of God, but the Bible describes it with many different words, because no single picture can hold all of it. Each word comes from a different part of life. Justification comes from the law court, redemption from the slave market, propitiation from the temple and its sacrifices, reconciliation from a broken relationship, adoption from the family, and regeneration from birth itself. Together they show what sin did to us and what God has done about it: sin made us guilty, so we need to be declared righteous; it enslaved us, so we need to be set free; it provoked God's holy anger, so that anger must be satisfied; it made us enemies, so we need peace; it left us spiritually dead, so we need new life.</p>
+            <p>Jonah, praying from the belly of the fish, summed it up: "Salvation belongs to the LORD!" (Jonah 2:9). Every word on this page describes something God does. We receive it by faith, but He is its author from start to finish. Paul gathers several of these words into one sentence in Titus 3:4-7: God "saved us, not because of works done by us in righteousness, but according to his own mercy, by the washing of regeneration and renewal of the Holy Spirit... so that being justified by his grace we might become heirs according to the hope of eternal life." For the big picture of the good news itself, see <a href="the-gospel.html" style="color:var(--accent-link);">The Gospel</a>.</p>
+            <h3>Past, Present and Future</h3>
+            <p>It helps to notice that Scripture speaks of salvation in three tenses. Believers <em>have been</em> saved from the penalty of sin (Ephesians 2:8), they <em>are being</em> saved from its power as God makes them holy (1 Corinthians 1:18; 2 Corinthians 3:18), and they <em>will be</em> saved from its very presence when Christ returns (Romans 13:11; Philippians 3:20-21). Some of the words below describe a once-for-all event, such as justification, adoption and the new birth. Others describe a lifelong process, such as sanctification. One describes the finish line: glorification. Romans 8:30 links the chain: "those whom he called he also justified, and those whom he justified he also glorified."</p>
+            <p>Christians have long talked about the order in which these blessings come, sometimes called the <em>ordo salutis</em>. Here sincere evangelicals differ. Reformed (Calvinist) teachers generally hold that God's regenerating work comes first, logically if not in time, and enables a dead sinner to believe. Arminian and Wesleyan teachers generally hold that God's "prevenient" grace enables every hearer to respond, and that faith is the condition for receiving the new birth. Both agree that salvation is by grace alone through faith alone in Christ alone, and that no one comes to God unless God first draws him (John 6:44). This page notes such differences where they arise without trying to settle them.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                
+                
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Jonah 2:9')">Jonah 2:9</span> — "Salvation belongs to the LORD!"</li>
+                <li><span class="verse-ref" onclick="showVerse('Titus 3:4-7')">Titus 3:4-7</span> — He saved us, not because of works done by us, but according to His own mercy, by the washing of regeneration and renewal of the Holy Spirit.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 8:29-30')">Romans 8:29-30</span> — Those whom He called He also justified, and those whom He justified He also glorified.</li>
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 2:8-10')">Ephesians 2:8-10</span> — By grace you have been saved through faith, not a result of works, and created in Christ Jesus for good works.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="grace">
+            <span class="section-kicker">The Source — Ephesians 2:8</span>
+            <h2>Grace</h2>
+            <h3>What It Means</h3>
+            <p>Grace is God's undeserved favor: His kindness given freely to people who have earned the opposite. The New Testament word is <em>charis</em>, a word for a gift or favor freely given. In the Old Testament the idea is carried by words like <em>chen</em> (favor) and especially <em>hesed</em>, God's loyal, steadfast love. When God revealed His name to Moses He called Himself "a God merciful and gracious, slow to anger, and abounding in steadfast love and faithfulness" (Exodus 34:6). Grace is not a reluctant change of mind in God. It flows from who He is.</p>
+            <p>A simple way to hold it is to set grace beside mercy. Mercy is God not giving us the punishment we deserve; grace is God giving us the blessing we do not deserve. Grace by definition cannot be earned, or it would no longer be grace (Romans 11:6). John says that "from his fullness we have all received, grace upon grace," and that "grace and truth came through Jesus Christ" (John 1:16-17).</p>
+            <h3>For the Believer</h3>
+            <p>Grace is where salvation begins. "For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast" (Ephesians 2:8-9). That kills pride, and it also kills despair: if salvation depended on our performance no one could be sure of it, but grace rests on the giver. Grace is also where the Christian life continues. Paul says grace "has appeared, bringing salvation for all people, training us to renounce ungodliness and worldly passions" (Titus 2:11-12). Grace does not make sin cheap; it teaches us to say no to it. And grace is strength for weakness: the Lord told Paul, "My grace is sufficient for you" (2 Corinthians 12:9). Grace means God treats believers not as their sins deserve but as His beloved children in Christ.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'obkH-U7mPOA')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/obkH-U7mPOA/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Romans 5:1-2 – God Gives Us a Standing In Grace<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'4IMJPnOdDkU')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/4IMJPnOdDkU/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Titus 2:11-15 - Grace Saves, Grace Teaches<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 2:8-9')">Ephesians 2:8-9</span> — "For by grace you have been saved through faith. And this is not your own doing; it is the gift of God."</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 34:6')">Exodus 34:6</span> — "The LORD, the LORD, a God merciful and gracious, slow to anger, and abounding in steadfast love and faithfulness."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 1:16-17')">John 1:16-17</span> — "For from his fullness we have all received, grace upon grace."</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 11:6')">Romans 11:6</span> — If salvation is by grace, it is no longer on the basis of works; otherwise grace would no longer be grace.</li>
+                <li><span class="verse-ref" onclick="showVerse('Titus 2:11-12')">Titus 2:11-12</span> — The grace of God has appeared, bringing salvation and training us to renounce ungodliness.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="faith">
+            <span class="section-kicker">The Empty Hand — Romans 4:5</span>
+            <h2>Faith</h2>
+            <h3>What It Means</h3>
+            <p>Faith is trusting God and taking Him at His word. The Greek <em>pistis</em> means trust, confidence or reliance, and its verb <em>pisteuō</em> is the word John's Gospel uses nearly a hundred times for "believe." The Hebrew root <em>aman</em>, from which we get "amen," carries the idea of something firm and reliable. Saving faith has often been described as having three parts: knowing the facts of the gospel, agreeing that they are true, and personally trusting Christ Himself. The last is the heart of it. The demons know the facts and even agree with them (James 2:19), but they do not rest on Christ.</p>
+            <p>Faith is not a work that earns salvation. It is the empty hand that receives a gift. Paul's key example is Abraham, who "believed God, and it was counted to him as righteousness" (Romans 4:3, quoting Genesis 15:6). Then Paul draws the line sharply: "to the one who does not work but believes in him who justifies the ungodly, his faith is counted as righteousness" (Romans 4:5). The power is not in the strength of our faith but in the one it trusts; a weak faith in a strong Savior saves.</p>
+            <h3>For the Believer</h3>
+            <p>Faith begins with God's word: "faith comes from hearing, and hearing through the word of Christ" (Romans 10:17). It is expressed in confessing Jesus as Lord and believing God raised Him from the dead (Romans 10:9-10). And it is never alone. James insists that "faith by itself, if it does not have works, is dead" (James 2:17). Paul and James do not contradict each other. Paul says we are justified by faith apart from works; James says the faith that justifies is a living faith that shows itself in works. Hebrews 11 is the gallery of that kind of faith, people who trusted God's promises enough to act on them, because "without faith it is impossible to please him" (Hebrews 11:6).</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'PbVrV5yCKKs')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/PbVrV5yCKKs/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Is salvation by faith alone, or by faith plus works? | GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+                
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Romans 4:3-5')">Romans 4:3-5</span> — Abraham believed God, and it was counted to him as righteousness; God justifies the ungodly who believe.</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 11:1')">Hebrews 11:1</span> — "Now faith is the assurance of things hoped for, the conviction of things not seen."</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 11:6')">Hebrews 11:6</span> — "And without faith it is impossible to please him."</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 10:9-10')">Romans 10:9-10</span> — Confess with your mouth that Jesus is Lord and believe in your heart that God raised Him from the dead, and you will be saved.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 10:17')">Romans 10:17</span> — "So faith comes from hearing, and hearing through the word of Christ."</li>
+                <li><span class="verse-ref" onclick="showVerse('James 2:17-18')">James 2:17-18</span> — Faith by itself, if it does not have works, is dead.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="repentance">
+            <span class="section-kicker">The Turn — Mark 1:15</span>
+            <h2>Repentance</h2>
+            <h3>What It Means</h3>
+            <p>Repentance is a change of mind that leads to a change of direction. The Greek <em>metanoia</em> literally means a change of mind, and the Old Testament's most common word for it, <em>shuv</em>, means to turn or return. Put together, repentance is turning from sin to God: the Thessalonians "turned to God from idols to serve the living and true God" (1 Thessalonians 1:9). It is more than feeling sorry. Paul distinguishes "godly grief," which "produces a repentance that leads to salvation without regret," from "worldly grief," which "produces death" (2 Corinthians 7:10). Worldly grief regrets the consequences; godly grief hates the sin and runs to God.</p>
+            <p>Repentance and faith are two sides of one coin. Jesus' first preaching joined them: "repent and believe in the gospel" (Mark 1:15). You cannot turn toward Christ in faith without turning from sin, and you cannot truly turn from sin without turning to Someone. Repentance is not a work that earns forgiveness. Scripture calls it something God grants (Acts 11:18; 2 Timothy 2:25), and His kindness is what leads us to it (Romans 2:4).</p>
+            <h3>For the Believer</h3>
+            <p>Repentance is how the Christian life begins and how it goes on. Martin Luther's first thesis in 1517 said that when Jesus said "Repent," He meant the whole life of believers to be one of repentance. It shows itself in fruit, "performing deeds in keeping with their repentance" (Acts 26:20): making things right, changing habits, leaving the old life behind. And it is never a sad duty only. Jesus said "there will be more joy in heaven over one sinner who repents than over ninety-nine righteous persons who need no repentance" (Luke 15:7). Every turn back to God is met by a Father running to meet the son coming home.</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Mark 1:15')">Mark 1:15</span> — "The time is fulfilled, and the kingdom of God is at hand; repent and believe in the gospel."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 3:19')">Acts 3:19</span> — "Repent therefore, and turn back, that your sins may be blotted out."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 17:30')">Acts 17:30</span> — God now commands all people everywhere to repent.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Corinthians 7:10')">2 Corinthians 7:10</span> — "For godly grief produces a repentance that leads to salvation without regret, whereas worldly grief produces death."</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 2:4')">Romans 2:4</span> — God's kindness is meant to lead you to repentance.</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 15:7')">Luke 15:7</span> — There is more joy in heaven over one sinner who repents than over ninety-nine who need no repentance.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="regeneration">
+            <span class="section-kicker">Life from the Dead — John 3:3</span>
+            <h2>Regeneration (The New Birth)</h2>
+            <h3>What It Means</h3>
+            <p>Regeneration is God giving new spiritual life to someone who was spiritually dead. Jesus told Nicodemus, a respected religious teacher, "unless one is born again he cannot see the kingdom of God" (John 3:3). The word translated "again" (<em>anōthen</em>) can also mean "from above," and both meanings fit: it is a second birth, and it comes from God. Paul uses the word <em>palingenesia</em>, "regeneration," for "the washing of regeneration and renewal of the Holy Spirit" (Titus 3:5). It is the fulfillment of God's promise through Ezekiel: "I will give you a new heart, and a new spirit I will put within you. And I will remove the heart of stone from your flesh and give you a heart of flesh" (Ezekiel 36:26).</p>
+            <p>The new birth is necessary because sin left us "dead in our trespasses" (Ephesians 2:5), not merely sick. Dead people cannot revive themselves; only God can make them alive, and that is exactly what He did: "But God, being rich in mercy... made us alive together with Christ" (Ephesians 2:4-5). Those who receive Christ are "born, not of blood nor of the will of the flesh nor of the will of man, but of God" (John 1:13).</p>
+            <h3>Two Views on the Order</h3>
+            <p>As the overview mentions, Christians differ on how regeneration relates to faith. In the Reformed view, God regenerates first and the new heart then freely believes, since a dead heart cannot. In the Arminian and Wesleyan view, God's enabling grace goes before, the person responds in faith, and God then gives the new birth. Both affirm that the new birth is entirely God's work by His Spirit and that no one is born again apart from faith in Christ.</p>
+            <h3>For the Believer</h3>
+            <p>Regeneration means a Christian is not just a forgiven person but a new person: "if anyone is in Christ, he is a new creation. The old has passed away; behold, the new has come" (2 Corinthians 5:17). The new life shows itself in new desires, a love for God and His people, and a growing hatred of sin (1 John 3:9; 5:1). Peter calls it a birth "to a living hope through the resurrection of Jesus Christ from the dead" (1 Peter 1:3). If you find in yourself a hunger for God you never used to have, that hunger is itself a sign of His life in you.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'nWHlgF0azXw')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/nWHlgF0azXw/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">1 Peter 1 - Living Like You are Born Again<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('John 3:3-7')">John 3:3-7</span> — "Unless one is born again he cannot see the kingdom of God."</li>
+                <li><span class="verse-ref" onclick="showVerse('Ezekiel 36:26-27')">Ezekiel 36:26-27</span> — "And I will give you a new heart, and a new spirit I will put within you."</li>
+                <li><span class="verse-ref" onclick="showVerse('Titus 3:5')">Titus 3:5</span> — He saved us by the washing of regeneration and renewal of the Holy Spirit.</li>
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 2:4-5')">Ephesians 2:4-5</span> — Even when we were dead in our trespasses, God made us alive together with Christ.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Corinthians 5:17')">2 Corinthians 5:17</span> — "Therefore, if anyone is in Christ, he is a new creation."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Peter 1:3')">1 Peter 1:3</span> — He has caused us to be born again to a living hope through the resurrection of Jesus Christ.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="justification">
+            <span class="section-kicker">Legal Picture — Romans 5:1</span>
+            <h2>Justification</h2>
+            <h3>What It Means</h3>
+            <p>Justification is God's verdict that a sinner who trusts in Christ is righteous in His sight. It is a courtroom word. The Greek verb <em>dikaioō</em>, like the Hebrew <em>tsadaq</em>, means to declare righteous, not to make righteous; it is the opposite of condemning (Deuteronomy 25:1; Romans 8:33-34). The problem it answers is the most serious one we have: "all have sinned and fall short of the glory of God" (Romans 3:23), and a just God cannot simply ignore guilt.</p>
+            <p>God's answer is breathtaking. Sinners "are justified by his grace as a gift, through the redemption that is in Christ Jesus," so that God is shown to be "just and the justifier of the one who has faith in Jesus" (Romans 3:24-26). He does not lower His standard; Christ meets it for us. Protestant teaching describes this as imputation: our sin was counted to Christ on the cross, and His righteousness is counted to us. "For our sake he made him to be sin who knew no sin, so that in him we might become the righteousness of God" (2 Corinthians 5:21). Paul's own goal was to be found in Christ, "not having a righteousness of my own that comes from the law, but that which comes through faith in Christ" (Philippians 3:9). Recovering this teaching was at the center of the Reformation; Roman Catholic teaching, by contrast, understands justification as including the inward renewal of the person, so that it grows over a lifetime.</p>
+            <h3>For the Believer</h3>
+            <p>Because justification is God's legal verdict, it is complete and final. It does not rise and fall with our performance. Paul's conclusion is peace: "since we have been justified by faith, we have peace with God through our Lord Jesus Christ" (Romans 5:1). Christ "was delivered up for our trespasses and raised for our justification" (Romans 4:25), and the empty tomb is God's receipt that the debt is paid. No accusation can stand against the justified: "Who shall bring any charge against God's elect? It is God who justifies" (Romans 8:33). A familiar way of putting it is that the justified stand before God "just as if I'd never sinned," and more than that, just as if they had always obeyed, because Christ's obedience is credited to them.</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Romans 3:23-26')">Romans 3:23-26</span> — All have sinned, and are justified by His grace as a gift, through the redemption that is in Christ Jesus.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 5:1')">Romans 5:1</span> — "Therefore, since we have been justified by faith, we have peace with God through our Lord Jesus Christ."</li>
+                <li><span class="verse-ref" onclick="showVerse('Galatians 2:16')">Galatians 2:16</span> — A person is not justified by works of the law but through faith in Jesus Christ.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Corinthians 5:21')">2 Corinthians 5:21</span> — "For our sake he made him to be sin who knew no sin, so that in him we might become the righteousness of God."</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 4:25')">Romans 4:25</span> — "Who was delivered up for our trespasses and raised for our justification."</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 8:33-34')">Romans 8:33-34</span> — "Who shall bring any charge against God's elect? It is God who justifies."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="redemption">
+            <span class="section-kicker">Marketplace Picture — Ephesians 1:7</span>
+            <h2>Redemption</h2>
+            <h3>What It Means</h3>
+            <p>Redemption means being set free by the payment of a price. In the ancient world a slave or prisoner could be redeemed by a ransom, and the New Testament uses a cluster of words for it: <em>lytron</em> (ransom), <em>apolytrōsis</em> (release by ransom), and <em>agorazō</em> and <em>exagorazō</em> (to buy, to buy out of the marketplace). The Old Testament background is rich. God redeemed Israel from slavery in Egypt (Exodus 6:6), and the law provided a <em>go'el</em>, a kinsman-redeemer, who could buy back a relative's land or freedom. Boaz redeeming Ruth's family inheritance is the most famous example (Ruth 4).</p>
+            <p>Jesus applied this picture to His own death: "the Son of Man came not to be served but to serve, and to give his life as a ransom for many" (Mark 10:45). Peter says believers were ransomed "not with perishable things such as silver or gold, but with the precious blood of Christ, like that of a lamb without blemish or spot" (1 Peter 1:18-19). Paul says "Christ redeemed us from the curse of the law by becoming a curse for us" (Galatians 3:13). Like Boaz, Jesus became our kinsman by taking on our flesh, so that He could pay what we owed.</p>
+            <h3>For the Believer</h3>
+            <p>Redemption means freedom from sin's slavery and the law's curse. "In him we have redemption through his blood, the forgiveness of our trespasses, according to the riches of his grace" (Ephesians 1:7). It also means belonging. Someone bought with a price is no longer his own: "You are not your own, for you were bought with a price. So glorify God in your body" (1 Corinthians 6:19-20). And there is a redemption still to come. Believers "wait eagerly for adoption as sons, the redemption of our bodies" (Romans 8:23), when even our mortal bodies will be set free.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'GUY6Zti8aNw')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/GUY6Zti8aNw/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">The Two Parts Of Redemption - Exodus 12:27<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'bD94wLMIAzE')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/bD94wLMIAzE/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Ruth 4 | Redemption | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 1:7')">Ephesians 1:7</span> — "In him we have redemption through his blood, the forgiveness of our trespasses, according to the riches of his grace."</li>
+                <li><span class="verse-ref" onclick="showVerse('Mark 10:45')">Mark 10:45</span> — The Son of Man came to give His life as a ransom for many.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Peter 1:18-19')">1 Peter 1:18-19</span> — You were ransomed not with silver or gold, but with the precious blood of Christ.</li>
+                <li><span class="verse-ref" onclick="showVerse('Galatians 3:13')">Galatians 3:13</span> — "Christ redeemed us from the curse of the law by becoming a curse for us."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 6:19-20')">1 Corinthians 6:19-20</span> — You are not your own, for you were bought with a price.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 8:23')">Romans 8:23</span> — We wait eagerly for adoption as sons, the redemption of our bodies.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="propitiation">
+            <span class="section-kicker">Temple Picture — 1 John 4:10</span>
+            <h2>Propitiation</h2>
+            <h3>What It Means</h3>
+            <p>Propitiation is an unfamiliar word for a vital truth: Christ's death turned away God's righteous wrath against our sin by bearing it Himself. The Greek words are <em>hilasmos</em> (1 John 2:2; 4:10) and <em>hilastērion</em> (Romans 3:25). In the Greek Old Testament <em>hilastērion</em> is the word for the "mercy seat," the gold lid of the ark of the covenant, and Hebrews 9:5 uses it that way. Once a year, on the Day of Atonement, the high priest sprinkled blood on that lid, so that God's judgment on Israel's sin was covered and satisfied (Leviticus 16). Paul says God put Christ forward as that mercy seat, "a propitiation by his blood, to be received by faith" (Romans 3:25).</p>
+            <p>Some modern translations prefer "expiation" or "atoning sacrifice," stressing the removal of sin, and that is true as far as it goes. But "propitiation" keeps something important: sin is personal offense against a holy God, and His wrath against it is real (Romans 1:18). Yet this is nothing like pagan ideas of bribing an angry god. Here God Himself provides the sacrifice out of love: "In this is love, not that we have loved God but that he loved us and sent his Son to be the propitiation for our sins" (1 John 4:10). The tax collector in Jesus' parable prayed, "God, be merciful to me, a sinner!" (Luke 18:13), using the verb form of this very word.</p>
+            <h3>For the Believer</h3>
+            <p>Because Christ is our propitiation, there is no wrath left for those who are in Him. Jesus is a "merciful and faithful high priest... to make propitiation for the sins of the people" (Hebrews 2:17), and His sacrifice is big enough for anyone: "He is the propitiation for our sins, and not for ours only but also for the sins of the whole world" (1 John 2:2). Christians differ on exactly how that last phrase relates to God's saving purpose, but all agree that the offer of Christ is to be made to everyone. When a believer sins, the answer is not to try to appease God again but to look to the propitiation already made (1 John 2:1-2). See also the Day of Atonement on <a href="feasts-of-israel.html#day-of-atonement" style="color:var(--accent-link);">Feasts of Israel</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'4Ej3vWjoglk')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/4Ej3vWjoglk/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">The Day of Atonement Fulfilled In Christ – Leviticus Chapter 16<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Romans 3:25')">Romans 3:25</span> — God put Christ forward as a propitiation by His blood, to be received by faith.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 John 4:10')">1 John 4:10</span> — "In this is love, not that we have loved God but that he loved us and sent his Son to be the propitiation for our sins."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 John 2:2')">1 John 2:2</span> — "He is the propitiation for our sins, and not for ours only but also for the sins of the whole world."</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 2:17')">Hebrews 2:17</span> — Christ became a merciful and faithful high priest to make propitiation for the sins of the people.</li>
+                <li><span class="verse-ref" onclick="showVerse('Leviticus 16:15-16')">Leviticus 16:15-16</span> — On the Day of Atonement the high priest sprinkled the blood on the mercy seat to make atonement.</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 18:13')">Luke 18:13</span> — "God, be merciful to me, a sinner!"</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="reconciliation">
+            <span class="section-kicker">Relationship Picture — 2 Corinthians 5:18</span>
+            <h2>Reconciliation</h2>
+            <h3>What It Means</h3>
+            <p>Reconciliation is the restoring of a broken relationship, turning enemies into friends. The Greek <em>katallassō</em> was used of making peace between estranged parties, such as a husband and wife (1 Corinthians 7:11). Scripture is honest that the estrangement between God and us is serious. We were "alienated and hostile in mind, doing evil deeds" (Colossians 1:21), even "enemies" (Romans 5:10). The hostility is real on both sides: our rebellion against God, and His holy opposition to our sin.</p>
+            <p>What is striking is who takes the initiative. "All this is from God, who through Christ reconciled us to himself... in Christ God was reconciling the world to himself, not counting their trespasses against them" (2 Corinthians 5:18-19). We did not first make peace with God; "while we were enemies we were reconciled to God by the death of his Son" (Romans 5:10). The cross also reconciles people to one another. Christ "has broken down in his flesh the dividing wall of hostility" between Jew and Gentile, "that he might... reconcile us both to God in one body through the cross" (Ephesians 2:14-16).</p>
+            <h3>For the Believer</h3>
+            <p>Reconciliation gives us both a peace to enjoy and a message to carry. Paul says we "rejoice in God through our Lord Jesus Christ, through whom we have now received reconciliation" (Romans 5:11). He then calls every believer an ambassador: "We implore you on behalf of Christ, be reconciled to God" (2 Corinthians 5:20). People reconciled to God are also called to pursue peace with one another, which is why Jesus told His followers to go and be reconciled to a brother before offering their gift at the altar (Matthew 5:23-24).</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('2 Corinthians 5:18-20')">2 Corinthians 5:18-20</span> — God through Christ reconciled us to Himself and gave us the ministry of reconciliation.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 5:10-11')">Romans 5:10-11</span> — While we were enemies we were reconciled to God by the death of His Son.</li>
+                <li><span class="verse-ref" onclick="showVerse('Colossians 1:21-22')">Colossians 1:21-22</span> — You who once were alienated and hostile in mind, He has now reconciled in His body of flesh by His death.</li>
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 2:14-16')">Ephesians 2:14-16</span> — "For he himself is our peace, who has made us both one and has broken down in his flesh the dividing wall of hostility."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="forgiveness">
+            <span class="section-kicker">The Debt Canceled — Colossians 2:13-14</span>
+            <h2>Forgiveness</h2>
+            <h3>What It Means</h3>
+            <p>Forgiveness is God's release of the debt our sins owe Him. The New Testament verb <em>aphiēmi</em> and noun <em>aphesis</em> mean to send away, let go or release, and the same word is used for canceling a debt (Matthew 18:27). In the Old Testament, the verb <em>salach</em> is used only of God forgiving, and <em>nasa</em> pictures sin being lifted up and carried away. Scripture piles up images: God casts our sins "into the depths of the sea" (Micah 7:19), removes them "as far as the east is from the west" (Psalm 103:12), makes scarlet sins "white as snow" (Isaiah 1:18), and promises, "I will remember their sins no more" (Hebrews 8:12). God does not forget the way we do; He chooses never to bring them up against us again.</p>
+            <p>Forgiveness is never cheap. It is free to us because it was costly to Christ. Paul says God forgave "us all our trespasses, by canceling the record of debt that stood against us with its legal demands. This he set aside, nailing it to the cross" (Colossians 2:13-14). Jesus spoke at the Last Supper of His blood "poured out for many for the forgiveness of sins" (Matthew 26:28).</p>
+            <h3>For the Believer</h3>
+            <p>Believers receive forgiveness once for all when they come to Christ, and they keep bringing their sins to God as children to a Father (1 John 1:9). There is a difference between the judicial forgiveness that settles our standing with God and the daily, family forgiveness that restores fellowship. And forgiven people forgive: "Be kind to one another, tenderhearted, forgiving one another, as God in Christ forgave you" (Ephesians 4:32). For help with struggles here, see <a href="unforgiveness-and-bitterness.html" style="color:var(--accent-link);">Unforgiveness &amp; Bitterness</a> and <a href="shame-and-guilt.html" style="color:var(--accent-link);">Shame &amp; Guilt</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'RVM04BY1ypU')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/RVM04BY1ypU/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Psalm 32 - The Blessings of Forgiveness, Protection, and Guidance<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Psalm 103:10-12')">Psalm 103:10-12</span> — "As far as the east is from the west, so far does he remove our transgressions from us."</li>
+                <li><span class="verse-ref" onclick="showVerse('Micah 7:18-19')">Micah 7:18-19</span> — "You will cast all our sins into the depths of the sea."</li>
+                <li><span class="verse-ref" onclick="showVerse('Isaiah 1:18')">Isaiah 1:18</span> — "Though your sins are like scarlet, they shall be as white as snow."</li>
+                <li><span class="verse-ref" onclick="showVerse('Colossians 2:13-14')">Colossians 2:13-14</span> — God forgave all our trespasses, canceling the record of debt and nailing it to the cross.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 John 1:9')">1 John 1:9</span> — If we confess our sins, He is faithful and just to forgive us our sins.</li>
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 4:32')">Ephesians 4:32</span> — "Be kind to one another, tenderhearted, forgiving one another, as God in Christ forgave you."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="adoption">
+            <span class="section-kicker">Family Picture — Galatians 4:5</span>
+            <h2>Adoption</h2>
+            <h3>What It Means</h3>
+            <p>Adoption is God taking forgiven sinners into His family as His own children and heirs. The Greek <em>huiothesia</em>, literally "placing as a son," is used only by Paul (Romans 8:15, 23; 9:4; Galatians 4:5; Ephesians 1:5). In the Roman world an adopted son received a new name, the full rights of a natural son, and a share in the inheritance, and his old debts were canceled. Paul draws on that picture. God "sent forth his Son... to redeem those who were under the law, so that we might receive adoption as sons. And because you are sons, God has sent the Spirit of his Son into our hearts, crying, 'Abba! Father!'" (Galatians 4:4-6). Daughters share fully in this; "sons" here describes the legal standing of heirs, not gender.</p>
+            <p>Adoption goes a step beyond justification. J. I. Packer famously called it the highest privilege the gospel offers. To be justified is to be acquitted by the Judge; to be adopted is to be welcomed home by the Father. John could hardly contain his wonder: "See what kind of love the Father has given to us, that we should be called children of God; and so we are" (1 John 3:1).</p>
+            <h3>For the Believer</h3>
+            <p>Adoption means you can approach God with the trust of a child, not the fear of a slave: "you did not receive the spirit of slavery to fall back into fear, but you have received the Spirit of adoption as sons, by whom we cry, 'Abba! Father!'" (Romans 8:15). The Spirit Himself "bears witness with our spirit that we are children of God, and if children, then heirs... fellow heirs with Christ" (Romans 8:16-17). It also means you belong to a family of brothers and sisters, and that the Father's discipline is a mark of His love, not His rejection (Hebrews 12:5-11). For more on this, see <a href="identity-and-self-worth.html" style="color:var(--accent-link);">Identity &amp; Self-Worth</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'ZifhBmxDciw')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/ZifhBmxDciw/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Romans 8: Adoption, Inheritance, Assurance || Part 1 || David Bowden<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Galatians 4:4-7')">Galatians 4:4-7</span> — God sent His Son to redeem us so that we might receive adoption as sons; you are no longer a slave, but a son and an heir.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 8:15-17')">Romans 8:15-17</span> — You have received the Spirit of adoption, by whom we cry, "Abba! Father!"</li>
+                <li><span class="verse-ref" onclick="showVerse('John 1:12')">John 1:12</span> — To all who received Him, who believed in His name, He gave the right to become children of God.</li>
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 1:5')">Ephesians 1:5</span> — He predestined us for adoption to Himself as sons through Jesus Christ.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 John 3:1')">1 John 3:1</span> — "See what kind of love the Father has given to us, that we should be called children of God; and so we are."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="sanctification">
+            <span class="section-kicker">Growing in Holiness — 1 Thessalonians 4:3</span>
+            <h2>Sanctification</h2>
+            <h3>What It Means</h3>
+            <p>Sanctification means being made holy, set apart for God and made more like Christ. The Greek <em>hagiazō</em> and <em>hagiasmos</em>, like the Hebrew <em>qadash</em>, describe something set apart from common use for God's service. The New Testament uses the word in two ways. There is a <em>definitive</em> sanctification that happens at conversion: believers have already been set apart as God's own. "You were washed, you were sanctified, you were justified in the name of the Lord Jesus Christ" (1 Corinthians 6:11), and "by a single offering he has perfected for all time those who are being sanctified" (Hebrews 10:14). Notice that same verse goes on to call them people who are <em>being</em> sanctified. That is the <em>progressive</em> sanctification of the whole Christian life.</p>
+            <p>Justification and sanctification belong together but must not be confused. Justification is God's verdict about us, complete in a moment; sanctification is God's work in us, growing over a lifetime. Justification is the root, and holiness is the fruit. Christian traditions describe the process somewhat differently. Wesleyan teaching speaks of "entire sanctification" or Christian perfection in love in this life, while Reformed and most other evangelicals expect real but incomplete growth until glory. All agree that God calls His people to be holy (1 Peter 1:15-16) and that "this is the will of God, your sanctification" (1 Thessalonians 4:3).</p>
+            <h3>For the Believer</h3>
+            <p>Sanctification is a partnership in which God takes the lead. "Work out your own salvation with fear and trembling, for it is God who works in you, both to will and to work for his good pleasure" (Philippians 2:12-13). We work out what He works in. Our part is to consider ourselves dead to sin and alive to God (Romans 6:11), to put off old habits and put on new ones (Ephesians 4:22-24), and to use the means God gives: His word, prayer, the church and the Lord's Supper (John 17:17). The Spirit's part is to change us from the inside: "we all, with unveiled face, beholding the glory of the Lord, are being transformed into the same image from one degree of glory to another" (2 Corinthians 3:18). The process is slow and sometimes discouraging, but the outcome is certain: "He who calls you is faithful; he will surely do it" (1 Thessalonians 5:24). See also <a href="spiritual-disciplines.html" style="color:var(--accent-link);">Spiritual Disciplines</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'YRBC3dbwc9k')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/YRBC3dbwc9k/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Romans 6:1-14 – God's Grace is Greater than My Stubborn Sin<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'pU7Fo9htyN8')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/pU7Fo9htyN8/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">What does it mean to work out salvation with fear and trembling (Philippians 2:12)?<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('1 Thessalonians 4:3')">1 Thessalonians 4:3</span> — "For this is the will of God, your sanctification."</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 10:10, 14')">Hebrews 10:10, 14</span> — We have been sanctified through the offering of Christ once for all, and He has perfected for all time those who are being sanctified.</li>
+                <li><span class="verse-ref" onclick="showVerse('Philippians 2:12-13')">Philippians 2:12-13</span> — Work out your own salvation with fear and trembling, for it is God who works in you.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Corinthians 3:18')">2 Corinthians 3:18</span> — We are being transformed into His image from one degree of glory to another.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Thessalonians 5:23-24')">1 Thessalonians 5:23-24</span> — "Now may the God of peace himself sanctify you completely... He who calls you is faithful; he will surely do it."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="perseverance-and-assurance">
+            <span class="section-kicker">Kept to the End — Philippians 1:6</span>
+            <h2>Perseverance and Assurance</h2>
+            <h3>What Scripture Says</h3>
+            <p>Scripture gives believers wonderful promises that God will keep them. Jesus said of His sheep, "I give them eternal life, and they will never perish, and no one will snatch them out of my hand" (John 10:28). Paul was "sure of this, that he who began a good work in you will bring it to completion at the day of Jesus Christ" (Philippians 1:6). Peter says believers "by God's power are being guarded through faith for a salvation ready to be revealed in the last time" (1 Peter 1:5). And Jude closes with praise "to him who is able to keep you from stumbling and to present you blameless before the presence of his glory with great joy" (Jude 24).</p>
+            <p>Scripture also contains serious warnings and calls to continue. We have come to share in Christ "if indeed we hold our original confidence firm to the end" (Hebrews 3:14). Christ will present believers holy and blameless "if indeed you continue in the faith, stable and steadfast" (Colossians 1:23). Passages like Hebrews 6:4-6 and 10:26-31 warn sternly against falling away.</p>
+            <h3>How Christians Hold These Together</h3>
+            <p>Evangelicals read these two sets of texts in different ways. Reformed and many Baptist believers hold to the perseverance of the saints, often called eternal security: everyone truly born again will be kept by God and will continue in faith, and the warnings are one of the very means God uses to keep them, while those who finally fall away show they were never truly His (1 John 2:19). Arminian, Wesleyan and some other evangelicals hold that a genuine believer can, by persistent unbelief, turn away and be lost, and that the warnings describe a real danger; they also stress that no outside power can take a believer from Christ. Both sides agree that assurance is found in Christ, not in a past decision alone, and that a living faith keeps going.</p>
+            <h3>For the Believer</h3>
+            <p>God wants His children to be sure. John wrote his letter "to you who believe in the name of the Son of God, that you may know that you have eternal life" (1 John 5:13). Assurance rests first on the promises of God and the finished work of Christ, then is confirmed by the inner witness of the Spirit (Romans 8:16) and by the evidence of a changed life: trusting Christ, obeying His commands, and loving His people (1 John 2:3; 3:14). If you are anxious about your salvation, do not look inward first; look to Christ, who said, "whoever comes to me I will never cast out" (John 6:37).</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'e96ENU_AOe0')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/e96ENU_AOe0/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">1 John 1:1-9: How Do I Know I'm Saved?<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('John 10:27-29')">John 10:27-29</span> — "I give them eternal life, and they will never perish, and no one will snatch them out of my hand."</li>
+                <li><span class="verse-ref" onclick="showVerse('Philippians 1:6')">Philippians 1:6</span> — "He who began a good work in you will bring it to completion at the day of Jesus Christ."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Peter 1:5')">1 Peter 1:5</span> — By God's power believers are being guarded through faith for a salvation ready to be revealed.</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 3:14')">Hebrews 3:14</span> — "For we have come to share in Christ, if indeed we hold our original confidence firm to the end."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 John 5:13')">1 John 5:13</span> — "I write these things to you who believe in the name of the Son of God, that you may know that you have eternal life."</li>
+                <li><span class="verse-ref" onclick="showVerse('Jude 24-25')">Jude 24-25</span> — To Him who is able to keep you from stumbling and present you blameless before His glory with great joy.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="glorification">
+            <span class="section-kicker">The Finish Line — Romans 8:30</span>
+            <h2>Glorification</h2>
+            <h3>What It Means</h3>
+            <p>Glorification is the final stage of salvation, when God completes His work in His people and they share in Christ's glory, body and soul, forever. Romans 8:30 ends the golden chain with it: "those whom he justified he also glorified." Paul puts it in the past tense though it is still future, because in God's purpose it is as certain as if it had already happened. The verb is <em>doxazō</em>, to glorify, from <em>doxa</em>, glory.</p>
+            <p>Glorification includes the resurrection of the body. "What is sown is perishable; what is raised is imperishable. It is sown in dishonor; it is raised in glory. It is sown in weakness; it is raised in power" (1 Corinthians 15:42-43). Christ "will transform our lowly body to be like his glorious body" (Philippians 3:21). It also means complete moral likeness to Christ. God's plan from the start was for His people "to be conformed to the image of his Son" (Romans 8:29), and John says "when he appears we shall be like him, because we shall see him as he is" (1 John 3:2). Sin, sickness and death will be gone for good. For more, see <a href="heaven-and-the-last-things.html#resurrection-of-the-body" style="color:var(--accent-link);">Heaven, Hell &amp; the Last Things</a>.</p>
+            <h3>For the Believer</h3>
+            <p>Glorification is the hope that keeps believers going. Paul could say, "I consider that the sufferings of this present time are not worth comparing with the glory that is to be revealed to us" (Romans 8:18). It gives meaning to every struggle in sanctification: the slow work God is doing now will be finished. And it centers on Christ: "When Christ who is your life appears, then you also will appear with him in glory" (Colossians 3:4). Every word on this page ends here, with redeemed, justified, adopted children made perfectly like their elder Brother, and with God receiving the glory forever.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'1y9tiUZ05oM')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/1y9tiUZ05oM/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">1 Corinthians 15:20-58 – The Glory of The Resurrection<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Romans 8:30')">Romans 8:30</span> — Those whom He justified He also glorified.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 8:18')">Romans 8:18</span> — "For I consider that the sufferings of this present time are not worth comparing with the glory that is to be revealed to us."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 15:42-44')">1 Corinthians 15:42-44</span> — What is sown is perishable; what is raised is imperishable, raised in glory and in power.</li>
+                <li><span class="verse-ref" onclick="showVerse('Philippians 3:20-21')">Philippians 3:20-21</span> — Christ will transform our lowly body to be like His glorious body.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 John 3:2')">1 John 3:2</span> — "We know that when he appears we shall be like him, because we shall see him as he is."</li>
+                <li><span class="verse-ref" onclick="showVerse('Colossians 3:4')">Colossians 3:4</span> — "When Christ who is your life appears, then you also will appear with him in glory."</li>
+            </ul>
+        </div>
+
+        <footer class="site-links" style="text-align:center;padding:20px 16px;font-size:0.75rem;color:var(--text-faint);line-height:1.8;border-top:1px solid var(--rule-warm);margin-top:32px;">
+            <p><a href="about.html" style="color:var(--text-faint);">How this site is made</a> &middot; <a href="privacy.html" style="color:var(--text-faint);">Privacy</a> &middot; <a href="contact.html?page=words-of-salvation" style="color:var(--text-faint);">Contact</a></p>
+        </footer>
+        </main>
+    <script src="site/script.js?v=674ddbcc"></script>
+    <script src="site/i18n.js?v=644dc605"></script>
+    <script src="site/search.js?v=f2726bdb"></script>
+    <script>
+        function loadYT(el,id){el.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen style="width:100%;height:100%;position:absolute;top:0;left:0;border-radius:10px;"></iframe>';el.style.position='relative';}
+    </script>
+    <div class="verse-popup-overlay" id="verseOverlay" onclick="closeVerse()"></div>
+    <div class="verse-popup" id="versePopup">
+        <button class="popup-close" onclick="closeVerse()">&times;</button>
+        <div class="popup-ref" id="popupRef"></div>
+        <div class="popup-text" id="popupText"></div>
+    </div>
+    <script>
+    function showVerse(passage) {
+        var overlay = document.getElementById('verseOverlay');
+        var popup = document.getElementById('versePopup');
+        var refEl = document.getElementById('popupRef');
+        var textEl = document.getElementById('popupText');
+        refEl.textContent = passage;
+        textEl.innerHTML = '<span class="popup-loading">Loading verse...</span>';
+        overlay.classList.add('show');
+        popup.classList.add('show');
+        fetch('https://esv-proxy.cloudflare-dust598.workers.dev/?q=' + encodeURIComponent(passage))
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+            if (data.passages && data.passages[0]) {
+                textEl.innerHTML = data.passages[0];
+            } else {
+                textEl.innerHTML = '<em>Could not load this passage.</em>';
+            }
+        })
+        .catch(function() {
+            textEl.innerHTML = '<em>Unable to fetch verse. Try again later.</em>';
+        });
+    }
+    function closeVerse() {
+        document.getElementById('verseOverlay').classList.remove('show');
+        document.getElementById('versePopup').classList.remove('show');
+    }
+    </script>
+</body>
+</html>
