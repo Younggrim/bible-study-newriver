@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="site/apple-touch-icon.png"><meta name="theme-color" content="#7a2e3a">
+    <title>Holy Week &amp; the Resurrection — Bible Study</title>
+    <!-- seo -->
+    <meta name="description" content="Holy Week and the Resurrection day by day: the triumphal entry, the temple, the Last Supper, Gethsemane, the trials, the cross and the seven sayings, the burial, the empty tomb, and the evidence that Jesus rose.">
+    <link rel="canonical" href="https://bible.nrc.macdwellings.com/holy-week.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bible Study">
+    <meta property="og:title" content="Holy Week &amp; the Resurrection — Bible Study">
+    <meta property="og:description" content="Holy Week and the Resurrection day by day: the triumphal entry, the temple, the Last Supper, Gethsemane, the trials, the cross and the seven sayings, the burial, the empty tomb, and the evidence that Jesus rose.">
+    <meta property="og:url" content="https://bible.nrc.macdwellings.com/holy-week.html">
+    <meta property="og:image" content="https://bible.nrc.macdwellings.com/site/share/holy-week.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- /seo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site/style.css?v=fe7cadbc">
+    <style>
+        .topic-hero { position: relative; overflow: hidden; border: none; border-radius: var(--radius-lg); padding: 48px 36px; text-align: center; margin-bottom: 24px; box-shadow: var(--shadow-sm); }
+        .topic-hero h1 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 2.2rem; color: #fff; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); margin-bottom: 8px; }
+        .topic-hero .subtitle { font-family: 'Inter', sans-serif; font-size: 0.9rem; font-weight: 600; color: var(--banner-gold); letter-spacing: 1.4px; text-transform: uppercase; }
+
+        .back-link { display: inline-block; margin-bottom: 20px; font-size: 0.88rem; color: #7a2e3a; text-decoration: none; font-weight: 600; transition: color 0.2s; }
+        .back-link:hover { color: #5a1f2a; }
+        .back-link i { margin-right: 6px; }
+
+        .jump-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 6px; margin-bottom: 24px; }
+        .jump-card { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 8px; padding: 8px 10px; text-align: center; font-size: 0.76rem; font-weight: 600; color: #7a2e3a; text-decoration: none; transition: background 0.15s, transform 0.15s; }
+        .jump-card:hover { background: var(--bg-tint); transform: translateY(-1px); }
+
+        .section-block { background: var(--bg-card, #fff); border: 1px solid var(--border-light, var(--border-light)); border-radius: 12px; padding: 28px 32px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); margin-bottom: 24px; scroll-margin-top: 76px; }
+        .section-block h2 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 1.35rem; color: #7a2e3a; margin-bottom: 4px; }
+        .section-block .section-kicker { display: block; font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: var(--text-faint); margin-bottom: 6px; }
+        .section-block h3 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.95rem; color: #7a2e3a; margin: 20px 0 12px; }
+        .section-block h4 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.88rem; color: #7a2e3a; margin: 18px 0 10px; }
+        .section-block p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 14px; }
+        .section-block p:last-child { margin-bottom: 0; }
+
+        .verse-list { list-style: none; padding: 0; margin: 0; }
+        .verse-list li { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border-light); }
+        .verse-list li:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+        .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-bottom: 20px; }
+        .video-grid:last-child { margin-bottom: 0; }
+
+        .verse-ref { color: #7a2e3a; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; font-weight: 600; }
+        .verse-ref:hover { color: #5a1f2a; }
+        .verse-popup-overlay { display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.4); z-index:9998; }
+        .verse-popup-overlay.show { display:block; }
+        .verse-popup { display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:var(--bg-card); border-radius:12px; padding:24px 28px; max-width:500px; width:90%; max-height:70vh; overflow-y:auto; box-shadow:0 16px 48px rgba(0,0,0,0.2); z-index:9999; }
+        .verse-popup.show { display:block; }
+        .verse-popup .popup-ref { font-family:'Poppins','Inter',sans-serif; font-size:1rem; color:#7a2e3a; margin-bottom:12px; font-weight:700; }
+        .verse-popup .popup-text { font-family:'Merriweather',serif; font-size:0.92rem; line-height:1.9; color:var(--ink-deep); }
+        .verse-popup .popup-close { position:absolute; top:12px; right:16px; background:none; border:none; font-size:1.3rem; cursor:pointer; color:var(--text-faint); }
+        .verse-popup .popup-loading { font-size:0.85rem; color:var(--text-faint); font-style:italic; }
+
+        @media (max-width: 768px) { .topic-hero h1 { font-size: 1.6rem; } .topic-hero { padding: 28px 16px; } .section-block { padding: 20px 16px; } .video-grid { grid-template-columns: 1fr; } }
+        /* lighter accent so headings and links stay readable on the dark theme */
+        @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .back-link, :root:not([data-theme="light"]) .jump-card, :root:not([data-theme="light"]) .section-block h2, :root:not([data-theme="light"]) .section-block h3, :root:not([data-theme="light"]) .section-block h4, :root:not([data-theme="light"]) .verse-ref, :root:not([data-theme="light"]) .verse-popup .popup-ref { color: #e0a0aa; } }
+        :root[data-theme="dark"] .back-link, :root[data-theme="dark"] .jump-card, :root[data-theme="dark"] .section-block h2, :root[data-theme="dark"] .section-block h3, :root[data-theme="dark"] .section-block h4, :root[data-theme="dark"] .verse-ref, :root[data-theme="dark"] .verse-popup .popup-ref { color: #e0a0aa; }
+
+    </style>
+</head>
+<body>
+    <main class="main-content" style="margin-left:auto; margin-right:auto; max-width:1100px; margin-top:0;">
+
+        <div class="topic-hero">
+            <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6V30"/><path d="M24 13H40"/><path d="M8 56H56"/><path d="M14 56V46A10 10 0 0 1 34 46V56"/><circle cx="45" cy="49" r="7"/></svg></div>
+            <p class="subtitle">Topical Study</p>
+            <h1>Holy Week &amp; the Resurrection</h1>
+        </div>
+
+        <a href="topical-studies.html" class="back-link"><i class="fas fa-arrow-left"></i>All Subjects</a>
+
+        <nav class="jump-grid">
+            <a href="#overview" class="jump-card">Overview</a>
+            <a href="#palm-sunday" class="jump-card">Palm Sunday</a>
+            <a href="#cleansing-the-temple" class="jump-card">The Temple</a>
+            <a href="#teaching-in-the-temple" class="jump-card">Tuesday</a>
+            <a href="#anointing-at-bethany" class="jump-card">Bethany</a>
+            <a href="#last-supper" class="jump-card">Last Supper</a>
+            <a href="#gethsemane" class="jump-card">Gethsemane</a>
+            <a href="#arrest-and-trials" class="jump-card">Trials</a>
+            <a href="#crucifixion" class="jump-card">The Cross</a>
+            <a href="#burial" class="jump-card">Burial</a>
+            <a href="#resurrection" class="jump-card">Resurrection</a>
+            <a href="#evidence-for-the-resurrection" class="jump-card">Evidence</a>
+        </nav>
+
+        <div class="section-block" id="overview">
+            <span class="section-kicker">The Foundation</span>
+            <h2>The Week That Changed Everything</h2>
+            <h3>Why This Week Matters</h3>
+            <p>The four Gospels slow down dramatically when they reach the last week of Jesus' life. Roughly a third of Matthew, Mark and Luke, and nearly half of John, is given to these few days in and around Jerusalem. The writers were not biographers who ran out of other material; they were showing where the whole story had been heading. Jesus had told His disciples plainly, "See, we are going up to Jerusalem, and everything that is written about the Son of Man by the prophets will be accomplished" (Luke 18:31), and He described the mocking, the flogging, His death and His rising on the third day before any of it happened (Luke 18:32-33).</p>
+            <p>Jesus came to Jerusalem at Passover, the feast that remembered the lamb whose blood saved Israel in Egypt. The timing was not an accident. Paul could later write, "Christ, our Passover lamb, has been sacrificed" (1 Corinthians 5:7). Jesus Himself put the purpose of the week in one sentence: "the Son of Man came not to be served but to serve, and to give his life as a ransom for many" (Mark 10:45). The cross was not a tragic interruption of His mission. It was the mission, and the empty tomb was God's verdict on it.</p>
+            <h3>How the Days Are Counted</h3>
+            <p>The Gospels give enough time markers to follow the week in outline: "six days before the Passover" Jesus was at Bethany (John 12:1), the entry came "the next day" (John 12:12), Mark notes "the following day" and "in the morning" (Mark 11:12, 20), and the plot against Jesus came "two days before the Passover" (Mark 14:1). From these, Christians have long walked through the week day by day, and this study follows that traditional outline: Palm Sunday, the temple on Monday, teaching on Tuesday, the anointing and Judas's bargain, the Last Supper and Gethsemane on Thursday night, the trials and crucifixion on Friday, the silent Saturday, and the resurrection on Sunday.</p>
+            <p>Some details are approximate, and careful readers differ on a few of them. The Gospels sometimes arrange events by theme rather than strict sequence, Wednesday is mostly a quiet day in the record, and a minority of interpreters place the crucifixion on Wednesday or Thursday to read Jesus' "three days and three nights" (Matthew 12:40) more literally. Most hold to a Friday crucifixion, since Jewish reckoning counted any part of a day as a day, and all four Gospels agree on what matters most: Jesus died on the day of Preparation before the Sabbath and rose on the first day of the week. For the feast behind the week, see <a href="feasts-of-israel.html#passover" style="color:var(--accent-link);">Passover</a> in Feasts of Israel; for the prophecies it fulfilled, see <a href="prophecy-and-fulfillment.html" style="color:var(--accent-link);">Prophecy &amp; Fulfillment</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'_unHmAf7INk')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/_unHmAf7INk/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">The Crucifixion of Jesus: Luke 19-23<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Luke 18:31-33')">Luke 18:31-33</span> — "We are going up to Jerusalem, and everything that is written about the Son of Man by the prophets will be accomplished."</li>
+                <li><span class="verse-ref" onclick="showVerse('Mark 10:45')">Mark 10:45</span> — "The Son of Man came not to be served but to serve, and to give his life as a ransom for many."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 12:23-24')">John 12:23-24</span> — "Unless a grain of wheat falls into the earth and dies, it remains alone; but if it dies, it bears much fruit."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 5:7')">1 Corinthians 5:7</span> — "For Christ, our Passover lamb, has been sacrificed."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 15:3-4')">1 Corinthians 15:3-4</span> — Christ died for our sins, was buried, and was raised on the third day in accordance with the Scriptures.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="palm-sunday">
+            <span class="section-kicker">Sunday — Matthew 21:1-11; Mark 11:1-11; Luke 19:28-44; John 12:12-19</span>
+            <h2>The Triumphal Entry</h2>
+            <h3>The Story</h3>
+            <p>For most of His ministry Jesus had avoided public claims and told people to keep quiet about Him. Now He did the opposite. Coming over the Mount of Olives from Bethany, He sent two disciples for a young donkey that had never been ridden and rode it down into the city, deliberately acting out Zechariah's prophecy: "Behold, your king is coming to you; righteous and having salvation is he, humble and mounted on a donkey, on a colt, the foal of a donkey" (Zechariah 9:9). Pilgrims crowding into Jerusalem for Passover spread their cloaks and branches on the road; John says they took palm branches, a symbol of national hope since the days of the Maccabees.</p>
+            <p>The crowds shouted words from Psalm 118, the psalm sung at Passover: "Hosanna to the Son of David! Blessed is he who comes in the name of the Lord! Hosanna in the highest!" (Matthew 21:9). "Hosanna" originally meant "save us, we pray." When the Pharisees told Jesus to rebuke His disciples, He answered that if they were silent, "the very stones would cry out" (Luke 19:40).</p>
+            <h3>Lessons</h3>
+            <p>The entry shows what kind of King Jesus is. He came as King, openly and on purpose, but on a donkey rather than a warhorse, coming to make peace rather than to overthrow Rome. Many in the crowd wanted a political deliverer, and within days some of the same city would shout for His crucifixion. Luke records a scene the others leave out: as Jesus saw the city, He wept over it, "Would that you, even you, had known on this day the things that make for peace!" (Luke 19:42). The King who receives our praise also grieves over hearts that welcome Him on their terms and reject Him on His.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'R4E2u6bS-y8')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/R4E2u6bS-y8/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">The Unexpected Messiah – Matthew 21:7-11 Palm Sunday Sermon<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'dbI6JqhjwOQ')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/dbI6JqhjwOQ/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Luke 19:28-48 - Witness of the Crowd<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'P8mGhuTJ-LM')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/P8mGhuTJ-LM/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">What does it mean that “the rocks will cry out” in Luke 19:40?  |  GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Zechariah 9:9')">Zechariah 9:9</span> — "Behold, your king is coming to you; righteous and having salvation is he, humble and mounted on a donkey."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 21:9')">Matthew 21:9</span> — "Hosanna to the Son of David! Blessed is he who comes in the name of the Lord! Hosanna in the highest!"</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 19:40')">Luke 19:40</span> — If these were silent, the very stones would cry out.</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 19:41-42')">Luke 19:41-42</span> — He wept over the city: "Would that you, even you, had known on this day the things that make for peace!"</li>
+                <li><span class="verse-ref" onclick="showVerse('Psalm 118:22-23')">Psalm 118:22-23</span> — "The stone that the builders rejected has become the cornerstone. This is the LORD's doing."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="cleansing-the-temple">
+            <span class="section-kicker">Monday — Mark 11:12-19; Matthew 21:12-22; Luke 19:45-48</span>
+            <h2>The Fig Tree and the Temple</h2>
+            <h3>The Story</h3>
+            <p>On Sunday evening Jesus looked around the temple and went back to Bethany (Mark 11:11). The next morning, on the way into the city, He saw a fig tree in full leaf, found nothing on it but leaves, and said, "May no one ever eat fruit from you again" (Mark 11:14). Then He entered the temple and drove out those who were buying and selling, overturned the tables of the money-changers and the seats of those selling pigeons, and would not let anyone carry goods through the courts. He quoted Isaiah and Jeremiah together: "Is it not written, 'My house shall be called a house of prayer for all the nations'? But you have made it a den of robbers" (Mark 11:17). The next morning the disciples saw the fig tree withered to its roots.</p>
+            <p>Mark sets the cleansing on Monday; Matthew tells it right after the entry, grouping the events by theme. John records a similar cleansing near the start of Jesus' ministry (John 2:13-22), and many commentators, Guzik among them, believe Jesus cleansed the temple twice, once at the beginning and once at the end.</p>
+            <h3>Lessons</h3>
+            <p>Mark wraps the temple scene inside the fig tree story on purpose. The tree had leaves, the outward sign of fruit, but no fruit; the temple had splendid worship and busy religion but had become a marketplace, and the market sat in the Court of the Gentiles, the one place where the nations could come to pray. The withered tree was an acted parable of judgment on fruitless religion, and within a generation the temple itself would fall. Jesus' answer to the disciples' amazement was simple: "Have faith in God" (Mark 11:22). The warning still searches us: God looks past the leaves of religious activity for the fruit of real faith, prayer and love.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'hquM4WlLU0Y')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/hquM4WlLU0Y/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Image &amp; Reality — Mark 11:1-26<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'p9KL9puGpJQ')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/p9KL9puGpJQ/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Mark 11:1-12:44 | Entry, Fig Tree, and Temple | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Mark 11:13-14')">Mark 11:13-14</span> — Finding nothing but leaves on the fig tree, Jesus said, "May no one ever eat fruit from you again."</li>
+                <li><span class="verse-ref" onclick="showVerse('Mark 11:17')">Mark 11:17</span> — "My house shall be called a house of prayer for all the nations"? But you have made it a den of robbers.</li>
+                <li><span class="verse-ref" onclick="showVerse('Mark 11:20-22')">Mark 11:20-22</span> — The fig tree was withered to its roots, and Jesus answered, "Have faith in God."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 2:16-17')">John 2:16-17</span> — "Do not make my Father's house a house of trade." Zeal for God's house would consume Him.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="teaching-in-the-temple">
+            <span class="section-kicker">Tuesday — Matthew 21:23-25:46; Mark 11:27-13:37</span>
+            <h2>Teaching in the Temple and on the Mount of Olives</h2>
+            <h3>Questions and Answers</h3>
+            <p>The Gospels give more space to this one day than to any other in Jesus' ministry. In the temple courts the leaders came at Him in waves. The chief priests and elders demanded, "By what authority are you doing these things?" (Mark 11:28), and Jesus answered with a question about John the Baptist they did not dare to answer. He told parables aimed squarely at them: the two sons, the wicked tenants who killed the owner's son, and the wedding feast whose invited guests refused to come. Pharisees and Herodians tried to trap Him over taxes, and He told them to "render to Caesar the things that are Caesar's, and to God the things that are God's" (Matthew 22:21). Sadducees tested Him about the resurrection, and a lawyer asked which commandment was the greatest: "You shall love the Lord your God with all your heart and with all your soul and with all your mind... And a second is like it: You shall love your neighbor as yourself" (Matthew 22:37-39).</p>
+            <p>Then Jesus went on the offensive. He pronounced seven woes on the scribes and Pharisees for hypocrisy (Matthew 23) and ended in lament: "O Jerusalem, Jerusalem... How often would I have gathered your children together as a hen gathers her brood under her wings, and you were not willing!" (Matthew 23:37). On the way out He noticed a poor widow putting two small coins into the offering and said she had given more than all the rest (Mark 12:41-44).</p>
+            <h3>The Olivet Discourse</h3>
+            <p>As they left, the disciples admired the temple's massive stones, and Jesus told them not one would be left on another. Sitting on the Mount of Olives, He answered their questions about when this would happen and about the sign of His coming and the end of the age (Matthew 24:3). He spoke of false messiahs, wars, persecution, the destruction of Jerusalem, and His own return in glory, and then gave parables of readiness: the faithful servant, the ten virgins, the talents, and the sheep and the goats. Christians read the details of this discourse in different ways, but its central command is clear: "stay awake, for you do not know on what day your Lord is coming" (Matthew 24:42), and its anchor is sure: "Heaven and earth will pass away, but my words will not pass away" (Matthew 24:35). For more, see <a href="heaven-and-the-last-things.html#christs-return" style="color:var(--accent-link);">Christ's Return</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'XWBqi3-WmKQ')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/XWBqi3-WmKQ/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Matthew 21-23 | Beware of Religion | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Mark 11:28')">Mark 11:28</span> — "By what authority are you doing these things, or who gave you this authority to do them?"</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 22:21')">Matthew 22:21</span> — "Render to Caesar the things that are Caesar's, and to God the things that are God's."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 22:37-39')">Matthew 22:37-39</span> — Love the Lord your God with all your heart, soul and mind; and love your neighbor as yourself.</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 23:37')">Matthew 23:37</span> — "How often would I have gathered your children together as a hen gathers her brood under her wings, and you were not willing!"</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 24:35')">Matthew 24:35</span> — "Heaven and earth will pass away, but my words will not pass away."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 24:42')">Matthew 24:42</span> — "Stay awake, for you do not know on what day your Lord is coming."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="anointing-at-bethany">
+            <span class="section-kicker">Wednesday (Traditional) — Matthew 26:1-16; Mark 14:1-11; John 12:1-8</span>
+            <h2>The Anointing at Bethany and Judas's Bargain</h2>
+            <h3>The Story</h3>
+            <p>Two days before the Passover, the chief priests and scribes were looking for a way to arrest Jesus quietly and kill Him, "not during the feast, lest there be an uproar from the people" (Mark 14:1-2). Matthew and Mark then tell of a dinner at Bethany in the home of Simon the leper, where a woman broke an alabaster flask of very costly ointment and poured it over Jesus' head. John names her as Mary, the sister of Martha and Lazarus, and says she anointed His feet and wiped them with her hair: "The house was filled with the fragrance of the perfume" (John 12:3). John places the dinner six days before Passover, so Matthew and Mark probably tell it here because of what it led to, not because it happened on Wednesday.</p>
+            <p>Some disciples, led by Judas, complained that the ointment could have been sold for about a year's wages and given to the poor. Jesus defended her: "She has done what she could; she has anointed my body beforehand for burial. And truly, I say to you, wherever the gospel is proclaimed in the whole world, what she has done will be told in memory of her" (Mark 14:8-9). Immediately afterward, Judas went to the chief priests and asked, "What will you give me if I deliver him over to you?" They paid him thirty pieces of silver (Matthew 26:14-15), the price Zechariah had named with irony as the value put on the LORD's shepherd (Zechariah 11:12-13). Because of the bargain, the day is sometimes called "Spy Wednesday."</p>
+            <h3>Lessons</h3>
+            <p>The Gospel writers set two responses to Jesus side by side. Mary gave the most valuable thing she had, extravagantly and without calculating, because she understood something the others did not: He was about to die. Judas, who John says "was a thief" and helped himself from the money bag (John 12:6), sold Him for a sum of money. Love is never wasted on Jesus, even when others call it excessive. And the same nearness to Jesus that made Mary a worshiper left Judas unchanged; being close to Christ is not the same as trusting Him.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'ZPoadvL9eTg')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/ZPoadvL9eTg/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Prepared for Burial - John 12:1-19<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'FHDRPwvAWng')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/FHDRPwvAWng/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">She Did What She Could — Mark 14:1-11<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Mark 14:1-2')">Mark 14:1-2</span> — The chief priests sought to arrest Jesus by stealth and kill Him, but not during the feast.</li>
+                <li><span class="verse-ref" onclick="showVerse('John 12:3')">John 12:3</span> — Mary anointed Jesus' feet with pure nard, and "the house was filled with the fragrance of the perfume."</li>
+                <li><span class="verse-ref" onclick="showVerse('Mark 14:8-9')">Mark 14:8-9</span> — "She has done what she could; she has anointed my body beforehand for burial."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 26:14-15')">Matthew 26:14-15</span> — Judas asked, "What will you give me if I deliver him over to you?" They paid him thirty pieces of silver.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="last-supper">
+            <span class="section-kicker">Thursday Evening — Matthew 26:17-35; Luke 22:7-38; John 13-17</span>
+            <h2>The Last Supper</h2>
+            <h3>The Story</h3>
+            <p>On Thursday Jesus sent Peter and John to prepare the Passover in a large upper room. John begins the evening with a sentence that explains everything that follows: "having loved his own who were in the world, he loved them to the end" (John 13:1). During supper Jesus rose, wrapped a towel around His waist and washed His disciples' feet, the job of the lowest servant. Peter protested, and Jesus told him, "If I do not wash you, you have no share with me" (John 13:8). Then He said, "If I then, your Lord and Teacher, have washed your feet, you also ought to wash one another's feet" (John 13:14).</p>
+            <p>At the table Jesus announced that one of them would betray Him, and Judas went out into the night. Taking the bread of the Passover meal, Jesus gave it new meaning: "This is my body, which is given for you. Do this in remembrance of me." With the cup after supper He said, "This cup that is poured out for you is the new covenant in my blood" (Luke 22:19-20), the covenant Jeremiah had promised, in which God would forgive sin and write His law on the heart (Jeremiah 31:31-34). He gave them a new commandment, "just as I have loved you, you also are to love one another" (John 13:34), warned Peter that he would deny Him three times, and spoke the long farewell of John 14-16: "Let not your hearts be troubled," "I am the way, and the truth, and the life," the promise of the Helper, the vine and the branches. He ended with the prayer of John 17, often called His high priestly prayer, for His disciples and for all who would believe through their word.</p>
+            <h3>Lessons</h3>
+            <p>The Lord's Supper, which Christians have kept ever since, looks back to the cross, looks around at the body of believers sharing one loaf, and looks forward: Jesus said He would not drink the fruit of the vine again until He drinks it new in His Father's kingdom (Matthew 26:29). Churches understand how Christ is present in the Supper in different ways, but all agree it proclaims "the Lord's death until he comes" (1 Corinthians 11:26). The foot washing shows that the greatness of the kingdom is measured by service.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'aKq9eiwhU0A')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/aKq9eiwhU0A/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">The Passover Meal - Matthew 26:17-30<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'toM715s_PjY')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/toM715s_PjY/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Prepared to Serve - John 13:1-17<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('John 13:1')">John 13:1</span> — Having loved His own who were in the world, "he loved them to the end."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 13:14-15')">John 13:14-15</span> — "If I then, your Lord and Teacher, have washed your feet, you also ought to wash one another's feet."</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 22:19-20')">Luke 22:19-20</span> — "This is my body, which is given for you... This cup that is poured out for you is the new covenant in my blood."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 13:34')">John 13:34</span> — "A new commandment I give to you, that you love one another: just as I have loved you."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 11:26')">1 Corinthians 11:26</span> — As often as you eat this bread and drink the cup, you proclaim the Lord's death until he comes.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="gethsemane">
+            <span class="section-kicker">Thursday Night — Matthew 26:36-46; Mark 14:32-42; Luke 22:39-46</span>
+            <h2>Gethsemane</h2>
+            <h3>The Story</h3>
+            <p>After singing a hymn, likely the Hallel psalms that closed the Passover meal, Jesus led the disciples across the Kidron Valley to an olive grove on the Mount of Olives called Gethsemane, a name that means "oil press." Taking Peter, James and John further in, He told them, "My soul is very sorrowful, even to death. Remain here and watch" (Mark 14:34). Then He fell on the ground and prayed, "Abba, Father, all things are possible for you. Remove this cup from me. Yet not what I will, but what you will" (Mark 14:36). Luke, the physician, records that "being in agony he prayed more earnestly; and his sweat became like great drops of blood falling down to the ground" (Luke 22:44). Three times He returned and found the disciples asleep: "Watch and pray that you may not enter into temptation. The spirit indeed is willing, but the flesh is weak" (Matthew 26:41).</p>
+            <h3>Lessons</h3>
+            <p>The "cup" was not merely physical pain; in the prophets it is the cup of God's wrath against sin (Isaiah 51:17; Jeremiah 25:15). Jesus, who had never known sin, shrank from drinking it, and the depth of His anguish shows how real His humanity was and how terrible a thing sin is. Yet He chose the Father's will. Where the first Adam failed in a garden by putting his will above God's, the last Adam won in a garden by surrendering His. Hebrews says He "offered up prayers and supplications, with loud cries and tears" (Hebrews 5:7), and because He prayed that way, we have a High Priest who understands our hardest prayers.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'x_5rhln41ts')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/x_5rhln41ts/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Jesus in the Garden of Crushing — Mark 14:32-52<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'cQKnns3OCbw')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/cQKnns3OCbw/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Luke 22:28-46 - Witness of Gethsemane<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Mark 14:36')">Mark 14:36</span> — "Abba, Father, all things are possible for you. Remove this cup from me. Yet not what I will, but what you will."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 26:39')">Matthew 26:39</span> — "My Father, if it be possible, let this cup pass from me; nevertheless, not as I will, but as you will."</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 22:44')">Luke 22:44</span> — Being in agony He prayed more earnestly, and His sweat became like great drops of blood.</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 26:41')">Matthew 26:41</span> — "Watch and pray that you may not enter into temptation. The spirit indeed is willing, but the flesh is weak."</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 5:7')">Hebrews 5:7</span> — He offered up prayers and supplications, with loud cries and tears, to Him who was able to save Him from death.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="arrest-and-trials">
+            <span class="section-kicker">Thursday Night to Friday Morning — Mark 14:43-15:15; Luke 22:47-23:25; John 18:1-19:16</span>
+            <h2>Arrest and Trials</h2>
+            <h3>Before the Jewish Leaders</h3>
+            <p>Judas arrived with a crowd armed with swords and clubs and identified Jesus with a kiss. Peter drew a sword and cut off the ear of the high priest's servant, and Jesus healed it (Luke 22:51) and told Peter to put the sword away. Then "they all left him and fled" (Mark 14:50). Jesus was taken first to Annas, the former high priest (John 18:13), then to Caiaphas and the council by night. False witnesses could not agree. Finally the high priest put Him under oath: "Are you the Christ, the Son of the Blessed?" Jesus answered, "I am, and you will see the Son of Man seated at the right hand of Power, and coming with the clouds of heaven" (Mark 14:61-62), claiming the place of Daniel's Son of Man and Psalm 110's Lord. The high priest tore his robes and the council condemned Him for blasphemy. Meanwhile in the courtyard, Peter denied three times that he even knew Him, the rooster crowed, and he went out and wept bitterly.</p>
+            <h3>Before Pilate and Herod</h3>
+            <p>At daybreak the council confirmed its verdict and took Jesus to Pontius Pilate, the Roman governor, since only Rome could carry out an execution. To Pilate the charge became political: He claims to be a king. Jesus told him, "My kingdom is not of this world" (John 18:36). Pilate found no guilt in Him (Luke 23:4) and, learning He was a Galilean, sent Him to Herod Antipas, who mocked Him and sent Him back. Pilate tried to release Jesus under a Passover custom, but the crowd, stirred up by the chief priests, asked for Barabbas, a man in prison for insurrection and murder. "Then what shall I do with Jesus who is called Christ?" "Let him be crucified!" (Matthew 27:22). Pilate washed his hands, had Jesus flogged, let the soldiers crown Him with thorns, and handed Him over to be crucified.</p>
+            <h3>Lessons</h3>
+            <p>Every human institution failed at once: a disciple betrayed Him, His friends fled, religious leaders broke their own laws, and a Roman governor who knew He was innocent condemned Him to keep the peace. Yet the Gospels make plain that Jesus was never a victim swept along by events. He went out to meet the soldiers, healed the wounded servant, and told Pilate he would have no authority "unless it had been given you from above" (John 19:11). Barabbas, the guilty man set free while the innocent one died, is a picture of every believer.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'h2Tbe9oKNqY')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/h2Tbe9oKNqY/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Jesus Tried and Denied — Mark 14:53-72<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'rrLcd2I8sHc')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/rrLcd2I8sHc/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Glory On Trial - John 18:19-40<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'fCfW1AbCqJs')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/fCfW1AbCqJs/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Luke 23:1-31 - Witness of Pontius Pilate<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Mark 14:50')">Mark 14:50</span> — "And they all left him and fled."</li>
+                <li><span class="verse-ref" onclick="showVerse('Mark 14:61-62')">Mark 14:61-62</span> — "Are you the Christ, the Son of the Blessed?" Jesus said, "I am."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 18:36')">John 18:36</span> — "My kingdom is not of this world."</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 23:4')">Luke 23:4</span> — Pilate said, "I find no guilt in this man."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 27:22')">Matthew 27:22</span> — "Then what shall I do with Jesus who is called Christ?" They all said, "Let him be crucified!"</li>
+                <li><span class="verse-ref" onclick="showVerse('Isaiah 53:7')">Isaiah 53:7</span> — Like a lamb led to the slaughter, He opened not His mouth.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="crucifixion">
+            <span class="section-kicker">Friday — Matthew 27:27-56; Mark 15:16-41; Luke 23:26-49; John 19:16-37</span>
+            <h2>The Crucifixion</h2>
+            <h3>The Story</h3>
+            <p>Weakened by the flogging, Jesus could not carry His cross the whole way, and the soldiers forced Simon of Cyrene to carry it. At Golgotha, "the Place of a Skull," outside the city wall, they crucified Him at the third hour, about nine in the morning (Mark 15:25), between two criminals. Above His head Pilate posted the charge in Hebrew, Latin and Greek: "Jesus of Nazareth, the King of the Jews" (John 19:19). Soldiers gambled for His clothing, as Psalm 22:18 had said. Passers-by, soldiers and even one of the criminals mocked Him, and the chief priests said, "He saved others; he cannot save himself" (Mark 15:31). From the sixth hour to the ninth, noon to three, darkness covered the land. Then Jesus cried out and breathed His last. "The curtain of the temple was torn in two, from top to bottom" (Mark 15:38), the earth shook, and the centurion who had watched Him die said, "Truly this man was the Son of God!" (Mark 15:39).</p>
+            <h3>The Seven Sayings from the Cross</h3>
+            <p>The four Gospels together record seven things Jesus said from the cross. The order below is the traditional one:</p>
+            <p><strong>1. "Father, forgive them, for they know not what they do"</strong> (Luke 23:34). His first words were a prayer for the people killing Him.</p>
+            <p><strong>2. "Truly, I say to you, today you will be with me in paradise"</strong> (Luke 23:43). To a dying thief who asked only to be remembered, Jesus promised immediate fellowship, a picture of salvation by grace with nothing to offer.</p>
+            <p><strong>3. "Woman, behold, your son!... Behold, your mother!"</strong> (John 19:26-27). Even in agony He provided for His mother, entrusting her to John.</p>
+            <p><strong>4. "My God, my God, why have you forsaken me?"</strong> (Matthew 27:46). Quoting Psalm 22:1, Jesus voiced the horror of bearing sin under God's judgment. The psalm He quoted moves from abandonment to deliverance and praise.</p>
+            <p><strong>5. "I thirst"</strong> (John 19:28). The Son of God suffered real human need, and John notes it fulfilled Scripture (Psalm 69:21).</p>
+            <p><strong>6. "It is finished"</strong> (John 19:30). One Greek word, <em>tetelestai</em>, used for a completed task or a debt paid in full. The work of redemption was done.</p>
+            <p><strong>7. "Father, into your hands I commit my spirit!"</strong> (Luke 23:46). Quoting Psalm 31:5, He gave up His life in trust; no one took it from Him (John 10:18).</p>
+            <h3>What the Cross Means</h3>
+            <p>The New Testament explains the cross in many rich ways, but at its heart is substitution: "he was pierced for our transgressions; he was crushed for our iniquities; upon him was the chastisement that brought us peace, and with his wounds we are healed" (Isaiah 53:5). The torn curtain announced that the way into God's presence was now open "by the blood of Jesus" (Hebrews 10:19-20). See also <a href="the-gospel.html" style="color:var(--accent-link);">The Gospel</a> and <a href="types-of-christ.html" style="color:var(--accent-link);">Types of Christ</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'y6woTcXCsbk')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/y6woTcXCsbk/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Truly this Man is the Son of God — Mark 15:22-41<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'4qW8aJJcIU4')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/4qW8aJJcIU4/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Glory Crucified - John 19:17-30<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'oOxJ38BTZ38')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/oOxJ38BTZ38/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Luke 23:32-56 - Witness of the Thief on the Cross<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Luke 23:34')">Luke 23:34</span> — "Father, forgive them, for they know not what they do."</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 23:43')">Luke 23:43</span> — "Truly, I say to you, today you will be with me in paradise."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 27:46')">Matthew 27:46</span> — "My God, my God, why have you forsaken me?"</li>
+                <li><span class="verse-ref" onclick="showVerse('John 19:30')">John 19:30</span> — "It is finished," and He bowed His head and gave up His spirit.</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 23:46')">Luke 23:46</span> — "Father, into your hands I commit my spirit!"</li>
+                <li><span class="verse-ref" onclick="showVerse('Mark 15:38-39')">Mark 15:38-39</span> — The temple curtain was torn from top to bottom, and the centurion said, "Truly this man was the Son of God!"</li>
+                <li><span class="verse-ref" onclick="showVerse('Isaiah 53:5')">Isaiah 53:5</span> — "He was pierced for our transgressions; he was crushed for our iniquities."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="burial">
+            <span class="section-kicker">Friday Evening and Saturday — Matthew 27:57-66; Luke 23:50-56; John 19:31-42</span>
+            <h2>Burial and the Silent Saturday</h2>
+            <h3>The Story</h3>
+            <p>Because the Sabbath was about to begin at sundown, the bodies could not be left on the crosses. To make sure Jesus was dead, a soldier pierced His side with a spear, "and at once there came out blood and water" (John 19:34). Joseph of Arimathea, a respected member of the council who had not agreed with its decision and had been a secret disciple, went boldly to Pilate and asked for the body. Nicodemus, who had first come to Jesus by night, brought about seventy-five pounds of myrrh and aloes, and together they wrapped the body in linen cloths with the spices and laid it in Joseph's new tomb, cut in the rock, and rolled a large stone across the entrance (John 19:38-42; Matthew 27:60). The women from Galilee watched where He was laid, "Then they returned and prepared spices and ointments. On the Sabbath they rested according to the commandment" (Luke 23:56).</p>
+            <p>The next day the chief priests and Pharisees remembered that Jesus had said He would rise after three days. Pilate told them, "You have a guard of soldiers. Go, make it as secure as you can," and they sealed the stone and set a guard (Matthew 27:65-66).</p>
+            <h3>Lessons</h3>
+            <p>The burial matters. Paul includes it in the gospel itself, "that he was buried" (1 Corinthians 15:4), because it confirms that Jesus truly died and that the resurrection was a real rising from a real grave. It also fulfilled Isaiah's word that He would be "with a rich man in his death" (Isaiah 53:9). The death of Jesus drew two fearful, secret disciples into the open. And the long, silent Saturday, when the disciples' hopes lay sealed in a tomb, is a day many believers know in their own lives: God is still at work even when nothing seems to be happening, and Sunday is coming.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'UzNqxyp1id0')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/UzNqxyp1id0/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Glory Buried - John 19:31-42<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'0HnfoGQChoA')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/0HnfoGQChoA/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">As Secure As You Know How - Matthew 27:62-66<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('John 19:34')">John 19:34</span> — A soldier pierced His side with a spear, and at once there came out blood and water.</li>
+                <li><span class="verse-ref" onclick="showVerse('John 19:38-40')">John 19:38-40</span> — Joseph of Arimathea and Nicodemus took the body of Jesus and bound it in linen cloths with the spices.</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 23:56')">Luke 23:56</span> — The women prepared spices and ointments, and on the Sabbath they rested according to the commandment.</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 27:65-66')">Matthew 27:65-66</span> — "Make it as secure as you can." So they sealed the stone and set a guard.</li>
+                <li><span class="verse-ref" onclick="showVerse('Isaiah 53:9')">Isaiah 53:9</span> — They made His grave with the wicked and with a rich man in His death.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="resurrection">
+            <span class="section-kicker">Sunday and the Forty Days — Matthew 28; Mark 16; Luke 24; John 20-21; Acts 1:1-11</span>
+            <h2>He Is Risen</h2>
+            <h3>The Empty Tomb</h3>
+            <p>Very early on the first day of the week, Mary Magdalene and the other women came with spices to finish anointing the body, wondering who would roll away the stone. They found it already rolled away. An angel said, "Do not be afraid, for I know that you seek Jesus who was crucified. He is not here, for he has risen, as he said. Come, see the place where he lay" (Matthew 28:5-6), and told them to tell "his disciples and Peter" (Mark 16:7), the one who had denied Him. To the apostles their words "seemed to them an idle tale" (Luke 24:11). Peter and John ran to the tomb and found the linen cloths lying there and the face cloth folded up by itself, and John "saw and believed" (John 20:8).</p>
+            <h3>The Appearances</h3>
+            <p>The first person to see the risen Jesus was Mary Magdalene, weeping outside the tomb. She thought He was the gardener until He spoke her name: "Mary." She turned and said, "Rabboni!" (John 20:16). That afternoon He walked unrecognized with two disciples on the road to Emmaus, explained from Moses and all the Prophets the things concerning Himself, and was known to them in the breaking of bread: "Did not our hearts burn within us while he talked to us on the road?" (Luke 24:32). He appeared to Peter, and that evening to the disciples behind locked doors, showing His hands and side and eating fish before them. A week later doubting Thomas saw Him and confessed, "My Lord and my God!" (John 20:28). By the Sea of Galilee He cooked breakfast for seven disciples and restored Peter with three questions, "Do you love me?" On a mountain in Galilee He gave the Great Commission, and over forty days He appeared to many, including more than five hundred at once, before ascending from the Mount of Olives (Acts 1:3, 9).</p>
+            <h3>What It Means</h3>
+            <p>The resurrection is God's public declaration that Jesus is who He claimed to be and that His sacrifice was accepted: He "was delivered up for our trespasses and raised for our justification" (Romans 4:25). It means death has been defeated, and it is the pattern and guarantee of our own resurrection: "Christ has been raised from the dead, the firstfruits of those who have fallen asleep" (1 Corinthians 15:20). Peter says God "has caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead" (1 Peter 1:3). See also <a href="heaven-and-the-last-things.html#resurrection-of-the-body" style="color:var(--accent-link);">Resurrection of the Body</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'SVbjyfnViW0')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/SVbjyfnViW0/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Resurrection Glory - John 20:1-18<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'Vb24Lk1Oh5M')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/Vb24Lk1Oh5M/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">The Resurrection of Jesus: Luke 24<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 28:5-6')">Matthew 28:5-6</span> — "He is not here, for he has risen, as he said. Come, see the place where he lay."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 20:16')">John 20:16</span> — Jesus said to her, "Mary." She turned and said to Him, "Rabboni!"</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 24:32')">Luke 24:32</span> — "Did not our hearts burn within us while he talked to us on the road?"</li>
+                <li><span class="verse-ref" onclick="showVerse('John 20:28')">John 20:28</span> — Thomas answered Him, "My Lord and my God!"</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 4:25')">Romans 4:25</span> — He was delivered up for our trespasses and raised for our justification.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 15:20')">1 Corinthians 15:20</span> — "Christ has been raised from the dead, the firstfruits of those who have fallen asleep."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="evidence-for-the-resurrection">
+            <span class="section-kicker">Why Christians Believe — 1 Corinthians 15:1-20</span>
+            <h2>Evidence for the Resurrection</h2>
+            <h3>Everything Rests on It</h3>
+            <p>Christianity does not ask people to believe in the resurrection as a private spiritual feeling. It presents it as something that happened in history and stakes everything on it: "if Christ has not been raised, your faith is futile and you are still in your sins" (1 Corinthians 15:17). Paul invited his readers to check the witnesses. Faith is always more than weighing evidence, since it is trusting a living Person, but it is not a leap in the dark. Several lines of evidence point the same way.</p>
+            <h3>An Early Report</h3>
+            <p>In 1 Corinthians 15:3-7 Paul hands on a summary he says he "received": Christ died for our sins, was buried, was raised on the third day, and appeared to Cephas, the Twelve, more than five hundred brothers at one time, "most of whom are still alive," James, and all the apostles. Paul wrote this letter about twenty-five years after the crucifixion, and many scholars, including many who are not believers, think the summary itself goes back to within a few years of the events. That leaves no room for a legend to grow; the claim was being made in public while the witnesses could still be questioned.</p>
+            <h3>The Empty Tomb and the Witnesses</h3>
+            <p>The apostles preached the resurrection in Jerusalem, the one city where it could have been disproved by producing the body. The earliest counter-explanation, that the disciples stole the body while the guards slept (Matthew 28:11-15), takes for granted that the tomb was empty. All four Gospels name women as the first witnesses, a detail no one inventing the story in that culture would have chosen, since women's testimony was given little weight. And the appearances were to individuals and to groups, indoors and outdoors, to grieving friends and to skeptics: James, Jesus' brother, did not believe during His ministry (John 7:5) and became a leader of the Jerusalem church, and Paul was a persecutor until he met the risen Christ.</p>
+            <h3>Changed Lives</h3>
+            <p>The disciples who fled and hid on Friday were within weeks boldly announcing, "This Jesus God raised up, and of that we all are witnesses" (Acts 2:32), and they kept saying it under threats, beatings and, for many, death: "we cannot but speak of what we have seen and heard" (Acts 4:20). People will die for a lie they believe is true, but these men were in a position to know whether it was true. Devout Jews began worshiping on Sunday, the day of resurrection, and the church grew from Jerusalem across the empire. Alternative theories, that Jesus only fainted, that the women went to the wrong tomb, or that the disciples saw hallucinations, each fail to explain all of these facts together. The simplest explanation is the one the witnesses gave: He is risen.</p>
+            <h3>For Further Study</h3>
+            <p>Apologists such as Gary Habermas, Michael Licona and N. T. Wright have written in depth on these questions, and the videos below walk through them. In the end, the evidence brings each of us where it brought Thomas, to the risen Christ Himself and the question of whether we will say, "My Lord and my God."</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                
+                <div class="yt-facade" onclick="loadYT(this,'rYaPfzk6d3g')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/rYaPfzk6d3g/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Witnesses to the Resurrection - 1 Corinthians 15:5-8<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 15:3-8')">1 Corinthians 15:3-8</span> — Christ died, was buried, was raised on the third day, and appeared to Cephas, the Twelve, more than five hundred, James, and Paul.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 15:14')">1 Corinthians 15:14</span> — "If Christ has not been raised, then our preaching is in vain and your faith is in vain."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 28:11-15')">Matthew 28:11-15</span> — The guards were paid to say, "His disciples came by night and stole him away while we were asleep."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 2:32')">Acts 2:32</span> — "This Jesus God raised up, and of that we all are witnesses."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 4:20')">Acts 4:20</span> — "We cannot but speak of what we have seen and heard."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Peter 1:3')">1 Peter 1:3</span> — God has caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead.</li>
+            </ul>
+        </div>
+
+        <footer class="site-links" style="text-align:center;padding:20px 16px;font-size:0.75rem;color:var(--text-faint);line-height:1.8;border-top:1px solid var(--rule-warm);margin-top:32px;">
+            <p><a href="about.html" style="color:var(--text-faint);">How this site is made</a> &middot; <a href="privacy.html" style="color:var(--text-faint);">Privacy</a> &middot; <a href="contact.html?page=holy-week" style="color:var(--text-faint);">Contact</a></p>
+        </footer>
+        </main>
+    <script src="site/script.js?v=674ddbcc"></script>
+    <script src="site/i18n.js?v=644dc605"></script>
+    <script src="site/search.js?v=f2726bdb"></script>
+    <script>
+        function loadYT(el,id){el.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen style="width:100%;height:100%;position:absolute;top:0;left:0;border-radius:10px;"></iframe>';el.style.position='relative';}
+    </script>
+    <div class="verse-popup-overlay" id="verseOverlay" onclick="closeVerse()"></div>
+    <div class="verse-popup" id="versePopup">
+        <button class="popup-close" onclick="closeVerse()">&times;</button>
+        <div class="popup-ref" id="popupRef"></div>
+        <div class="popup-text" id="popupText"></div>
+    </div>
+    <script>
+    function showVerse(passage) {
+        var overlay = document.getElementById('verseOverlay');
+        var popup = document.getElementById('versePopup');
+        var refEl = document.getElementById('popupRef');
+        var textEl = document.getElementById('popupText');
+        refEl.textContent = passage;
+        textEl.innerHTML = '<span class="popup-loading">Loading verse...</span>';
+        overlay.classList.add('show');
+        popup.classList.add('show');
+        fetch('https://esv-proxy.cloudflare-dust598.workers.dev/?q=' + encodeURIComponent(passage))
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+            if (data.passages && data.passages[0]) {
+                textEl.innerHTML = data.passages[0];
+            } else {
+                textEl.innerHTML = '<em>Could not load this passage.</em>';
+            }
+        })
+        .catch(function() {
+            textEl.innerHTML = '<em>Unable to fetch verse. Try again later.</em>';
+        });
+    }
+    function closeVerse() {
+        document.getElementById('verseOverlay').classList.remove('show');
+        document.getElementById('versePopup').classList.remove('show');
+    }
+    </script>
+</body>
+</html>

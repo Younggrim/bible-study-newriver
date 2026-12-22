@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="site/apple-touch-icon.png"><meta name="theme-color" content="#3d2b1f">
+    <title>What the Bible Says About Friendship &amp; Community — Bible Study</title>
+    <!-- seo -->
+    <meta name="description" content="What the Bible says about friendship and community: David and Jonathan, Ruth and Naomi, iron sharpening iron, Jesus calling us friends, and the one-another life of the church.">
+    <link rel="canonical" href="https://bible.nrc.macdwellings.com/friendship-and-community.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bible Study">
+    <meta property="og:title" content="What the Bible Says About Friendship &amp; Community — Bible Study">
+    <meta property="og:description" content="What the Bible says about friendship and community: David and Jonathan, Ruth and Naomi, iron sharpening iron, Jesus calling us friends, and the one-another life of the church.">
+    <meta property="og:url" content="https://bible.nrc.macdwellings.com/friendship-and-community.html">
+    <meta property="og:image" content="https://bible.nrc.macdwellings.com/site/share/friendship-and-community.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- /seo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site/style.css?v=fe7cadbc">
+    <style>
+        .topic-hero { position: relative; overflow: hidden; border: none; border-radius: var(--radius-lg); padding: 36px; text-align: center; margin-bottom: 32px; box-shadow: var(--shadow-sm); }
+        .topic-hero h1 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 2.2rem; color: #fff; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); margin-bottom: 8px; }
+        .topic-hero .key-passage { font-family: 'Merriweather', serif; font-size: 1.05rem; font-style: italic; color: var(--text-on-dark); text-shadow: 1px 1px 6px rgba(0,0,0,0.7); max-width: 700px; margin: 16px auto 8px; line-height: 1.8; }
+        .topic-hero .ref { font-family: 'Inter', sans-serif; font-size: 0.85rem; font-weight: 600; color: var(--banner-gold); }
+        .section-block { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: var(--radius-lg); padding: 28px 32px; box-shadow: var(--shadow-sm); margin-bottom: 24px; }
+        .section-block h2 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 1.2rem; color: var(--accent-brown); margin-bottom: 16px; }
+        .verse-item { margin-bottom: 16px; padding-bottom: 16px; border-bottom: 1px solid var(--border-light); }
+        .verse-item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+        .verse-item .ref { font-weight: 700; color: #2c5a6b; font-size: 0.9rem; }
+        .verse-item .text { font-size: 0.9rem; color: var(--text-secondary); line-height: 1.7; margin-top: 4px; font-style: italic; }
+        .practical-item { font-size: 0.9rem; color: var(--text-secondary); line-height: 1.7; margin-bottom: 8px; padding-left: 20px; position: relative; }
+        .practical-item::before { content: "▸"; position: absolute; left: 0; color: #2c5a6b; }
+        @media (max-width: 768px) { .topic-hero h1 { font-size: 1.6rem; } .topic-hero { padding: 24px 16px; } .section-block { padding: 20px 16px; } }
+
+        /* Verse Popup */
+        .verse-ref { color: var(--accent-link); cursor: pointer; text-decoration: underline; text-decoration-style: dotted; font-weight: 600; }
+        .verse-ref:hover { color: #2c6b4f; }
+        .verse-popup-overlay { display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.4); z-index:9998; }
+        .verse-popup-overlay.show { display:block; }
+        .verse-popup { display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:var(--bg-card); border-radius:12px; padding:24px 28px; max-width:500px; width:90%; max-height:70vh; overflow-y:auto; box-shadow:0 16px 48px rgba(0,0,0,0.2); z-index:9999; }
+        .verse-popup.show { display:block; }
+        .verse-popup .popup-ref { font-family:'Poppins','Inter',sans-serif; font-size:1rem; color:var(--accent-link); margin-bottom:12px; font-weight:700; }
+        .verse-popup .popup-text { font-family:'Merriweather',serif; font-size:0.92rem; line-height:1.9; color:var(--ink-deep); }
+        .verse-popup .popup-close { position:absolute; top:12px; right:16px; background:none; border:none; font-size:1.3rem; cursor:pointer; color:var(--text-faint); }
+        .verse-popup .popup-loading { font-size:0.85rem; color:var(--text-faint); font-style:italic; }
+    
+    </style></head>
+<body>
+    <main class="main-content" style="margin-left:auto; margin-right:auto; max-width:1100px; margin-top:0;">
+        <div class="topic-hero">
+            <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 40C16 34 22 34 28 38L36 44C38 46 37 49 34 49H26"/><path d="M54 40C48 34 42 34 36 38"/><path d="M28 38L22 32"/><path d="M6 36L12 48"/><path d="M58 36L52 48"/><path d="M12 48L26 54H38L52 48"/><path d="M32 22C28 19 25 17 25 14A3.5 3.5 0 0 1 32 12A3.5 3.5 0 0 1 39 14C39 17 36 19 32 22Z"/></svg></div>
+            <h1>What the Bible Says About Friendship &amp; Community</h1>
+            <p class="key-passage">"A friend loves at all times, and a brother is born for adversity."</p>
+            <span class="ref">— Proverbs 17:17 (ESV)</span>
+        </div>
+        <div class="section-block">
+            <h2>Understanding Friendship and Community</h2>
+            <p>God made us for relationship. Before sin ever entered the world, He looked at the first man alone and said, "It is not good" (Genesis 2:18). The God who is Father, Son and Holy Spirit, eternally in loving fellowship, created people to know Him and to know one another. Isolation is not a sign of strength; it is a symptom of a broken world. Many people today have hundreds of online connections and no one they could call at two in the morning. Scripture calls us to something deeper.</p>
+            <p>The Bible talks about friendship in down-to-earth terms. A true friend is loyal in hard times, honest even when honesty hurts, and present when it counts. Proverbs warns that "a man of many companions may come to ruin, but there is a friend who sticks closer than a brother" (Proverbs 18:24). The point is not the number of friends but their depth and faithfulness.</p>
+            <p>Christian community adds another layer. Believers are not just friendly acquaintances who share an interest; they are a family brought together by the blood of Christ, members of one body. The New Testament's many "one another" commands, love one another, bear one another's burdens, encourage one another, assume that following Jesus is something we do together, not alone.</p>
+        </div>
+        <div class="section-block">
+            <h2>What Scripture Teaches</h2>
+            <p><strong>David and Jonathan: covenant loyalty.</strong> After David defeated Goliath, "the soul of Jonathan was knit to the soul of David, and Jonathan loved him as his own soul" (1 Samuel 18:1). Jonathan was the king's son and the natural heir to the throne, yet he gave David his robe and armor and made a covenant with him. When Saul tried to kill David, Jonathan risked his father's fury to protect him (1 Samuel 20). Later, when David was a hunted fugitive, Jonathan "went to David at Horesh, and strengthened his hand in God" (1 Samuel 23:16). That is the heart of godly friendship: not only comfort, but pointing a friend back to God.</p>
+            <p><strong>Ruth and Naomi: friendship that stays.</strong> When Naomi, widowed and bereaved, told her daughter-in-law to go home, Ruth refused: "where you go I will go, and where you lodge I will lodge. Your people shall be my people, and your God my God" (Ruth 1:16). Ruth's loyal love (the Hebrew <em>hesed</em>) carried Naomi through her bitterness until she could say again that the LORD's kindness had not forsaken them (Ruth 2:20). Friendship often looks like simply staying when it would be easier to leave.</p>
+            <p><strong>Friends who sharpen and wound faithfully.</strong> "Iron sharpens iron, and one man sharpens another" (Proverbs 27:17). Good friends make each other better, and that sometimes means honest correction: "Faithful are the wounds of a friend; profuse are the kisses of an enemy" (Proverbs 27:6). Ecclesiastes adds the plain wisdom of companionship: "Two are better than one... For if they fall, one will lift up his fellow. But woe to him who is alone when he falls... a threefold cord is not quickly broken" (Ecclesiastes 4:9-12).</p>
+            <p><strong>Jesus calls us friends.</strong> The greatest friendship in Scripture is the one Jesus offers. "Greater love has no one than this, that someone lay down his life for his friends... No longer do I call you servants... but I have called you friends" (John 15:13-15). Jesus was called "a friend of tax collectors and sinners" as an insult, but it was true. His friendship with us is the source and model of ours with others: He loved first, He loved at great cost, and He loved people who did not deserve it.</p>
+            <p><strong>The one-another life of the church.</strong> The first believers "devoted themselves to the apostles' teaching and the fellowship, to the breaking of bread and the prayers" (Acts 2:42), sharing meals "with glad and generous hearts" (Acts 2:46). Jesus said our love for one another would be the mark the world could see (John 13:34-35). Paul and the other apostles fill this out: "Love one another with brotherly affection" (Romans 12:10); "Bear one another's burdens" (Galatians 6:2); "encourage one another and build one another up" (1 Thessalonians 5:11). Hebrews urges us "not neglecting to meet together, as is the habit of some, but encouraging one another" (Hebrews 10:24-25).</p>
+        </div>
+        <div class="section-block">
+            <h2>Building Real Friendships</h2>
+            <p>Be the friend you hope to have. Friendship usually begins with someone taking a small risk: an invitation to coffee, a meal, a phone call, an honest answer to "How are you?" Ask God to show you one or two people to invest in, and then show up consistently. Deep friendships are built slowly, over ordinary time together.</p>
+            <p>Make your local church more than a Sunday event. Join a small group, serve on a team, or have people into your home. The New Testament's one-another commands cannot be obeyed from a distance. Look especially for those on the edges, the newcomer, the widow, the single parent, the person who always leaves right after the service.</p>
+            <p>Aim for friendships that point each other to Christ. Pray together, talk about what God is teaching you, and give each other permission to ask hard questions. If you are in a lonely season, take that loneliness to the One who calls you His friend, and see <a href="loneliness.html" style="color:var(--accent-link);">Loneliness</a> for more encouragement. When friendships are strained, see <a href="conflict-and-reconciliation.html" style="color:var(--accent-link);">Conflict &amp; Reconciliation</a>.</p>
+        </div>
+        <div class="section-block">
+            <h2>Key Scriptures</h2>
+            <div class="verse-item"><span class="ref verse-ref" onclick="showVerse('Proverbs 17:17')" style="cursor:pointer;">Proverbs 17:17</span><p class="text">"A friend loves at all times, and a brother is born for adversity."</p></div>
+            <div class="verse-item"><span class="ref verse-ref" onclick="showVerse('1 Samuel 18:1')" style="cursor:pointer;">1 Samuel 18:1</span><p class="text">"As soon as he had finished speaking to Saul, the soul of Jonathan was knit to the soul of David, and Jonathan loved him as his own soul."</p></div>
+            <div class="verse-item"><span class="ref verse-ref" onclick="showVerse('1 Samuel 23:16')" style="cursor:pointer;">1 Samuel 23:16</span><p class="text">"And Jonathan, Saul’s son, rose and went to David at Horesh, and strengthened his hand in God."</p></div>
+            <div class="verse-item"><span class="ref verse-ref" onclick="showVerse('Ruth 1:16')" style="cursor:pointer;">Ruth 1:16</span><p class="text">"But Ruth said, “Do not urge me to leave you or to return from following you. For where you go I will go, and where you lodge I will lodge. Your people shall be my people, and your God my God.”"</p></div>
+            <div class="verse-item"><span class="ref verse-ref" onclick="showVerse('Proverbs 18:24')" style="cursor:pointer;">Proverbs 18:24</span><p class="text">"A man of many companions may come to ruin, but there is a friend who sticks closer than a brother."</p></div>
+            <div class="verse-item"><span class="ref verse-ref" onclick="showVerse('Proverbs 27:6')" style="cursor:pointer;">Proverbs 27:6</span><p class="text">"Faithful are the wounds of a friend; profuse are the kisses of an enemy."</p></div>
+            <div class="verse-item"><span class="ref verse-ref" onclick="showVerse('Proverbs 27:17')" style="cursor:pointer;">Proverbs 27:17</span><p class="text">"Iron sharpens iron, and one man sharpens another."</p></div>
+            <div class="verse-item"><span class="ref verse-ref" onclick="showVerse('Ecclesiastes 4:9-10')" style="cursor:pointer;">Ecclesiastes 4:9-10</span><p class="text">"Two are better than one, because they have a good reward for their toil. For if they fall, one will lift up his fellow. But woe to him who is alone when he falls and has not another to lift him up!"</p></div>
+            <div class="verse-item"><span class="ref verse-ref" onclick="showVerse('John 15:13-15')" style="cursor:pointer;">John 15:13-15</span><p class="text">"Greater love has no one than this, that someone lay down his life for his friends. You are my friends if you do what I command you. No longer do I call you servants, for the servant does not know what his master is doing; but I have called you friends, for all that I have heard from my Father I have made known to you."</p></div>
+            <div class="verse-item"><span class="ref verse-ref" onclick="showVerse('Hebrews 10:24-25')" style="cursor:pointer;">Hebrews 10:24-25</span><p class="text">"And let us consider how to stir up one another to love and good works, not neglecting to meet together, as is the habit of some, but encouraging one another, and all the more as you see the Day drawing near."</p></div>
+            <div class="verse-item"><span class="ref verse-ref" onclick="showVerse('Acts 2:42')" style="cursor:pointer;">Acts 2:42</span><p class="text">"And they devoted themselves to the apostles’ teaching and the fellowship, to the breaking of bread and the prayers."</p></div>
+        </div>
+        <div class="section-block">
+            <h2>Video Resources</h2>
+                
+                
+                
+                <div class="yt-facade" onclick="loadYT(this,'Ea5g2HveiGM')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/Ea5g2HveiGM/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">1 Samuel 20 - Little Things Mean a Lot<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+        </div>
+        <footer class="site-links" style="text-align:center;padding:20px 16px;font-size:0.75rem;color:var(--text-faint);line-height:1.8;border-top:1px solid var(--rule-warm);margin-top:32px;">
+            <p><a href="about.html" style="color:var(--text-faint);">How this site is made</a> &middot; <a href="privacy.html" style="color:var(--text-faint);">Privacy</a> &middot; <a href="contact.html?page=friendship-and-community" style="color:var(--text-faint);">Contact</a></p>
+        </footer>
+    </main>
+    <script src="site/script.js?v=674ddbcc"></script>
+    <script src="site/i18n.js?v=644dc605"></script>
+    <script src="site/search.js?v=f2726bdb"></script>
+
+    <!-- Verse Popup Elements -->
+    <div class="verse-popup-overlay" id="verseOverlay" onclick="closeVerse()"></div>
+    <div class="verse-popup" id="versePopup">
+        <button class="popup-close" onclick="closeVerse()">&times;</button>
+        <div class="popup-ref" id="popupRef"></div>
+        <div class="popup-text" id="popupText"></div>
+    </div>
+    <script>
+    function showVerse(passage) {
+        var overlay = document.getElementById('verseOverlay');
+        var popup = document.getElementById('versePopup');
+        var refEl = document.getElementById('popupRef');
+        var textEl = document.getElementById('popupText');
+        refEl.textContent = passage;
+        textEl.innerHTML = '<span class="popup-loading">Loading verse...</span>';
+        overlay.classList.add('show');
+        popup.classList.add('show');
+        fetch('https://esv-proxy.cloudflare-dust598.workers.dev/?q=' + encodeURIComponent(passage))
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+            if (data.passages && data.passages[0]) {
+                textEl.innerHTML = data.passages[0];
+            } else {
+                textEl.innerHTML = '<em>Could not load this passage.</em>';
+            }
+        })
+        .catch(function() {
+            textEl.innerHTML = '<em>Unable to fetch verse. Try again later.</em>';
+        });
+    }
+    function closeVerse() {
+        document.getElementById('verseOverlay').classList.remove('show');
+        document.getElementById('versePopup').classList.remove('show');
+    }
+    </script>
+</body>
+</html>
