@@ -1,5 +1,5 @@
 {
-  "upstream_commit": "dcbe7bc83c76e214d11c292486749a1d9d113195 Weekly review 2026-12-22: 4 articles and 10 videos added, 6 articles and 13 videos dropped",
+  "upstream_commit": "e732a7fb0a85700ffad8e00ca2c825626b4a6877 Tidy empty Videos headings left behind when a section's players are filtered",
   "upstream_fingerprints": {},
   "style_css_v": "fe7cadbc",
   "script_js_v": "674ddbcc"

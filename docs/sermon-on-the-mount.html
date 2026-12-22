@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="site/apple-touch-icon.png"><meta name="theme-color" content="#4f7a1f">
+    <title>The Sermon on the Mount — Bible Study</title>
+    <!-- seo -->
+    <meta name="description" content="The Sermon on the Mount, Matthew 5-7: the Beatitudes, salt and light, Christ fulfilling the law, anger, lust, divorce, oaths, loving enemies, giving, prayer and fasting, treasure and worry, judging, the Golden Rule and the two builders.">
+    <link rel="canonical" href="https://bible.nrc.macdwellings.com/sermon-on-the-mount.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bible Study">
+    <meta property="og:title" content="The Sermon on the Mount — Bible Study">
+    <meta property="og:description" content="The Sermon on the Mount, Matthew 5-7: the Beatitudes, salt and light, Christ fulfilling the law, anger, lust, divorce, oaths, loving enemies, giving, prayer and fasting, treasure and worry, judging, the Golden Rule and the two builders.">
+    <meta property="og:url" content="https://bible.nrc.macdwellings.com/sermon-on-the-mount.html">
+    <meta property="og:image" content="https://bible.nrc.macdwellings.com/site/share/sermon-on-the-mount.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- /seo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site/style.css?v=fe7cadbc">
+    <style>
+        .topic-hero { position: relative; overflow: hidden; border: none; border-radius: var(--radius-lg); padding: 48px 36px; text-align: center; margin-bottom: 24px; box-shadow: var(--shadow-sm); }
+        .topic-hero h1 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 2.2rem; color: #fff; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); margin-bottom: 8px; }
+        .topic-hero .subtitle { font-family: 'Inter', sans-serif; font-size: 0.9rem; font-weight: 600; color: var(--banner-gold); letter-spacing: 1.4px; text-transform: uppercase; }
+
+        .back-link { display: inline-block; margin-bottom: 20px; font-size: 0.88rem; color: #4f7a1f; text-decoration: none; font-weight: 600; transition: color 0.2s; }
+        .back-link:hover { color: #3a5a16; }
+        .back-link i { margin-right: 6px; }
+
+        .jump-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 6px; margin-bottom: 24px; }
+        .jump-card { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 8px; padding: 8px 10px; text-align: center; font-size: 0.76rem; font-weight: 600; color: #4f7a1f; text-decoration: none; transition: background 0.15s, transform 0.15s; }
+        .jump-card:hover { background: var(--bg-tint); transform: translateY(-1px); }
+
+        .section-block { background: var(--bg-card, #fff); border: 1px solid var(--border-light, var(--border-light)); border-radius: 12px; padding: 28px 32px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); margin-bottom: 24px; scroll-margin-top: 76px; }
+        .section-block h2 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 1.35rem; color: #4f7a1f; margin-bottom: 4px; }
+        .section-block .section-kicker { display: block; font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: var(--text-faint); margin-bottom: 6px; }
+        .section-block h3 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.95rem; color: #4f7a1f; margin: 20px 0 12px; }
+        .section-block h4 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.88rem; color: #4f7a1f; margin: 18px 0 10px; }
+        .section-block p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 14px; }
+        .section-block p:last-child { margin-bottom: 0; }
+
+        .verse-list { list-style: none; padding: 0; margin: 0; }
+        .verse-list li { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border-light); }
+        .verse-list li:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+        .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-bottom: 20px; }
+        .video-grid:last-child { margin-bottom: 0; }
+
+        .verse-ref { color: #4f7a1f; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; font-weight: 600; }
+        .verse-ref:hover { color: #3a5a16; }
+        .verse-popup-overlay { display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.4); z-index:9998; }
+        .verse-popup-overlay.show { display:block; }
+        .verse-popup { display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:var(--bg-card); border-radius:12px; padding:24px 28px; max-width:500px; width:90%; max-height:70vh; overflow-y:auto; box-shadow:0 16px 48px rgba(0,0,0,0.2); z-index:9999; }
+        .verse-popup.show { display:block; }
+        .verse-popup .popup-ref { font-family:'Poppins','Inter',sans-serif; font-size:1rem; color:#4f7a1f; margin-bottom:12px; font-weight:700; }
+        .verse-popup .popup-text { font-family:'Merriweather',serif; font-size:0.92rem; line-height:1.9; color:var(--ink-deep); }
+        .verse-popup .popup-close { position:absolute; top:12px; right:16px; background:none; border:none; font-size:1.3rem; cursor:pointer; color:var(--text-faint); }
+        .verse-popup .popup-loading { font-size:0.85rem; color:var(--text-faint); font-style:italic; }
+
+        @media (max-width: 768px) { .topic-hero h1 { font-size: 1.6rem; } .topic-hero { padding: 28px 16px; } .section-block { padding: 20px 16px; } .video-grid { grid-template-columns: 1fr; } }
+        /* lighter accent so headings and links stay readable on the dark theme */
+        @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .back-link, :root:not([data-theme="light"]) .jump-card, :root:not([data-theme="light"]) .section-block h2, :root:not([data-theme="light"]) .section-block h3, :root:not([data-theme="light"]) .section-block h4, :root:not([data-theme="light"]) .verse-ref, :root:not([data-theme="light"]) .verse-popup .popup-ref { color: #b8d98f; } }
+        :root[data-theme="dark"] .back-link, :root[data-theme="dark"] .jump-card, :root[data-theme="dark"] .section-block h2, :root[data-theme="dark"] .section-block h3, :root[data-theme="dark"] .section-block h4, :root[data-theme="dark"] .verse-ref, :root[data-theme="dark"] .verse-popup .popup-ref { color: #b8d98f; }
+
+    </style>
+</head>
+<body>
+    <main class="main-content" style="margin-left:auto; margin-right:auto; max-width:1100px; margin-top:0;">
+
+        <div class="topic-hero">
+            <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6C29 10 29 14 32 18C35 14 35 10 32 6Z"/><path d="M18 26C18 21 46 21 46 26C46 31 39 34 32 34C25 34 18 31 18 26Z"/><path d="M46 25L54 21"/><path d="M32 34V50"/><path d="M26 50H38"/><path d="M20 56H44"/></svg></div>
+            <p class="subtitle">Topical Study</p>
+            <h1>The Sermon on the Mount</h1>
+        </div>
+
+        <a href="topical-studies.html" class="back-link"><i class="fas fa-arrow-left"></i>All Subjects</a>
+
+        <nav class="jump-grid">
+            <a href="#overview" class="jump-card">Overview</a>
+            <a href="#the-beatitudes" class="jump-card">The Beatitudes</a>
+            <a href="#salt-and-light" class="jump-card">Salt and Light</a>
+            <a href="#fulfilling-the-law" class="jump-card">The Law Fulfilled</a>
+            <a href="#anger" class="jump-card">Anger</a>
+            <a href="#lust" class="jump-card">Lust</a>
+            <a href="#divorce" class="jump-card">Divorce</a>
+            <a href="#oaths" class="jump-card">Oaths</a>
+            <a href="#retaliation-and-enemies" class="jump-card">Loving Enemies</a>
+            <a href="#giving" class="jump-card">Giving</a>
+            <a href="#prayer" class="jump-card">Prayer</a>
+            <a href="#fasting" class="jump-card">Fasting</a>
+            <a href="#treasure-and-worry" class="jump-card">Treasure &amp; Worry</a>
+            <a href="#judging-others" class="jump-card">Judging Others</a>
+            <a href="#ask-seek-knock" class="jump-card">Ask, Seek, Knock</a>
+            <a href="#two-ways" class="jump-card">Two Ways</a>
+        </nav>
+
+        <div class="section-block" id="overview">
+            <span class="section-kicker">Matthew 5–7</span>
+            <h2>Life in the Kingdom</h2>
+            <h3>The Setting</h3>
+            <p>The Sermon on the Mount is the longest block of Jesus' teaching in the Gospels and probably the most famous sermon ever preached. Early in His Galilean ministry, with crowds following Him from every region, "he went up on the mountain, and when he sat down, his disciples came to him. And he opened his mouth and taught them" (Matthew 5:1-2). Rabbis sat to teach, and the mountain recalls Moses receiving the law on Sinai. Here is a greater than Moses, not receiving God's word but speaking it.</p>
+            <p>Luke records a similar, shorter sermon given "on a level place" (Luke 6:17-49), often called the Sermon on the Plain. Jesus likely taught these themes many times in many places, and each Gospel writer arranged his material with care. Matthew gathers the teaching into three chapters that move from the character of a disciple (the Beatitudes), to the disciple's influence (salt and light), to the disciple's righteousness, worship, treasure and relationships, and finally to a call to decide.</p>
+            <h3>How to Read It</h3>
+            <p>Some read the Sermon as a list of rules for earning God's favor. It cannot work that way. Jesus says our righteousness must exceed that of the scribes and Pharisees (5:20), counts anger as murder and lust as adultery, and ends, "You therefore must be perfect, as your heavenly Father is perfect" (5:48). Read honestly, it shows how far short we fall and sends us to the One who kept it perfectly for us. That is why it opens with blessing for the "poor in spirit," not the spiritually accomplished.</p>
+            <p>Others treat it as a beautiful but impossible ideal, or as rules only for a future age. But Jesus told His disciples to do these things and to teach others to obey all He commanded. The best reading, held by commentators like David Guzik and many others, is that the Sermon describes the life of the kingdom: what life looks like for people who have been saved by grace and now live under King Jesus by the power of His Spirit. It is not a ladder to climb to God, but a portrait of the people God is making. "For by grace you have been saved through faith... For we are his workmanship, created in Christ Jesus for good works" (Ephesians 2:8, 10).</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'QhF_LYtcLZs')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/QhF_LYtcLZs/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Matthew 5-7 | Sermon on the Mount | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 5:1-2')">Matthew 5:1-2</span> — He went up on the mountain... and he opened his mouth and taught them.</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 5:20')">Matthew 5:20</span> — Unless your righteousness exceeds that of the scribes and Pharisees, you will never enter the kingdom of heaven.</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 7:28-29')">Matthew 7:28-29</span> — The crowds were astonished at his teaching, for he was teaching them as one who had authority, and not as their scribes.</li>
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 2:8-10')">Ephesians 2:8-10</span> — By grace you have been saved through faith... created in Christ Jesus for good works.</li>
+            </ul>
+        </div>
+        <div class="section-block" id="the-beatitudes">
+            <span class="section-kicker">Matthew 5:3-12</span>
+            <h2>The Beatitudes</h2>
+            <p>Jesus begins not with demands but with blessings. Each Beatitude names a quality that the world overlooks, "poor in spirit," mourning, meek, hungry for righteousness, merciful, pure in heart, peacemaking, persecuted, and declares that those who have it are blessed, because God's kingdom and comfort belong to them. The order is telling. It starts with spiritual bankruptcy, the honest admission that we bring nothing to God, and moves through grief over sin and humble dependence to hunger for righteousness, and only then to the outward-facing qualities of mercy, purity and peacemaking.</p>
+            <p>These are not eight different personality types, but the family likeness of every true disciple, produced by grace. Each Beatitude is studied in full in <a href="beatitudes.html" style="color:var(--accent-link);">The Beatitudes</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'TqIUc7RIChQ')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/TqIUc7RIChQ/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">How To Be Blessed - Matthew 5:1-3<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 5:3')">Matthew 5:3</span> — "Blessed are the poor in spirit, for theirs is the kingdom of heaven."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 5:6')">Matthew 5:6</span> — "Blessed are those who hunger and thirst for righteousness, for they shall be satisfied."</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 6:20-21')">Luke 6:20-21</span> — "Blessed are you who are poor, for yours is the kingdom of God."</li>
+            </ul>
+        </div>
+        <div class="section-block" id="salt-and-light">
+            <span class="section-kicker">Matthew 5:13-16</span>
+            <h2>Salt and Light</h2>
+            <h3>Two Pictures</h3>
+            <p>Having described who His disciples are, Jesus tells them what they are for: "You are the salt of the earth... You are the light of the world" (5:13-14). In the ancient world salt preserved food from decay and gave it flavor. Disciples are meant to hold back the moral decay of the world around them and make life taste of God's goodness. But salt that has lost its saltiness is useless. Salty Christians are distinct from the world while they are in it.</p>
+            <p>Light does not exist for itself; it shows things up and helps others see. "A city set on a hill cannot be hidden," and no one lights a lamp to hide it under a basket. "In the same way, let your light shine before others, so that they may see your good works and give glory to your Father who is in heaven" (5:16).</p>
+            <h3>Lessons</h3>
+            <p>There is a balance here with chapter 6, where Jesus warns against doing good "to be seen by them." The difference is the goal. Good works in chapter 5 are seen so that others give glory to the Father; religious show in chapter 6 is done so that we get the glory. Jesus does not call His people to withdraw from the world or to blend into it, but to be present and different, for God's sake and for the world's good.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'L9or1OGRRtU')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/L9or1OGRRtU/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">What The World Needs Now - Matthew 5:13<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'IZKpV1tUdwo')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/IZKpV1tUdwo/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Shining Out That All Can See - Matthew 5:14-16<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 5:13')">Matthew 5:13</span> — "You are the salt of the earth, but if salt has lost its taste, how shall its saltiness be restored?"</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 5:14')">Matthew 5:14</span> — "You are the light of the world. A city set on a hill cannot be hidden."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 5:16')">Matthew 5:16</span> — "Let your light shine before others, so that they may see your good works and give glory to your Father who is in heaven."</li>
+            </ul>
+        </div>
+        <div class="section-block" id="fulfilling-the-law">
+            <span class="section-kicker">Matthew 5:17-20</span>
+            <h2>Christ Fulfills the Law</h2>
+            <h3>Not to Abolish</h3>
+            <p>Because Jesus taught with such authority and broke with the religious traditions of His day, some assumed He was setting aside the Old Testament. He corrected them firmly: "Do not think that I have come to abolish the Law or the Prophets; I have not come to abolish them but to fulfill them" (5:17). Not even the smallest letter or stroke would pass away "until all is accomplished."</p>
+            <p>Jesus fulfills the Law in several ways. He obeyed it perfectly. He fulfilled its prophecies and its sacrifices, so that the temple offerings and the priesthood are completed in Him (Hebrews 10). And He brought out the full meaning of its moral commands, as the rest of chapter 5 shows. Through His Spirit He now writes that law on believers' hearts, "in order that the righteous requirement of the law might be fulfilled in us" (Romans 8:4).</p>
+            <h3>A Greater Righteousness</h3>
+            <p>Then the shock: "unless your righteousness exceeds that of the scribes and Pharisees, you will never enter the kingdom of heaven" (5:20). The Pharisees were the most careful law-keepers in Israel. Jesus is not asking for more rules but for a different kind of righteousness: from the heart, not just the hands. No one can produce that alone. It comes as a gift, the righteousness of Christ counted to those who believe, and it grows as a new life within them.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'ECFMYzGGqOA')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/ECFMYzGGqOA/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Fulfilling The Law: For Us And In Us - Matthew 5:17-18<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 5:17')">Matthew 5:17</span> — "I have not come to abolish them but to fulfill them."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 5:18')">Matthew 5:18</span> — "Not an iota, not a dot, will pass from the Law until all is accomplished."</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 8:3-4')">Romans 8:3-4</span> — That the righteous requirement of the law might be fulfilled in us, who walk not according to the flesh but according to the Spirit.</li>
+            </ul>
+        </div>
+        <div class="section-block" id="anger">
+            <span class="section-kicker">Matthew 5:21-26</span>
+            <h2>Anger and Reconciliation</h2>
+            <h3>Beyond Murder</h3>
+            <p>The first of six "You have heard that it was said... But I say to you" contrasts takes the sixth commandment. The rabbis taught, rightly, that murderers would face judgment. Jesus goes to the root: "everyone who is angry with his brother will be liable to judgment; whoever insults his brother will be liable to the council; and whoever says, 'You fool!' will be liable to the hell of fire" (5:22). Contempt and insult come from the same heart as murder. In God's sight, the person who has never killed but nurses hatred is not innocent.</p>
+            <h3>Go and Make It Right</h3>
+            <p>Jesus then makes reconciliation urgent. If you are at the altar and remember that "your brother has something against you, leave your gift there before the altar and go. First be reconciled to your brother, and then come and offer your gift" (5:23-24). Worship and broken relationships do not sit comfortably together. Notice who takes the initiative: not the one who has a grievance, but the one who has given offense. Not all anger is sinful (Jesus Himself was angry at hardness of heart), but settled contempt, insult and unresolved conflict are. See <a href="anger.html" style="color:var(--accent-link);">Anger</a> and <a href="conflict-and-reconciliation.html" style="color:var(--accent-link);">Conflict &amp; Reconciliation</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'teYgN2pzbS4')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/teYgN2pzbS4/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Getting To The Root Of The Matter - Matthew 5:21-22<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'5CL_2X5P6FM')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/5CL_2X5P6FM/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Taking Care Of First Things First - Matthew 5:23-26<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 5:21-22')">Matthew 5:21-22</span> — "Everyone who is angry with his brother will be liable to judgment."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 5:23-24')">Matthew 5:23-24</span> — "Leave your gift there before the altar and go. First be reconciled to your brother."</li>
+            </ul>
+        </div>
+        <div class="section-block" id="lust">
+            <span class="section-kicker">Matthew 5:27-30</span>
+            <h2>Lust and Faithfulness</h2>
+            <h3>Adultery of the Heart</h3>
+            <p>The seventh commandment forbade adultery. Jesus says, "everyone who looks at a woman with lustful intent has already committed adultery with her in his heart" (5:28). The sin is not noticing that someone is attractive, but looking in order to desire, feeding a fantasy that treats another person as an object. Jesus places faithfulness in the eyes and the imagination, not only in the bedroom.</p>
+            <h3>Radical Action</h3>
+            <p>Then comes some of His strongest language: "If your right eye causes you to sin, tear it out and throw it away... And if your right hand causes you to sin, cut it off" (5:29-30). Jesus is using deliberate exaggeration. Self-mutilation cannot cure a heart problem; a person with one eye can still lust. The point is that sin must be dealt with ruthlessly, whatever it costs, because what is at stake is eternal. In practice that may mean cutting off access to what feeds temptation, changing habits, installing filters, or asking for accountability. It is better to lose something precious than to lose your soul. See <a href="lust-and-sexual-sin.html" style="color:var(--accent-link);">Lust &amp; Sexual Sin</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'27-YTnOTwwM')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/27-YTnOTwwM/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">The Sin And The Heart Behind The Sin - Matthew 5:27-28<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 5:27-28')">Matthew 5:27-28</span> — "Everyone who looks at a woman with lustful intent has already committed adultery with her in his heart."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 5:29')">Matthew 5:29</span> — "It is better that you lose one of your members than that your whole body be thrown into hell."</li>
+            </ul>
+        </div>
+        <div class="section-block" id="divorce">
+            <span class="section-kicker">Matthew 5:31-32</span>
+            <h2>Divorce</h2>
+            <h3>What Jesus Said</h3>
+            <p>Deuteronomy 24:1-4 regulated divorce by requiring a written certificate, which protected a sent-away wife and allowed her to remarry. By Jesus' day, one influential school of rabbis allowed a man to divorce his wife for almost any reason, while another limited it to serious sexual sin. Jesus sided with neither school's casual attitude: "everyone who divorces his wife, except on the ground of sexual immorality, makes her commit adultery, and whoever marries a divorced woman commits adultery" (5:32). Later He explained that Moses allowed divorce "because of your hardness of heart... but from the beginning it was not so" (Matthew 19:8). God's design is lifelong faithfulness.</p>
+            <h3>How Christians Apply It</h3>
+            <p>Faithful Christians read the details differently, and humility helps. Most evangelicals, including Guzik, understand the "exception clause" (sexual immorality) as permitting divorce, and remarriage, when a spouse has been unfaithful, and many also see Paul allowing it when an unbelieving spouse deserts the marriage: "In such cases the brother or sister is not enslaved" (1 Corinthians 7:15). Others hold that remarriage after divorce is not permitted while a former spouse lives. Many pastors also counsel separation where there is abuse, because protecting life and safety honors God. What all agree on is the main point: marriage is sacred, divorce is never casual, and the hurt it causes matters to God. Divorced believers are not second-class Christians; there is full forgiveness and welcome in Christ. See <a href="marriage-and-family.html" style="color:var(--accent-link);">Marriage &amp; Family</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'esDhL_X6d8A')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/esDhL_X6d8A/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Not For Just Any Reason - Matthew 5:31-32<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 5:31-32')">Matthew 5:31-32</span> — "Everyone who divorces his wife, except on the ground of sexual immorality, makes her commit adultery."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 19:8')">Matthew 19:8</span> — "Because of your hardness of heart Moses allowed you to divorce your wives, but from the beginning it was not so."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 7:15')">1 Corinthians 7:15</span> — If the unbelieving partner separates, let it be so. In such cases the brother or sister is not enslaved.</li>
+            </ul>
+        </div>
+        <div class="section-block" id="oaths">
+            <span class="section-kicker">Matthew 5:33-37</span>
+            <h2>Oaths and Truthfulness</h2>
+            <h3>What Jesus Said</h3>
+            <p>The law said not to break vows made to the Lord. But people had developed elaborate rules about which oaths were binding. Swearing "by heaven" or "by Jerusalem" might not count, so a person could sound solemn while leaving himself a way out. Jesus cut through the games: "Do not take an oath at all, either by heaven, for it is the throne of God, or by the earth, for it is his footstool... Let what you say be simply 'Yes' or 'No'; anything more than this comes from evil" (5:34-37). Everything belongs to God, so there is no oath that does not involve Him, and no conversation in which truth is optional.</p>
+            <h3>Interpreting It</h3>
+            <p>Some Christian traditions, such as Quakers and many Anabaptists, take these words to forbid all oaths, including in court. Most Christians have understood Jesus to be forbidding the casual and evasive swearing of His day, not solemn oaths in themselves. God Himself swears by Himself (Hebrews 6:13), Jesus answered under oath at His trial, and Paul calls God as his witness: "before God, I do not lie!" (Galatians 1:20). James repeats Jesus' teaching: "let your 'yes' be yes and your 'no' be no" (James 5:12). Either way, the heart of it is plain: a disciple's ordinary word should be so trustworthy that it needs no oath to back it up. See <a href="the-tongue.html" style="color:var(--accent-link);">The Tongue &amp; Our Words</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'Y-jkhA69LtA')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/Y-jkhA69LtA/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Say What You Mean, Mean What You Say - Matthew 5:33-37<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 5:37')">Matthew 5:37</span> — "Let what you say be simply 'Yes' or 'No'; anything more than this comes from evil."</li>
+                <li><span class="verse-ref" onclick="showVerse('James 5:12')">James 5:12</span> — Do not swear... but let your "yes" be yes and your "no" be no.</li>
+            </ul>
+        </div>
+        <div class="section-block" id="retaliation-and-enemies">
+            <span class="section-kicker">Matthew 5:38-48</span>
+            <h2>Retaliation and Loving Enemies</h2>
+            <h3>Turn the Other Cheek</h3>
+            <p>"An eye for an eye and a tooth for a tooth" (Exodus 21:24) was a law for Israel's judges. It limited punishment to fit the crime and kept justice from becoming revenge. By Jesus' day people used it to justify personal payback. Jesus said, "Do not resist the one who is evil. But if anyone slaps you on the right cheek, turn to him the other also" (5:39). A slap on the right cheek with the back of the hand was an insult. Jesus' examples, the slap, the lawsuit, the soldier's demand to carry his pack a mile, are about personal insult and imposition, and He calls His followers to absorb them rather than retaliate.</p>
+            <p>Christians have applied this in different ways. Some hold it forbids all use of force; most believe Jesus addresses personal revenge, not the duty of governments to restrain evil, which Paul calls "God's servant for your good" (Romans 13:4), nor protecting the vulnerable. Jesus Himself questioned the man who struck Him at His trial (John 18:23). What is clear is that disciples do not avenge themselves: "leave it to the wrath of God" (Romans 12:19). Turning the other cheek also does not mean staying in danger; fleeing abuse and seeking help are right.</p>
+            <h3>Love Your Enemies</h3>
+            <p>"You have heard that it was said, 'You shall love your neighbor and hate your enemy.' But I say to you, Love your enemies and pray for those who persecute you, so that you may be sons of your Father who is in heaven" (5:43-45). The Old Testament never commanded hatred of enemies; that was a tradition added to it. Jesus points to the Father, who sends sun and rain on the evil and the good. Loving only those who love us is ordinary; loving enemies reflects God. Jesus did it on the cross: "When he was reviled, he did not revile in return" (1 Peter 2:23). The section closes with the impossible standard, "You therefore must be perfect, as your heavenly Father is perfect" (5:48), which only grace can begin to produce.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'-YApzLze2xs')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/-YApzLze2xs/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Lavishing Love On All - Matthew 5:38-42<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'9boUAtsu-ac')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/9boUAtsu-ac/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Your Love Life - Matthew 5:43-47<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 5:38-39')">Matthew 5:38-39</span> — "You have heard that it was said, 'An eye for an eye'... But I say to you, Do not resist the one who is evil."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 5:44-45')">Matthew 5:44-45</span> — "Love your enemies and pray for those who persecute you, so that you may be sons of your Father."</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 12:19')">Romans 12:19</span> — Never avenge yourselves, but leave it to the wrath of God.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Peter 2:23')">1 Peter 2:23</span> — When he was reviled, he did not revile in return.</li>
+            </ul>
+        </div>
+        <div class="section-block" id="giving">
+            <span class="section-kicker">Matthew 6:1-4</span>
+            <h2>Giving in Secret</h2>
+            <h3>For an Audience of One</h3>
+            <p>Chapter 6 turns from what we do to why we do it. "Beware of practicing your righteousness before other people in order to be seen by them, for then you will have no reward from your Father who is in heaven" (6:1). Jesus applies the warning to three practices of Jewish piety: giving, prayer and fasting. In each case He contrasts the "hypocrites," literally actors playing a part, with the disciple whose Father "sees in secret."</p>
+            <p>When you give to the needy, "sound no trumpet before you" and "do not let your left hand know what your right hand is doing" (6:2-3). That does not forbid all public giving, but it exposes the desire for credit. Those who give to be admired "have received their reward": the applause is all they get. Those who give quietly for God's sake will be rewarded by Him. See <a href="money-and-generosity.html" style="color:var(--accent-link);">Money &amp; Generosity</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'pUNpHZsXQCs')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/pUNpHZsXQCs/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">The Right Way And The Wrong Way To Give - Matthew 6:2-4<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 6:1')">Matthew 6:1</span> — "Beware of practicing your righteousness before other people in order to be seen by them."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 6:3-4')">Matthew 6:3-4</span> — "Do not let your left hand know what your right hand is doing, so that your giving may be in secret."</li>
+            </ul>
+        </div>
+        <div class="section-block" id="prayer">
+            <span class="section-kicker">Matthew 6:5-15</span>
+            <h2>Prayer and the Lord's Prayer</h2>
+            <h3>How Not to Pray</h3>
+            <p>Jesus warns against two errors. Some prayed on street corners to be seen as spiritual; Jesus says to go into your room, shut the door, and pray to your Father in secret (6:5-6). Others heaped up "empty phrases" as if God could be worn down by many words. But "your Father knows what you need before you ask him" (6:7-8). Prayer is not a performance for people or a technique for manipulating God, but a child speaking to a Father.</p>
+            <h3>Pray Then Like This</h3>
+            <p>Then Jesus gives a model: "Our Father in heaven, hallowed be your name. Your kingdom come, your will be done, on earth as it is in heaven. Give us this day our daily bread, and forgive us our debts, as we also have forgiven our debtors. And lead us not into temptation, but deliver us from evil" (6:9-13). It begins with God, His name, His kingdom, His will, before turning to our needs: provision, forgiveness and protection. It is a pattern to pray through, not only words to recite.</p>
+            <p>Jesus adds one comment: "if you do not forgive others their trespasses, neither will your Father forgive your trespasses" (6:15). Forgiving others does not earn God's forgiveness, but a heart that refuses to forgive shows it has not truly received mercy. The Lord's Prayer is studied further in <a href="prayers-in-the-bible.html#lords-prayer" style="color:var(--accent-link);">Prayers in the Bible</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'DvUHXcM5sY8')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/DvUHXcM5sY8/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Pray In This Manner - Matthew 6:9-13<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 6:6')">Matthew 6:6</span> — "Go into your room and shut the door and pray to your Father who is in secret."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 6:9-10')">Matthew 6:9-10</span> — "Our Father in heaven, hallowed be your name. Your kingdom come, your will be done."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 6:14-15')">Matthew 6:14-15</span> — "If you forgive others their trespasses, your heavenly Father will also forgive you."</li>
+            </ul>
+        </div>
+        <div class="section-block" id="fasting">
+            <span class="section-kicker">Matthew 6:16-18</span>
+            <h2>Fasting</h2>
+            <p>Jesus says "when you fast," not "if," assuming His followers will fast. The Pharisees fasted twice a week and made sure everyone knew it, looking gloomy and disfiguring their faces. Jesus told His disciples to do the opposite: "anoint your head and wash your face, that your fasting may not be seen by others but by your Father who is in secret" (6:17-18).</p>
+            <p>Fasting is going without food, or sometimes other things, for a time in order to seek God more earnestly: in repentance, in grief, for guidance, or simply to say that we need Him more than bread. Jesus said His disciples did not fast while He, the Bridegroom, was with them, but would fast after He was taken away (Mark 2:19-20). The Sermon's concern is the same as with giving and prayer: do it for God, not for an audience. People with medical conditions should seek advice, and there are many ways to fast besides food. See <a href="spiritual-disciplines.html#fasting" style="color:var(--accent-link);">Fasting</a> in Spiritual Disciplines.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'AMurBzIv-3o')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/AMurBzIv-3o/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">How To Fast: Matthew 6:16-18<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 6:16')">Matthew 6:16</span> — "When you fast, do not look gloomy like the hypocrites."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 6:17-18')">Matthew 6:17-18</span> — "Anoint your head and wash your face, that your fasting may not be seen by others but by your Father."</li>
+            </ul>
+        </div>
+        <div class="section-block" id="treasure-and-worry">
+            <span class="section-kicker">Matthew 6:19-34</span>
+            <h2>Treasure and Worry</h2>
+            <h3>Where Your Treasure Is</h3>
+            <p>"Do not lay up for yourselves treasures on earth, where moth and rust destroy and where thieves break in and steal, but lay up for yourselves treasures in heaven... For where your treasure is, there your heart will be also" (6:19-21). Jesus is not against owning things, but against living for them. Earthly wealth is fragile and temporary, and whatever we treasure captures our hearts. "No one can serve two masters... You cannot serve God and money" (6:24).</p>
+            <h3>Do Not Be Anxious</h3>
+            <p>The same chapter turns to the poor man's temptation: worry about food and clothes. "Look at the birds of the air... your heavenly Father feeds them. Are you not of more value than they?" (6:26). "Consider the lilies of the field": even Solomon was not dressed like them. Worry cannot add a single hour to life. Instead: "seek first the kingdom of God and his righteousness, and all these things will be added to you" (6:33). Jesus is not commanding carelessness about work or planning, but freedom from the fear that we are on our own. Both greed and anxiety come from forgetting the Father. See <a href="money-and-generosity.html" style="color:var(--accent-link);">Money &amp; Generosity</a> and <a href="anxiety-and-fear.html" style="color:var(--accent-link);">Anxiety &amp; Fear</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'PXH0iDMBcvg')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/PXH0iDMBcvg/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">The Choice Between Two Treasures - Matthew 6:19-21<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'Qb5VI0Ll_Fs')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/Qb5VI0Ll_Fs/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Your Treasury: Matthew 6:19-24<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 6:19-21')">Matthew 6:19-21</span> — "Lay up for yourselves treasures in heaven... For where your treasure is, there your heart will be also."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 6:24')">Matthew 6:24</span> — "No one can serve two masters... You cannot serve God and money."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 6:33')">Matthew 6:33</span> — "Seek first the kingdom of God and his righteousness, and all these things will be added to you."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 6:34')">Matthew 6:34</span> — "Do not be anxious about tomorrow, for tomorrow will be anxious for itself."</li>
+            </ul>
+        </div>
+        <div class="section-block" id="judging-others">
+            <span class="section-kicker">Matthew 7:1-6</span>
+            <h2>Judging Others</h2>
+            <h3>The Speck and the Log</h3>
+            <p>"Judge not, that you be not judged" (7:1) may be the most quoted verse in the Bible, and one of the most misunderstood. Jesus is not forbidding all moral judgment. In the same chapter He tells us not to give what is holy to dogs (7:6) and to recognize false prophets by their fruit (7:15-20). What He forbids is the critical, condemning spirit that is quick to see others' faults and blind to its own. The picture is deliberately funny: a man with a log sticking out of his eye trying to remove a speck from his brother's.</p>
+            <h3>Then See Clearly</h3>
+            <p>The cure is not to ignore the speck, but to deal with the log first: "You hypocrite, first take the log out of your own eye, and then you will see clearly to take the speck out of your brother's eye" (7:5). Humility about our own sin makes us gentle and useful to others. And the measure we use will be used for us (7:2): those who show mercy receive mercy.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'JZNxBfa3IvM')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/JZNxBfa3IvM/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Well Known, Yet Often Misunderstood - Matthew 7:1-2<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 7:1-2')">Matthew 7:1-2</span> — "Judge not, that you be not judged. For with the judgment you pronounce you will be judged."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 7:5')">Matthew 7:5</span> — "First take the log out of your own eye, and then you will see clearly to take the speck out of your brother's eye."</li>
+            </ul>
+        </div>
+        <div class="section-block" id="ask-seek-knock">
+            <span class="section-kicker">Matthew 7:7-12</span>
+            <h2>Ask, Seek, Knock and the Golden Rule</h2>
+            <h3>Ask, Seek, Knock</h3>
+            <p>"Ask, and it will be given to you; seek, and you will find; knock, and it will be opened to you" (7:7). The verbs are in a continuing tense: keep on asking, keep on seeking, keep on knocking. Jesus grounds it in the Father's goodness. No earthly father gives his hungry son a stone instead of bread or a snake instead of a fish. "If you then, who are evil, know how to give good gifts to your children, how much more will your Father who is in heaven give good things to those who ask him!" (7:11). God's answers come in His wisdom and timing, but He is a Father who loves to give.</p>
+            <h3>The Golden Rule</h3>
+            <p>"So whatever you wish that others would do to you, do also to them, for this is the Law and the Prophets" (7:12). Other teachers had said something like it in the negative, do not do to others what you would not want done to you. Jesus put it positively, which demands far more: not just avoiding harm but actively seeking others' good. It sums up the second table of the law, and it flows from the Father's generosity in the verses just before: those who have received good things from God give good things to others.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'gewHAiWbZT0')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/gewHAiWbZT0/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Three Ingredients to a Healthy Prayer Life: Matthew 7:7-11<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'W8SDwaKRnkI')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/W8SDwaKRnkI/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Do Unto Others: Matthew 7:12<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 7:7-8')">Matthew 7:7-8</span> — "Ask, and it will be given to you; seek, and you will find; knock, and it will be opened to you."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 7:11')">Matthew 7:11</span> — "How much more will your Father who is in heaven give good things to those who ask him!"</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 7:12')">Matthew 7:12</span> — "Whatever you wish that others would do to you, do also to them, for this is the Law and the Prophets."</li>
+            </ul>
+        </div>
+        <div class="section-block" id="two-ways">
+            <span class="section-kicker">Matthew 7:13-29</span>
+            <h2>Two Ways, Two Trees, Two Builders</h2>
+            <h3>A Call to Decide</h3>
+            <p>Jesus ends not with a summary but with a series of choices. There are two gates and two ways: "the gate is wide and the way is easy that leads to destruction, and those who enter by it are many. For the gate is narrow and the way is hard that leads to life, and those who find it are few" (7:13-14). There are two kinds of trees, healthy and diseased, and false prophets are known by their fruit. And there are two kinds of professing followers: "Not everyone who says to me, 'Lord, Lord,' will enter the kingdom of heaven, but the one who does the will of my Father" (7:21). Some will point to impressive works on the last day and hear, "I never knew you" (7:23). What matters is not religious activity but a real relationship with Jesus that shows in obedience.</p>
+            <h3>Two Builders</h3>
+            <p>The final picture is two houses. Both builders heard Jesus' words, and both houses faced the same storm. The difference was the foundation. "Everyone then who hears these words of mine and does them will be like a wise man who built his house on the rock" (7:24); the one who hears and does not do them built on sand, "and great was the fall of it" (7:27). The crowds were astonished, "for he was teaching them as one who had authority" (7:29). The Sermon leaves no neutral ground: Jesus is either the foundation of our lives or He is not.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'YyoitNhd0tU')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/YyoitNhd0tU/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">The Decision Between Two Ways, Two Destinations - Matthew 7:13-14<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'_h-Dq-5FAS8')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/_h-Dq-5FAS8/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">The Decision Between Two Builders, Two Destinies - Matthew 7:24-27<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 7:13-14')">Matthew 7:13-14</span> — "Enter by the narrow gate... the gate is narrow and the way is hard that leads to life."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 7:21')">Matthew 7:21</span> — "Not everyone who says to me, 'Lord, Lord,' will enter the kingdom of heaven, but the one who does the will of my Father."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 7:24-25')">Matthew 7:24-25</span> — "Everyone then who hears these words of mine and does them will be like a wise man who built his house on the rock."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="related-studies">
+            <h2>Related Studies</h2>
+            <p style="margin:0;line-height:1.9;"><a href="beatitudes.html" style="color:var(--accent-link);font-weight:600;">The Beatitudes</a> &middot; <a href="kingdom-of-god.html" style="color:var(--accent-link);font-weight:600;">The Kingdom of God</a> &middot; <a href="prayers-in-the-bible.html" style="color:var(--accent-link);font-weight:600;">Prayers in the Bible</a></p>
+        </div>
+        <footer class="site-links" style="text-align:center;padding:20px 16px;font-size:0.75rem;color:var(--text-faint);line-height:1.8;border-top:1px solid var(--rule-warm);margin-top:32px;">
+            <p><a href="about.html" style="color:var(--text-faint);">How this site is made</a> &middot; <a href="privacy.html" style="color:var(--text-faint);">Privacy</a> &middot; <a href="contact.html?page=sermon-on-the-mount" style="color:var(--text-faint);">Contact</a></p>
+        </footer>
+        </main>
+    <script src="site/script.js?v=674ddbcc"></script>
+    <script src="site/i18n.js?v=644dc605"></script>
+    <script src="site/search.js?v=f2726bdb"></script>
+    <script>
+        function loadYT(el,id){el.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen style="width:100%;height:100%;position:absolute;top:0;left:0;border-radius:10px;"></iframe>';el.style.position='relative';}
+    </script>
+    <div class="verse-popup-overlay" id="verseOverlay" onclick="closeVerse()"></div>
+    <div class="verse-popup" id="versePopup">
+        <button class="popup-close" onclick="closeVerse()">&times;</button>
+        <div class="popup-ref" id="popupRef"></div>
+        <div class="popup-text" id="popupText"></div>
+    </div>
+    <script>
+    function showVerse(passage) {
+        var overlay = document.getElementById('verseOverlay');
+        var popup = document.getElementById('versePopup');
+        var refEl = document.getElementById('popupRef');
+        var textEl = document.getElementById('popupText');
+        refEl.textContent = passage;
+        textEl.innerHTML = '<span class="popup-loading">Loading verse...</span>';
+        overlay.classList.add('show');
+        popup.classList.add('show');
+        fetch('https://esv-proxy.cloudflare-dust598.workers.dev/?q=' + encodeURIComponent(passage))
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+            if (data.passages && data.passages[0]) {
+                textEl.innerHTML = data.passages[0];
+            } else {
+                textEl.innerHTML = '<em>Could not load this passage.</em>';
+            }
+        })
+        .catch(function() {
+            textEl.innerHTML = '<em>Unable to fetch verse. Try again later.</em>';
+        });
+    }
+    function closeVerse() {
+        document.getElementById('verseOverlay').classList.remove('show');
+        document.getElementById('versePopup').classList.remove('show');
+    }
+    </script>
+</body>
+</html>

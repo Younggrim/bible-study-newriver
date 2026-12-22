@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="site/apple-touch-icon.png"><meta name="theme-color" content="#3f6b2a">
+    <title>Creation &amp; the Fall — Bible Study</title>
+    <!-- seo -->
+    <meta name="description" content="Creation and the fall in Genesis 1-11: God creating by His word, the days of creation and the main views of them, the image of God, Eden, marriage, the temptation and the curse, the first gospel promise, and Adam and Christ.">
+    <link rel="canonical" href="https://bible.nrc.macdwellings.com/creation-and-the-fall.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bible Study">
+    <meta property="og:title" content="Creation &amp; the Fall — Bible Study">
+    <meta property="og:description" content="Creation and the fall in Genesis 1-11: God creating by His word, the days of creation and the main views of them, the image of God, Eden, marriage, the temptation and the curse, the first gospel promise, and Adam and Christ.">
+    <meta property="og:url" content="https://bible.nrc.macdwellings.com/creation-and-the-fall.html">
+    <meta property="og:image" content="https://bible.nrc.macdwellings.com/site/share/creation-and-the-fall.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- /seo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site/style.css?v=fe7cadbc">
+    <style>
+        .topic-hero { position: relative; overflow: hidden; border: none; border-radius: var(--radius-lg); padding: 48px 36px; text-align: center; margin-bottom: 24px; box-shadow: var(--shadow-sm); }
+        .topic-hero h1 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 2.2rem; color: #fff; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); margin-bottom: 8px; }
+        .topic-hero .subtitle { font-family: 'Inter', sans-serif; font-size: 0.9rem; font-weight: 600; color: var(--banner-gold); letter-spacing: 1.4px; text-transform: uppercase; }
+
+        .back-link { display: inline-block; margin-bottom: 20px; font-size: 0.88rem; color: #3f6b2a; text-decoration: none; font-weight: 600; transition: color 0.2s; }
+        .back-link:hover { color: #2b4b1c; }
+        .back-link i { margin-right: 6px; }
+
+        .jump-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 6px; margin-bottom: 24px; }
+        .jump-card { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 8px; padding: 8px 10px; text-align: center; font-size: 0.76rem; font-weight: 600; color: #3f6b2a; text-decoration: none; transition: background 0.15s, transform 0.15s; }
+        .jump-card:hover { background: var(--bg-tint); transform: translateY(-1px); }
+
+        .section-block { background: var(--bg-card, #fff); border: 1px solid var(--border-light, var(--border-light)); border-radius: 12px; padding: 28px 32px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); margin-bottom: 24px; scroll-margin-top: 76px; }
+        .section-block h2 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 1.35rem; color: #3f6b2a; margin-bottom: 4px; }
+        .section-block .section-kicker { display: block; font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: var(--text-faint); margin-bottom: 6px; }
+        .section-block h3 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.95rem; color: #3f6b2a; margin: 20px 0 12px; }
+        .section-block h4 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.88rem; color: #3f6b2a; margin: 18px 0 10px; }
+        .section-block p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 14px; }
+        .section-block p:last-child { margin-bottom: 0; }
+
+        .verse-list { list-style: none; padding: 0; margin: 0; }
+        .verse-list li { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border-light); }
+        .verse-list li:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+        .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-bottom: 20px; }
+        .video-grid:last-child { margin-bottom: 0; }
+
+        .verse-ref { color: #3f6b2a; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; font-weight: 600; }
+        .verse-ref:hover { color: #2b4b1c; }
+        .verse-popup-overlay { display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.4); z-index:9998; }
+        .verse-popup-overlay.show { display:block; }
+        .verse-popup { display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:var(--bg-card); border-radius:12px; padding:24px 28px; max-width:500px; width:90%; max-height:70vh; overflow-y:auto; box-shadow:0 16px 48px rgba(0,0,0,0.2); z-index:9999; }
+        .verse-popup.show { display:block; }
+        .verse-popup .popup-ref { font-family:'Poppins','Inter',sans-serif; font-size:1rem; color:#3f6b2a; margin-bottom:12px; font-weight:700; }
+        .verse-popup .popup-text { font-family:'Merriweather',serif; font-size:0.92rem; line-height:1.9; color:var(--ink-deep); }
+        .verse-popup .popup-close { position:absolute; top:12px; right:16px; background:none; border:none; font-size:1.3rem; cursor:pointer; color:var(--text-faint); }
+        .verse-popup .popup-loading { font-size:0.85rem; color:var(--text-faint); font-style:italic; }
+
+        @media (max-width: 768px) { .topic-hero h1 { font-size: 1.6rem; } .topic-hero { padding: 28px 16px; } .section-block { padding: 20px 16px; } .video-grid { grid-template-columns: 1fr; } }
+        /* lighter accent so headings and links stay readable on the dark theme */
+        @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .back-link, :root:not([data-theme="light"]) .jump-card, :root:not([data-theme="light"]) .section-block h2, :root:not([data-theme="light"]) .section-block h3, :root:not([data-theme="light"]) .section-block h4, :root:not([data-theme="light"]) .verse-ref, :root:not([data-theme="light"]) .verse-popup .popup-ref { color: #a9d48f; } }
+        :root[data-theme="dark"] .back-link, :root[data-theme="dark"] .jump-card, :root[data-theme="dark"] .section-block h2, :root[data-theme="dark"] .section-block h3, :root[data-theme="dark"] .section-block h4, :root[data-theme="dark"] .verse-ref, :root[data-theme="dark"] .verse-popup .popup-ref { color: #a9d48f; }
+
+    </style>
+</head>
+<body>
+    <main class="main-content" style="margin-left:auto; margin-right:auto; max-width:1100px; margin-top:0;">
+
+        <div class="topic-hero">
+            <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="24" r="15"/><path d="M17 24H47"/><path d="M32 9C26 15 26 33 32 39"/><path d="M32 9C38 15 38 33 32 39"/><path d="M8 56H56"/><path d="M32 56V46"/><path d="M32 50C28 50 25 47 25 43C29 43 32 46 32 50Z"/><path d="M32 48C36 48 39 45 39 41C35 41 32 44 32 48Z"/></svg></div>
+            <p class="subtitle">Topical Study</p>
+            <h1>Creation &amp; the Fall</h1>
+        </div>
+
+        <a href="topical-studies.html" class="back-link"><i class="fas fa-arrow-left"></i>All Subjects</a>
+
+        <nav class="jump-grid">
+            <a href="#overview" class="jump-card">Overview</a>
+            <a href="#in-the-beginning" class="jump-card">In the Beginning</a>
+            <a href="#the-six-days" class="jump-card">The Six Days</a>
+            <a href="#image-of-god" class="jump-card">Image of God</a>
+            <a href="#eden-and-work" class="jump-card">Eden &amp; Work</a>
+            <a href="#marriage-at-creation" class="jump-card">Marriage</a>
+            <a href="#the-temptation" class="jump-card">The Temptation</a>
+            <a href="#the-curse" class="jump-card">The Curse</a>
+            <a href="#the-first-gospel" class="jump-card">The First Gospel</a>
+            <a href="#cain-to-babel" class="jump-card">Cain to Babel</a>
+            <a href="#adam-and-christ" class="jump-card">Adam &amp; Christ</a>
+            <a href="#new-creation" class="jump-card">New Creation</a>
+        </nav>
+
+        <div class="section-block" id="overview">
+            <span class="section-kicker">The Foundation</span>
+            <h2>Where the Story Begins</h2>
+            <h3>Why Genesis 1-11 Matters</h3>
+            <p>The first eleven chapters of the Bible answer the questions every person eventually asks. Where did everything come from? Who are we? Why is the world so beautiful and yet so broken? Why do we die? Genesis answers that one personal God made all things good, made human beings in His own image to know Him and rule His world under Him, and that humanity's rebellion brought guilt, shame, pain and death into that good creation. These chapters move from a garden to a flood to a tower, and at every step human sin spreads, God judges, and God keeps a door of mercy open.</p>
+            <p>Almost every major doctrine of the Christian faith has its roots here: God as Creator, the dignity of every human life, marriage, work, the Sabbath rest, sin, judgment, sacrifice and the promise of a Redeemer. Jesus treated these chapters as the foundation for His teaching on marriage (Matthew 19:4-6), and Paul built his explanation of the gospel on the parallel between Adam and Christ (Romans 5:12-21).</p>
+            <h3>How This Page Handles Hard Questions</h3>
+            <p>Christians who fully trust the Bible as God's Word have reached different conclusions on some questions these chapters raise, especially the age of the earth and the length of the creation days. This page sets out the main evangelical views fairly without choosing one. What all of them hold in common matters more: God is the Creator of everything, Adam and Eve were real people, the fall really happened, and the promise of Genesis 3:15 is fulfilled in Jesus Christ. For the covenant God made with Noah, see <a href="covenants.html#noahic-covenant" style="color:var(--accent-link);">Covenants of the Bible</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'GQI72THyO5I')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/GQI72THyO5I/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Book of Genesis Summary: A Complete Animated Overview (Part 1)<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'rFHefc6WwfQ')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/rFHefc6WwfQ/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Genesis 1-2 | Creation | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Genesis 1:1')">Genesis 1:1</span> — In the beginning, God created the heavens and the earth.</li>
+                <li><span class="verse-ref" onclick="showVerse('Genesis 1:31')">Genesis 1:31</span> — God saw everything that He had made, and behold, it was very good.</li>
+                <li><span class="verse-ref" onclick="showVerse('Genesis 3:15')">Genesis 3:15</span> — The offspring of the woman will bruise the serpent's head.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 5:19')">Romans 5:19</span> — By one man's disobedience the many were made sinners; by one man's obedience the many will be made righteous.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 21:5')">Revelation 21:5</span> — "Behold, I am making all things new."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="in-the-beginning">
+            <span class="section-kicker">Genesis 1:1-2; John 1:1-3</span>
+            <h2>In the Beginning, God</h2>
+            <h3>In Scripture</h3>
+            <p>The Bible's first sentence does not argue for God's existence; it announces Him. "In the beginning, God created the heavens and the earth" (Genesis 1:1). Before anything else existed, God was. He did not shape the world out of some material that was already there, and He did not need the world in order to be complete. The Hebrew verb <em>bara</em>, "create," is used in the Old Testament only with God as its subject. Hebrews draws out the point: "the universe was created by the word of God, so that what is seen was not made out of things that are visible" (Hebrews 11:3).</p>
+            <p>God creates by speaking. Again and again Genesis 1 says, "And God said... and it was so." The psalmist puts it simply: "By the word of the LORD the heavens were made" (Psalm 33:6). The Spirit of God was there too, "hovering over the face of the waters" (Genesis 1:2).</p>
+            <h3>Creation and the Son</h3>
+            <p>The New Testament reveals who that creating Word is. John opens his Gospel by echoing Genesis: "In the beginning was the Word, and the Word was with God, and the Word was God... All things were made through him, and without him was not any thing made that was made" (John 1:1-3). Paul says of Christ, "by him all things were created, in heaven and on earth, visible and invisible... all things were created through him and for him" (Colossians 1:16). Creation is the work of the whole Trinity, and the One who later came to redeem the world is the One who made it.</p>
+            <h3>Why It Matters</h3>
+            <p>Because God made everything, everything belongs to Him and depends on Him. The created world is good, not an illusion and not evil in itself. It is not divine either: the sun, moon and stars that ancient peoples worshiped are, in Genesis 1, simply lights God made and hung in place. And because the world has a Maker, it has a purpose: life is not an accident, and every person exists because God willed it.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'8jsYUYAA00M')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/8jsYUYAA00M/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">In the Beginning - Genesis 1:1<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'9BYSf1Uymdc')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/9BYSf1Uymdc/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Before The Beginning, At The Beginning - Genesis 1:1-2<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Genesis 1:1-2')">Genesis 1:1-2</span> — God created the heavens and the earth, and the Spirit of God was hovering over the waters.</li>
+                <li><span class="verse-ref" onclick="showVerse('Psalm 33:6')">Psalm 33:6</span> — By the word of the LORD the heavens were made.</li>
+                <li><span class="verse-ref" onclick="showVerse('John 1:1-3')">John 1:1-3</span> — In the beginning was the Word; all things were made through Him.</li>
+                <li><span class="verse-ref" onclick="showVerse('Colossians 1:16-17')">Colossians 1:16-17</span> — All things were created through Him and for Him, and in Him all things hold together.</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 11:3')">Hebrews 11:3</span> — By faith we understand that the universe was created by the word of God.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="the-six-days">
+            <span class="section-kicker">Genesis 1:3-2:3</span>
+            <h2>The Six Days and the Seventh</h2>
+            <h3>In Scripture</h3>
+            <p>Genesis 1 is carefully ordered. On the first three days God forms what was "without form": He separates light from darkness, the waters above from the waters below, and the dry land from the seas. On the next three days He fills what was "void": lights for the day and night, birds and fish for the sky and sea, and land animals and humanity for the earth. Each day ends with "there was evening and there was morning," and God repeatedly sees that what He has made is good. On the seventh day God rests, not because He is tired but because His work is complete, and He blesses that day and makes it holy (Genesis 2:2-3). That rest becomes the pattern for Israel's Sabbath (Exodus 20:11).</p>
+            <h3>How Christians Read the Days</h3>
+            <p>Bible-believing Christians hold several views on what the days mean and how old the earth is. <strong>Young-earth creation</strong> reads the days as six ordinary 24-hour days, recently in history, pointing to "evening and morning," the numbered days and Exodus 20:11; many in this view also see the genealogies of Genesis 5 and 11 as a fairly complete chronology. <strong>Old-earth or day-age</strong> views read each "day" (Hebrew <em>yom</em>, which can mean an age, as in Genesis 2:4) as a long period, and see the order of Genesis 1 as compatible with an old universe. The <strong>framework view</strong> sees the days as a literary structure, two parallel sets of three days arranged by theme rather than strict sequence, teaching that God made everything without addressing timing. The <strong>analogical days</strong> view takes the days as God's workdays, real but described by analogy to ours, a pattern for human work and rest.</p>
+            <p>Each view has thoughtful defenders who hold to the inspiration and authority of Scripture, and each has to answer hard questions, whether from the text or from the study of the natural world. It is wise to hold these positions with humility and charity. What Genesis 1 makes unmistakably clear is that God alone is Creator, that He made the world orderly and good, and that He made it on purpose.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'e77x-YroxtY')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/e77x-YroxtY/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">The First Five Days Of Creation - Genesis 1:3-23<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'afVN-7vY0KA')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/afVN-7vY0KA/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Is Genesis 1 Really About How the World Was Made?<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Genesis 1:3')">Genesis 1:3</span> — And God said, "Let there be light," and there was light.</li>
+                <li><span class="verse-ref" onclick="showVerse('Genesis 1:31')">Genesis 1:31</span> — It was very good. And there was evening and there was morning, the sixth day.</li>
+                <li><span class="verse-ref" onclick="showVerse('Genesis 2:2-3')">Genesis 2:2-3</span> — On the seventh day God rested from all His work, and He blessed the seventh day and made it holy.</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 20:11')">Exodus 20:11</span> — In six days the LORD made the heavens and the earth, and rested on the seventh day.</li>
+                <li><span class="verse-ref" onclick="showVerse('Psalm 19:1')">Psalm 19:1</span> — The heavens declare the glory of God.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="image-of-god">
+            <span class="section-kicker">Genesis 1:26-28</span>
+            <h2>Made in the Image of God</h2>
+            <h3>In Scripture</h3>
+            <p>The creation of humanity is set apart from everything else. God does not simply say, "Let there be," but, "Let us make man in our image, after our likeness" (Genesis 1:26). The plural has long been read by Christians as an early hint of the Trinity, though some take it as God speaking with His heavenly court; either way, humanity is created by deliberate, personal counsel. "So God created man in his own image, in the image of God he created him; male and female he created them" (Genesis 1:27). Both the man and the woman bear God's image equally.</p>
+            <h3>What the Image Means</h3>
+            <p>Scripture never gives a single definition, but the context points to several things. Humans are made to <strong>represent</strong> God: in the ancient world a king set up images of himself to show his rule, and God sets humanity in His world to "have dominion" over it as His stewards (Genesis 1:28; Psalm 8:5-6). Humans are made for <strong>relationship</strong>: to know God, to hear Him speak and to answer Him, and to live in fellowship with one another. And humans <strong>reflect</strong> something of God's character: reason, creativity, moral awareness, love and the capacity for worship.</p>
+            <h3>Why It Matters</h3>
+            <p>The image of God gives every human being worth that does not depend on ability, age, race, health or usefulness. Even after the fall, murder is forbidden because "God made man in his own image" (Genesis 9:6), and James warns against cursing people "who are made in the likeness of God" (James 3:9). The fall damaged the image but did not erase it. In Christ, the perfect "image of the invisible God" (Colossians 1:15), believers are being renewed "in knowledge after the image of its creator" (Colossians 3:10). For more on what this means for how you see yourself, see <a href="identity-and-self-worth.html" style="color:var(--accent-link);">Identity &amp; Self-Worth</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'Pf1f1i2Je2Q')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/Pf1f1i2Je2Q/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">The 6th Day Of Creation-The Creation Of Man - Genesis 1:24-31<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'fw7a3sQmr_o')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/fw7a3sQmr_o/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">What does it mean when God said, “Let Us make man in Our image” in Genesis 1:26? | GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Genesis 1:27')">Genesis 1:27</span> — God created man in His own image; male and female He created them.</li>
+                <li><span class="verse-ref" onclick="showVerse('Genesis 1:28')">Genesis 1:28</span> — God blessed them: be fruitful and multiply, fill the earth and have dominion.</li>
+                <li><span class="verse-ref" onclick="showVerse('Psalm 8:4-5')">Psalm 8:4-5</span> — What is man that You are mindful of him? You have crowned him with glory and honor.</li>
+                <li><span class="verse-ref" onclick="showVerse('Genesis 9:6')">Genesis 9:6</span> — Whoever sheds the blood of man... for God made man in His own image.</li>
+                <li><span class="verse-ref" onclick="showVerse('Colossians 3:10')">Colossians 3:10</span> — The new self is being renewed in knowledge after the image of its Creator.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="eden-and-work">
+            <span class="section-kicker">Genesis 2:4-17</span>
+            <h2>Eden and the Gift of Work</h2>
+            <h3>In Scripture</h3>
+            <p>Genesis 2 zooms in on the sixth day. The LORD God forms the man from the dust of the ground and breathes into his nostrils the breath of life (Genesis 2:7). He plants a garden in Eden, full of trees "pleasant to the sight and good for food," watered by a river that divides into four (Genesis 2:8-14). In the middle stand the tree of life and the tree of the knowledge of good and evil. God gives the man one command: he may freely eat of every tree except that one, "for in the day that you eat of it you shall surely die" (Genesis 2:16-17).</p>
+            <h3>Work Before the Fall</h3>
+            <p>"The LORD God took the man and put him in the garden of Eden to work it and keep it" (Genesis 2:15). Work is not a punishment for sin; it came before sin, as part of God's good design. The two verbs, to work (or serve) and to keep (or guard), are later used together of the priests' service in the tabernacle, which is why many interpreters see Eden as the first sanctuary and Adam as a kind of priest-king serving in God's presence. The curse would later make work frustrating and painful, but work itself remains a calling. For more on work and rest, see <a href="work-rest-and-burnout.html" style="color:var(--accent-link);">Work, Rest &amp; Burnout</a>.</p>
+            <h3>The One Command</h3>
+            <p>Why a forbidden tree? The command gave Adam a real choice to trust and obey God freely. Everything in the garden was a gift, and the single boundary was a call to live by God's word rather than by his own judgment of what is good and evil. Love that cannot say no is not really love, and obedience that is never tested is never chosen.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'MzRrOGqr_a0')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/MzRrOGqr_a0/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Adam In The Garden Of Eden - Genesis 2:1-17<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Genesis 2:7')">Genesis 2:7</span> — The LORD God formed the man of dust and breathed into his nostrils the breath of life.</li>
+                <li><span class="verse-ref" onclick="showVerse('Genesis 2:15')">Genesis 2:15</span> — The LORD God put the man in the garden of Eden to work it and keep it.</li>
+                <li><span class="verse-ref" onclick="showVerse('Genesis 2:16-17')">Genesis 2:16-17</span> — You may surely eat of every tree, but of the tree of the knowledge of good and evil you shall not eat.</li>
+                <li><span class="verse-ref" onclick="showVerse('Ecclesiastes 3:11')">Ecclesiastes 3:11</span> — He has made everything beautiful in its time.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="marriage-at-creation">
+            <span class="section-kicker">Genesis 2:18-25</span>
+            <h2>Marriage at Creation</h2>
+            <h3>In Scripture</h3>
+            <p>For the first time in the account, something is "not good": "It is not good that the man should be alone; I will make him a helper fit for him" (Genesis 2:18). The word "helper" is no put-down; it is used of God Himself helping His people (Psalm 121:1-2). The man names the animals and finds no one corresponding to him. Then God causes a deep sleep to fall on him, takes one of his ribs (or sides), builds it into a woman and brings her to the man. His response is the Bible's first poetry: "This at last is bone of my bones and flesh of my flesh" (Genesis 2:23).</p>
+            <p>The narrator then states the pattern for every marriage that follows: "Therefore a man shall leave his father and his mother and hold fast to his wife, and they shall become one flesh" (Genesis 2:24). The chapter ends, "the man and his wife were both naked and were not ashamed" (Genesis 2:25), a picture of complete openness before God and each other.</p>
+            <h3>Legacy and Lessons</h3>
+            <p>Jesus went back to this passage when He was asked about divorce: "Have you not read that he who created them from the beginning made them male and female, and said, 'Therefore a man shall leave his father and his mother and hold fast to his wife, and the two shall become one flesh'? ... What therefore God has joined together, let not man separate" (Matthew 19:4-6). Paul quotes the same verse and then says, "This mystery is profound, and I am saying that it refers to Christ and the church" (Ephesians 5:31-32). From the beginning, marriage was designed to picture the faithful, self-giving love between Christ and His people. See also <a href="marriage-and-family.html" style="color:var(--accent-link);">Marriage &amp; Family</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'DqljVS3RlBY')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/DqljVS3RlBY/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">The Creation Of Woman - Genesis 2:18-25<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Genesis 2:18')">Genesis 2:18</span> — It is not good that the man should be alone; I will make him a helper fit for him.</li>
+                <li><span class="verse-ref" onclick="showVerse('Genesis 2:24')">Genesis 2:24</span> — A man shall leave his father and mother and hold fast to his wife, and they shall become one flesh.</li>
+                <li><span class="verse-ref" onclick="showVerse('Genesis 2:25')">Genesis 2:25</span> — The man and his wife were both naked and were not ashamed.</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 19:4-6')">Matthew 19:4-6</span> — He who created them from the beginning made them male and female... what God has joined together, let not man separate.</li>
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 5:31-32')">Ephesians 5:31-32</span> — This mystery is profound, and it refers to Christ and the church.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="the-temptation">
+            <span class="section-kicker">Genesis 3:1-7</span>
+            <h2>The Serpent and the Temptation</h2>
+            <h3>In Scripture</h3>
+            <p>"Now the serpent was more crafty than any other beast of the field" (Genesis 3:1). The New Testament identifies the voice behind the serpent as "that ancient serpent, who is called the devil and Satan" (Revelation 12:9; see also 2 Corinthians 11:3). His first words are a question that twists God's word: "Did God actually say, 'You shall not eat of any tree in the garden'?" God had been generous, forbidding only one tree, but the serpent makes Him sound stingy. When the woman answers, the serpent moves from doubt to denial: "You will not surely die." Then he attacks God's motives: God knows that "your eyes will be opened, and you will be like God, knowing good and evil" (Genesis 3:4-5).</p>
+            <p>The woman saw that the tree was good for food, a delight to the eyes and desirable to make one wise, and she took and ate, "and she also gave some to her husband who was with her, and he ate" (Genesis 3:6). Adam was not off somewhere else; he was with her and said nothing. Their eyes were opened, as promised, but what they saw was their own nakedness, and they sewed fig leaves together to cover themselves.</p>
+            <h3>Legacy and Lessons</h3>
+            <p>The pattern of the first temptation is the pattern of most temptation since: question what God said, doubt that He is good, believe sin will not really cost anything, and then follow what looks good, feels good and promises to make us more. John's "desires of the flesh and the desires of the eyes and pride of life" (1 John 2:16) map closely onto Genesis 3:6. Jesus, the second Adam, faced the tempter in the wilderness and answered every lie with "It is written" (Matthew 4:1-11). For more on resisting temptation today, see <a href="temptation.html" style="color:var(--accent-link);">Temptation</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'ViTTGUMug-o')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/ViTTGUMug-o/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Man's Temptation and Fall - Genesis 3:1-9<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'Bd_bgq_Z5L0')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/Bd_bgq_Z5L0/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Genesis 3 | The Fall | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Genesis 3:1')">Genesis 3:1</span> — The serpent said, "Did God actually say...?"</li>
+                <li><span class="verse-ref" onclick="showVerse('Genesis 3:4-5')">Genesis 3:4-5</span> — "You will not surely die... you will be like God, knowing good and evil."</li>
+                <li><span class="verse-ref" onclick="showVerse('Genesis 3:6')">Genesis 3:6</span> — She took of its fruit and ate, and she also gave some to her husband who was with her.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Corinthians 11:3')">2 Corinthians 11:3</span> — The serpent deceived Eve by his cunning.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 John 2:16')">1 John 2:16</span> — The desires of the flesh, the desires of the eyes and pride of life are not from the Father.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="the-curse">
+            <span class="section-kicker">Genesis 3:8-24</span>
+            <h2>Hiding, Judgment and the Curse</h2>
+            <h3>In Scripture</h3>
+            <p>When the man and his wife heard the sound of the LORD God walking in the garden, they hid. God came looking: "Where are you?" (Genesis 3:9). It was not a request for information but an invitation to come out and confess. Instead came excuses. The man blamed the woman, and even God ("The woman whom you gave to be with me"), and the woman blamed the serpent.</p>
+            <p>God then pronounced judgment. The serpent is cursed. To the woman, God says that childbearing will come with pain and that her relationship with her husband will be marked by struggle. To the man He says, "cursed is the ground because of you; in pain you shall eat of it all the days of your life... By the sweat of your face you shall eat bread, till you return to the ground... for you are dust, and to dust you shall return" (Genesis 3:17-19). Notice that God does not curse the man or woman themselves; He curses the serpent and the ground. Finally, they are sent out of the garden, and cherubim with a flaming sword guard the way to the tree of life (Genesis 3:24).</p>
+            <h3>What the Fall Did</h3>
+            <p>Death entered as God had warned: spiritual death at once, as fellowship with God was broken, and physical death in time. Every relationship was damaged: between people and God (hiding), between husband and wife (blame and struggle), and between humanity and creation (thorns and toil). Paul says the whole creation "was subjected to futility" and is now "groaning" as it waits for redemption (Romans 8:20-22).</p>
+            <p>Yet even here there is mercy. God made garments of skins and clothed them (Genesis 3:21), covering their shame at the cost of a life. Sending them from the garden kept them from living forever in their fallen state. For more on what guilt and shame do to us, and what God does about them, see <a href="shame-and-guilt.html" style="color:var(--accent-link);">Shame &amp; Guilt</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'xyL4ZPB0An4')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/xyL4ZPB0An4/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Sin's Confrontation and Curse - Genesis 3:10-24<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Genesis 3:8-9')">Genesis 3:8-9</span> — They hid themselves, but the LORD God called to the man, "Where are you?"</li>
+                <li><span class="verse-ref" onclick="showVerse('Genesis 3:17-19')">Genesis 3:17-19</span> — Cursed is the ground because of you... for you are dust, and to dust you shall return.</li>
+                <li><span class="verse-ref" onclick="showVerse('Genesis 3:21')">Genesis 3:21</span> — The LORD God made for Adam and for his wife garments of skins and clothed them.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 8:20-21')">Romans 8:20-21</span> — The creation was subjected to futility, in hope that it will be set free from its bondage to corruption.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="the-first-gospel">
+            <span class="section-kicker">Genesis 3:15</span>
+            <h2>The First Gospel</h2>
+            <h3>In Scripture</h3>
+            <p>In the middle of the judgment on the serpent comes a promise: "I will put enmity between you and the woman, and between your offspring and her offspring; he shall bruise your head, and you shall bruise his heel" (Genesis 3:15). Since the early church this verse has been called the <em>protoevangelium</em>, the "first gospel." There will be a long conflict between the serpent's offspring and the woman's, but one day a single offspring of the woman ("he") will deal the serpent a fatal blow to the head, while Himself being wounded.</p>
+            <h3>Fulfilled in Christ</h3>
+            <p>The rest of the Bible traces that promised offspring through Seth, Noah, Abraham, Judah and David to Jesus, "born of woman" (Galatians 4:4). At the cross the serpent struck His heel, but through that death Jesus came "that through death he might destroy the one who has the power of death, that is, the devil" (Hebrews 2:14). John writes, "The reason the Son of God appeared was to destroy the works of the devil" (1 John 3:8), and Paul encourages believers that "the God of peace will soon crush Satan under your feet" (Romans 16:20). The first promise of the Bible is a promise of Christ.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'AWI-YyCcUow')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/AWI-YyCcUow/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">What does Genesis 3:15 mean that “he will crush your head, and you will strike his heel”?<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Genesis 3:15')">Genesis 3:15</span> — He shall bruise your head, and you shall bruise his heel.</li>
+                <li><span class="verse-ref" onclick="showVerse('Galatians 4:4')">Galatians 4:4</span> — When the fullness of time had come, God sent forth His Son, born of woman.</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 2:14')">Hebrews 2:14</span> — Through death He destroyed the one who has the power of death, that is, the devil.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 John 3:8')">1 John 3:8</span> — The Son of God appeared to destroy the works of the devil.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 16:20')">Romans 16:20</span> — The God of peace will soon crush Satan under your feet.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="cain-to-babel">
+            <span class="section-kicker">Genesis 4-11</span>
+            <h2>From Cain to Babel</h2>
+            <h3>Sin Spreads</h3>
+            <p>Outside the garden, sin spreads quickly. Cain, angry that God accepted his brother's offering and not his, is warned that "sin is crouching at the door," but he must rule over it. Instead he murders Abel (Genesis 4:7-8). His descendant Lamech boasts of killing a man and takes revenge seventy-seven fold. Genesis 5 traces the line of Seth, with its refrain "and he died," broken only by Enoch, who "walked with God, and he was not, for God took him" (Genesis 5:24).</p>
+            <p>By Noah's day, "every intention of the thoughts of his heart was only evil continually" (Genesis 6:5), and the earth was filled with violence. God sent the flood in judgment, but "Noah found favor in the eyes of the LORD" (Genesis 6:8). God saved Noah, his family and the animals in the ark, and afterward made a covenant never again to destroy the earth by flood, with the rainbow as its sign (Genesis 9:8-17). Christians differ on whether the flood covered the whole globe or the whole known world of that time, but Jesus and Peter both treat it as a real event and a warning of the judgment to come (Matthew 24:37-39; 2 Peter 3:5-7).</p>
+            <h3>The Tower of Babel</h3>
+            <p>After the flood, humanity again tried to make its own name great. At Babel they said, "Come, let us build ourselves a city and a tower with its top in the heavens, and let us make a name for ourselves" (Genesis 11:4). God came down, confused their language and scattered them. The account sets up what comes next: in Genesis 12, God calls Abram and promises, "I will make your name great... and in you all the families of the earth shall be blessed." What human pride could not build, God would give by grace. At Pentecost, the Spirit enabled the apostles to speak in many languages so that people "from every nation under heaven" heard the gospel (Acts 2:5-11), a reversal many see of Babel's scattering.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'_Wx4wD2gK98')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/_Wx4wD2gK98/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Cain, Abel, and the Continuing Fall - Genesis 4<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'0ZxrgiThdso')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/0ZxrgiThdso/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Genesis 6-7 | The Flood | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'KwnUzaKiAuQ')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/KwnUzaKiAuQ/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">The Dividing of Nations - Genesis 10-11<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Genesis 4:7')">Genesis 4:7</span> — Sin is crouching at the door. Its desire is for you, but you must rule over it.</li>
+                <li><span class="verse-ref" onclick="showVerse('Genesis 6:5-8')">Genesis 6:5-8</span> — Every intention of man's heart was only evil continually, but Noah found favor in the eyes of the LORD.</li>
+                <li><span class="verse-ref" onclick="showVerse('Genesis 9:13')">Genesis 9:13</span> — I have set my bow in the cloud, and it shall be a sign of the covenant.</li>
+                <li><span class="verse-ref" onclick="showVerse('Genesis 11:4')">Genesis 11:4</span> — "Let us build ourselves a city and a tower... and let us make a name for ourselves."</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 11:7')">Hebrews 11:7</span> — By faith Noah... constructed an ark for the saving of his household.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="adam-and-christ">
+            <span class="section-kicker">Romans 5:12-21; 1 Corinthians 15:21-22, 45-49</span>
+            <h2>Adam and Christ</h2>
+            <h3>Two Representatives</h3>
+            <p>Paul reads all of human history through two men. "Sin came into the world through one man, and death through sin, and so death spread to all men because all sinned" (Romans 5:12). Adam acted not only for himself but as the head and representative of the human race, and his fall affected everyone descended from him. Paul calls Adam "a type of the one who was to come" (Romans 5:14). Christ is the second representative head, and what He did affects all who belong to Him: "For as by the one man's disobedience the many were made sinners, so by the one man's obedience the many will be made righteous" (Romans 5:19).</p>
+            <p>Paul makes the same contrast about resurrection: "For as in Adam all die, so also in Christ shall all be made alive" (1 Corinthians 15:22). "The first man Adam became a living being; the last Adam became a life-giving spirit" (1 Corinthians 15:45). Where Adam failed in a garden of plenty, Jesus obeyed in a wilderness and in a garden of anguish, and where Adam's sin brought death, Christ's obedience brings life.</p>
+            <h3>Why It Matters</h3>
+            <p>This is why Christians have always insisted that Adam was a real person and the fall a real event: the gospel itself is built on the parallel. It also means no one is saved by being a better Adam. We are all "in Adam" by birth, and we can be "in Christ" only by faith. "Where sin increased, grace abounded all the more" (Romans 5:20). Grace does not merely undo Adam's damage; it gives more than was lost. See also <a href="words-of-salvation.html#justification" style="color:var(--accent-link);">Justification</a> on Words of Salvation.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'vD4RY3CE21k')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/vD4RY3CE21k/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Romans 5:12-21 – God's Grace is Greater than Adam's Sin<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Romans 5:12')">Romans 5:12</span> — Sin came into the world through one man, and death through sin.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 5:18-19')">Romans 5:18-19</span> — By one man's obedience the many will be made righteous.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 5:20')">Romans 5:20</span> — Where sin increased, grace abounded all the more.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 15:22')">1 Corinthians 15:22</span> — As in Adam all die, so also in Christ shall all be made alive.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 15:45')">1 Corinthians 15:45</span> — The first man Adam became a living being; the last Adam became a life-giving spirit.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="new-creation">
+            <span class="section-kicker">Isaiah 65:17; 2 Corinthians 5:17; Revelation 21-22</span>
+            <h2>The New Creation</h2>
+            <h3>From Eden to the New Jerusalem</h3>
+            <p>The Bible ends where it began, but better. Genesis opens with the heavens and the earth, a garden, a river, the tree of life, and God walking with His people. Revelation closes with "a new heaven and a new earth," a city with "the river of the water of life" flowing through it, "the tree of life" on either side whose leaves are "for the healing of the nations," and the announcement that "the dwelling place of God is with man" (Revelation 21:1-3; 22:1-2). Then comes the most important line of all: "No longer will there be anything accursed" (Revelation 22:3). Everything lost in Genesis 3 is restored and more.</p>
+            <p>God's plan was never to scrap His creation but to redeem it. Isaiah foresaw "new heavens and a new earth" (Isaiah 65:17), and Paul says the creation itself "will be set free from its bondage to corruption and obtain the freedom of the glory of the children of God" (Romans 8:21).</p>
+            <h3>New Creation Now</h3>
+            <p>The new creation has already begun in the people who belong to Christ. "If anyone is in Christ, he is a new creation. The old has passed away; behold, the new has come" (2 Corinthians 5:17). The same God who said "Let light shine out of darkness" on the first day "has shone in our hearts to give the light of the knowledge of the glory of God in the face of Jesus Christ" (2 Corinthians 4:6). For more on the end of the story, see <a href="heaven-and-the-last-things.html#new-heavens-and-new-earth" style="color:var(--accent-link);">the New Heavens and New Earth</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'icH-Y0Vpn9g')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/icH-Y0Vpn9g/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Revelation 21-22 | The New Creation | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Isaiah 65:17')">Isaiah 65:17</span> — Behold, I create new heavens and a new earth.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Corinthians 5:17')">2 Corinthians 5:17</span> — If anyone is in Christ, he is a new creation.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Corinthians 4:6')">2 Corinthians 4:6</span> — God, who said, "Let light shine out of darkness," has shone in our hearts.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 21:5')">Revelation 21:5</span> — "Behold, I am making all things new."</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 22:3')">Revelation 22:3</span> — No longer will there be anything accursed.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="related-studies">
+            <h2>Related Studies</h2>
+            <p style="margin:0;line-height:1.9;"><a href="covenants.html" style="color:var(--accent-link);font-weight:600;">Covenants of the Bible</a> &middot; <a href="exodus-and-wilderness.html" style="color:var(--accent-link);font-weight:600;">The Exodus &amp; Wilderness</a> &middot; <a href="heaven-and-the-last-things.html" style="color:var(--accent-link);font-weight:600;">Heaven, Hell &amp; the Last Things</a></p>
+        </div>
+        <footer class="site-links" style="text-align:center;padding:20px 16px;font-size:0.75rem;color:var(--text-faint);line-height:1.8;border-top:1px solid var(--rule-warm);margin-top:32px;">
+            <p><a href="about.html" style="color:var(--text-faint);">How this site is made</a> &middot; <a href="privacy.html" style="color:var(--text-faint);">Privacy</a> &middot; <a href="contact.html?page=creation-and-the-fall" style="color:var(--text-faint);">Contact</a></p>
+        </footer>
+        </main>
+    <script src="site/script.js?v=674ddbcc"></script>
+    <script src="site/i18n.js?v=644dc605"></script>
+    <script src="site/search.js?v=f2726bdb"></script>
+    <script>
+        function loadYT(el,id){el.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen style="width:100%;height:100%;position:absolute;top:0;left:0;border-radius:10px;"></iframe>';el.style.position='relative';}
+    </script>
+    <div class="verse-popup-overlay" id="verseOverlay" onclick="closeVerse()"></div>
+    <div class="verse-popup" id="versePopup">
+        <button class="popup-close" onclick="closeVerse()">&times;</button>
+        <div class="popup-ref" id="popupRef"></div>
+        <div class="popup-text" id="popupText"></div>
+    </div>
+    <script>
+    function showVerse(passage) {
+        var overlay = document.getElementById('verseOverlay');
+        var popup = document.getElementById('versePopup');
+        var refEl = document.getElementById('popupRef');
+        var textEl = document.getElementById('popupText');
+        refEl.textContent = passage;
+        textEl.innerHTML = '<span class="popup-loading">Loading verse...</span>';
+        overlay.classList.add('show');
+        popup.classList.add('show');
+        fetch('https://esv-proxy.cloudflare-dust598.workers.dev/?q=' + encodeURIComponent(passage))
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+            if (data.passages && data.passages[0]) {
+                textEl.innerHTML = data.passages[0];
+            } else {
+                textEl.innerHTML = '<em>Could not load this passage.</em>';
+            }
+        })
+        .catch(function() {
+            textEl.innerHTML = '<em>Unable to fetch verse. Try again later.</em>';
+        });
+    }
+    function closeVerse() {
+        document.getElementById('verseOverlay').classList.remove('show');
+        document.getElementById('versePopup').classList.remove('show');
+    }
+    </script>
+</body>
+</html>

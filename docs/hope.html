@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="site/apple-touch-icon.png"><meta name="theme-color" content="#3d2b1f">
+    <title>What the Bible Says About Hope — Bible Study</title>
+    <!-- seo -->
+    <meta name="description" content="What the Bible says about hope: hope as a sure anchor, hope that grows through suffering, Abraham hoping against hope, the living hope of the resurrection, and the God of hope who fills us with joy and peace.">
+    <link rel="canonical" href="https://bible.nrc.macdwellings.com/hope.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bible Study">
+    <meta property="og:title" content="What the Bible Says About Hope — Bible Study">
+    <meta property="og:description" content="What the Bible says about hope: hope as a sure anchor, hope that grows through suffering, Abraham hoping against hope, the living hope of the resurrection, and the God of hope who fills us with joy and peace.">
+    <meta property="og:url" content="https://bible.nrc.macdwellings.com/hope.html">
+    <meta property="og:image" content="https://bible.nrc.macdwellings.com/site/share/hope.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- /seo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site/style.css?v=fe7cadbc">
+    <style>
+        .topic-hero { position: relative; overflow: hidden; border: none; border-radius: var(--radius-lg); padding: 36px; text-align: center; margin-bottom: 32px; box-shadow: var(--shadow-sm); }
+        .topic-hero h1 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 2.2rem; color: #fff; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); margin-bottom: 8px; }
+        .topic-hero .key-passage { font-family: 'Merriweather', serif; font-size: 1.05rem; font-style: italic; color: var(--text-on-dark); text-shadow: 1px 1px 6px rgba(0,0,0,0.7); max-width: 700px; margin: 16px auto 8px; line-height: 1.8; }
+        .topic-hero .ref { font-family: 'Inter', sans-serif; font-size: 0.85rem; font-weight: 600; color: var(--banner-gold); }
+        .section-block { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: var(--radius-lg); padding: 28px 32px; box-shadow: var(--shadow-sm); margin-bottom: 24px; }
+        .section-block h2 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 1.2rem; color: var(--accent-brown); margin-bottom: 16px; }
+        .verse-item { margin-bottom: 16px; padding-bottom: 16px; border-bottom: 1px solid var(--border-light); }
+        .verse-item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+        .verse-item .ref { font-weight: 700; color: #2c5a6b; font-size: 0.9rem; }
+        .verse-item .text { font-size: 0.9rem; color: var(--text-secondary); line-height: 1.7; margin-top: 4px; font-style: italic; }
+        .practical-item { font-size: 0.9rem; color: var(--text-secondary); line-height: 1.7; margin-bottom: 8px; padding-left: 20px; position: relative; }
+        .practical-item::before { content: "▸"; position: absolute; left: 0; color: #2c5a6b; }
+        @media (max-width: 768px) { .topic-hero h1 { font-size: 1.6rem; } .topic-hero { padding: 24px 16px; } .section-block { padding: 20px 16px; } }
+
+        /* Verse Popup */
+        .verse-ref { color: var(--accent-link); cursor: pointer; text-decoration: underline; text-decoration-style: dotted; font-weight: 600; }
+        .verse-ref:hover { color: #2c6b4f; }
+        .verse-popup-overlay { display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.4); z-index:9998; }
+        .verse-popup-overlay.show { display:block; }
+        .verse-popup { display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:var(--bg-card); border-radius:12px; padding:24px 28px; max-width:500px; width:90%; max-height:70vh; overflow-y:auto; box-shadow:0 16px 48px rgba(0,0,0,0.2); z-index:9999; }
+        .verse-popup.show { display:block; }
+        .verse-popup .popup-ref { font-family:'Poppins','Inter',sans-serif; font-size:1rem; color:var(--accent-link); margin-bottom:12px; font-weight:700; }
+        .verse-popup .popup-text { font-family:'Merriweather',serif; font-size:0.92rem; line-height:1.9; color:var(--ink-deep); }
+        .verse-popup .popup-close { position:absolute; top:12px; right:16px; background:none; border:none; font-size:1.3rem; cursor:pointer; color:var(--text-faint); }
+        .verse-popup .popup-loading { font-size:0.85rem; color:var(--text-faint); font-style:italic; }
+    
+    </style></head>
+<body>
+    <main class="main-content" style="margin-left:auto; margin-right:auto; max-width:1100px; margin-top:0;">
+        <div class="topic-hero">
+            <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8V46"/><circle cx="32" cy="12" r="4"/><path d="M22 20H42"/><path d="M12 38C12 50 22 56 32 56C42 56 52 50 52 38"/><path d="M12 38L8 42"/><path d="M12 38L16 42"/><path d="M52 38L48 42"/><path d="M52 38L56 42"/></svg></div>
+            <h1>What the Bible Says About Hope</h1>
+            <p class="key-passage">"We have this as a sure and steadfast anchor of the soul."</p>
+            <span class="ref">— Hebrews 6:19 (ESV)</span>
+        </div>
+        <div class="section-block">
+            <h2>Understanding Hope</h2>
+            <p>In everyday speech, hope is a wish with no guarantee: "I hope it doesn't rain." In the Bible, hope is something much stronger. It is confident expectation of what God has promised, held firmly even before we can see it. Hebrews calls it "a sure and steadfast anchor of the soul" (Hebrews 6:19). An anchor does not stop the storm. It keeps the ship from drifting while the storm rages, and it holds because it is fixed to something outside the ship. Christian hope holds because it is fixed to God Himself and to His promises in Christ.</p>
+            <p>That is why hope and faith are so closely joined. "Faith is the assurance of things hoped for, the conviction of things not seen" (Hebrews 11:1). Hope looks forward to what God will do; faith rests on God's word that He will do it. Paul writes, "hope that is seen is not hope. For who hopes for what he sees? But if we hope for what we do not see, we wait for it with patience" (Romans 8:24-25).</p>
+            <p>The Christian's hope is not vague optimism that things will work out. It has a definite shape: forgiveness of sins, God's presence now, the resurrection of the body, the return of Christ, and a new creation where God will wipe away every tear. Peter says God "has caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead" (1 Peter 1:3). Our hope is alive because our Savior is alive. For more on what lies ahead, see <a href="heaven-and-the-last-things.html" style="color:var(--accent-link);">Heaven, Hell &amp; the Last Things</a>.</p>
+        </div>
+        <div class="section-block">
+            <h2>What Scripture Teaches</h2>
+            <p><strong>Hope in the dark: Lamentations 3.</strong> Jeremiah wrote Lamentations among the ruins of Jerusalem. Everything had been lost. Then, in the middle of the book, he turns: "But this I call to mind, and therefore I have hope: The steadfast love of the LORD never ceases; his mercies never come to an end; they are new every morning; great is your faithfulness" (Lamentations 3:21-23). Hope did not come from his circumstances. It came from calling to mind who God is.</p>
+            <p><strong>Talking back to a downcast soul.</strong> The psalmist in Psalm 42 is honest about his despair, and then he preaches to himself: "Why are you cast down, O my soul, and why are you in turmoil within me? Hope in God; for I shall again praise him, my salvation" (Psalm 42:5). Hope is sometimes a decision to remind our own hearts of what is true when feelings say otherwise. For those struggling with deep discouragement, see <a href="depression-and-hopelessness.html" style="color:var(--accent-link);">Depression &amp; Hopelessness</a>.</p>
+            <p><strong>Suffering produces hope.</strong> Paul makes a surprising claim: "we rejoice in our sufferings, knowing that suffering produces endurance, and endurance produces character, and character produces hope, and hope does not put us to shame, because God's love has been poured into our hearts through the Holy Spirit" (Romans 5:3-5). Suffering does not destroy Christian hope; in God's hands it deepens it, because trials teach us that God is faithful and that this world is not our final home.</p>
+            <p><strong>Abraham: hoping against hope.</strong> God promised Abraham a son when he was about a hundred years old and Sarah was well past childbearing. "In hope he believed against hope, that he should become the father of many nations" (Romans 4:18). Every natural reason for hope was gone, but he held on to God's word, and God kept it. Christian hope often looks exactly like this: trusting God's promise when every other prop has fallen.</p>
+            <p><strong>The blessed hope.</strong> Paul calls the return of Christ our "blessed hope, the appearing of the glory of our great God and Savior Jesus Christ" (Titus 2:13). The story does not end with death, injustice, or loss. Jesus is coming back to make all things new. That future reaches back into the present and gives us strength to keep going.</p>
+            <p><strong>The God of hope.</strong> Paul prays, "May the God of hope fill you with all joy and peace in believing, so that by the power of the Holy Spirit you may abound in hope" (Romans 15:13). Hope is not something we manufacture by trying harder. It is a gift God gives as we trust Him, by the Spirit's power.</p>
+        </div>
+        <div class="section-block">
+            <h2>Holding On to Hope</h2>
+            <p>Call to mind what God has done. Read the promises of Scripture, especially when you feel hopeless. Write down past answers to prayer and remember them. Look to the cross and the empty tomb, the clearest proof that God keeps His word and that death does not have the last word.</p>
+            <p>Hope together. Hope often grows in community, as others carry our burdens and remind us of the truth. Worship with God's people even when you do not feel like it. If your hopelessness is heavy and lasting, or you have thoughts of harming yourself, reach out to a pastor, a trusted friend, a doctor, or a counselor right away; seeking help is not a lack of faith.</p>
+            <p>Live as someone with a future. Because our hope is sure, we can serve, love, forgive, and give generously now, knowing that nothing done in the Lord is wasted (1 Corinthians 15:58). Hope does not take us out of the world; it gives us strength to be faithful in it until Jesus comes.</p>
+        </div>
+        <div class="section-block">
+            <h2>Key Scriptures</h2>
+            <div class="verse-item"><span class="ref verse-ref" onclick="showVerse('Hebrews 6:19')" style="cursor:pointer;">Hebrews 6:19</span><p class="text">"We have this as a sure and steadfast anchor of the soul, a hope that enters into the inner place behind the curtain,"</p></div>
+            <div class="verse-item"><span class="ref verse-ref" onclick="showVerse('Lamentations 3:21-24')" style="cursor:pointer;">Lamentations 3:21-24</span><p class="text">"But this I call to mind, and therefore I have hope: The steadfast love of the LORD never ceases; his mercies never come to an end; they are new every morning; great is your faithfulness. “The LORD is my portion,” says my soul, “therefore I will hope in him.”"</p></div>
+            <div class="verse-item"><span class="ref verse-ref" onclick="showVerse('Psalm 42:5')" style="cursor:pointer;">Psalm 42:5</span><p class="text">"Why are you cast down, O my soul, and why are you in turmoil within me? Hope in God; for I shall again praise him, my salvation"</p></div>
+            <div class="verse-item"><span class="ref verse-ref" onclick="showVerse('Romans 5:3-5')" style="cursor:pointer;">Romans 5:3-5</span><p class="text">"Not only that, but we rejoice in our sufferings, knowing that suffering produces endurance, and endurance produces character, and character produces hope, and hope does not put us to shame, because God’s love has been poured into our hearts through the Holy Spirit who has been given to us."</p></div>
+            <div class="verse-item"><span class="ref verse-ref" onclick="showVerse('Romans 8:24-25')" style="cursor:pointer;">Romans 8:24-25</span><p class="text">"For in this hope we were saved. Now hope that is seen is not hope. For who hopes for what he sees? But if we hope for what we do not see, we wait for it with patience."</p></div>
+            <div class="verse-item"><span class="ref verse-ref" onclick="showVerse('Romans 4:18')" style="cursor:pointer;">Romans 4:18</span><p class="text">"In hope he believed against hope, that he should become the father of many nations, as he had been told, “So shall your offspring be.”"</p></div>
+            <div class="verse-item"><span class="ref verse-ref" onclick="showVerse('1 Peter 1:3')" style="cursor:pointer;">1 Peter 1:3</span><p class="text">"Blessed be the God and Father of our Lord Jesus Christ! According to his great mercy, he has caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead,"</p></div>
+            <div class="verse-item"><span class="ref verse-ref" onclick="showVerse('Titus 2:13')" style="cursor:pointer;">Titus 2:13</span><p class="text">"waiting for our blessed hope, the appearing of the glory of our great God and Savior Jesus Christ,"</p></div>
+            <div class="verse-item"><span class="ref verse-ref" onclick="showVerse('Romans 15:13')" style="cursor:pointer;">Romans 15:13</span><p class="text">"May the God of hope fill you with all joy and peace in believing, so that by the power of the Holy Spirit you may abound in hope."</p></div>
+            <div class="verse-item"><span class="ref verse-ref" onclick="showVerse('Hebrews 11:1')" style="cursor:pointer;">Hebrews 11:1</span><p class="text">"Now faith is the assurance of things hoped for, the conviction of things not seen."</p></div>
+        </div>
+        <div class="section-block">
+            <h2>Video Resources</h2>
+                <div class="yt-facade" onclick="loadYT(this,'9zj_L6cBop8')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/9zj_L6cBop8/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Jesus Our Anchor - Hebrews 6:9-20<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'2sSTpPqc8Hw')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/2sSTpPqc8Hw/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">God's Mercy in the Midst of Disaster - Lamentations 3<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'YPa7a1TcE0o')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/YPa7a1TcE0o/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Psalm 42 - Honest Prayer from a Discouraged Saint<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'9l-DbANGPqk')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/9l-DbANGPqk/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Romans 5:3-11 – God Proves His Love<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+        </div>
+        <div class="section-block" id="related-studies">
+            <h2>Related Studies</h2>
+            <p style="margin:0;line-height:1.9;"><a href="heaven-and-the-last-things.html" style="color:var(--accent-link);font-weight:600;">Heaven, Hell &amp; the Last Things</a> &middot; <a href="depression-and-hopelessness.html" style="color:var(--accent-link);font-weight:600;">Depression &amp; Hopelessness</a> &middot; <a href="promises-of-god.html" style="color:var(--accent-link);font-weight:600;">Promises of God</a></p>
+        </div>
+        <footer class="site-links" style="text-align:center;padding:20px 16px;font-size:0.75rem;color:var(--text-faint);line-height:1.8;border-top:1px solid var(--rule-warm);margin-top:32px;">
+            <p><a href="about.html" style="color:var(--text-faint);">How this site is made</a> &middot; <a href="privacy.html" style="color:var(--text-faint);">Privacy</a> &middot; <a href="contact.html?page=hope" style="color:var(--text-faint);">Contact</a></p>
+        </footer>
+    </main>
+    <script src="site/script.js?v=674ddbcc"></script>
+    <script src="site/i18n.js?v=644dc605"></script>
+    <script src="site/search.js?v=f2726bdb"></script>
+
+    <!-- Verse Popup Elements -->
+    <div class="verse-popup-overlay" id="verseOverlay" onclick="closeVerse()"></div>
+    <div class="verse-popup" id="versePopup">
+        <button class="popup-close" onclick="closeVerse()">&times;</button>
+        <div class="popup-ref" id="popupRef"></div>
+        <div class="popup-text" id="popupText"></div>
+    </div>
+    <script>
+    function showVerse(passage) {
+        var overlay = document.getElementById('verseOverlay');
+        var popup = document.getElementById('versePopup');
+        var refEl = document.getElementById('popupRef');
+        var textEl = document.getElementById('popupText');
+        refEl.textContent = passage;
+        textEl.innerHTML = '<span class="popup-loading">Loading verse...</span>';
+        overlay.classList.add('show');
+        popup.classList.add('show');
+        fetch('https://esv-proxy.cloudflare-dust598.workers.dev/?q=' + encodeURIComponent(passage))
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+            if (data.passages && data.passages[0]) {
+                textEl.innerHTML = data.passages[0];
+            } else {
+                textEl.innerHTML = '<em>Could not load this passage.</em>';
+            }
+        })
+        .catch(function() {
+            textEl.innerHTML = '<em>Unable to fetch verse. Try again later.</em>';
+        });
+    }
+    function closeVerse() {
+        document.getElementById('verseOverlay').classList.remove('show');
+        document.getElementById('versePopup').classList.remove('show');
+    }
+    </script>
+</body>
+</html>

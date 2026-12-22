@@ -359,6 +359,7 @@ def main():
     touched = 0
     vids_removed = 0
     vid_tabs_dropped = 0
+    vid_groups_dropped = 0
     for fname in sorted(os.listdir(DOCS_DIR)):
         if not fname.endswith(".html"):
             continue
@@ -378,6 +379,10 @@ def main():
         text, dropped = vs.strip_empty_videos_tab(text)
         if dropped:
             vid_tabs_dropped += 1
+        # A study-page section whose players were all filtered keeps no bare
+        # "Videos" heading (needs video_sources.py from upstream, mirrored below).
+        text, groups = vs.strip_empty_video_groups(text) if hasattr(vs, "strip_empty_video_groups") else (text, 0)
+        vid_groups_dropped += groups
 
         text, n = cache_bust(text, css_v, js_v)
         busted += n
@@ -404,7 +409,7 @@ def main():
     print(f"  cache-bust      {busted} refs (css v={css_v}, js v={js_v})")
     print(f"  video filter    {vids_removed} players removed "
           f"({len(vs.NEW_RIVER_ALLOW)} sources allowed here), "
-          f"{vid_tabs_dropped} empty Videos tabs tidied")
+          f"{vid_tabs_dropped} empty Videos tabs tidied, {vid_groups_dropped} empty Videos headings tidied")
     print(f"  preserved       {len(kept)} New River files")
     print(f"  shared root     {len(shared)} of {len(SHARED_ROOT)} files updated"
           f"{' (' + ', '.join(shared) + ')' if shared else ', already in step'}")
