@@ -1,6 +1,6 @@
 {
-  "upstream_commit": "aa23d121de43b37239c7e626ee1fab5d040cdcbe Cleanup: search links, Marriage & Family layout, articles, guide files",
+  "upstream_commit": "31dabe107e9cad1459eab14fa20c9d8b235cd119 Gap pages and accessibility: Life of Jesus, The Patriarchs, 29 new miracle and parable sections, dark-mode contrast",
   "upstream_fingerprints": {},
-  "style_css_v": "fe7cadbc",
-  "script_js_v": "1fbbf481"
+  "style_css_v": "1dd17ed9",
+  "script_js_v": "5e9d7d26"
 }

@@ -348,7 +348,7 @@ body {
     padding: 10px 16px;
     font-size: 0.85rem;
     font-weight: 600;
-    color: #7a6b5f;
+    color: var(--text-faint);
     cursor: pointer;
     border: 1px solid var(--border-light);
     background: var(--bg-primary);
@@ -963,3 +963,23 @@ body.pwa-standalone .pwa-bible-nav { display: block; }
 
 /* Footer links: bigger tap area without changing how they look (Nov 2026). */
 footer a { display: inline-block; padding: 6px 4px; }
+
+/* Accessibility, Dec 2026 (axe-core audit): per-topic accent colours are inline
+   literals with no dark variant, and the life-page template hardcodes its verse
+   reference colour. In dark mode use readable tokens instead; the coloured left
+   border on the hub cards keeps the accent. !important because the colours are
+   inline style attributes. */
+:root[data-theme="dark"] .item-card h4,
+:root[data-theme="dark"] .book-card,
+:root[data-theme="dark"] .testament-heading,
+:root[data-theme="dark"] .trans-guide-item strong { color: var(--text-primary) !important; }
+:root[data-theme="dark"] .verse-item .ref,
+:root[data-theme="dark"] .practical-item::before { color: var(--accent-link) !important; }
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .item-card h4,
+    :root:not([data-theme="light"]) .book-card,
+    :root:not([data-theme="light"]) .testament-heading,
+    :root:not([data-theme="light"]) .trans-guide-item strong { color: var(--text-primary) !important; }
+    :root:not([data-theme="light"]) .verse-item .ref,
+    :root:not([data-theme="light"]) .practical-item::before { color: var(--accent-link) !important; }
+}
