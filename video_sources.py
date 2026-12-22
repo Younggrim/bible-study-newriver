@@ -178,6 +178,19 @@ DROP_VIDEO_IDS = {
     "wqxvTlo07MQ": "Give Me an Answer 'Rutgers Student Asks...Why God Is Too Weak To Stop Evil' -- no passage",
     "qNQy97SA8Ow": "David Guzik 'What Jesus' Handling of Peter Teaches Us | Lead Like Jesus Ep. 7' -- no passage",
     "GxREMnzJPy4": "Brandon Robbins 'What The Chosen Left Out About Jesus' Arrest (S6E2)' -- show commentary",
+    "E10NhcfLuQY": "GotQuestions 'What is the Day of Pentecost?' -- no passage in title",
+    "ZmFQD6gLD4U": "GotQuestions 'How can I know if I am hearing God, Satan, or my own thoughts?' -- no passage",
+    "1CEkHw5cf9k": "2BeLikeChrist 'Japan Update and Decision' -- channel update, not teaching",
+    "CvrAnS16-JA": "BibleProject 'Advent Visual Podcast: Love' -- podcast, no passage",
+    "Gh88CCLvAHE": "BibleProject 'Stories You Shared and What's Ahead in 2027' -- channel update",
+    "FGugkF5YTT4": "Brandon Robbins 'The Part of the Christmas Story No One Talks About' -- no passage",
+    "M0S_uNu7fBs": "David Guzik 'What DID Mary Know?' -- no passage",
+    "Jw8M1NJBZJs": "Give Me an Answer 'Hard Answers For Tough Questions From 3 Agnostics' -- no passage",
+    "EDDdbkbi7sw": "Mike Winger with T. Russell Hunter on his arrest and lawsuit -- current events",
+    "cZdIaqkGEm4": "The BEAT '5 Things Christian Wives Need to STOP Doing' -- no passage",
+    "mT7ppmeQ-zc": "The Chosen 'We Need to Talk About Season 6' -- show update, not teaching",
+    "eNlgR9RkaGw": "The Chosen 'Christmas Marathon' -- stream, not teaching",
+    "1ncCCeYwTYc": "The Chosen 'Three Kings Christmas Episode' behind the scenes -- not teaching",
 }
 
 FACADE_OPEN = '<div class="yt-facade"'
