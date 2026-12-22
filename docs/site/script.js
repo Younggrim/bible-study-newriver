@@ -836,3 +836,12 @@ onChapterChange(sortVideos);
     s.defer = true;
     document.body.appendChild(s);
 })();
+
+// Accessibility, Dec 2026: the chapter pages' menu button is an icon with no
+// text, so screen readers announced it as just "button".
+(function () {
+    function label() {
+        document.querySelectorAll('.hamburger:not([aria-label])').forEach(function (b) { b.setAttribute('aria-label', 'Menu'); });
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', label); else label();
+})();

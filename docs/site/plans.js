@@ -194,7 +194,7 @@
     var STYLE = ''
         + '.bs-plan{max-width:640px;margin:16px auto 0;padding:0 16px;font-family:"Inter",-apple-system,sans-serif;color:var(--ink-deep)}'
         + '#planMount .bs-plan{margin:0 auto;padding:0}'
-        + '.bs-plan-card{background:#fff;border:1px solid var(--border-light);border-radius:14px;padding:16px 18px;box-shadow:0 4px 16px rgba(0,0,0,.05)}'
+        + '.bs-plan-card{background:var(--bg-card);border:1px solid var(--border-light);border-radius:14px;padding:16px 18px;box-shadow:0 4px 16px rgba(0,0,0,.05)}'
         + '.bs-plan-eyebrow{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--text-faint);margin:0 0 4px}'
         + '.bs-plan-name{font-family:"Poppins","Inter",sans-serif;font-weight:700;font-size:1.05rem;margin:0 0 2px}'
         + '.bs-plan-day{font-size:.85rem;color:var(--text-secondary);margin:0 0 10px}'

@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="site/apple-touch-icon.png"><meta name="theme-color" content="#1d5f8a">
+    <title>The Life of Jesus — Bible Study</title>
+    <!-- seo -->
+    <meta name="description" content="The life of Jesus in the Gospels: His genealogy and birth, childhood, baptism and temptation, the Galilean ministry, Peter&#x27;s confession, the Transfiguration, Zacchaeus, the greatest commandment, the High Priestly Prayer and the Ascension.">
+    <link rel="canonical" href="https://bible.nrc.macdwellings.com/life-of-jesus.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bible Study">
+    <meta property="og:title" content="The Life of Jesus — Bible Study">
+    <meta property="og:description" content="The life of Jesus in the Gospels: His genealogy and birth, childhood, baptism and temptation, the Galilean ministry, Peter&#x27;s confession, the Transfiguration, Zacchaeus, the greatest commandment, the High Priestly Prayer and the Ascension.">
+    <meta property="og:url" content="https://bible.nrc.macdwellings.com/life-of-jesus.html">
+    <meta property="og:image" content="https://bible.nrc.macdwellings.com/site/share/life-of-jesus.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- /seo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site/style.css?v=1dd17ed9">
+    <style>
+        .topic-hero { position: relative; overflow: hidden; border: none; border-radius: var(--radius-lg); padding: 48px 36px; text-align: center; margin-bottom: 24px; box-shadow: var(--shadow-sm); }
+        .topic-hero h1 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 2.2rem; color: #fff; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); margin-bottom: 8px; }
+        .topic-hero .subtitle { font-family: 'Inter', sans-serif; font-size: 0.9rem; font-weight: 600; color: var(--banner-gold); letter-spacing: 1.4px; text-transform: uppercase; }
+
+        .back-link { display: inline-block; margin-bottom: 20px; font-size: 0.88rem; color: #1d5f8a; text-decoration: none; font-weight: 600; transition: color 0.2s; }
+        .back-link:hover { color: #14466a; }
+        .back-link i { margin-right: 6px; }
+
+        .jump-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 6px; margin-bottom: 24px; }
+        .jump-card { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 8px; padding: 8px 10px; text-align: center; font-size: 0.76rem; font-weight: 600; color: #1d5f8a; text-decoration: none; transition: background 0.15s, transform 0.15s; }
+        .jump-card:hover { background: var(--bg-tint); transform: translateY(-1px); }
+
+        .section-block { background: var(--bg-card, #fff); border: 1px solid var(--border-light, var(--border-light)); border-radius: 12px; padding: 28px 32px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); margin-bottom: 24px; scroll-margin-top: 76px; }
+        .section-block h2 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 1.35rem; color: #1d5f8a; margin-bottom: 4px; }
+        .section-block .section-kicker { display: block; font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: var(--text-faint); margin-bottom: 6px; }
+        .section-block h3 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.95rem; color: #1d5f8a; margin: 20px 0 12px; }
+        .section-block h4 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.88rem; color: #1d5f8a; margin: 18px 0 10px; }
+        .section-block p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 14px; }
+        .section-block p:last-child { margin-bottom: 0; }
+
+        .verse-list { list-style: none; padding: 0; margin: 0; }
+        .verse-list li { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border-light); }
+        .verse-list li:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+        .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-bottom: 20px; }
+        .video-grid:last-child { margin-bottom: 0; }
+
+        .verse-ref { color: #1d5f8a; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; font-weight: 600; }
+        .verse-ref:hover { color: #14466a; }
+        .verse-popup-overlay { display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.4); z-index:9998; }
+        .verse-popup-overlay.show { display:block; }
+        .verse-popup { display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:var(--bg-card); border-radius:12px; padding:24px 28px; max-width:500px; width:90%; max-height:70vh; overflow-y:auto; box-shadow:0 16px 48px rgba(0,0,0,0.2); z-index:9999; }
+        .verse-popup.show { display:block; }
+        .verse-popup .popup-ref { font-family:'Poppins','Inter',sans-serif; font-size:1rem; color:#1d5f8a; margin-bottom:12px; font-weight:700; }
+        .verse-popup .popup-text { font-family:'Merriweather',serif; font-size:0.92rem; line-height:1.9; color:var(--ink-deep); }
+        .verse-popup .popup-close { position:absolute; top:12px; right:16px; background:none; border:none; font-size:1.3rem; cursor:pointer; color:var(--text-faint); }
+        .verse-popup .popup-loading { font-size:0.85rem; color:var(--text-faint); font-style:italic; }
+
+        @media (max-width: 768px) { .topic-hero h1 { font-size: 1.6rem; } .topic-hero { padding: 28px 16px; } .section-block { padding: 20px 16px; } .video-grid { grid-template-columns: 1fr; } }
+        /* lighter accent so headings and links stay readable on the dark theme */
+        @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .back-link, :root:not([data-theme="light"]) .jump-card, :root:not([data-theme="light"]) .section-block h2, :root:not([data-theme="light"]) .section-block h3, :root:not([data-theme="light"]) .section-block h4, :root:not([data-theme="light"]) .verse-ref, :root:not([data-theme="light"]) .verse-popup .popup-ref { color: #9cc8e8; } }
+        :root[data-theme="dark"] .back-link, :root[data-theme="dark"] .jump-card, :root[data-theme="dark"] .section-block h2, :root[data-theme="dark"] .section-block h3, :root[data-theme="dark"] .section-block h4, :root[data-theme="dark"] .verse-ref, :root[data-theme="dark"] .verse-popup .popup-ref { color: #9cc8e8; }
+
+    </style>
+</head>
+<body>
+    <main class="main-content" style="margin-left:auto; margin-right:auto; max-width:1100px; margin-top:0;">
+
+        <div class="topic-hero">
+            <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6L35 15L44 15L37 21L40 30L32 24L24 30L27 21L20 15L29 15Z"/><path d="M14 58V44L32 34L50 44V58"/><path d="M8 58H56"/><path d="M27 58V48H37V58"/></svg></div>
+            <p class="subtitle">Topical Study</p>
+            <h1>The Life of Jesus</h1>
+        </div>
+
+        <a href="topical-studies.html" class="back-link"><i class="fas fa-arrow-left"></i>All Subjects</a>
+
+        <nav class="jump-grid">
+            <a href="#overview" class="jump-card">Overview</a>
+            <a href="#genealogies" class="jump-card">Genealogies</a>
+            <a href="#birth-of-jesus" class="jump-card">Birth</a>
+            <a href="#childhood" class="jump-card">Childhood</a>
+            <a href="#john-the-baptist" class="jump-card">John &amp; Baptism</a>
+            <a href="#temptation" class="jump-card">Temptation</a>
+            <a href="#rejected-at-nazareth" class="jump-card">Nazareth</a>
+            <a href="#the-twelve" class="jump-card">The Twelve</a>
+            <a href="#galilean-ministry" class="jump-card">Galilee</a>
+            <a href="#sinful-woman" class="jump-card">Sinful Woman</a>
+            <a href="#peters-confession" class="jump-card">Peter's Confession</a>
+            <a href="#transfiguration" class="jump-card">Transfiguration</a>
+            <a href="#woman-caught-in-adultery" class="jump-card">Adultery</a>
+            <a href="#zacchaeus" class="jump-card">Zacchaeus</a>
+            <a href="#greatest-commandment" class="jump-card">Greatest Command</a>
+            <a href="#high-priestly-prayer" class="jump-card">John 17</a>
+            <a href="#final-week" class="jump-card">Final Week</a>
+            <a href="#ascension" class="jump-card">Ascension</a>
+        </nav>
+
+        <div class="section-block" id="overview">
+            <span class="section-kicker">The Foundation</span>
+            <h2>The Word Became Flesh</h2>
+            <h3>Four Witnesses</h3>
+            <p>Everything we know of Jesus' earthly life comes chiefly from four Gospels. Matthew, Mark and Luke (the "Synoptic" Gospels) share much of the same material and order, while John selects different episodes and dwells on Jesus' long conversations. They are not four contradictory accounts but four portraits: Matthew shows the promised King of the Jews, Mark the active Servant, Luke the Savior of all people, and John the eternal Son. John says plainly why he wrote: "these are written so that you may believe that Jesus is the Christ, the Son of God, and that by believing you may have life in his name" (John 20:31). Luke tells his reader he has written "an orderly account" so that "you may have certainty concerning the things you have been taught" (Luke 1:3-4).</p>
+            <p>Putting the four together into one timeline is called a harmony. The broad order is clear: birth and hidden years, John's ministry and Jesus' baptism, the temptation, a long ministry centered in Galilee, a turning point at Peter's confession, the journey to Jerusalem, and the final week, death and resurrection. Many smaller details of order are uncertain, because the Gospel writers often arrange events by theme rather than by date, so the sequence on this page is approximate.</p>
+            <h3>God With Us</h3>
+            <p>At the center of it all is the incarnation. "The Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth" (John 1:14). Jesus did not stop being God when He was born; He added a true human nature, so that He is fully God and fully man in one person. He grew tired, wept, ate and slept, and was tempted in every way as we are, "yet without sin" (Hebrews 4:15). The Gospels show us what God is like by showing us a man who lived the life we should have lived. For His names and titles see <a href="names-of-jesus.html" style="color:var(--accent-link);">Names &amp; Titles of Jesus</a>, and for His final week see <a href="holy-week.html" style="color:var(--accent-link);">Holy Week &amp; the Resurrection</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'XIb_dCIxzr0')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/XIb_dCIxzr0/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Gospel of Luke Summary: A Complete Animated Overview (Part 1)<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('John 1:14')">John 1:14</span> — The Word became flesh and dwelt among us, full of grace and truth.</li>
+                <li><span class="verse-ref" onclick="showVerse('Galatians 4:4')">Galatians 4:4</span> — When the fullness of time had come, God sent forth His Son, born of woman, born under the law.</li>
+                <li><span class="verse-ref" onclick="showVerse('John 20:31')">John 20:31</span> — These are written so that you may believe that Jesus is the Christ, the Son of God.</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 1:3-4')">Luke 1:3-4</span> — Luke wrote an orderly account so that his reader might have certainty.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="genealogies">
+            <span class="section-kicker">Matthew 1:1-17; Luke 3:23-38</span>
+            <h2>The Genealogies</h2>
+            <p>Matthew opens his Gospel with a family tree: "The book of the genealogy of Jesus Christ, the son of David, the son of Abraham" (Matthew 1:1). To a Jewish reader those two names said everything. Jesus is the promised heir of Abraham, through whom all nations would be blessed, and the promised Son of David who would reign forever. Matthew arranges the names in three sets of fourteen generations, from Abraham to David, from David to the exile, and from the exile to Christ, showing that history has been moving toward Him.</p>
+            <p>The list is surprising in whom it includes. Four women are named besides Mary: Tamar, Rahab, Ruth and "the wife of Uriah" (Bathsheba), among them Gentiles and women with painful stories. From the first page the Gospel announces that Jesus came from and for sinners and outsiders. Luke's genealogy runs the other way, from Jesus back through David and Abraham all the way to "Adam, the son of God" (Luke 3:38), stressing that He is the Savior of the whole human race. The two lists differ between David and Joseph; a common explanation is that Matthew traces Joseph's legal, royal line and Luke traces Mary's line (or Joseph's physical descent), though Christians have offered more than one way to reconcile them.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'vgx7CHJCviw')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/vgx7CHJCviw/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Matthew 1:1-17 | Genealogy | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 1:1')">Matthew 1:1</span> — The book of the genealogy of Jesus Christ, the son of David, the son of Abraham.</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 3:38')">Luke 3:38</span> — Luke traces Jesus' line all the way back to Adam, the son of God.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="birth-of-jesus">
+            <span class="section-kicker">Matthew 1:18-2:23; Luke 1-2</span>
+            <h2>The Birth of Jesus</h2>
+            <h3>The Announcements</h3>
+            <p>Luke begins with two births foretold by the angel Gabriel: first to the aged priest Zechariah, that his barren wife Elizabeth would bear John, and then to Mary, a young woman of Nazareth engaged to Joseph. "The Holy Spirit will come upon you, and the power of the Most High will overshadow you; therefore the child to be born will be called holy—the Son of God" (Luke 1:35). Mary's humble yes and her song of praise, the Magnificat, are treated more fully on <a href="women-of-the-bible.html#mary-mother" style="color:var(--accent-link);">Women of the Bible</a>. When she visited Elizabeth, the unborn John leaped for joy, and Elizabeth blessed her: "blessed is she who believed that there would be a fulfillment of what was spoken to her from the Lord" (Luke 1:45). Matthew tells the story from Joseph's side: a righteous man who, told in a dream that the child was from the Holy Spirit, took Mary as his wife and named the boy Jesus, "for he will save his people from their sins."</p>
+            <h3>Bethlehem, Shepherds and Magi</h3>
+            <p>A Roman census brought Joseph and Mary to Bethlehem, the town of David, where Micah had said the ruler of Israel would be born. There was no place for them in the guest room, and the Son of God was laid in a manger. The first to hear were shepherds, ordinary workers in the fields at night: "Fear not, for behold, I bring you good news of great joy that will be for all the people. For unto you is born this day in the city of David a Savior, who is Christ the Lord" (Luke 2:10-11). Forty days later, at the temple, the aged Simeon and the prophetess Anna recognized the child as God's promised salvation.</p>
+            <p>Some time after the birth, wise men from the east followed a star to worship the one "born king of the Jews" (Matthew 2:2), bringing gold, frankincense and myrrh. They found the child in a house, not a stable, so their visit probably came months later, despite how nativity scenes picture it. Herod the Great, threatened by a rival king, ordered the boys of Bethlehem killed, and Joseph, warned in a dream, fled with Mary and Jesus to Egypt until Herod died, fulfilling the word, "Out of Egypt I called my son" (Matthew 2:15). The family then settled in Nazareth.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'_OLezoUvOEQ')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/_OLezoUvOEQ/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">The Birth of Jesus: Luke 1-2<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'NwWENXiUlZg')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/NwWENXiUlZg/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Luke 2 - Witness of The Shepherds<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Luke 1:35')">Luke 1:35</span> — The Holy Spirit will come upon you, and the child to be born will be called holy, the Son of God.</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 2:10-11')">Luke 2:10-11</span> — Unto you is born this day in the city of David a Savior, who is Christ the Lord.</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 2:2')">Matthew 2:2</span> — Where is he who has been born king of the Jews? We have come to worship him.</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 2:15')">Matthew 2:15</span> — Out of Egypt I called my son.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="childhood">
+            <span class="section-kicker">Luke 2:41-52</span>
+            <h2>The Boy in the Temple</h2>
+            <p>Only one story survives from Jesus' childhood. At twelve, on the family's yearly Passover journey to Jerusalem, He stayed behind in the temple, listening to the teachers and asking them questions, and everyone was amazed at His understanding. When His anxious parents found Him after three days, He answered, "Why were you looking for me? Did you not know that I must be in my Father's house?" (Luke 2:49). Already He was conscious of a unique relationship with God as His Father.</p>
+            <p>Then He went home and was submissive to Joseph and Mary. Luke sums up the next eighteen years in one sentence: "And Jesus increased in wisdom and in stature and in favor with God and man" (Luke 2:52). The Son of God spent most of His earthly life in an obscure town, working as a carpenter (Mark 6:3), growing as a real human being. Those hidden years are a quiet encouragement that faithfulness in ordinary work and family life is not wasted time in God's eyes.</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Luke 2:49')">Luke 2:49</span> — Did you not know that I must be in my Father's house?</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 2:52')">Luke 2:52</span> — Jesus increased in wisdom and in stature and in favor with God and man.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="john-the-baptist">
+            <span class="section-kicker">Matthew 3; Mark 1:1-11; Luke 3; John 1:19-34</span>
+            <h2>John the Baptist and the Baptism of Jesus</h2>
+            <h3>The Forerunner</h3>
+            <p>John the Baptist appeared in the wilderness of Judea, dressed like Elijah, preaching "a baptism of repentance for the forgiveness of sins." He was the voice Isaiah foretold, crying, "Prepare the way of the Lord," and the messenger Malachi promised. Crowds came from Jerusalem and all Judea to confess their sins and be baptized in the Jordan. John refused to flatter anyone, warning the religious leaders that descent from Abraham would not save them, and he pointed away from himself to one coming after him who would baptize with the Holy Spirit and fire. When he saw Jesus, he said, "Behold, the Lamb of God, who takes away the sin of the world!" (John 1:29). Later, as his own following shrank, he said simply, "He must increase, but I must decrease" (John 3:30).</p>
+            <h3>The Baptism</h3>
+            <p>Jesus came to be baptized by John, not because He had sins to confess, but "to fulfill all righteousness," identifying Himself with the sinners He came to save. As He came up from the water, the heavens opened, the Spirit descended on Him like a dove, "and behold, a voice from heaven said, 'This is my beloved Son, with whom I am well pleased'" (Matthew 3:17). Father, Son and Spirit are all present in one scene, and Jesus is publicly marked out as the anointed Messiah before His ministry begins. For the person and work of the Spirit see <a href="the-holy-spirit.html" style="color:var(--accent-link);">The Holy Spirit</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'N866RBgC62o')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/N866RBgC62o/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Matthew 3 | Jesus' Baptism | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'nJK2ojAbPEw')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/nJK2ojAbPEw/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">The Baptism of John: Matthew 3:13-17<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('John 1:29')">John 1:29</span> — Behold, the Lamb of God, who takes away the sin of the world!</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 3:17')">Matthew 3:17</span> — This is my beloved Son, with whom I am well pleased.</li>
+                <li><span class="verse-ref" onclick="showVerse('John 3:30')">John 3:30</span> — He must increase, but I must decrease.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="temptation">
+            <span class="section-kicker">Matthew 4:1-11; Luke 4:1-13</span>
+            <h2>The Temptation</h2>
+            <p>Immediately after His baptism the Spirit led Jesus into the wilderness, where He fasted forty days and was tempted by the devil: to turn stones into bread, to throw Himself from the temple and force God to rescue Him, and to receive the kingdoms of the world by worshiping Satan. Each time He answered from Deuteronomy: "Man shall not live by bread alone, but by every word that comes from the mouth of God" (Matthew 4:4). Where Adam fell in a garden and Israel failed forty years in the wilderness, Jesus stood firm as the faithful Son. Because He was tempted, He is able to help those who are tempted. See <a href="temptation.html" style="color:var(--accent-link);">Temptation</a> for how His victory helps us in ours.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'hl9gR-A_uUU')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/hl9gR-A_uUU/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Luke 4:1-15 - Witness of the Wilderness<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 4:4')">Matthew 4:4</span> — Man shall not live by bread alone, but by every word that comes from the mouth of God.</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 4:15')">Hebrews 4:15</span> — He was tempted in every respect as we are, yet without sin.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="rejected-at-nazareth">
+            <span class="section-kicker">Luke 4:16-30; Mark 6:1-6</span>
+            <h2>Rejected at Nazareth</h2>
+            <p>Back in His hometown synagogue, Jesus stood to read from Isaiah 61: "The Spirit of the Lord is upon me, because he has anointed me to proclaim good news to the poor" (Luke 4:18), and then announced, "Today this Scripture has been fulfilled in your hearing." The people first marveled, then bristled: wasn't this Joseph's son? Jesus replied, "Truly, I say to you, no prophet is acceptable in his hometown" (Luke 4:24), and reminded them that God had sent Elijah to a Gentile widow and Elisha to heal a Syrian general. Furious that grace might reach outsiders, they tried to throw Him off a cliff, but He passed through the crowd and went away.</p>
+            <p>Mark adds that because of their unbelief He did few mighty works there, and "he marveled because of their unbelief" (Mark 6:6). Familiarity can be its own kind of blindness. Those who had known Jesus longest could not see who He was.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'5BbbSRgFl3o')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/5BbbSRgFl3o/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Luke 4:14-42 - Witness Of Isaiah<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Luke 4:18')">Luke 4:18</span> — The Spirit of the Lord is upon me, because he has anointed me to proclaim good news to the poor.</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 4:24')">Luke 4:24</span> — No prophet is acceptable in his hometown.</li>
+                <li><span class="verse-ref" onclick="showVerse('Mark 6:6')">Mark 6:6</span> — He marveled because of their unbelief.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="the-twelve">
+            <span class="section-kicker">Mark 3:13-19; Matthew 10; Luke 9:1-6</span>
+            <h2>Calling and Sending the Twelve</h2>
+            <p>After a night in prayer, Jesus chose twelve men from among His followers, "so that they might be with him and he might send them out to preach" (Mark 3:14). The order matters: first with Him, then sent by Him. They were fishermen, a tax collector, a Zealot and others, ordinary and often slow to understand, the number twelve deliberately echoing the twelve tribes as Jesus gathered a renewed Israel around Himself.</p>
+            <p>Later He sent them out two by two with authority over unclean spirits and power to heal, traveling light and depending on the hospitality of others. Their message was His: "And proclaim as you go, saying, 'The kingdom of heaven is at hand'" (Matthew 10:7). He warned them plainly of rejection and persecution and promised the Father's care. For each of the Twelve, see <a href="the-12-apostles.html" style="color:var(--accent-link);">The 12 Apostles</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'ZATlBUJLaFw')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/ZATlBUJLaFw/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Where Did This Man Get These Things? — Mark 6:1-29 Explained<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Mark 3:14')">Mark 3:14</span> — He appointed twelve so that they might be with him and he might send them out to preach.</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 10:7')">Matthew 10:7</span> — Proclaim as you go, saying, 'The kingdom of heaven is at hand.'</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="galilean-ministry">
+            <span class="section-kicker">Matthew 4:23-25; Mark 1:14-15</span>
+            <h2>The Galilean Ministry</h2>
+            <p>Most of Jesus' public ministry took place around the Sea of Galilee, with Capernaum as His base. Mark summarizes His message in one line: "The time is fulfilled, and the kingdom of God is at hand; repent and believe in the gospel" (Mark 1:15). Matthew summarizes His activity: "he went throughout all Galilee, teaching in their synagogues and proclaiming the gospel of the kingdom and healing every disease and every affliction among the people" (Matthew 4:23).</p>
+            <p>Teaching, preaching and healing went together. His miracles were signs that God's reign had broken in (see <a href="miracles-of-jesus.html" style="color:var(--accent-link);">Miracles of Jesus</a>), His parables invited hearers into the kingdom and hid it from the proud (see <a href="parables-of-jesus.html" style="color:var(--accent-link);">Parables of Jesus</a>), and the Sermon on the Mount described life under God's rule (see <a href="sermon-on-the-mount.html" style="color:var(--accent-link);">The Sermon on the Mount</a>). Crowds followed, religious leaders grew hostile, and Jesus kept withdrawing to pray and to teach His disciples privately. For what the kingdom is, see <a href="kingdom-of-god.html" style="color:var(--accent-link);">The Kingdom of God</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'0k4GbvZUPuo')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/0k4GbvZUPuo/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">The Baptism of Jesus: Luke 3-9<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Mark 1:15')">Mark 1:15</span> — The time is fulfilled, and the kingdom of God is at hand; repent and believe in the gospel.</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 4:23')">Matthew 4:23</span> — He went throughout all Galilee, teaching, proclaiming the gospel of the kingdom and healing.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="sinful-woman">
+            <span class="section-kicker">Luke 7:36-50</span>
+            <h2>The Sinful Woman Who Anointed Him</h2>
+            <p>A Pharisee named Simon invited Jesus to dinner. A woman known in the town as a sinner came in uninvited, wept over Jesus' feet, wiped them with her hair, kissed them and anointed them with ointment. Simon thought to himself that if Jesus were a prophet He would know what kind of woman she was. Jesus, who knew exactly, told a short parable about two debtors, one forgiven much and one little, and asked which would love more.</p>
+            <p>Then He turned to the woman and spoke to Simon: "Therefore I tell you, her sins, which are many, are forgiven—for she loved much. But he who is forgiven little, loves little" (Luke 7:47). Her love was the evidence of forgiveness, not the price of it, and Jesus made that clear as He sent her away: "Your faith has saved you; go in peace" (Luke 7:50). This is a different event from the anointing at Bethany during Holy Week. The story asks every reader whether we see ourselves as Simon or as the woman. For more on shame and forgiveness, see <a href="shame-and-guilt.html" style="color:var(--accent-link);">Shame &amp; Guilt</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'6TaDP2CqiPU')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/6TaDP2CqiPU/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Luke 7:24-50 - Witness of a Forgiven Woman<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Luke 7:47')">Luke 7:47</span> — Her sins, which are many, are forgiven, for she loved much.</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 7:50')">Luke 7:50</span> — Your faith has saved you; go in peace.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="peters-confession">
+            <span class="section-kicker">Matthew 16:13-28; Mark 8:27-38</span>
+            <h2>Peter's Confession and Take Up Your Cross</h2>
+            <p>Near Caesarea Philippi, far to the north, Jesus asked His disciples what people were saying about Him, and then, "But who do you say that I am?" Simon Peter replied, "You are the Christ, the Son of the living God" (Matthew 16:15-16). Jesus blessed him, said this had been revealed by the Father, and promised to build His church, against which the gates of hell would not prevail.</p>
+            <p>This is the turning point of the Gospels. "From that time," Jesus began to show them that He must go to Jerusalem, suffer, be killed and be raised on the third day. Peter rebuked Him, and Jesus rebuked Peter in turn. Then He called everyone to the same road: "If anyone would come after me, let him deny himself and take up his cross and follow me" (Matthew 16:24). Following the Messiah means losing your life for His sake in order to find it.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'GLqUG549rHs')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/GLqUG549rHs/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Matthew 16:13-17:13 | Who is Jesus? | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 16:15-16')">Matthew 16:15-16</span> — "Who do you say that I am?" "You are the Christ, the Son of the living God."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 16:24')">Matthew 16:24</span> — If anyone would come after me, let him deny himself and take up his cross and follow me.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="transfiguration">
+            <span class="section-kicker">Matthew 17:1-13; Mark 9:2-13; Luke 9:28-36</span>
+            <h2>The Transfiguration</h2>
+            <p>About a week later Jesus took Peter, James and John up a high mountain, and there He was transfigured before them: His face shone like the sun and His clothes became white as light. Moses and Elijah, representing the Law and the Prophets, appeared and talked with Him; Luke says they spoke of His "departure," the exodus He was about to accomplish at Jerusalem. Peter, not knowing what to say, offered to build three tents.</p>
+            <p>Then "a bright cloud overshadowed them, and a voice from the cloud said, 'This is my beloved Son, with whom I am well pleased; listen to him'" (Matthew 17:5). When they looked up, they saw only Jesus. The glory hidden by His humanity was briefly unveiled, strengthening the disciples for the road to the cross, and Peter later wrote that he had been an eyewitness of His majesty (2 Peter 1:16-18). The mountain is traditionally identified as Tabor, though Mount Hermon, near Caesarea Philippi, is also suggested.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'TgX_foUZLvI')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/TgX_foUZLvI/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Matthew 17 Summary in 5 Minutes - Quick Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">2BeLikeChrist</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 17:5')">Matthew 17:5</span> — This is my beloved Son, with whom I am well pleased; listen to him.</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 9:51')">Luke 9:51</span> — When the days drew near for him to be taken up, he set his face to go to Jerusalem.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="woman-caught-in-adultery">
+            <span class="section-kicker">John 7:53-8:11</span>
+            <h2>The Woman Caught in Adultery</h2>
+            <p>Scribes and Pharisees brought a woman caught in adultery to Jesus in the temple courts and asked whether she should be stoned as the Law of Moses commanded, hoping to trap Him. Jesus bent down and wrote on the ground. When they kept pressing, "he stood up and said to them, 'Let him who is without sin among you be the first to throw a stone at her'" (John 8:7). One by one, beginning with the oldest, they went away. Jesus asked the woman whether no one had condemned her. "She said, 'No one, Lord.' And Jesus said, 'Neither do I condemn you; go, and from now on sin no more'" (John 8:11). Grace and holiness meet in one sentence: no condemnation, and a new life.</p>
+            <p>It is honest to note that this passage is not found in the earliest and most reliable manuscripts of John, which is why most modern Bibles bracket it with a note. In some manuscripts it appears in other places, including after Luke 21:38. Many scholars believe it records a genuine event from Jesus' life that circulated in the church and was later placed here, and its picture of Jesus fits everything else the Gospels show of Him. Christians differ on whether it belongs to the original text of Scripture. For more on how such questions are handled, see <a href="how-we-got-the-bible.html#new-testament-manuscripts" style="color:var(--accent-link);">How We Got the Bible</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'q9G4Blg70ao')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/q9G4Blg70ao/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">What "Cast the First Stone" Means in John 8:7 | GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('John 8:7')">John 8:7</span> — Let him who is without sin among you be the first to throw a stone at her.</li>
+                <li><span class="verse-ref" onclick="showVerse('John 8:11')">John 8:11</span> — Neither do I condemn you; go, and from now on sin no more.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="zacchaeus">
+            <span class="section-kicker">Luke 19:1-10</span>
+            <h2>Zacchaeus</h2>
+            <p>Passing through Jericho on the way to Jerusalem, Jesus met Zacchaeus, a chief tax collector who had grown rich collaborating with Rome and cheating his neighbors. Too short to see over the crowd, he climbed a sycamore tree. Jesus stopped beneath it, called him by name and invited Himself to his house, and the crowd grumbled that He had gone to be the guest of a sinner.</p>
+            <p>Grace changed Zacchaeus before any lecture did. "Behold, Lord, the half of my goods I give to the poor. And if I have defrauded anyone of anything, I restore it fourfold" (Luke 19:8). Jesus declared that salvation had come to his house and summed up His whole mission: "For the Son of Man came to seek and to save the lost" (Luke 19:10). For more on money and repentance, see <a href="money-and-generosity.html" style="color:var(--accent-link);">Money &amp; Generosity</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'wQ_ixc7zr_w')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/wQ_ixc7zr_w/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Luke 19:1-27 - Witness of Zacchaeus<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Luke 19:8')">Luke 19:8</span> — Half of my goods I give to the poor, and if I have defrauded anyone, I restore it fourfold.</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 19:10')">Luke 19:10</span> — The Son of Man came to seek and to save the lost.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="greatest-commandment">
+            <span class="section-kicker">Mark 12:28-34; Matthew 22:34-40</span>
+            <h2>The Greatest Commandment</h2>
+            <p>In the temple during His final days, a scribe who had heard Jesus answer well asked which commandment is the most important of all. Jesus answered with the Shema and Leviticus 19:18: "And you shall love the Lord your God with all your heart and with all your soul and with all your mind and with all your strength.' The second is this: 'You shall love your neighbor as yourself.' There is no other commandment greater than these" (Mark 12:30-31). Matthew adds that all the Law and the Prophets hang on these two.</p>
+            <p>When the scribe agreed that this was more than all burnt offerings and sacrifices, Jesus told him he was not far from the kingdom of God. Not far is still not in: the commandments show what love requires, and only Jesus has kept them perfectly. Through Him, the forgiven begin to love God and neighbor from the heart. See <a href="ten-commandments.html" style="color:var(--accent-link);">Ten Commandments</a> for how the two great commandments sum up the ten.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'n5jzuynk9KQ')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/n5jzuynk9KQ/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">What God Really Wants — Mark 12:18-44<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Mark 12:30-31')">Mark 12:30-31</span> — Love the Lord your God with all your heart, soul, mind and strength, and love your neighbor as yourself.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="high-priestly-prayer">
+            <span class="section-kicker">John 17</span>
+            <h2>The High Priestly Prayer</h2>
+            <p>On the night before the cross, after the Last Supper and His long farewell teaching, Jesus lifted His eyes to heaven and prayed. John 17 is the longest recorded prayer of Jesus, often called His High Priestly Prayer because in it He intercedes for His people as a priest. He prays first for Himself, that the Father would glorify the Son so that the Son may glorify Him, and defines the life He gives: "And this is eternal life, that they know you, the only true God, and Jesus Christ whom you have sent" (John 17:3).</p>
+            <p>He prays next for His disciples, that the Father would keep them from the evil one and sanctify them in the truth, since He is sending them into the world as the Father sent Him. Then He prays for every believer to come: "I do not ask for these only, but also for those who will believe in me through their word, that they may all be one" (John 17:20-21). Every Christian reading this chapter is reading a prayer Jesus prayed for them. For other great prayers, see <a href="prayers-in-the-bible.html" style="color:var(--accent-link);">Prayers in the Bible</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'SkQNL_K34_U')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/SkQNL_K34_U/hqdefault.jpg') center/cover;"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">John 17 | Jesus' Priestly Prayer | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('John 17:3')">John 17:3</span> — This is eternal life, that they know you, the only true God, and Jesus Christ whom you have sent.</li>
+                <li><span class="verse-ref" onclick="showVerse('John 17:20-21')">John 17:20-21</span> — I ask also for those who will believe in me through their word, that they may all be one.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="final-week">
+            <span class="section-kicker">Matthew 21-28; Mark 11-16; Luke 19-24; John 12-21</span>
+            <h2>The Final Week</h2>
+            <p>The Gospels slow down dramatically for Jesus' last week, giving roughly a third of their length to it: the triumphal entry, the cleansing of the temple, His last teaching, the Last Supper, Gethsemane, the trials, the crucifixion and the empty tomb. It is covered day by day on <a href="holy-week.html" style="color:var(--accent-link);">Holy Week &amp; the Resurrection</a>, with the evidence for the resurrection and the seven sayings from the cross.</p>
+        </div>
+
+        <div class="section-block" id="ascension">
+            <span class="section-kicker">Luke 24:50-53; Acts 1:6-11</span>
+            <h2>The Ascension</h2>
+            <p>For forty days after His resurrection Jesus appeared to His disciples and spoke about the kingdom of God. Then He led them out toward Bethany, lifted His hands and blessed them, "While he blessed them, he parted from them and was carried up into heaven" (Luke 24:51). His last words before He went up were a promise and a commission: "But you will receive power when the Holy Spirit has come upon you, and you will be my witnesses in Jerusalem and in all Judea and Samaria, and to the end of the earth" (Acts 1:8).</p>
+            <p>As they stood staring upward, two men in white asked, "Men of Galilee, why do you stand looking into heaven? This Jesus, who was taken up from you into heaven, will come in the same way as you saw him go into heaven" (Acts 1:11). The ascension is not Jesus leaving the story; it is His enthronement at the Father's right hand, where He reigns and intercedes for His people and from where He poured out the Spirit at Pentecost. The disciples went back to Jerusalem "with great joy." For His return, see <a href="heaven-and-the-last-things.html#christs-return" style="color:var(--accent-link);">Heaven, Hell &amp; the Last Things</a>, and for the mission He left, see <a href="sharing-your-faith.html" style="color:var(--accent-link);">Sharing Your Faith</a>.</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Luke 24:51')">Luke 24:51</span> — While he blessed them, he parted from them and was carried up into heaven.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 1:8')">Acts 1:8</span> — You will receive power when the Holy Spirit has come upon you, and you will be my witnesses.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 1:11')">Acts 1:11</span> — This Jesus will come in the same way as you saw him go into heaven.</li>
+            </ul>
+        </div>
+        <div class="section-block" id="related-studies">
+            <h2>Related Studies</h2>
+            <p style="margin:0;line-height:1.9;"><a href="holy-week.html" style="color:var(--accent-link);font-weight:600;">Holy Week &amp; the Resurrection</a> &middot; <a href="names-of-jesus.html" style="color:var(--accent-link);font-weight:600;">Names &amp; Titles of Jesus</a> &middot; <a href="miracles-of-jesus.html" style="color:var(--accent-link);font-weight:600;">Miracles of Jesus</a></p>
+        </div>
+        <footer class="site-links" style="text-align:center;padding:20px 16px;font-size:0.75rem;color:var(--text-faint);line-height:1.8;border-top:1px solid var(--rule-warm);margin-top:32px;">
+            <p><a href="about.html" style="color:var(--text-faint);">How this site is made</a> &middot; <a href="privacy.html" style="color:var(--text-faint);">Privacy</a> &middot; <a href="contact.html?page=life-of-jesus" style="color:var(--text-faint);">Contact</a></p>
+        </footer>
+        </main>
+    <script src="site/script.js?v=5e9d7d26"></script>
+    <script src="site/i18n.js?v=644dc605"></script>
+    <script src="site/search.js?v=f2726bdb"></script>
+    <script>
+        function loadYT(el,id){el.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen style="width:100%;height:100%;position:absolute;top:0;left:0;border-radius:10px;"></iframe>';el.style.position='relative';}
+    </script>
+    <div class="verse-popup-overlay" id="verseOverlay" onclick="closeVerse()"></div>
+    <div class="verse-popup" id="versePopup">
+        <button class="popup-close" onclick="closeVerse()">&times;</button>
+        <div class="popup-ref" id="popupRef"></div>
+        <div class="popup-text" id="popupText"></div>
+    </div>
+    <script>
+    function showVerse(passage) {
+        var overlay = document.getElementById('verseOverlay');
+        var popup = document.getElementById('versePopup');
+        var refEl = document.getElementById('popupRef');
+        var textEl = document.getElementById('popupText');
+        refEl.textContent = passage;
+        textEl.innerHTML = '<span class="popup-loading">Loading verse...</span>';
+        overlay.classList.add('show');
+        popup.classList.add('show');
+        fetch('https://esv-proxy.cloudflare-dust598.workers.dev/?q=' + encodeURIComponent(passage))
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+            if (data.passages && data.passages[0]) {
+                textEl.innerHTML = data.passages[0];
+            } else {
+                textEl.innerHTML = '<em>Could not load this passage.</em>';
+            }
+        })
+        .catch(function() {
+            textEl.innerHTML = '<em>Unable to fetch verse. Try again later.</em>';
+        });
+    }
+    function closeVerse() {
+        document.getElementById('verseOverlay').classList.remove('show');
+        document.getElementById('versePopup').classList.remove('show');
+    }
+    </script>
+</body>
+</html>
