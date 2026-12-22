@@ -1,5 +1,5 @@
 {
-  "upstream_commit": "2bcf179bd9be440f8d8437b59cc347d023394046 Audio tab: John MacArthur on SermonAudio for the New Testament",
+  "upstream_commit": "c8c2c71b0d72774b9760ddd0054de08263e5f137 More trusted video sources for topic and life pages, with a first backfill",
   "upstream_fingerprints": {},
   "style_css_v": "fe7cadbc",
   "script_js_v": "1fbbf481"
