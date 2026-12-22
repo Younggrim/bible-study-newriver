@@ -288,7 +288,7 @@
         + '.og-book{font-size:.8rem;font-weight:700;color:var(--text-faint);margin:10px 0 4px}'
         + '.og-refs{display:flex;flex-wrap:wrap;gap:6px}'
         + '.og-refs a{font-size:.82rem;padding:4px 8px;border-radius:6px;background:var(--bg-tint);color:var(--ink-deep);text-decoration:none}'
-        + '.og-refs a.here{background:var(--accent-link);color:#fff}'
+        + '.og-refs a.here{background:var(--accent-link);color:var(--on-accent)}'
         + '.og-more{margin-top:10px;font:inherit;font-size:.85rem;font-weight:600;padding:8px 12px;border-radius:8px;border:1px solid var(--border-light);background:var(--bg-tint);color:var(--ink-deep);cursor:pointer}'
         + '.og-credit{font-size:.72rem;line-height:1.5;color:var(--text-faint);margin:18px 0 0}'
         + '.og-credit a{color:inherit}'

@@ -102,7 +102,7 @@
         + '.acct-dialog input{width:100%;font-family:inherit;font-size:1rem;color:var(--ink-deep);background:var(--bg-card);border:1px solid var(--border-medium);border-radius:8px;padding:12px}'
         + '.acct-dialog input.acct-code{font-size:1.5rem;letter-spacing:0.3em;text-align:center;font-variant-numeric:tabular-nums}'
         + '.acct-dialog input:focus-visible,.acct-btn:focus-visible{outline:2px solid var(--accent-link);outline-offset:2px}'
-        + '.acct-btn{display:block;width:100%;margin-top:12px;font-family:inherit;font-weight:600;font-size:0.95rem;padding:12px;border-radius:8px;border:1px solid var(--accent-link);background:var(--accent-link);color:#fff;cursor:pointer}'
+        + '.acct-btn{display:block;width:100%;margin-top:12px;font-family:inherit;font-weight:600;font-size:0.95rem;padding:12px;border-radius:8px;border:1px solid var(--accent-link);background:var(--accent-link);color:var(--on-accent);cursor:pointer}'
         + '.acct-btn.quiet{background:transparent;border-color:transparent;color:var(--accent-link);margin-top:4px}'
         + '.acct-btn:disabled{opacity:0.5;cursor:default}'
         + '.acct-error{color:#b5473f;font-size:0.85rem;margin:10px 0 0;min-height:1.2em}'

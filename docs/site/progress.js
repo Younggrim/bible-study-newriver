@@ -188,7 +188,7 @@
 
     var STYLE = ''
         + '.bs-studied{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:14px 0 6px;padding:12px 14px;border:1px solid var(--border-light);border-radius:12px;background:var(--bg-tint-2);font-family:"Inter",-apple-system,sans-serif;color:var(--ink-deep)}'
-        + '.bs-studied-btn{font-family:inherit;font-weight:600;font-size:.92rem;padding:10px 16px;border-radius:8px;border:1px solid var(--accent-link);background:var(--accent-link);color:#fff;cursor:pointer}'
+        + '.bs-studied-btn{font-family:inherit;font-weight:600;font-size:.92rem;padding:10px 16px;border-radius:8px;border:1px solid var(--accent-link);background:var(--accent-link);color:var(--on-accent);cursor:pointer}'
         + '.bs-studied-btn.done{background:transparent;color:var(--accent-link)}'
         + '.bs-studied-btn:focus-visible{outline:2px solid var(--accent-link);outline-offset:2px}'
         + '.bs-studied-info{font-size:.85rem;color:var(--text-secondary)}'

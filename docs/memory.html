@@ -22,7 +22,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="site/style.css?v=1dd17ed9">
+    <link rel="stylesheet" href="site/style.css?v=fb24a2e6">
     <style>
         /* Theme colors come from the tokens in site/style.css so the New River
            mirror picks up its own palette. The four grade colors and the white
@@ -34,8 +34,8 @@
         .mem-hero p { font-family: 'Merriweather', serif; font-style: italic; font-size: 0.85rem; color: var(--text-on-dark); margin: 0; opacity: 0.9; }
         .mem-tabs { display: flex; gap: 4px; background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 999px; padding: 4px; margin-bottom: 24px; }
         .mem-tab { flex: 1; border: 0; background: transparent; padding: 8px 10px; border-radius: 999px; font-family: 'Inter', sans-serif; font-size: 0.85rem; font-weight: 600; color: var(--text-faint); cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px; }
-        .mem-tab[aria-current="page"] { background: var(--accent-link); color: #fff; }
-        .mem-badge { min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px; background: var(--accent-link); color: #fff; font-size: 0.68rem; font-weight: 700; display: inline-grid; place-items: center; }
+        .mem-tab[aria-current="page"] { background: var(--accent-link); color: var(--on-accent); }
+        .mem-badge { min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px; background: var(--accent-link); color: var(--on-accent); font-size: 0.68rem; font-weight: 700; display: inline-grid; place-items: center; }
         .mem-tab[aria-current="page"] .mem-badge { background: var(--bg-card); color: var(--accent-link); }
         #memMain { display: flex; flex-direction: column; gap: 26px; }
         .mem-eyebrow { font-size: 0.72rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--text-faint); margin: 0 0 10px; }
@@ -47,7 +47,7 @@
         .mem-between { justify-content: space-between; }
         .mem-count { font-family: 'Poppins', 'Inter', sans-serif; font-size: 2.6rem; font-weight: 700; line-height: 1; color: var(--ink-deep); }
         .mem-btn { font-family: 'Inter', sans-serif; border: 1px solid var(--border-medium); background: var(--bg-card); color: var(--ink-deep); padding: 10px 16px; border-radius: 8px; font-weight: 600; font-size: 0.88rem; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 8px; }
-        .mem-btn.primary { background: var(--accent-link); border-color: var(--accent-link); color: #fff; }
+        .mem-btn.primary { background: var(--accent-link); border-color: var(--accent-link); color: var(--on-accent); }
         .mem-btn.quiet { background: transparent; border-color: transparent; color: var(--accent-link); padding-left: 6px; padding-right: 6px; }
         .mem-btn.danger { color: #b5473f; border-color: #b5473f; }
         .mem-btn:disabled { opacity: 0.45; cursor: default; }
@@ -59,7 +59,7 @@
         .mem-ref { font-family: 'Merriweather', serif; font-weight: 700; font-size: 0.98rem; color: var(--ink-deep); }
         .mem-snip { grid-column: 1 / -1; color: var(--text-secondary); font-family: 'Merriweather', serif; font-size: 0.85rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
         .mem-chip { font-size: 0.7rem; font-weight: 700; padding: 3px 9px; border-radius: 999px; white-space: nowrap; align-self: center; }
-        .mem-chip.due { background: var(--accent-link); color: #fff; }
+        .mem-chip.due { background: var(--accent-link); color: var(--on-accent); }
         .mem-chip.later { background: var(--bg-tint); color: var(--ink-deep); }
         .mem-chip.known { background: #ddefe6; color: #2f7456; }
         .mem-steps { display: flex; gap: 3px; align-self: center; }
@@ -166,8 +166,8 @@
             <p><a href="about.html" style="color:var(--text-faint);">How this site is made</a> &middot; <a href="privacy.html" style="color:var(--text-faint);">Privacy</a> &middot; <a href="contact.html?page=memory" style="color:var(--text-faint);">Contact</a></p>
         </footer>
     </main>
-    <script src="site/script.js?v=5e9d7d26"></script>
-    <script src="site/account.js?v=fececf84"></script>
+    <script src="site/script.js?v=d1887deb"></script>
+    <script src="site/account.js?v=31d6fbcc"></script>
     <script src="site/i18n.js?v=644dc605"></script>
     <script src="site/search.js?v=f2726bdb"></script>
     <script>
