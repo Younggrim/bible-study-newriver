@@ -66,6 +66,11 @@ River showed cream backgrounds, brown text and a brown prayer band on those
 pages. `tokenize_neutral_colors.py` moved them onto these tokens; each page's
 topic accent (teal, green, purple, brown card colors, gold labels) stays literal.
 
+Text on an `--accent-link` or `--accent-brown` fill (primary buttons, the active
+chapter button, badges) uses `color:var(--on-accent)`, not `#fff`. It is white by
+day and near-black at night, because the night accent is light enough that white
+text on it was unreadable.
+
 Write `style="color:var(--accent-link)"`, never `style="color:#8b3a2a"`. This is
 what makes the mirror safe. If you reintroduce a hex literal, the sync will warn
 and New River will render bible-study's color.
@@ -189,7 +194,15 @@ were opened before keep working. ESV text is cached passage by passage as before
 
 **Checks.** `python3 check_site.py docs` (and the New River `docs`) lists icons
 used but not drawn, missing preview images, banners without an emblem, missing
-linked files and service-worker entries that do not exist. Run it before pushing.
+linked files and service-worker entries that do not exist, video cards that load
+their thumbnail up front, and stale devotional parts. Run it before pushing.
+
+**Speed.** Video cards carry the video id in `data-thumb` and `site/script.js`
+sets the thumbnail as the card nears the screen, so a page with 30 videos no
+longer downloads 30 images on open (`add_video.py` writes cards this way). The
+home page reads today's devotional from `docs/devotionals/preview-<n>.json`
+(about 10 KB) instead of all of `devotionals.json`; run
+`python3 build_devotional_parts.py` after any change to `devotionals.json`.
 Colour contrast on the main pages was checked with axe-core (WCAG AA); keep text
 colours on the tokens in `site/style.css` rather than new literals so they stay
 that way.

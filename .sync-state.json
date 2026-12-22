@@ -1,6 +1,6 @@
 {
-  "upstream_commit": "31dabe107e9cad1459eab14fa20c9d8b235cd119 Gap pages and accessibility: Life of Jesus, The Patriarchs, 29 new miracle and parable sections, dark-mode contrast",
+  "upstream_commit": "a33916560c994e41ca9541d65fa15b301e44e3c3 Faster pages and readable night-mode buttons",
   "upstream_fingerprints": {},
-  "style_css_v": "1dd17ed9",
-  "script_js_v": "5e9d7d26"
+  "style_css_v": "fb24a2e6",
+  "script_js_v": "d1887deb"
 }

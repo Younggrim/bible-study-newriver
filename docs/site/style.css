@@ -46,6 +46,7 @@
     --bg-hover: #f0e4d4;      /* chapter-button and list hover */
     --bg-active: #efe8dc;     /* pressed/active fills */
     --panel-dark: #3d2b1f;    /* dark header panels (Notes, Memory…), stays dark at night */
+    --on-accent: #ffffff;     /* text on an --accent-link or --accent-brown fill */
 }
 
 body {
@@ -220,9 +221,9 @@ body {
 
 .chapter-btn:hover { background: var(--bg-hover); color: var(--text-primary); border-color: #c9a96e; }
 .chapter-btn.active {
-    background: #8b3a2a;
-    color: var(--bg-page);
-    border-color: #8b3a2a;
+    background: var(--accent-link);
+    color: var(--on-accent);
+    border-color: var(--accent-link);
     font-weight: 700;
 }
 
@@ -314,7 +315,7 @@ body {
     padding: 32px 36px;
     box-shadow: var(--shadow-sm);
     margin-bottom: 32px;
-    color: #8b3a2a;
+    color: var(--accent-link);
 }
 
 .verse {
@@ -360,9 +361,9 @@ body {
 
 .study-tab:hover { color: var(--ink-deep); background: var(--bg-secondary); border-color: var(--border-medium); }
 .study-tab.active {
-    color: #fff;
-    background: #8b3a2a;
-    border-color: #8b3a2a;
+    color: var(--on-accent);
+    background: var(--accent-link);
+    border-color: var(--accent-link);
 }
 
 .tab-content {
@@ -503,7 +504,7 @@ body {
     justify-content: center;
     transition: background 0.2s, color 0.2s;
 }
-.trans-info-btn:hover { background: var(--accent-brown); color: #fff; border-color: var(--accent-brown); }
+.trans-info-btn:hover { background: var(--accent-brown); color: var(--on-accent); border-color: var(--accent-brown); }
 
 .trans-popup {
     display: none;
@@ -541,7 +542,7 @@ body {
 
 .auth-label {
     font-weight: 700;
-    color: #8b3a2a;
+    color: var(--accent-link);
     font-size: 0.95rem;
 }
 
@@ -633,7 +634,7 @@ body.pwa-standalone .pwa-bottom-nav {
 
 .pwa-nav-item.active i,
 .pwa-nav-item.active span {
-    color: #8b3a2a;
+    color: var(--accent-link);
 }
 
 .pwa-nav-item:hover i,
@@ -924,7 +925,7 @@ body.pwa-standalone .pwa-bible-nav { display: block; }
         --bg-page: #16120e; --bg-tint: #2a221b; --bg-tint-2: #2e261d; --rule-soft: #30271f;
         --text-body: #e4dbce; --text-list: #d8cebf; --text-on-dark: #f5ebe0;
         --prayer-gradient: linear-gradient(180deg, #1a1410 0%, #2a1f14 35%, #201913 70%, #16120e 100%);
-        --bg-hover: #2d241c; --bg-active: #2a221b; --panel-dark: #2b2119;
+        --bg-hover: #2d241c; --bg-active: #2a221b; --panel-dark: #2b2119; --on-accent: #16120e;
         --photo-filter: brightness(0.5) sepia(0.4) saturate(1.2);
     }
 }
@@ -939,7 +940,7 @@ body.pwa-standalone .pwa-bible-nav { display: block; }
         --bg-page: #16120e; --bg-tint: #2a221b; --bg-tint-2: #2e261d; --rule-soft: #30271f;
         --text-body: #e4dbce; --text-list: #d8cebf; --text-on-dark: #f5ebe0;
         --prayer-gradient: linear-gradient(180deg, #1a1410 0%, #2a1f14 35%, #201913 70%, #16120e 100%);
-        --bg-hover: #2d241c; --bg-active: #2a221b; --panel-dark: #2b2119;
+        --bg-hover: #2d241c; --bg-active: #2a221b; --panel-dark: #2b2119; --on-accent: #16120e;
         --photo-filter: brightness(0.5) sepia(0.4) saturate(1.2);
     }
 

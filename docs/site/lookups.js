@@ -91,7 +91,7 @@
         + '.lk-fam i{font-style:normal;color:var(--text-faint);margin-right:4px}'
         + '.lk-links{display:flex;flex-wrap:wrap;gap:6px}'
         + '.lk-links a{font-size:.82rem;padding:4px 9px;border-radius:6px;background:var(--bg-tint);color:var(--ink-deep);text-decoration:none}'
-        + '.lk-links a.here{background:var(--accent-link);color:#fff}'
+        + '.lk-links a.here{background:var(--accent-link);color:var(--on-accent)}'
         + '.lk-links a.lk-study{background:transparent;border:1px solid var(--accent-link);color:var(--accent-link);font-weight:600}'
         + '.lk-quote{border-left:3px solid var(--accent-link);padding:2px 0 2px 12px;margin:6px 0 4px;font-family:Georgia,"Times New Roman",serif;font-size:1rem;line-height:1.6;color:var(--text-body)}'
         + '.lk-quote-ref{font-size:.85rem;font-weight:700;margin:12px 0 0;color:var(--ink-deep)}'

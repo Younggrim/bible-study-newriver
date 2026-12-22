@@ -121,7 +121,7 @@
         + '.bs-resume{display:flex;align-items:center;justify-content:space-between;gap:12px;text-decoration:none;color:inherit}'
         + '.bs-resume strong{display:block;font-family:"Poppins","Inter",sans-serif;font-size:1.2rem}'
         + '.bs-resume small{color:var(--text-faint);font-size:.8rem}'
-        + '.bs-go{flex-shrink:0;background:var(--accent-link);color:#fff;border-radius:8px;padding:10px 14px;font-weight:600;font-size:.9rem}'
+        + '.bs-go{flex-shrink:0;background:var(--accent-link);color:var(--on-accent);border-radius:8px;padding:10px 14px;font-weight:600;font-size:.9rem}'
         + '.bs-tabs{display:flex;gap:16px;margin:16px 0 8px;border-top:1px solid var(--rule-soft);padding-top:12px}'
         + '.bs-tab{background:none;border:0;padding:4px 0;font:inherit;font-size:.85rem;font-weight:600;color:var(--text-faint);cursor:pointer;border-bottom:2px solid transparent}'
         + '.bs-tab[aria-selected="true"]{color:var(--ink-deep);border-bottom-color:var(--accent-link)}'

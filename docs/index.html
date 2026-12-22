@@ -45,7 +45,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="site/style.css?v=1dd17ed9">
+    <link rel="stylesheet" href="site/style.css?v=fb24a2e6">
     <style>
         body { background: var(--bg-page) !important; }
         .home-content { margin-top: 0; padding: 0; max-width: 100%; margin-left: auto; margin-right: auto; padding-bottom: 60px; background: var(--bg-page); }
@@ -530,16 +530,16 @@
     </main>
     <!-- Install prompt banner + service worker registration now live in
          site/script.js so every page gets them, not just the homepage. -->
-    <script src="site/script.js?v=5e9d7d26"></script>
-    <script src="site/account.js?v=fececf84"></script>
-    <script src="site/study.js?v=e5c70ba4"></script>
-    <script src="site/progress.js?v=9662c13f"></script>
+    <script src="site/script.js?v=d1887deb"></script>
+    <script src="site/account.js?v=31d6fbcc"></script>
+    <script src="site/study.js?v=b09cbf54"></script>
+    <script src="site/progress.js?v=d1a1320c"></script>
     <script src="site/plans-data.js?v=f483c591"></script>
-    <script src="site/plans.js?v=a42f71dd"></script>
+    <script src="site/plans.js?v=0cd55ea4"></script>
     <script src="site/translations.js?v=a40f7c28"></script>
-    <script src="site/original.js?v=068c40cc"></script>
+    <script src="site/original.js?v=ee89a1d7"></script>
     <script src="site/friends-strip.js?v=8ac67d79"></script>
-    <script src="site/chapter-notes.js?v=2c2d45fe"></script>
+    <script src="site/chapter-notes.js?v=6c505ef6"></script>
     <script src="site/i18n.js?v=644dc605"></script>
     <script src="site/search.js?v=f2726bdb"></script>
     <script>
@@ -560,12 +560,22 @@
 
         dateEl.textContent = new Date().toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
 
-        fetch('devotionals.json')
-            .then(function(r) { return r.json(); })
-            .then(function(devotionals) {
-                var idx = getDayIndex();
-                if (idx >= devotionals.length) idx = devotionals.length - 1;
-                var d = devotionals[idx];
+        // Today's verse and reflection come from a small part file
+        // (build_devotional_parts.py) instead of the whole devotionals.json.
+        var idx = getDayIndex();
+        function showFull() {
+            return fetch('devotionals.json')
+                .then(function(r) { return r.json(); })
+                .then(function(devotionals) {
+                    var i = Math.min(idx, devotionals.length - 1);
+                    return devotionals[i];
+                });
+        }
+        fetch('devotionals/preview-' + Math.floor(idx / 30) + '.json')
+            .then(function(r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+            .then(function(part) { return part.items[idx - part.start] || showFull(); })
+            .catch(showFull)
+            .then(function(d) {
                 if (!d) return;
                 refEl.textContent = d.verse;
                 snippetEl.textContent = d.reflection;

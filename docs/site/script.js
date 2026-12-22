@@ -320,6 +320,46 @@ function loadYT(el, id) {
     el.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1" title="' + label.replace(/"/g, '&quot;') + '" style="width:100%;height:100%;position:absolute;top:0;left:0;border:none;" allow="autoplay;encrypted-media" allowfullscreen></iframe>';
 }
 
+/* Video thumbnails load as they come near the screen. A card carries its
+   video id in data-thumb rather than a background url(), so a topical page
+   with 30 videos no longer fetches 30 images before the reader scrolls.
+   Cards added later (chapter changes, the sermon overlay, a regrouped
+   Videos tab) are picked up by the MutationObserver. */
+(function () {
+    function show(el) {
+        var id = el.getAttribute('data-thumb');
+        if (!id) return;
+        el.style.backgroundImage = "url('https://i.ytimg.com/vi/" + id + "/hqdefault.jpg')";
+        el.removeAttribute('data-thumb');
+    }
+    var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) { io.unobserve(e.target); show(e.target); } });
+    }, { rootMargin: '400px 0px' }) : null;
+    function scan(root) {
+        var list = (root || document).querySelectorAll ? (root || document).querySelectorAll('[data-thumb]') : [];
+        for (var i = 0; i < list.length; i++) {
+            if (!io) show(list[i]);
+            else if (!list[i].__thumbWatched) { list[i].__thumbWatched = true; io.observe(list[i]); }
+        }
+    }
+    window.bsScanThumbs = scan;
+    function start() {
+        scan(document);
+        if ('MutationObserver' in window) {
+            new MutationObserver(function (muts) {
+                for (var i = 0; i < muts.length; i++) {
+                    for (var j = 0; j < muts[i].addedNodes.length; j++) {
+                        var n = muts[i].addedNodes[j];
+                        if (n.nodeType !== 1) continue;
+                        if (n.hasAttribute('data-thumb')) scan(n.parentNode); else scan(n);
+                    }
+                }
+            }).observe(document.body, { childList: true, subtree: true });
+        }
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
+
 /* Collapsible Video Sections */
 function extractVerseNum(title) {
     // Extract starting verse number from video title
@@ -707,7 +747,8 @@ onChapterChange(sortVideos);
             entries.forEach(function(v) {
                 var card = document.createElement('div');
                 card.className = 'yt-facade';
-                card.style.cssText = "position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 url('https://i.ytimg.com/vi/" + v.id + "/hqdefault.jpg') center/cover;";
+                card.style.cssText = "position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;";
+                card.setAttribute('data-thumb', v.id);
                 card.setAttribute('onclick', "loadYT(this,'" + v.id + "')");
                 card.innerHTML = '<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">'
                     + escapeHtml(v.title) + '<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">' + escapeHtml(v.source || 'New River Church') + '</span></p>';
@@ -832,7 +873,7 @@ onChapterChange(sortVideos);
         if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
     } catch (e) {}
     var s = document.createElement('script');
-    s.src = 'site/extras.js?v=7';
+    s.src = 'site/extras.js?v=8';
     s.defer = true;
     document.body.appendChild(s);
 })();
