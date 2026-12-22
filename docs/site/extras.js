@@ -469,7 +469,7 @@
             if (!b || (b.only && b.only.indexOf(ch) < 0) || (b.x && b.x.indexOf(ch) >= 0)) return;
             out.push({ t: t, url: b.u });
         });
-        return out.slice(0, 4);
+        return out.slice(0, 5);
     }
     function syncListenButton(btn, st) {
         st = st || (window.BibleAudio ? window.BibleAudio.state() : 'idle');
@@ -512,13 +512,13 @@
             var teach = el('div', { class: 'ba-sec' }, [el('h4', { text: 'Teaching on this chapter' })]);
             var rows = el('div', { class: 'ba-rows' });
             teachersFor(data, slug, ch).forEach(function (x) {
-                rows.append(linkRow(x.url, ICON_PHONES, x.t.name, x.t.series, x.t.name + ', ' + x.t.series + ', on Blue Letter Bible (opens in a new tab)'));
+                rows.append(linkRow(x.url, ICON_PHONES, x.t.name, x.t.series, x.t.name + ', ' + x.t.series + ', on ' + (x.t.site || 'Blue Letter Bible') + ' (opens in a new tab)'));
             });
             teach.append(rows);
             var blbAll = 'https://www.blueletterbible.org/kjv/' + info.b + '/' + ch + '/1/t_comms_' + ((info.i + ch) * 1000 + 1);
             var more = el('a', { class: 'ba-more', href: blbAll, target: '_blank', rel: 'noopener' });
             more.innerHTML = 'More teachers on Blue Letter Bible ' + ICON_OUT;
-            teach.append(more, el('p', { class: 'ba-cap', text: 'Opens on Blue Letter Bible' }));
+            teach.append(more, el('p', { class: 'ba-cap', text: 'Opens on Blue Letter Bible or SermonAudio' }));
             pane.append(teach);
 
             // 3. SermonAudio's sermons on this chapter.
