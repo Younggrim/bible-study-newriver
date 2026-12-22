@@ -25,9 +25,11 @@ ALIASES = {
     "David Guzik": ["David Guzik Devotionals", "David Guzik / Enduring Word"],
     "Give Me An Answer with Stuart & Cliffe Knechtle":
         ["Give Me An Answer with Stuart &amp; Cliffe Knechtle"],
+    # Truth For Life's official channel is named after Alistair Begg.
+    "Alistair Begg": ["Truth For Life"],
 }
 
-# bible-study: 13 sources
+# bible-study: 20 sources (7 added Dec 2026 at Jeremy's request)
 BIBLE_STUDY_ALLOW = {
     "David Guzik",
     "Spoken Gospel",
@@ -42,9 +44,16 @@ BIBLE_STUDY_ALLOW = {
     "The Chosen",
     "Give Me An Answer with Stuart & Cliffe Knechtle",
     "Wes Huff",
+    "Calvary Church with Skip Heitzig",
+    "Ligonier Ministries",
+    "Desiring God",
+    "The Bible Recap",
+    "Sean McDowell",
+    "Testify",
+    "Alistair Begg",
 }
 
-# New River: 6 of the above, plus its own church videos which live in
+# New River: 13 of the above (the 7 Dec 2026 additions were approved for both sites), plus its own church videos which live in
 # docs/newriver-videos.json and are rendered at runtime, not filtered here.
 NEW_RIVER_ALLOW = {
     "David Guzik",
@@ -53,6 +62,13 @@ NEW_RIVER_ALLOW = {
     "Got Questions Ministries",
     "BibleProject",
     "The Chosen",
+    "Calvary Church with Skip Heitzig",
+    "Ligonier Ministries",
+    "Desiring God",
+    "The Bible Recap",
+    "Sean McDowell",
+    "Testify",
+    "Alistair Begg",
 }
 
 # Individual videos to keep off both sites even though their channel is allowed.
