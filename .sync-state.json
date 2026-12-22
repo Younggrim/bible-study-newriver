@@ -1,5 +1,5 @@
 {
-  "upstream_commit": "e732a7fb0a85700ffad8e00ca2c825626b4a6877 Tidy empty Videos headings left behind when a section's players are filtered",
+  "upstream_commit": "7e475562ec84fe94aec8799dfd4b094821853b37 New trusted sources: 7 video channels, 5 article sites, with a first backfill",
   "upstream_fingerprints": {},
   "style_css_v": "fe7cadbc",
   "script_js_v": "674ddbcc"

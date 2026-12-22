@@ -457,9 +457,10 @@ whose title changed on YouTube but still plays is noted only, never acted on.
 ### The weekly article check
 
 It exists **only in bible-study**; there is no New River-specific article
-source. `check_new_articles.py` polls **55 feeds** — one sitemap
-each for bibleproject.com, gotquestions.org and gotquestions.blog, plus Crossway's
-main feed and 51 topic feeds. It commits only `.automation/articles/` and
+source. `check_new_articles.py` polls **60 feeds** — one sitemap
+each for bibleproject.com, gotquestions.org, gotquestions.blog and Ligonier, plus
+Crossway's main feed and 51 topic feeds, and the RSS feeds of CCEF, Desiring God,
+The Gospel Coalition and 9Marks. It commits only `.automation/articles/` and
 never edits `docs/` itself.
 
 Three behaviours worth knowing:
@@ -492,6 +493,34 @@ that catalogue. To re-seed after adding a source:
 python3 check_new_articles.py --seed
 ```
 
+### Sources added in December 2026
+
+Added at Jeremy's request, on both sites:
+
+- **Videos** (both allow lists in `video_sources.py`, tracked in
+  `.automation/channel_watch_state.json`): Calvary Church with Skip Heitzig,
+  Ligonier Ministries, Desiring God, The Bible Recap, Sean McDowell, Testify,
+  and Alistair Begg (Truth For Life's channel; "Truth For Life" is an alias).
+  The first weekly run reports each new channel's latest uploads; videos
+  already placed during the December backfill are pre-marked as seen. The Bible
+  Recap's titles name their chapters ("Day 91 (Judges 6-7)") and the channel
+  re-uploads the year, so it is the easiest one to place on chapter pages.
+  Skip anything from Skip Heitzig over 90 minutes (full services).
+- **Articles** (`SOURCES` and `FEEDS` in `article_sources.py`): CCEF,
+  Ligonier, Desiring God (articles only, not Ask Pastor John), The Gospel
+  Coalition (articles only, skip reviews and op-eds) and 9Marks (church
+  topics). CCEF's Journal of Biblical Counseling pages are paywalled teasers,
+  so they are out of scope.
+- `check_new_articles.py` now seeds a source on its first run (records its
+  catalogue as seen, reports nothing), strips tracking parameters, and takes
+  Desiring God's real link from the item's guid or description, because its
+  `<link>` is a tracking redirect.
+- **Audio:** none yet. Skip Heitzig and Warren Wiersbe have no linkable
+  per-book pages; John MacArthur's SermonAudio pages
+  (`sermonaudio.com/solo/johnmacarthur/sermons/scripture/<book code>/`) look
+  usable for the New Testament but block automated checks, so they wait on a
+  person confirming a few links.
+
 ### Deciding and applying new articles and videos
 
 The judgment call -- and the actual write to `article_sources.py` /
@@ -523,8 +552,11 @@ script is at fault.
   level blocks all four article hosts, so `check_new_articles.py` reports
   "all N feed(s) failed, state left untouched" for every source. The
   environment's network access has to allow `www.crossway.org`,
-  `www.gotquestions.org`, `www.gotquestions.blog` and `www.bibleproject.com`.
-  The easy way is "Full" access; the narrower way is "Custom" with those four
+  `www.gotquestions.org`, `www.gotquestions.blog` and `www.bibleproject.com`,
+  plus, since Dec 2026, `www.ccef.org`, `control.ccef.org`,
+  `learn.ligonier.org`, `rss.desiringgod.org`, `www.desiringgod.org`,
+  `www.thegospelcoalition.org` and `www.9marks.org`.
+  The easy way is "Full" access; the narrower way is "Custom" with those
   hosts added. YouTube is reachable either way.
 - **YouTube's channel feeds are flaky from cloud IPs.** The same
   `feeds/videos.xml` URL alternates between 200, 404 and 500 from one request
