@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="site/apple-touch-icon.png"><meta name="theme-color" content="#3a5f9e">
+    <title>The Book of Acts — Bible Study</title>
+    <!-- seo -->
+    <meta name="description" content="The Book of Acts section by section: the ascension, Pentecost, the lame man healed, Ananias and Sapphira, Stephen, Philip, Saul&#x27;s conversion, Peter and Cornelius, Paul&#x27;s journeys, his trials, the shipwreck and Rome.">
+    <link rel="canonical" href="https://bible.nrc.macdwellings.com/the-book-of-acts.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bible Study">
+    <meta property="og:title" content="The Book of Acts — Bible Study">
+    <meta property="og:description" content="The Book of Acts section by section: the ascension, Pentecost, the lame man healed, Ananias and Sapphira, Stephen, Philip, Saul&#x27;s conversion, Peter and Cornelius, Paul&#x27;s journeys, his trials, the shipwreck and Rome.">
+    <meta property="og:url" content="https://bible.nrc.macdwellings.com/the-book-of-acts.html">
+    <meta property="og:image" content="https://bible.nrc.macdwellings.com/site/share/default.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- /seo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site/style.css?v=fb24a2e6">
+    <style>
+        .topic-hero { position: relative; overflow: hidden; border: none; border-radius: var(--radius-lg); padding: 48px 36px; text-align: center; margin-bottom: 24px; box-shadow: var(--shadow-sm); }
+        .topic-hero h1 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 2.2rem; color: #fff; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); margin-bottom: 8px; }
+        .topic-hero .subtitle { font-family: 'Inter', sans-serif; font-size: 0.9rem; font-weight: 600; color: var(--banner-gold); letter-spacing: 1.4px; text-transform: uppercase; }
+
+        .back-link { display: inline-block; margin-bottom: 20px; font-size: 0.88rem; color: #3a5f9e; text-decoration: none; font-weight: 600; transition: color 0.2s; }
+        .back-link:hover { color: #2c4a7d; }
+        .back-link i { margin-right: 6px; }
+
+        .jump-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 6px; margin-bottom: 24px; }
+        .jump-card { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 8px; padding: 8px 10px; text-align: center; font-size: 0.76rem; font-weight: 600; color: #3a5f9e; text-decoration: none; transition: background 0.15s, transform 0.15s; }
+        .jump-card:hover { background: var(--bg-tint); transform: translateY(-1px); }
+
+        .section-block { background: var(--bg-card, #fff); border: 1px solid var(--border-light, var(--border-light)); border-radius: 12px; padding: 28px 32px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); margin-bottom: 24px; scroll-margin-top: 76px; }
+        .section-block h2 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 1.35rem; color: #3a5f9e; margin-bottom: 4px; }
+        .section-block .section-kicker { display: block; font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: var(--text-faint); margin-bottom: 6px; }
+        .section-block h3 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.95rem; color: #3a5f9e; margin: 20px 0 12px; }
+        .section-block h4 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.88rem; color: #3a5f9e; margin: 18px 0 10px; }
+        .section-block p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 14px; }
+        .section-block p:last-child { margin-bottom: 0; }
+
+        .verse-list { list-style: none; padding: 0; margin: 0; }
+        .verse-list li { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border-light); }
+        .verse-list li:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+        .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-bottom: 20px; }
+        .video-grid:last-child { margin-bottom: 0; }
+
+        .verse-ref { color: #3a5f9e; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; font-weight: 600; }
+        .verse-ref:hover { color: #2c4a7d; }
+        .verse-popup-overlay { display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.4); z-index:9998; }
+        .verse-popup-overlay.show { display:block; }
+        .verse-popup { display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:var(--bg-card); border-radius:12px; padding:24px 28px; max-width:500px; width:90%; max-height:70vh; overflow-y:auto; box-shadow:0 16px 48px rgba(0,0,0,0.2); z-index:9999; }
+        .verse-popup.show { display:block; }
+        .verse-popup .popup-ref { font-family:'Poppins','Inter',sans-serif; font-size:1rem; color:#3a5f9e; margin-bottom:12px; font-weight:700; }
+        .verse-popup .popup-text { font-family:'Merriweather',serif; font-size:0.92rem; line-height:1.9; color:var(--ink-deep); }
+        .verse-popup .popup-close { position:absolute; top:12px; right:16px; background:none; border:none; font-size:1.3rem; cursor:pointer; color:var(--text-faint); }
+        .verse-popup .popup-loading { font-size:0.85rem; color:var(--text-faint); font-style:italic; }
+
+        @media (max-width: 768px) { .topic-hero h1 { font-size: 1.6rem; } .topic-hero { padding: 28px 16px; } .section-block { padding: 20px 16px; } .video-grid { grid-template-columns: 1fr; } }
+        /* lighter accent so headings and links stay readable on the dark theme */
+        @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .back-link, :root:not([data-theme="light"]) .jump-card, :root:not([data-theme="light"]) .section-block h2, :root:not([data-theme="light"]) .section-block h3, :root:not([data-theme="light"]) .section-block h4, :root:not([data-theme="light"]) .verse-ref, :root:not([data-theme="light"]) .verse-popup .popup-ref { color: #9db8e6; } }
+        :root[data-theme="dark"] .back-link, :root[data-theme="dark"] .jump-card, :root[data-theme="dark"] .section-block h2, :root[data-theme="dark"] .section-block h3, :root[data-theme="dark"] .section-block h4, :root[data-theme="dark"] .verse-ref, :root[data-theme="dark"] .verse-popup .popup-ref { color: #9db8e6; }
+
+    </style>
+</head>
+<body>
+    <main class="main-content" style="margin-left:auto; margin-right:auto; max-width:1100px; margin-top:0;">
+
+        <div class="topic-hero">
+            <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 42H54L47 54H17Z"/><path d="M32 8V42"/><path d="M32 12L50 36H32"/><path d="M32 16L18 36H32"/><path d="M6 60C10 57 14 57 18 60C22 63 26 63 30 60C34 57 38 57 42 60C46 63 50 63 54 60"/></svg></div>
+            <p class="subtitle">Topical Study</p>
+            <h1>The Book of Acts</h1>
+        </div>
+
+        <a href="topical-studies.html" class="back-link"><i class="fas fa-arrow-left"></i>All Subjects</a>
+
+        <nav class="jump-grid">
+            <a href="#overview" class="jump-card">Overview</a>
+            <a href="#ascension" class="jump-card">Ascension</a>
+            <a href="#pentecost" class="jump-card">Pentecost</a>
+            <a href="#lame-man-healed" class="jump-card">Lame Man</a>
+            <a href="#ananias-and-sapphira" class="jump-card">Ananias</a>
+            <a href="#stephen" class="jump-card">Stephen</a>
+            <a href="#philip-and-the-ethiopian" class="jump-card">Philip</a>
+            <a href="#conversion-of-saul" class="jump-card">Saul</a>
+            <a href="#peter-and-cornelius" class="jump-card">Cornelius</a>
+            <a href="#peters-escape" class="jump-card">Prison</a>
+            <a href="#first-journey" class="jump-card">1st Journey</a>
+            <a href="#jerusalem-council" class="jump-card">Council</a>
+            <a href="#second-journey" class="jump-card">2nd Journey</a>
+            <a href="#third-journey" class="jump-card">3rd Journey</a>
+            <a href="#arrest-and-trials" class="jump-card">Trials</a>
+            <a href="#pauls-shipwreck" class="jump-card">Shipwreck</a>
+            <a href="#rome" class="jump-card">Rome</a>
+            <a href="#acts-and-us" class="jump-card">Acts & Us</a>
+        </nav>
+
+        <div class="section-block" id="overview">
+            <span class="section-kicker">The Foundation — Acts 1:1-8</span>
+            <h2>The Acts of the Risen Christ</h2>
+            <h3>Luke's Second Volume</h3>
+            <p>Acts is the second half of a two-part work. Luke opens by reminding Theophilus of "the first book," his Gospel, which told "all that Jesus began to do and teach" (Acts 1:1). The word <em>began</em> is the key to the book. Jesus has ascended, but He has not stopped working. Through His Spirit and His people He goes on doing and teaching, and Acts is the record of how the message of the crucified and risen Lord spread from a room of about 120 believers in Jerusalem to the capital of the empire in roughly thirty years.</p>
+            <p>Luke was a physician and a companion of Paul, and in several passages he slips from "they" to "we" because he was there. He writes as a careful historian, naming officials, cities and titles that archaeology has repeatedly confirmed, but his aim is more than history. He wants readers to be certain that this movement is the work of God, that the gospel is for Jew and Gentile alike, and that nothing can finally stop it.</p>
+            <h3>The Outline in One Verse</h3>
+            <p>Jesus Himself gave the book its shape: "you will receive power when the Holy Spirit has come upon you, and you will be my witnesses in Jerusalem and in all Judea and Samaria, and to the end of the earth" (Acts 1:8). Chapters 1-7 take place in Jerusalem, chapters 8-12 carry the gospel into Judea and Samaria and to the first Gentiles, and chapters 13-28 follow Paul through Asia Minor and Greece to Rome. Peter is the leading figure in the first half and Paul in the second, but the real main character is the Lord who sends His Spirit.</p>
+            <p>For the Spirit's work throughout the book, see <a href="the-holy-spirit.html" style="color:var(--accent-link);">The Holy Spirit</a>; for what the church is and does, see <a href="the-church.html" style="color:var(--accent-link);">The Church</a>; and for the men and women who carried the message alongside the apostles, see <a href="leaders-of-the-early-church.html" style="color:var(--accent-link);">Leaders of the Early Church</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'CGbNw855ksw')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="CGbNw855ksw"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Book of Acts Summary: A Complete Animated Overview (Part 1)<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 1:1-2')">Acts 1:1-2</span> — In the first book, O Theophilus, I have dealt with all that Jesus began to do and teach.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 1:8')">Acts 1:8</span> — "You will receive power when the Holy Spirit has come upon you, and you will be my witnesses in Jerusalem and in all Judea and Samaria, and to the end of the earth."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 28:30-31')">Acts 28:30-31</span> — Paul proclaimed the kingdom of God and taught about the Lord Jesus Christ with all boldness and without hindrance.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="ascension">
+            <span class="section-kicker">Acts 1</span>
+            <h2>The Ascension and the Waiting Church</h2>
+            <h3>The Story</h3>
+            <p>For forty days after His resurrection Jesus appeared to His disciples, "speaking about the kingdom of God" (Acts 1:3). They still hoped for a political restoration and asked whether He would now restore the kingdom to Israel. He did not rebuke the hope, but He redirected them: the times belonged to the Father, and their task was to be His witnesses in the power of the Spirit. Then, as they watched, "he was lifted up, and a cloud took him out of their sight" (Acts 1:9).</p>
+            <p>Two men in white asked why they stood looking into heaven: "This Jesus, who was taken up from you into heaven, will come in the same way as you saw him go into heaven" (Acts 1:11). The disciples returned to Jerusalem and did what Jesus had told them to do. They waited, and they prayed. With them were the women, Mary the mother of Jesus and His brothers, who had once doubted Him. They also replaced Judas with Matthias so that the Twelve would stand complete as witnesses to Israel.</p>
+            <h3>Lessons</h3>
+            <p>The ascension is not Jesus leaving the story but taking His throne. From the right hand of the Father He pours out the Spirit (Acts 2:33) and intercedes for His people. The promise of His return gives the church its horizon: we are not waiting for a better idea, we are waiting for a Person. Until then, the pattern of Acts 1 still fits: obey what He has said, pray together, and expect God to keep His word.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'thL_9KC5mls')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="thL_9KC5mls"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 1:1-11 - Promised Power<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 1:9')">Acts 1:9</span> — As they were looking on, he was lifted up, and a cloud took him out of their sight.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 1:11')">Acts 1:11</span> — "This Jesus, who was taken up from you into heaven, will come in the same way as you saw him go into heaven."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 1:14')">Acts 1:14</span> — All these with one accord were devoting themselves to prayer.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="pentecost">
+            <span class="section-kicker">Acts 2</span>
+            <h2>Pentecost</h2>
+            <h3>The Story</h3>
+            <p>Fifty days after Passover, at the Feast of Weeks, Jerusalem was full of Jewish pilgrims from across the known world. The believers were gathered together when a sound like a mighty rushing wind filled the house, tongues as of fire rested on each of them, and "they were all filled with the Holy Spirit and began to speak in other tongues as the Spirit gave them utterance" (Acts 2:4). The crowd heard the mighty works of God in their own languages, a reversal of the confusion of Babel.</p>
+            <p>Peter, who had denied Jesus weeks earlier, stood and preached. He explained that this was what the prophet Joel had foretold, that Jesus whom they crucified had been raised by God, and that the risen Christ had poured out the Spirit. "Let all the house of Israel therefore know for certain that God has made him both Lord and Christ, this Jesus whom you crucified" (Acts 2:36). Cut to the heart, they asked what to do, and Peter told them to repent and be baptized in the name of Jesus Christ for the forgiveness of sins. About three thousand believed.</p>
+            <h3>The First Church</h3>
+            <p>Luke's portrait of the new community is simple and searching: "they devoted themselves to the apostles' teaching and the fellowship, to the breaking of bread and the prayers" (Acts 2:42). They shared their goods with anyone in need, met daily, ate with glad and generous hearts, and "the Lord added to their number day by day those who were being saved" (Acts 2:47).</p>
+            <p>For the meaning of Pentecost in the story of the Spirit, see <a href="the-holy-spirit.html#pentecost" style="color:var(--accent-link);">Pentecost and the New Covenant</a>; for the feast itself, see <a href="feasts-of-israel.html" style="color:var(--accent-link);">Feasts of Israel</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'dmnrHiek-_M')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="dmnrHiek-_M"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 1-2 | Pentecost | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'NvZF9iu-h0w')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="NvZF9iu-h0w"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 2:14-36 - Peter's Spirit-Filled Preaching<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 2:4')">Acts 2:4</span> — They were all filled with the Holy Spirit and began to speak in other tongues as the Spirit gave them utterance.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 2:36')">Acts 2:36</span> — "God has made him both Lord and Christ, this Jesus whom you crucified."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 2:38')">Acts 2:38</span> — "Repent and be baptized every one of you in the name of Jesus Christ for the forgiveness of your sins."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 2:42')">Acts 2:42</span> — They devoted themselves to the apostles' teaching and the fellowship, to the breaking of bread and the prayers.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="lame-man-healed">
+            <span class="section-kicker">Acts 3-4</span>
+            <h2>Peter and John Heal the Lame Man</h2>
+            <h3>The Story</h3>
+            <p>At the hour of prayer, Peter and John went up to the temple. At the gate called Beautiful sat a man who had been lame from birth, carried there every day to beg. He asked them for money. Peter fixed his eyes on him and said, "I have no silver and gold, but what I do have I give to you. In the name of Jesus Christ of Nazareth, rise up and walk!" (Acts 3:6). Many remember the older King James wording, "Silver and gold have I none; but such as I have give I thee." Peter took him by the hand, and immediately his feet and ankles were made strong. He went into the temple "walking and leaping and praising God" (Acts 3:8).</p>
+            <p>When a crowd gathered, Peter refused the credit. It was not their power or piety that healed the man but the name of Jesus, the one they had denied and killed and whom God raised from the dead. He called them to "repent therefore, and turn back, that your sins may be blotted out" (Acts 3:19).</p>
+            <h3>Arrested for the Name</h3>
+            <p>The temple leaders arrested Peter and John, yet about five thousand men believed. Before the same council that had condemned Jesus, Peter declared, "there is salvation in no one else, for there is no other name under heaven given among men by which we must be saved" (Acts 4:12). The rulers saw the boldness of these "uneducated, common men" and "recognized that they had been with Jesus" (Acts 4:13). Ordered to stop speaking in His name, the apostles answered that they could not stop telling what they had seen and heard, and the church responded to the threats with prayer for more boldness.</p>
+            <h3>Lessons</h3>
+            <p>The church had no money to offer, but it had something better: the name and power of the living Christ. The same is true now. Our greatest gift to a broken world is not our resources but Jesus Himself, and the courage to speak of Him comes not from training or status but from time spent with Him.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'UV-I34R88Ls')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="UV-I34R88Ls"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 3-4:31 | Peter Heals Lame Man | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'_e6Mm0RqPEE')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="_e6Mm0RqPEE"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 3:1-12 - Silver, Gold, and the Power of God<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 3:6')">Acts 3:6</span> — "I have no silver and gold, but what I do have I give to you. In the name of Jesus Christ of Nazareth, rise up and walk!"</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 3:19')">Acts 3:19</span> — "Repent therefore, and turn back, that your sins may be blotted out."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 4:12')">Acts 4:12</span> — "There is salvation in no one else, for there is no other name under heaven given among men by which we must be saved."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 4:13')">Acts 4:13</span> — They recognized that they had been with Jesus.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="ananias-and-sapphira">
+            <span class="section-kicker">Acts 4:32-5:11</span>
+            <h2>Ananias and Sapphira</h2>
+            <h3>The Story</h3>
+            <p>The early believers were "of one heart and soul," and no one claimed that his possessions were his own (Acts 4:32). Barnabas sold a field and laid the money at the apostles' feet. Against that bright background Luke sets a dark story. Ananias and his wife Sapphira also sold a property, kept back part of the price, and brought the rest as though it were the whole.</p>
+            <p>Peter's words show what the sin really was: "Ananias, why has Satan filled your heart to lie to the Holy Spirit and to keep back for yourself part of the proceeds of the land? While it remained unsold, did it not remain your own? ... You have not lied to man but to God" (Acts 5:3-4). Ananias fell down and died. Three hours later Sapphira repeated the lie and died as well, and "great fear came upon the whole church" (Acts 5:11).</p>
+            <h3>Lessons</h3>
+            <p>Their sin was not keeping some of the money, which Peter says was theirs to keep, but pretending to a devotion they did not have in order to win the praise of others. The judgment is severe because it came at the birth of the church, when hypocrisy could have poisoned it from the start, much as Achan's sin threatened Israel at Jericho. The passage also gives one of Scripture's plainest witnesses to the Spirit's personhood and deity: to lie to the Holy Spirit is to lie to God.</p>
+            <p>God does not usually judge hypocrisy so swiftly today, but He sees it just the same. The fitting response is not fear of being found out but honesty before God and His people, and the grace that meets confessed sin. On the Spirit as fully God, see <a href="the-holy-spirit.html#overview" style="color:var(--accent-link);">Who Is the Holy Spirit?</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'md7deoycIo0')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="md7deoycIo0"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 5:1-11 - Like Judgment Day<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 4:32')">Acts 4:32</span> — Now the full number of those who believed were of one heart and soul.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 5:3-4')">Acts 5:3-4</span> — "Why has Satan filled your heart to lie to the Holy Spirit? ... You have not lied to man but to God."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 5:11')">Acts 5:11</span> — Great fear came upon the whole church and upon all who heard of these things.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="stephen">
+            <span class="section-kicker">Acts 6-7</span>
+            <h2>Stephen, the First Martyr</h2>
+            <h3>The Story</h3>
+            <p>As the church grew, a complaint arose that the Greek-speaking widows were being overlooked in the daily distribution of food. The apostles did not dismiss the problem; they had the church choose seven men "of good repute, full of the Spirit and of wisdom" (Acts 6:3) to oversee it, so that they could devote themselves to prayer and the ministry of the word. Stephen, "a man full of faith and of the Holy Spirit," was the first named.</p>
+            <p>Stephen also did great wonders and debated in the synagogues, and his opponents could not withstand his wisdom. They brought false witnesses who accused him of speaking against the temple and the law. Before the council his face shone "like the face of an angel" (Acts 6:15), and he answered with a sweeping survey of Israel's history, showing that God had been at work far from the temple and that Israel had always resisted the messengers God sent, culminating in the betrayal of the Righteous One.</p>
+            <p>Enraged, they rushed at him. Stephen, full of the Spirit, saw "Jesus standing at the right hand of God" (Acts 7:55). As they stoned him he prayed, "Lord Jesus, receive my spirit," and, "Lord, do not hold this sin against them" (Acts 7:59-60). The witnesses laid their garments at the feet of a young man named Saul.</p>
+            <h3>Lessons</h3>
+            <p>Stephen died the way his Lord died, entrusting his spirit to God and praying for his killers. Elsewhere Jesus is said to be seated at the Father's right hand, but here He stands, as if rising to receive His faithful witness. Stephen's death looked like defeat, but it scattered the church and so spread the gospel, and the young man holding the coats would become its greatest missionary.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'mZ6xYrlOV4A')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="mZ6xYrlOV4A"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 6-8:3 | Stephen's Speech | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'JktTHxl21SY')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="JktTHxl21SY"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 7:30-60 - Stephen Sees Jesus: Part 2<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 6:3-4')">Acts 6:3-4</span> — "Pick out from among you seven men of good repute, full of the Spirit and of wisdom ... But we will devote ourselves to prayer and to the ministry of the word."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 7:55')">Acts 7:55</span> — He, full of the Holy Spirit, gazed into heaven and saw the glory of God, and Jesus standing at the right hand of God.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 7:59-60')">Acts 7:59-60</span> — "Lord Jesus, receive my spirit." ... "Lord, do not hold this sin against them."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="philip-and-the-ethiopian">
+            <span class="section-kicker">Acts 8</span>
+            <h2>Philip in Samaria and the Ethiopian</h2>
+            <h3>Into Samaria</h3>
+            <p>After Stephen's death a great persecution broke out, and the believers were scattered through Judea and Samaria, except the apostles. Far from silencing them, "those who were scattered went about preaching the word" (Acts 8:4). Philip, another of the seven, went to a city of Samaria and proclaimed Christ, and there was "much joy in that city" (Acts 8:8). Jews and Samaritans had despised each other for centuries, and now Samaritans were being baptized in the name of Jesus. Peter and John came down, prayed for them, and they received the Holy Spirit, a sign that the Samaritan believers belonged fully to the one church. Simon the magician, who tried to buy that power, was sharply rebuked.</p>
+            <h3>The Road to Gaza</h3>
+            <p>An angel then sent Philip to a desert road, where an official of the queen of Ethiopia was riding home from worship in Jerusalem, reading the prophet Isaiah aloud. Philip asked whether he understood what he was reading. "How can I, unless someone guides me?" (Acts 8:31). The passage was Isaiah 53, the lamb led to the slaughter, and "beginning with this Scripture he told him the good news about Jesus" (Acts 8:35). At water by the road the man was baptized and "went on his way rejoicing" (Acts 8:39).</p>
+            <h3>Lessons</h3>
+            <p>God's plan reached the despised Samaritans and a foreign court official at the edge of the known world, and it did so through ordinary believers on the move. The Ethiopian's question is still the question of many people holding a Bible: they need someone to sit beside them and show them Jesus in it. For Isaiah's Servant, see <a href="prophecy-and-fulfillment.html" style="color:var(--accent-link);">Prophecy &amp; Fulfillment</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'p-WCqrssI8k')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="p-WCqrssI8k"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 8:26-40 - Led by the Spirit to One<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 8:4')">Acts 8:4</span> — Those who were scattered went about preaching the word.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 8:30-31')">Acts 8:30-31</span> — "Do you understand what you are reading?" And he said, "How can I, unless someone guides me?"</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 8:35')">Acts 8:35</span> — Beginning with this Scripture he told him the good news about Jesus.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="conversion-of-saul">
+            <span class="section-kicker">Acts 9</span>
+            <h2>The Conversion of Saul</h2>
+            <h3>The Story</h3>
+            <p>Saul of Tarsus was "still breathing threats and murder against the disciples of the Lord" (Acts 9:1) and set out for Damascus with authority to bring believers back in chains. Near the city a light from heaven flashed around him, and he fell to the ground and heard a voice: "Saul, Saul, why are you persecuting me?" When he asked who was speaking, the answer came: "I am Jesus, whom you are persecuting" (Acts 9:4-5). To persecute the church was to persecute Christ Himself.</p>
+            <p>Blind, Saul was led into Damascus and for three days neither ate nor drank. The Lord then sent a disciple named Ananias, who was understandably afraid to go. The Lord told him, "he is a chosen instrument of mine to carry my name before the Gentiles and kings and the children of Israel" (Acts 9:15). Ananias laid his hands on him and called him "Brother Saul." Something like scales fell from his eyes, he was baptized, and immediately he began proclaiming in the synagogues that Jesus is the Son of God.</p>
+            <h3>Lessons</h3>
+            <p>No one is beyond the reach of grace. The most determined enemy of the church became its greatest missionary, and he never forgot it, calling himself the foremost of sinners saved to show Christ's perfect patience (1 Timothy 1:15-16). The story also honors the quiet obedience of Ananias, an otherwise unknown disciple, and of Barnabas, who later vouched for Saul when everyone else was afraid of him. For the rest of Paul's life, see <a href="men-of-the-bible.html#paul" style="color:var(--accent-link);">Paul</a> in Men of the Bible.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'lkPxH2EjhqY')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="lkPxH2EjhqY"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 9:1-9:31 | Saul on the Damascus Road | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'g0Pwcqqe-_Y')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="g0Pwcqqe-_Y"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 9:1-9 - Two Questions<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 9:4-5')">Acts 9:4-5</span> — "Saul, Saul, why are you persecuting me?" ... "I am Jesus, whom you are persecuting."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 9:15')">Acts 9:15</span> — "He is a chosen instrument of mine to carry my name before the Gentiles and kings and the children of Israel."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Timothy 1:15')">1 Timothy 1:15</span> — Christ Jesus came into the world to save sinners, of whom I am the foremost.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="peter-and-cornelius">
+            <span class="section-kicker">Acts 10-11</span>
+            <h2>Peter's Vision and Cornelius</h2>
+            <h3>Two Visions</h3>
+            <p>Cornelius was a Roman centurion in Caesarea, a Gentile who feared God, gave generously and prayed constantly. An angel told him to send for a man named Simon Peter in Joppa. The next day, as his messengers approached, Peter went up on the housetop to pray and fell into a trance. He saw something like a great sheet let down from heaven, full of animals the law called unclean, and heard a voice telling him to kill and eat. Peter refused, and the voice answered, "What God has made clean, do not call common" (Acts 10:15). This happened three times.</p>
+            <h3>The Gospel to the Gentiles</h3>
+            <p>Peter went with the messengers and entered a Gentile home, something a devout Jew would not normally do. "Truly I understand that God shows no partiality, but in every nation anyone who fears him and does what is right is acceptable to him" (Acts 10:34-35). He preached Jesus, crucified and risen, and declared that "everyone who believes in him receives forgiveness of sins through his name" (Acts 10:43). While he was still speaking, the Holy Spirit fell on all who heard, just as at Pentecost, and Peter had them baptized.</p>
+            <p>When some in Jerusalem criticized him for eating with Gentiles, Peter told the whole story, and they fell silent and glorified God: "Then to the Gentiles also God has granted repentance that leads to life" (Acts 11:18). Soon in Antioch believers began reaching Greeks directly, and there the disciples were first called Christians.</p>
+            <h3>Lessons</h3>
+            <p>This is the hinge of the book. The promise to Abraham that all nations would be blessed was being fulfilled before Peter's eyes, and the barrier between Jew and Gentile was coming down in Christ (Ephesians 2:14). God had to change Peter before He could use him with Cornelius, and He still confronts the prejudices that keep His people from the neighbors He is drawing. For more on Peter, see <a href="the-12-apostles.html#simon-peter" style="color:var(--accent-link);">Simon Peter</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'4W_oJqNP3J8')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="4W_oJqNP3J8"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 9:32-11 | Peter and Cornelius | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'Qc-ne3XoddA')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="Qc-ne3XoddA"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 10:1-23 - The Conversion of Peter<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 10:15')">Acts 10:15</span> — "What God has made clean, do not call common."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 10:34-35')">Acts 10:34-35</span> — "God shows no partiality, but in every nation anyone who fears him and does what is right is acceptable to him."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 10:43')">Acts 10:43</span> — "Everyone who believes in him receives forgiveness of sins through his name."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 11:18')">Acts 11:18</span> — "Then to the Gentiles also God has granted repentance that leads to life."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="peters-escape">
+            <span class="section-kicker">Acts 12</span>
+            <h2>Peter's Escape from Prison</h2>
+            <h3>The Story</h3>
+            <p>King Herod Agrippa I killed James the brother of John with the sword, and when he saw that it pleased the people, he arrested Peter as well, planning to try him after Passover. "So Peter was kept in prison, but earnest prayer for him was made to God by the church" (Acts 12:5). On the night before the trial, Peter was sleeping between two soldiers, bound with two chains, when an angel struck his side, the chains fell off, and the iron gate of the city opened by itself.</p>
+            <p>Peter went to the house of Mary, the mother of John Mark, where many were gathered praying. A servant girl named Rhoda was so overjoyed to hear his voice that she ran to tell them without opening the gate, and they told her she was out of her mind. When they finally let him in, they were amazed. Herod, by contrast, accepted the crowd's praise as a god and was struck down, "But the word of God increased and multiplied" (Acts 12:24).</p>
+            <h3>Lessons</h3>
+            <p>James died and Peter was rescued, and both were in God's hands. Faithful prayer does not always receive the same answer, but it is never wasted. The story also has a gentle humor: the church was praying earnestly and still struggled to believe the answer at the door. God is gracious even to weak faith.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'8OHN5yiENjU')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="8OHN5yiENjU"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 12 | Peter, Prison, and Passover | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'yDlbG3Ljmh4')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="yDlbG3Ljmh4"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 12 - One Martyred, One Rescued<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 12:5')">Acts 12:5</span> — Peter was kept in prison, but earnest prayer for him was made to God by the church.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 12:7')">Acts 12:7</span> — An angel of the Lord stood next to him ... And the chains fell off his hands.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 12:24')">Acts 12:24</span> — But the word of God increased and multiplied.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="first-journey">
+            <span class="section-kicker">Acts 13-14</span>
+            <h2>Paul's First Journey</h2>
+            <h3>Sent Out from Antioch</h3>
+            <p>In Antioch, while the church was worshiping and fasting, the Holy Spirit said, "Set apart for me Barnabas and Saul for the work to which I have called them" (Acts 13:2). The church laid hands on them and sent them off, the first planned missionary journey of the church. They sailed to Cyprus, where the proconsul Sergius Paulus believed, and from this point Saul is called by his Roman name, Paul.</p>
+            <h3>Through Galatia</h3>
+            <p>In Pisidian Antioch Paul preached in the synagogue, tracing Israel's history to Jesus, the promised Son of David raised from the dead, through whom "everyone who believes is freed from everything from which you could not be freed by the law of Moses" (Acts 13:39). When jealous leaders opposed them, Paul and Barnabas turned to the Gentiles, many of whom rejoiced and believed. In Iconium, Lystra and Derbe the pattern repeated: response, opposition, and further spread. At Lystra the crowd tried to worship them as gods after a lame man was healed, and soon afterward stoned Paul and left him for dead. He got up and went back into the city.</p>
+            <p>On the way home they retraced their steps, "strengthening the souls of the disciples, encouraging them to continue in the faith, and saying that through many tribulations we must enter the kingdom of God" (Acts 14:22), and appointed elders in every church.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'OlAkXnnmXZ8')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="OlAkXnnmXZ8"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 13-14 | Paul's Mission Begins | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'fglsbcGSr3A')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="fglsbcGSr3A"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Paul's Missionary Journeys: Acts 13-20<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 13:2')">Acts 13:2</span> — "Set apart for me Barnabas and Saul for the work to which I have called them."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 13:38-39')">Acts 13:38-39</span> — Through this man forgiveness of sins is proclaimed to you, and by him everyone who believes is freed.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 14:22')">Acts 14:22</span> — "Through many tribulations we must enter the kingdom of God."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="jerusalem-council">
+            <span class="section-kicker">Acts 15</span>
+            <h2>The Jerusalem Council</h2>
+            <h3>The Question</h3>
+            <p>Some men came from Judea to Antioch teaching that Gentile believers must be circumcised and keep the law of Moses to be saved. Paul and Barnabas disagreed sharply, and the church sent them to Jerusalem to settle the matter with the apostles and elders. The question was nothing less than what the gospel is: is salvation by grace through faith in Christ, or by faith in Christ plus the law?</p>
+            <h3>The Answer</h3>
+            <p>Peter reminded the council that God had given the Spirit to the Gentiles just as to them, cleansing their hearts by faith. "We believe that we will be saved through the grace of the Lord Jesus, just as they will" (Acts 15:11). Paul and Barnabas told what God had done among the Gentiles. Then James, the brother of Jesus, showed from the prophet Amos that God had always intended to gather the nations, and proposed that they not trouble the Gentiles who were turning to God. The council asked the Gentile believers to avoid a few practices that would especially offend Jewish believers and to keep from sexual immorality, so that the two groups could share one table.</p>
+            <h3>Lessons</h3>
+            <p>The council guarded the heart of the gospel: we are saved by grace alone through faith alone, and nothing may be added as a condition. It also modeled how to handle conflict: bring it into the open, listen to Scripture and to what God is doing, and seek unity without compromising truth. Paul would defend the same truth in Galatians. For James, see <a href="leaders-of-the-early-church.html#james-brother-of-jesus" style="color:var(--accent-link);">James the Brother of Jesus</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'NXUSFoV9Ttk')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="NXUSFoV9Ttk"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 15 | The Jerusalem Council | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'1r2PfXQO5QA')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="1r2PfXQO5QA"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 15:1-21 - Grace and Graciousness<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 15:11')">Acts 15:11</span> — "We believe that we will be saved through the grace of the Lord Jesus, just as they will."</li>
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 2:8-9')">Ephesians 2:8-9</span> — For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="second-journey">
+            <span class="section-kicker">Acts 15:36-18:22</span>
+            <h2>Paul's Second Journey</h2>
+            <h3>Philippi and the Jailer</h3>
+            <p>After a sharp disagreement over John Mark, Paul and Barnabas went separate ways, and Paul took Silas. Joined by Timothy and Luke, and guided by a vision of a man of Macedonia pleading, "Come over to Macedonia and help us" (Acts 16:9), they crossed into Europe. In Philippi the Lord opened the heart of Lydia, a seller of purple goods, and her household was baptized. When Paul freed a slave girl from a spirit of divination, her owners had Paul and Silas beaten and thrown into the inner prison.</p>
+            <p>"About midnight Paul and Silas were praying and singing hymns to God, and the prisoners were listening to them" (Acts 16:25). An earthquake opened the doors and loosed every chain. The jailer, about to kill himself, cried, "Sirs, what must I do to be saved?" They answered, "Believe in the Lord Jesus, and you will be saved, you and your household" (Acts 16:30-31). That night he washed their wounds and his household was baptized.</p>
+            <h3>Thessalonica and Berea</h3>
+            <p>In Thessalonica Paul reasoned from the Scriptures that the Christ had to suffer and rise. Some believed, but a mob accused the believers of having "turned the world upside down" (Acts 17:6). In Berea the Jews "received the word with all eagerness, examining the Scriptures daily to see if these things were so" (Acts 17:11), and many believed.</p>
+            <h3>Athens and Mars Hill</h3>
+            <p>In Athens Paul's spirit was provoked by a city full of idols. Invited to speak at the Areopagus, he began with an altar inscribed "To the unknown god" and proclaimed the God who made the world, who does not live in temples made by hands, who gives life and breath to all, and who "commands all people everywhere to repent, because he has fixed a day on which he will judge the world" by the man He raised from the dead (Acts 17:30-31). Some mocked, some wanted to hear more, and a few believed.</p>
+            <h3>Corinth</h3>
+            <p>In Corinth Paul worked as a tentmaker with Aquila and Priscilla and preached Christ. When opposition grew, the Lord spoke to him in a vision: "Do not be afraid, but go on speaking and do not be silent, for I am with you" (Acts 18:9-10). He stayed a year and six months, and the Roman proconsul Gallio refused to hear the case against him.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'96SAOJFm7bk')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="96SAOJFm7bk"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 16-18:17 | The Gospel and Roman Gods | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'9nqu4N32OVM')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="9nqu4N32OVM"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 17:16-34 - At Mars Hill<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 16:25')">Acts 16:25</span> — About midnight Paul and Silas were praying and singing hymns to God, and the prisoners were listening to them.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 16:31')">Acts 16:31</span> — "Believe in the Lord Jesus, and you will be saved, you and your household."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 17:11')">Acts 17:11</span> — They received the word with all eagerness, examining the Scriptures daily to see if these things were so.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 17:30-31')">Acts 17:30-31</span> — "He commands all people everywhere to repent, because he has fixed a day on which he will judge the world."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="third-journey">
+            <span class="section-kicker">Acts 18:23-21:16</span>
+            <h2>Paul's Third Journey: Ephesus</h2>
+            <h3>Revival in Ephesus</h3>
+            <p>Paul spent about three years in Ephesus, a great city devoted to the goddess Artemis. He taught daily in the hall of Tyrannus, "so that all the residents of Asia heard the word of the Lord" (Acts 19:10). God did extraordinary miracles through him, and when would-be exorcists tried to use the name of Jesus like a charm, the results were humiliating. Many who had practiced magic brought their books and burned them publicly, worth fifty thousand pieces of silver. "So the word of the Lord continued to increase and prevail mightily" (Acts 19:20). The gospel hit the idol trade so hard that the silversmiths started a riot.</p>
+            <h3>Farewell to the Ephesian Elders</h3>
+            <p>On his way to Jerusalem, Paul called the Ephesian elders to Miletus and gave the only speech in Acts addressed to Christian leaders. He reminded them how he had lived among them, serving with humility and tears and declaring the whole counsel of God. "But I do not account my life of any value nor as precious to myself, if only I may finish my course and the ministry that I received from the Lord Jesus, to testify to the gospel of the grace of God" (Acts 20:24). He charged them to care for "the church of God, which he obtained with his own blood" (Acts 20:28), warned of false teachers, and reminded them of Jesus' words, "It is more blessed to give than to receive" (Acts 20:35). They wept, knelt and prayed together on the shore.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'Qup30v34XUc')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="Qup30v34XUc"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 19:8-20 - Radical Revival<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'GxYjX6UCotU')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="GxYjX6UCotU"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 20:18-25 - A Life that Preaches<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 19:20')">Acts 19:20</span> — So the word of the Lord continued to increase and prevail mightily.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 20:24')">Acts 20:24</span> — "I do not account my life of any value nor as precious to myself, if only I may finish my course."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 20:28')">Acts 20:28</span> — "Care for the church of God, which he obtained with his own blood."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 20:35')">Acts 20:35</span> — "It is more blessed to give than to receive."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="arrest-and-trials">
+            <span class="section-kicker">Acts 21-26</span>
+            <h2>Arrest in Jerusalem and Trials</h2>
+            <h3>The Story</h3>
+            <p>Friends and prophets warned Paul that chains awaited him in Jerusalem, and he answered that he was ready not only to be imprisoned but to die for the name of the Lord Jesus. In the temple a mob seized him on a false charge of bringing Gentiles inside, and Roman soldiers rescued him from being beaten to death. Paul asked to address the crowd and told them the story of his conversion. The next night the Lord stood by him: "Take courage, for as you have testified to the facts about me in Jerusalem, so you must testify also in Rome" (Acts 23:11).</p>
+            <p>A plot to kill him led the Romans to move him to Caesarea, where he spent two years in custody. He reasoned with the governor Felix about "righteousness and self-control and the coming judgment" (Acts 24:25), and Felix, alarmed, sent him away. Before the next governor, Festus, Paul appealed to Caesar as a Roman citizen. Then before King Agrippa he told his story again and urged the king to believe. "In a short time would you persuade me to be a Christian?" Agrippa asked, and Paul answered that he wished all who heard him would become as he was, "except for these chains" (Acts 26:28-29).</p>
+            <h3>Lessons</h3>
+            <p>What looked like the end of Paul's ministry became its widest platform. The Lord's promise in Acts 23:11 governed everything that followed: governors, kings and soldiers heard the gospel because Paul was a prisoner. When our plans are blocked, God's purposes are not.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'FJsiwOB0Pvg')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="FJsiwOB0Pvg"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Bound for Rome: Acts 21-28<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'SWOn0XiJyx0')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="SWOn0XiJyx0"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 24-26 | Paul's Trials | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 21:13')">Acts 21:13</span> — "I am ready not only to be imprisoned but even to die in Jerusalem for the name of the Lord Jesus."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 23:11')">Acts 23:11</span> — "Take courage, for as you have testified to the facts about me in Jerusalem, so you must testify also in Rome."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 26:28-29')">Acts 26:28-29</span> — "In a short time would you persuade me to be a Christian?"</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="pauls-shipwreck">
+            <span class="section-kicker">Acts 27:1-28:10</span>
+            <h2>Paul's Shipwreck</h2>
+            <h3>The Storm</h3>
+            <p>Paul sailed for Rome under guard, with Luke and Aristarchus, late in the sailing season. Paul warned that the voyage would bring disaster, but the centurion trusted the pilot and the owner of the ship. Off Crete a violent northeaster struck, and for many days they saw neither sun nor stars. The crew threw cargo and tackle overboard, and "all hope of our being saved was at last abandoned" (Acts 27:20).</p>
+            <p>Then Paul stood up among them. An angel of the God to whom he belonged had stood by him that night and promised that he must stand before Caesar and that God had granted him the lives of all who sailed with him. "So take heart, men, for I have faith in God that it will be exactly as I have been told" (Acts 27:25). Before dawn he urged the 276 people on board to eat, gave thanks to God in front of them all, and broke bread. When the ship ran aground and broke apart, the soldiers planned to kill the prisoners, but the centurion stopped them to save Paul, and everyone reached land safely, some swimming and some on planks.</p>
+            <h3>Malta</h3>
+            <p>The island was Malta, and its people showed them unusual kindness, building a fire in the rain and cold. As Paul gathered sticks, a viper fastened on his hand. The islanders assumed he was a murderer whom justice would not let live, but he shook it off into the fire and suffered no harm, and they changed their minds and called him a god. Paul healed the father of Publius, the chief man of the island, and many others who were sick came and were cured.</p>
+            <h3>Lessons</h3>
+            <p>The shipwreck is a picture of the Christian life in a fallen world: storms we did not choose, decisions made by others, loss of everything but the promise of God. Paul's calm did not come from the weather but from God's word. He did not deny the danger; he trusted the One who had spoken, and his faith steadied everyone on board.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'ViMvsqWZY_s')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="ViMvsqWZY_s"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 27-28 | Paul Sails to Rome | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'jn-AorzVRs0')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="jn-AorzVRs0"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 27:27-28:6 - Ship Wrecked, Lives Saved<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 27:20')">Acts 27:20</span> — All hope of our being saved was at last abandoned.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 27:23-24')">Acts 27:23-24</span> — "This very night there stood before me an angel of the God to whom I belong and whom I worship, and he said, 'Do not be afraid, Paul; you must stand before Caesar.'"</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 27:25')">Acts 27:25</span> — "So take heart, men, for I have faith in God that it will be exactly as I have been told."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 28:5')">Acts 28:5</span> — He, however, shook off the creature into the fire and suffered no harm.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="rome">
+            <span class="section-kicker">Acts 28:11-31</span>
+            <h2>Rome and the Unhindered Gospel</h2>
+            <h3>The Story</h3>
+            <p>Believers came out from Rome to meet Paul on the Appian Way, and when he saw them, "Paul thanked God and took courage" (Acts 28:15). In Rome he was allowed to live under guard in his own lodging. He called the Jewish leaders together and testified to them from Moses and the Prophets about Jesus. Some were convinced and some disbelieved, and Paul quoted Isaiah's words about hearts grown dull and declared that this salvation had been sent to the Gentiles, who would listen.</p>
+            <p>Luke ends abruptly. Paul lived there two whole years at his own expense, welcoming all who came to him, "proclaiming the kingdom of God and teaching about the Lord Jesus Christ with all boldness and without hindrance" (Acts 28:31). The last word in the Greek text is "unhindered." Paul is in chains, but the word of God is not.</p>
+            <h3>Why the Open Ending</h3>
+            <p>Luke does not tell us how Paul's trial ended or how he died. Many think the book was written before the outcome was known; others think Luke ended here on purpose. Either way, the effect is the same. The story of Acts is not finished. The gospel has reached Rome, but not yet the end of the earth, and every generation of the church picks up where chapter 28 leaves off.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'qdr8NCTMQPU')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="qdr8NCTMQPU"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 28:7-31 - Preaching With All Confidence<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 28:15')">Acts 28:15</span> — On seeing them, Paul thanked God and took courage.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 28:31')">Acts 28:31</span> — Proclaiming the kingdom of God and teaching about the Lord Jesus Christ with all boldness and without hindrance.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Timothy 2:9')">2 Timothy 2:9</span> — I am suffering, bound with chains as a criminal. But the word of God is not bound!</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="acts-and-us">
+            <span class="section-kicker">Living the Story</span>
+            <h2>Acts and Us</h2>
+            <h3>What Carries Over</h3>
+            <p>Acts describes a unique moment: the apostles were eyewitnesses of the risen Christ, and some events, like Pentecost and the Spirit's coming to Samaritans and Gentiles, mark once-for-all turning points in God's plan. Not everything in Acts is a pattern to copy. But the book was written so that the church would know who it is and what it is for, and much of it is meant to shape us.</p>
+            <p>The same Lord still reigns, and the same Spirit still empowers His people to be witnesses. The church is still devoted to the apostles' teaching, fellowship, the Lord's Supper and prayer. The gospel is still for every nation, and no person is beyond its reach. Suffering still comes, and it still cannot stop the word. Prayer is still the church's first response to threats. And ordinary believers, scattered by circumstances they did not choose, still carry the message wherever they go.</p>
+            <h3>Questions for Reflection</h3>
+            <p>Where has God placed you as His witness: your Jerusalem, your Judea and Samaria, and your end of the earth? Who in your life is like the Ethiopian, holding the Scriptures and needing someone to explain them? What "prison" or "storm" might God be using to open a door for the gospel? Acts invites us not only to admire the early church but to join the story it began.</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 1:8')">Acts 1:8</span> — "You will be my witnesses in Jerusalem and in all Judea and Samaria, and to the end of the earth."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 4:20')">Acts 4:20</span> — "We cannot but speak of what we have seen and heard."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 20:24')">Acts 20:24</span> — "To testify to the gospel of the grace of God."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="related-studies">
+            <h2>Related Studies</h2>
+            <p style="margin:0;line-height:1.9;"><a href="the-holy-spirit.html" style="color:var(--accent-link);font-weight:600;">The Holy Spirit</a> &middot; <a href="leaders-of-the-early-church.html" style="color:var(--accent-link);font-weight:600;">Leaders of the Early Church</a> &middot; <a href="the-12-apostles.html" style="color:var(--accent-link);font-weight:600;">The 12 Apostles</a></p>
+        </div>
+        <footer class="site-links" style="text-align:center;padding:20px 16px;font-size:0.75rem;color:var(--text-faint);line-height:1.8;border-top:1px solid var(--rule-warm);margin-top:32px;">
+            <p><a href="about.html" style="color:var(--text-faint);">How this site is made</a> &middot; <a href="privacy.html" style="color:var(--text-faint);">Privacy</a> &middot; <a href="contact.html?page=the-book-of-acts" style="color:var(--text-faint);">Contact</a></p>
+        </footer>
+        </main>
+    <script src="site/script.js?v=d1887deb"></script>
+    <script src="site/i18n.js?v=644dc605"></script>
+    <script src="site/search.js?v=f2726bdb"></script>
+    <script>
+        function loadYT(el,id){el.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen style="width:100%;height:100%;position:absolute;top:0;left:0;border-radius:10px;"></iframe>';el.style.position='relative';}
+    </script>
+    <div class="verse-popup-overlay" id="verseOverlay" onclick="closeVerse()"></div>
+    <div class="verse-popup" id="versePopup">
+        <button class="popup-close" onclick="closeVerse()">&times;</button>
+        <div class="popup-ref" id="popupRef"></div>
+        <div class="popup-text" id="popupText"></div>
+    </div>
+    <script>
+    function showVerse(passage) {
+        var overlay = document.getElementById('verseOverlay');
+        var popup = document.getElementById('versePopup');
+        var refEl = document.getElementById('popupRef');
+        var textEl = document.getElementById('popupText');
+        refEl.textContent = passage;
+        textEl.innerHTML = '<span class="popup-loading">Loading verse...</span>';
+        overlay.classList.add('show');
+        popup.classList.add('show');
+        fetch('https://esv-proxy.cloudflare-dust598.workers.dev/?q=' + encodeURIComponent(passage))
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+            if (data.passages && data.passages[0]) {
+                textEl.innerHTML = data.passages[0];
+            } else {
+                textEl.innerHTML = '<em>Could not load this passage.</em>';
+            }
+        })
+        .catch(function() {
+            textEl.innerHTML = '<em>Unable to fetch verse. Try again later.</em>';
+        });
+    }
+    function closeVerse() {
+        document.getElementById('verseOverlay').classList.remove('show');
+        document.getElementById('versePopup').classList.remove('show');
+    }
+    </script>
+</body>
+</html>
