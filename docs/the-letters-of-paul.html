@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="site/apple-touch-icon.png"><meta name="theme-color" content="#7a3f5a">
+    <title>The Letters of Paul — Bible Study</title>
+    <!-- seo -->
+    <meta name="description" content="The thirteen letters of Paul one by one, from Romans to Philemon: how they fit the story of Acts, when and why each was written, its big idea, outline, key verses and how to read it today, Paul&#x27;s gospel in brief, and why Hebrews is not on the list.">
+    <link rel="canonical" href="https://bible.nrc.macdwellings.com/the-letters-of-paul.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bible Study">
+    <meta property="og:title" content="The Letters of Paul — Bible Study">
+    <meta property="og:description" content="The thirteen letters of Paul one by one, from Romans to Philemon: how they fit the story of Acts, when and why each was written, its big idea, outline, key verses and how to read it today, Paul&#x27;s gospel in brief, and why Hebrews is not on the list.">
+    <meta property="og:url" content="https://bible.nrc.macdwellings.com/the-letters-of-paul.html">
+    <meta property="og:image" content="https://bible.nrc.macdwellings.com/site/share/the-letters-of-paul.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- /seo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site/style.css?v=fb24a2e6">
+    <style>
+        .topic-hero { position: relative; overflow: hidden; border: none; border-radius: var(--radius-lg); padding: 48px 36px; text-align: center; margin-bottom: 24px; box-shadow: var(--shadow-sm); }
+        .topic-hero h1 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 2.2rem; color: #fff; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); margin-bottom: 8px; }
+        .topic-hero .subtitle { font-family: 'Inter', sans-serif; font-size: 0.9rem; font-weight: 600; color: var(--banner-gold); letter-spacing: 1.4px; text-transform: uppercase; }
+
+        .back-link { display: inline-block; margin-bottom: 20px; font-size: 0.88rem; color: #7a3f5a; text-decoration: none; font-weight: 600; transition: color 0.2s; }
+        .back-link:hover { color: #5c2c43; }
+        .back-link i { margin-right: 6px; }
+
+        .jump-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 6px; margin-bottom: 24px; }
+        .jump-card { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 8px; padding: 8px 10px; text-align: center; font-size: 0.76rem; font-weight: 600; color: #7a3f5a; text-decoration: none; transition: background 0.15s, transform 0.15s; }
+        .jump-card:hover { background: var(--bg-tint); transform: translateY(-1px); }
+
+        .section-block { background: var(--bg-card, #fff); border: 1px solid var(--border-light, var(--border-light)); border-radius: 12px; padding: 28px 32px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); margin-bottom: 24px; scroll-margin-top: 76px; }
+        .section-block h2 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 1.35rem; color: #7a3f5a; margin-bottom: 4px; }
+        .section-block .section-kicker { display: block; font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: var(--text-faint); margin-bottom: 6px; }
+        .section-block h3 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.95rem; color: #7a3f5a; margin: 20px 0 12px; }
+        .section-block h4 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.88rem; color: #7a3f5a; margin: 18px 0 10px; }
+        .section-block p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 14px; }
+        .section-block p:last-child { margin-bottom: 0; }
+
+        .verse-list { list-style: none; padding: 0; margin: 0; }
+        .verse-list li { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border-light); }
+        .verse-list li:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+        .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-bottom: 20px; }
+        .video-grid:last-child { margin-bottom: 0; }
+
+        .verse-ref { color: #7a3f5a; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; font-weight: 600; }
+        .verse-ref:hover { color: #5c2c43; }
+        .verse-popup-overlay { display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.4); z-index:9998; }
+        .verse-popup-overlay.show { display:block; }
+        .verse-popup { display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:var(--bg-card); border-radius:12px; padding:24px 28px; max-width:500px; width:90%; max-height:70vh; overflow-y:auto; box-shadow:0 16px 48px rgba(0,0,0,0.2); z-index:9999; }
+        .verse-popup.show { display:block; }
+        .verse-popup .popup-ref { font-family:'Poppins','Inter',sans-serif; font-size:1rem; color:#7a3f5a; margin-bottom:12px; font-weight:700; }
+        .verse-popup .popup-text { font-family:'Merriweather',serif; font-size:0.92rem; line-height:1.9; color:var(--ink-deep); }
+        .verse-popup .popup-close { position:absolute; top:12px; right:16px; background:none; border:none; font-size:1.3rem; cursor:pointer; color:var(--text-faint); }
+        .verse-popup .popup-loading { font-size:0.85rem; color:var(--text-faint); font-style:italic; }
+
+        @media (max-width: 768px) { .topic-hero h1 { font-size: 1.6rem; } .topic-hero { padding: 28px 16px; } .section-block { padding: 20px 16px; } .video-grid { grid-template-columns: 1fr; } }
+        /* lighter accent so headings and links stay readable on the dark theme */
+        @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .back-link, :root:not([data-theme="light"]) .jump-card, :root:not([data-theme="light"]) .section-block h2, :root:not([data-theme="light"]) .section-block h3, :root:not([data-theme="light"]) .section-block h4, :root:not([data-theme="light"]) .verse-ref, :root:not([data-theme="light"]) .verse-popup .popup-ref { color: #e3a9c4; } }
+        :root[data-theme="dark"] .back-link, :root[data-theme="dark"] .jump-card, :root[data-theme="dark"] .section-block h2, :root[data-theme="dark"] .section-block h3, :root[data-theme="dark"] .section-block h4, :root[data-theme="dark"] .verse-ref, :root[data-theme="dark"] .verse-popup .popup-ref { color: #e3a9c4; }
+
+    </style>
+</head>
+<body>
+    <main class="main-content" style="margin-left:auto; margin-right:auto; max-width:1100px; margin-top:0;">
+
+        <div class="topic-hero">
+            <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 14H42V54H10Z"/><path d="M16 24H36"/><path d="M16 32H36"/><path d="M16 40H30"/><path d="M58 6C48 10 40 22 36 36"/><path d="M58 6C56 18 48 28 38 32"/><path d="M36 36L33 44"/></svg></div>
+            <p class="subtitle">Topical Study</p>
+            <h1>The Letters of Paul</h1>
+        </div>
+
+        <a href="topical-studies.html" class="back-link"><i class="fas fa-arrow-left"></i>All Subjects</a>
+
+        <nav class="jump-grid">
+            <a href="#overview" class="jump-card">Overview</a>
+            <a href="#letters-and-acts" class="jump-card">Letters &amp; Acts</a>
+            <a href="#romans" class="jump-card">Romans</a>
+            <a href="#1-corinthians" class="jump-card">1 Corinthians</a>
+            <a href="#2-corinthians" class="jump-card">2 Corinthians</a>
+            <a href="#galatians" class="jump-card">Galatians</a>
+            <a href="#ephesians" class="jump-card">Ephesians</a>
+            <a href="#philippians" class="jump-card">Philippians</a>
+            <a href="#colossians" class="jump-card">Colossians</a>
+            <a href="#1-thessalonians" class="jump-card">1 Thessalonians</a>
+            <a href="#2-thessalonians" class="jump-card">2 Thessalonians</a>
+            <a href="#1-timothy" class="jump-card">1 Timothy</a>
+            <a href="#2-timothy" class="jump-card">2 Timothy</a>
+            <a href="#titus" class="jump-card">Titus</a>
+            <a href="#philemon" class="jump-card">Philemon</a>
+            <a href="#pauls-gospel" class="jump-card">Paul's Gospel</a>
+            <a href="#hebrews" class="jump-card">Why Not Hebrews?</a>
+            <a href="#reading-paul-well" class="jump-card">Reading Paul</a>
+        </nav>
+
+        <div class="section-block" id="overview">
+            <span class="section-kicker">The Foundation</span>
+            <h2>Paul and His Letters</h2>
+            <h3>Who Paul Was</h3>
+            <p>Paul was born Saul in Tarsus, a Roman citizen and a Pharisee trained in Jerusalem, zealous enough to hunt down the first Christians. On the road to Damascus the risen Jesus met him, and the persecutor became the apostle. The Lord said of him, "he is a chosen instrument of mine to carry my name before the Gentiles and kings and the children of Israel" (Acts 9:15). For his life story, see <a href="men-of-the-bible.html#paul" style="color:var(--accent-link);">Paul in Men of the Bible</a> and <a href="the-book-of-acts.html#conversion-of-saul" style="color:var(--accent-link);">The Conversion of Saul</a>.</p>
+            <h3>How Paul Wrote</h3>
+            <p><a href="the-book-of-acts.html" style="color:var(--accent-link);">The Book of Acts</a> tells the story of Paul's journeys; his letters let us listen in on what he said to the churches he planted once he had moved on. Most were written to deal with real problems: false teaching, division, confusion about Christ's return, or a runaway slave who needed a welcome home. They are pastoral letters, not abstract essays, which is why they are so practical. Paul felt "the daily pressure on me of my anxiety for all the churches" (2 Corinthians 11:28), and it shows on every page.</p>
+            <p>Paul usually dictated to a secretary and then added a greeting in his own hand (Galatians 6:11). His letters were read aloud to the gathered church and passed on to others (Colossians 4:16). Peter already counted them alongside "the other Scriptures" (2 Peter 3:16).</p>
+            <h3>The Four Groups</h3>
+            <p>Our Bibles arrange the letters roughly by length, longest first, then the letters to individuals. Read in the order Paul wrote them, they fall into four groups:</p>
+            <p><strong>Early letters (about AD 48-51):</strong> Galatians, 1 and 2 Thessalonians<br><strong>Major letters (about AD 54-57):</strong> 1 and 2 Corinthians, Romans<br><strong>Prison letters (about AD 60-62):</strong> Ephesians, Philippians, Colossians, Philemon<br><strong>Pastoral letters (about AD 62-67):</strong> 1 Timothy, Titus, 2 Timothy</p>
+            <p>The dates are approximate and some are debated, especially Galatians and where the prison letters were written, but the overall order is widely held.</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 9:15')">Acts 9:15</span> — "He is a chosen instrument of mine to carry my name before the Gentiles and kings and the children of Israel."</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Corinthians 11:28')">2 Corinthians 11:28</span> — There is the daily pressure on me of my anxiety for all the churches.</li>
+            </ul>
+        </div>
+
+                <div class="section-block" id="letters-and-acts">
+            <span class="section-kicker">Timeline — Acts 13-28 and After</span>
+            <h2>How the Letters Fit Acts</h2>
+            <p>Acts tells the story of Paul's travels, and most of his letters can be placed somewhere inside that story. The fit is not always exact, and scholars differ on a few of the dates, but reading the two side by side turns the letters from loose documents into messages written by a real man to real churches at real moments.</p>
+            <h3>First Journey and the Council (about AD 47-49)</h3>
+            <p>Paul and Barnabas plant churches in southern Galatia: Pisidian Antioch, Iconium, Lystra and Derbe (<a href="the-book-of-acts.html#first-journey" style="color:var(--accent-link);">Acts 13-14</a>). Soon afterward teachers arrive insisting that Gentile believers be circumcised. <strong>Galatians</strong> answers them, most likely written around the time of the <a href="the-book-of-acts.html#jerusalem-council" style="color:var(--accent-link);">Jerusalem Council</a> in Acts 15, which settled the same question.</p>
+            <h3>Second Journey (about AD 49-52)</h3>
+            <p>Paul crosses into Europe: Philippi, Thessalonica, Berea, Athens, then a year and a half in Corinth (<a href="the-book-of-acts.html#second-journey" style="color:var(--accent-link);">Acts 16-18</a>). Driven out of Thessalonica after only a short stay, he writes <strong>1 Thessalonians</strong> and then <strong>2 Thessalonians</strong> from Corinth to strengthen the young believers he had to leave behind.</p>
+            <h3>Third Journey (about AD 53-57)</h3>
+            <p>Paul spends nearly three years in Ephesus (<a href="the-book-of-acts.html#third-journey" style="color:var(--accent-link);">Acts 19-20</a>), and from there writes <strong>1 Corinthians</strong>. Traveling on through Macedonia, he writes <strong>2 Corinthians</strong>. During three months in Greece, most likely in Corinth, he writes <strong>Romans</strong>, planning to visit Rome on his way to Spain once he has delivered the gift for the poor in Jerusalem.</p>
+            <h3>Arrest, Trials and Rome (about AD 57-62)</h3>
+            <p>Paul is arrested in Jerusalem and held for two years in Caesarea (<a href="the-book-of-acts.html#arrest-and-trials" style="color:var(--accent-link);">Acts 21-26</a>), then sent to Rome, where Acts closes with him under house arrest for two years, still preaching (<a href="the-book-of-acts.html#rome" style="color:var(--accent-link);">Acts 28</a>). Most date the four prison letters, <strong>Ephesians, Philippians, Colossians</strong> and <strong>Philemon</strong>, to this Roman imprisonment, though some suggest an earlier imprisonment in Caesarea or Ephesus.</p>
+            <h3>After Acts (about AD 62-67)</h3>
+            <p>Acts ends before Paul's story does. The pastoral letters suggest he was released and traveled again, leaving Timothy in Ephesus and Titus on Crete, which is when <strong>1 Timothy</strong> and <strong>Titus</strong> were written. Arrested a second time, he wrote <strong>2 Timothy</strong> from a Roman prison, knowing his death was near. Early Christian tradition says he was executed in Rome under Nero.</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 28:30-31')">Acts 28:30-31</span> — He lived there two whole years at his own expense, proclaiming the kingdom of God and teaching about the Lord Jesus Christ with all boldness and without hindrance.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Timothy 4:6-7')">2 Timothy 4:6-7</span> — "The time of my departure has come. I have fought the good fight, I have finished the race, I have kept the faith."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="romans">
+            <span class="section-kicker">Major Letter — about AD 57</span>
+            <h2>Romans</h2>
+            <h3>When, Where and to Whom</h3>
+            <p>Paul wrote Romans from Corinth near the end of his <a href="the-book-of-acts.html#third-journey" style="color:var(--accent-link);">third journey</a>, to a church he had not yet visited. He hoped to stop in Rome on his way to Spain and wanted the believers there, Jews and Gentiles together, to understand the gospel he preached.</p>
+            <h3>Why Paul Wrote</h3>
+            <p>The church in Rome was mixed, and tensions between Jewish and Gentile believers ran beneath the surface. Paul sets out the gospel in full so they would stand on the same ground, support his mission west, and welcome one another.</p>
+            <h3>The Big Idea</h3>
+            <p>God's righteousness is revealed in the gospel: all have sinned, and all who believe are justified freely by grace through faith in Christ, made alive by the Spirit, and formed into one people who live for God's glory.</p>
+            <h3>Outline</h3>
+            <p><strong>Chapters 1:1-3:20:</strong> The whole world is guilty before God<br><strong>Chapters 3:21-5:21:</strong> Justified by faith, as Abraham was<br><strong>Chapters 6-8:</strong> New life: dead to sin, alive in the Spirit, nothing can separate us<br><strong>Chapters 9-11:</strong> God's faithfulness to Israel<br><strong>Chapters 12-16:</strong> Living sacrifices: love, the church, the state, the weak and the strong</p>
+            <h3>Reading It Today</h3>
+            <p>Read it slowly as the fullest map of the gospel in Scripture. When you doubt where you stand with God, start with Romans 5:1 and 8:1.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'ej_6dVdJSIU')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="ej_6dVdJSIU"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Book of Romans Summary: A Complete Animated Overview (Part 1)<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'kPsSW4Q3o9o')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="kPsSW4Q3o9o"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Romans: The Bible Explained<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Romans 1:16-17')">Romans 1:16-17</span> — I am not ashamed of the gospel, for it is the power of God for salvation to everyone who believes.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 5:1')">Romans 5:1</span> — Since we have been justified by faith, we have peace with God through our Lord Jesus Christ.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 8:1')">Romans 8:1</span> — There is therefore now no condemnation for those who are in Christ Jesus.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 12:1-2')">Romans 12:1-2</span> — Present your bodies as a living sacrifice, holy and acceptable to God, which is your spiritual worship.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="1-corinthians">
+            <span class="section-kicker">Major Letter — about AD 54-55</span>
+            <h2>1 Corinthians</h2>
+            <h3>When, Where and to Whom</h3>
+            <p>Paul planted the church in Corinth on his <a href="the-book-of-acts.html#second-journey" style="color:var(--accent-link);">second journey</a> and wrote this letter from Ephesus a few years later. Corinth was a wealthy, proud port city, and the church carried a good deal of the city into its life.</p>
+            <h3>Why Paul Wrote</h3>
+            <p>Reports and a letter from Corinth told Paul of factions, a case of open sexual sin, lawsuits between believers, questions about marriage, food offered to idols, disorder at the Lord's Supper, and confusion about spiritual gifts and the resurrection.</p>
+            <h3>The Big Idea</h3>
+            <p>The message of the cross overturns human pride, so a church that belongs to Christ must live as one holy body, use its gifts in love, and hold fast to the resurrection.</p>
+            <h3>Outline</h3>
+            <p><strong>Chapters 1-4:</strong> Divisions and the wisdom of the cross<br><strong>Chapters 5-6:</strong> Sexual sin and lawsuits<br><strong>Chapters 7:</strong> Marriage and singleness<br><strong>Chapters 8-10:</strong> Freedom, idols and love for others<br><strong>Chapters 11-14:</strong> Worship, the Lord's Supper, spiritual gifts and love<br><strong>Chapters 15-16:</strong> The resurrection of Christ and of His people</p>
+            <h3>Reading It Today</h3>
+            <p>A mirror for any church tempted by pride, division or worldliness: the cross, love and the resurrection put everything else in its place.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'yiHf8klCCc4')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="yiHf8klCCc4"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Book of 1 Corinthians Summary: A Complete Animated Overview<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'0_LhiD-XNr0')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="0_LhiD-XNr0"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">1 Corinthians: The Bible Explained<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 13:13')">1 Corinthians 13:13</span> — So now faith, hope, and love abide, these three; but the greatest of these is love.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 15:3-4')">1 Corinthians 15:3-4</span> — Christ died for our sins in accordance with the Scriptures, that he was buried, that he was raised on the third day.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="2-corinthians">
+            <span class="section-kicker">Major Letter — about AD 55-56</span>
+            <h2>2 Corinthians</h2>
+            <h3>When, Where and to Whom</h3>
+            <p>Written from Macedonia during the <a href="the-book-of-acts.html#third-journey" style="color:var(--accent-link);">third journey</a>, after a painful visit and a severe letter, when Titus brought news that many in Corinth had repented.</p>
+            <h3>Why Paul Wrote</h3>
+            <p>Some in the church had been swayed by polished "super-apostles" who mocked Paul's weakness and questioned his authority. Paul answers by opening his heart, explaining true ministry, and urging them to finish the collection for the poor in Jerusalem.</p>
+            <h3>The Big Idea</h3>
+            <p>God's power is shown in human weakness: ministry in the new covenant is carried in jars of clay, so that the glory belongs to God.</p>
+            <h3>Outline</h3>
+            <p><strong>Chapters 1-7:</strong> Paul's ministry, comfort in suffering and the ministry of reconciliation<br><strong>Chapters 8-9:</strong> The grace of generous giving<br><strong>Chapters 10-13:</strong> Paul's defense against the false apostles; strength in weakness</p>
+            <h3>Reading It Today</h3>
+            <p>For anyone serving while weak, worn out or misunderstood: God's grace is enough, and weakness is where His power shows.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'3lfPK2vfC54')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="3lfPK2vfC54"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Book of 2 Corinthians Summary: A Complete Animated Overview<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'nmdsoTt_gv0')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="nmdsoTt_gv0"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">2 Corinthians: The Bible Explained<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('2 Corinthians 4:7')">2 Corinthians 4:7</span> — We have this treasure in jars of clay, to show that the surpassing power belongs to God and not to us.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Corinthians 5:17')">2 Corinthians 5:17</span> — If anyone is in Christ, he is a new creation. The old has passed away; behold, the new has come.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Corinthians 12:9')">2 Corinthians 12:9</span> — "My grace is sufficient for you, for my power is made perfect in weakness."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="galatians">
+            <span class="section-kicker">Early Letter — about AD 48-49</span>
+            <h2>Galatians</h2>
+            <h3>When, Where and to Whom</h3>
+            <p>Written to the churches of Galatia, most likely those Paul planted on his <a href="the-book-of-acts.html#first-journey" style="color:var(--accent-link);">first journey</a>. Many date it just before the <a href="the-book-of-acts.html#jerusalem-council" style="color:var(--accent-link);">Jerusalem Council</a>, which would make it Paul's earliest letter, though some place it later.</p>
+            <h3>Why Paul Wrote</h3>
+            <p>Teachers had arrived insisting that Gentile believers must be circumcised and keep the law of Moses to be truly right with God. Paul saw that this was not a small addition but "a different gospel" that would undo grace.</p>
+            <h3>The Big Idea</h3>
+            <p>A person is justified by faith in Christ, not by works of the law, and those whom Christ has set free must not go back to slavery but walk by the Spirit.</p>
+            <h3>Outline</h3>
+            <p><strong>Chapters 1-2:</strong> Paul's gospel came from Christ, not from men<br><strong>Chapters 3-4:</strong> Justified by faith, children of Abraham, heirs of the promise<br><strong>Chapters 5-6:</strong> Freedom in Christ, life by the Spirit, bearing one another's burdens</p>
+            <h3>Reading It Today</h3>
+            <p>Whenever we start adding anything to Christ in order to feel accepted by God, Galatians calls us back to grace alone.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'vmx4UjRFp0M')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="vmx4UjRFp0M"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Book of Galatians Summary: A Complete Animated Overview<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'SnBQG07x0ow')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="SnBQG07x0ow"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Galatians: The Bible Explained<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Galatians 2:16')">Galatians 2:16</span> — A person is not justified by works of the law but through faith in Jesus Christ.</li>
+                <li><span class="verse-ref" onclick="showVerse('Galatians 2:20')">Galatians 2:20</span> — I have been crucified with Christ. It is no longer I who live, but Christ who lives in me.</li>
+                <li><span class="verse-ref" onclick="showVerse('Galatians 5:1')">Galatians 5:1</span> — For freedom Christ has set us free; stand firm therefore, and do not submit again to a yoke of slavery.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="ephesians">
+            <span class="section-kicker">Prison Letter — about AD 60-62</span>
+            <h2>Ephesians</h2>
+            <h3>When, Where and to Whom</h3>
+            <p>Written while Paul was a prisoner, most likely in <a href="the-book-of-acts.html#rome" style="color:var(--accent-link);">Rome</a>, and carried by Tychicus. Paul had spent nearly three years in Ephesus on his <a href="the-book-of-acts.html#third-journey" style="color:var(--accent-link);">third journey</a>, and the letter may have been meant for several churches in the region.</p>
+            <h3>Why Paul Wrote</h3>
+            <p>Ephesians is not answering a crisis. It is Paul lifting a young church's eyes to the size of what God has done in Christ, and then showing what that means for everyday life together.</p>
+            <h3>The Big Idea</h3>
+            <p>God has blessed us in Christ with every spiritual blessing and made Jews and Gentiles one new people, so we must walk worthy of that calling and stand firm in His strength.</p>
+            <h3>Outline</h3>
+            <p><strong>Chapters 1-3:</strong> Who we are in Christ: chosen, redeemed, raised, one body<br><strong>Chapters 4-6:</strong> How we walk: unity, new life, homes and work, the armor of God</p>
+            <h3>Reading It Today</h3>
+            <p>Read chapters 1-3 to see who you are in Christ before chapters 4-6 tell you how to walk. Identity comes before instruction.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'Y71r-T98E2Q')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="Y71r-T98E2Q"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Book of Ephesians Summary: A Complete Animated Overview<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'oJUVc_fpA14')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="oJUVc_fpA14"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Ephesians: The Bible Explained<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 1:3')">Ephesians 1:3</span> — Blessed be the God and Father of our Lord Jesus Christ, who has blessed us in Christ with every spiritual blessing.</li>
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 2:8-10')">Ephesians 2:8-10</span> — By grace you have been saved through faith. And this is not your own doing; it is the gift of God.</li>
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 4:1')">Ephesians 4:1</span> — Walk in a manner worthy of the calling to which you have been called.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="philippians">
+            <span class="section-kicker">Prison Letter — about AD 60-62</span>
+            <h2>Philippians</h2>
+            <h3>When, Where and to Whom</h3>
+            <p>Written from prison, most likely in Rome, to the church in Philippi, the first church Paul planted in Europe on his <a href="the-book-of-acts.html#second-journey" style="color:var(--accent-link);">second journey</a>. The Philippians had sent Epaphroditus with a gift, and Paul writes to thank them.</p>
+            <h3>Why Paul Wrote</h3>
+            <p>Paul wanted to reassure them about his imprisonment, commend Epaphroditus, warn them about false teachers, and gently urge two quarreling women in the church to agree in the Lord.</p>
+            <h3>The Big Idea</h3>
+            <p>Joy in Christ does not depend on circumstances: to live is Christ, so believers can rejoice, serve one another with Christ's humility, and be content in any situation.</p>
+            <h3>Outline</h3>
+            <p><strong>Chapters 1:</strong> Paul's chains advance the gospel<br><strong>Chapters 2:</strong> The mind of Christ, who humbled Himself<br><strong>Chapters 3:</strong> Knowing Christ is worth everything<br><strong>Chapters 4:</strong> Rejoice, pray, think on what is good, learn contentment</p>
+            <h3>Reading It Today</h3>
+            <p>A letter of joy from a prison: contentment and peace come from knowing Christ, not from getting the circumstances we want.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'oE9qqW1-BkU')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="oE9qqW1-BkU"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Book of Philippians Summary: A Complete Animated Overview<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'mbtdp1LdeAQ')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="mbtdp1LdeAQ"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Philippians: The Bible Explained<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Philippians 1:21')">Philippians 1:21</span> — For to me to live is Christ, and to die is gain.</li>
+                <li><span class="verse-ref" onclick="showVerse('Philippians 2:5-8')">Philippians 2:5-8</span> — Have this mind among yourselves, which is yours in Christ Jesus.</li>
+                <li><span class="verse-ref" onclick="showVerse('Philippians 4:4-7')">Philippians 4:4-7</span> — Rejoice in the Lord always; again I will say, rejoice.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="colossians">
+            <span class="section-kicker">Prison Letter — about AD 60-62</span>
+            <h2>Colossians</h2>
+            <h3>When, Where and to Whom</h3>
+            <p>Written from prison to a church in the Lycus Valley that Paul had never visited. It was planted by Epaphras, and the letter was sent with Tychicus and Onesimus at the same time as Philemon.</p>
+            <h3>Why Paul Wrote</h3>
+            <p>A mixture of teaching was pulling the Colossians away from Christ: special knowledge, food rules, festivals, the worship of angels and harsh treatment of the body, all presented as the way to a fuller spiritual life.</p>
+            <h3>The Big Idea</h3>
+            <p>Christ is supreme over all things and all-sufficient for His people; in Him dwells all the fullness of God, so we need nothing added to Him, only to live out our new life in Him.</p>
+            <h3>Outline</h3>
+            <p><strong>Chapters 1:</strong> The supremacy of Christ<br><strong>Chapters 2:</strong> Complete in Christ, free from empty rules<br><strong>Chapters 3-4:</strong> Set your minds on things above; new life at home and in the world</p>
+            <h3>Reading It Today</h3>
+            <p>When a new idea or practice promises something more than Jesus, Colossians answers that in Him we already have everything.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'pXTXlDxQsvc')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="pXTXlDxQsvc"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Book of Colossians Summary: A Complete Animated Overview<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'EvR4tIZAw7Y')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="EvR4tIZAw7Y"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Colossians: The Bible Explained<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Colossians 1:15-18')">Colossians 1:15-18</span> — He is the image of the invisible God, the firstborn of all creation.</li>
+                <li><span class="verse-ref" onclick="showVerse('Colossians 2:9-10')">Colossians 2:9-10</span> — In him the whole fullness of deity dwells bodily, and you have been filled in him.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="1-thessalonians">
+            <span class="section-kicker">Early Letter — about AD 50-51</span>
+            <h2>1 Thessalonians</h2>
+            <h3>When, Where and to Whom</h3>
+            <p>Paul planted the church in Thessalonica on his <a href="the-book-of-acts.html#second-journey" style="color:var(--accent-link);">second journey</a> but was driven out after only a few weeks. He wrote from Corinth when Timothy returned with good news.</p>
+            <h3>Why Paul Wrote</h3>
+            <p>The young believers were standing firm under persecution, but they had questions, especially about believers who had died before Christ's return, and they needed encouragement to keep growing in holiness and love.</p>
+            <h3>The Big Idea</h3>
+            <p>Turn from idols to serve the living God and wait for His Son from heaven: the Lord will return, the dead in Christ will rise, and we are to live ready, holy and hopeful.</p>
+            <h3>Outline</h3>
+            <p><strong>Chapters 1-3:</strong> Thanksgiving for their faith and Paul's love for them<br><strong>Chapters 4:1-12:</strong> Live to please God in holiness and love<br><strong>Chapters 4:13-5:11:</strong> The Lord's return and the hope of believers who have died<br><strong>Chapters 5:12-28:</strong> Life together in the church</p>
+            <h3>Reading It Today</h3>
+            <p>Encouragement for holy living and for grief: believers who die are with the Lord, and He is coming again.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'No7Nq6IX23c')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="No7Nq6IX23c"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Book of 1 Thessalonians Summary: A Complete Animated Overview<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'dXnHFX-g7yo')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="dXnHFX-g7yo"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">1 Thessalonians Overview: Caught Up in the Air<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('1 Thessalonians 4:16-18')">1 Thessalonians 4:16-18</span> — The dead in Christ will rise first ... and so we will always be with the Lord. Therefore encourage one another with these words.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Thessalonians 5:16-18')">1 Thessalonians 5:16-18</span> — Rejoice always, pray without ceasing, give thanks in all circumstances.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="2-thessalonians">
+            <span class="section-kicker">Early Letter — about AD 51</span>
+            <h2>2 Thessalonians</h2>
+            <h3>When, Where and to Whom</h3>
+            <p>Written from Corinth a short time after the first letter, when Paul heard that the Thessalonians were being shaken by a report that the day of the Lord had already come.</p>
+            <h3>Why Paul Wrote</h3>
+            <p>Some were frightened, and some had stopped working to wait for the end. Paul corrects the confusion and calls the idle back to work.</p>
+            <h3>The Big Idea</h3>
+            <p>The day of the Lord has not yet come, so believers should stand firm, hold to the apostles' teaching, keep working and not grow weary in doing good.</p>
+            <h3>Outline</h3>
+            <p><strong>Chapters 1:</strong> Comfort in persecution and God's just judgment<br><strong>Chapters 2:</strong> Events that come before the day of the Lord<br><strong>Chapters 3:</strong> Prayer, work and discipline in the church</p>
+            <h3>Reading It Today</h3>
+            <p>Waiting for Christ's return means steady faithfulness and ordinary work, not speculation or idleness.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'kbPBDKOn1cc')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="kbPBDKOn1cc"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Book of 2 Thessalonians Summary: A Complete Animated Overview<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'8Epu1jXUDj8')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="8Epu1jXUDj8"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">2 Thessalonians Overview: Jesus Hasn't Come Back Yet<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('2 Thessalonians 2:15')">2 Thessalonians 2:15</span> — Stand firm and hold to the traditions that you were taught by us, either by our spoken word or by our letter.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Thessalonians 3:13')">2 Thessalonians 3:13</span> — Do not grow weary in doing good.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="1-timothy">
+            <span class="section-kicker">Pastoral Letter — about AD 62-64</span>
+            <h2>1 Timothy</h2>
+            <h3>When, Where and to Whom</h3>
+            <p>Written to Timothy, Paul's younger co-worker, whom he had left in Ephesus to lead the church. Most place it after Paul's release from his first Roman imprisonment.</p>
+            <h3>Why Paul Wrote</h3>
+            <p>False teachers in Ephesus were spreading myths and speculations and promoting a godliness that was really about gain. Timothy needed instructions on prayer, worship, leaders, widows and money.</p>
+            <h3>The Big Idea</h3>
+            <p>The church is the household of God, the pillar and buttress of the truth, so it must guard sound doctrine, choose godly leaders and pursue godliness with contentment.</p>
+            <h3>Outline</h3>
+            <p><strong>Chapters 1:</strong> Christ came to save sinners; guard the gospel<br><strong>Chapters 2-3:</strong> Prayer, worship and qualifications for elders and deacons<br><strong>Chapters 4:</strong> Train yourself for godliness<br><strong>Chapters 5-6:</strong> Care for widows, honor elders, beware the love of money</p>
+            <h3>Reading It Today</h3>
+            <p>A guide for how the church should be ordered and led, and for how a leader should guard both his life and his teaching.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'7RoqnGcEjcs')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="7RoqnGcEjcs"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Book of 1 Timothy Summary: A Complete Animated Overview<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'kr1YfYbSg94')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="kr1YfYbSg94"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">1 &amp; 2 Timothy: The Bible Explained<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('1 Timothy 1:15')">1 Timothy 1:15</span> — Christ Jesus came into the world to save sinners, of whom I am the foremost.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Timothy 3:15')">1 Timothy 3:15</span> — The household of God, which is the church of the living God, a pillar and buttress of the truth.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Timothy 4:12')">1 Timothy 4:12</span> — Let no one despise you for your youth, but set the believers an example.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="2-timothy">
+            <span class="section-kicker">Pastoral Letter — about AD 64-67</span>
+            <h2>2 Timothy</h2>
+            <h3>When, Where and to Whom</h3>
+            <p>Paul's last letter, written from a Roman prison shortly before his execution. Most of his companions had left him, and he asks Timothy to come quickly and bring his cloak and his books.</p>
+            <h3>Why Paul Wrote</h3>
+            <p>Paul is passing the torch. He urges Timothy not to be ashamed of the gospel or of Paul's chains, to entrust the teaching to faithful men, to endure suffering and to preach the Word in every season.</p>
+            <h3>The Big Idea</h3>
+            <p>Guard the good deposit, endure hardship as a good soldier of Christ, hold to the God-breathed Scriptures and finish the race faithfully.</p>
+            <h3>Outline</h3>
+            <p><strong>Chapters 1:</strong> Do not be ashamed; guard the good deposit<br><strong>Chapters 2:</strong> Be strong in grace and entrust the message to faithful people<br><strong>Chapters 3:</strong> Hard times will come; continue in the Scriptures<br><strong>Chapters 4:</strong> Preach the Word; Paul's farewell</p>
+            <h3>Reading It Today</h3>
+            <p>Paul's last words: guard the gospel, endure hardship, and stay in the Scriptures to the end.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'urlvnxCaL00')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="urlvnxCaL00"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Book of 2 Timothy Summary: A Complete Animated Overview<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('2 Timothy 1:12')">2 Timothy 1:12</span> — I know whom I have believed, and I am convinced that he is able to guard until that day what has been entrusted to me.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Timothy 3:16-17')">2 Timothy 3:16-17</span> — All Scripture is breathed out by God and profitable for teaching, for reproof, for correction, and for training in righteousness.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Timothy 4:7-8')">2 Timothy 4:7-8</span> — I have fought the good fight, I have finished the race, I have kept the faith.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="titus">
+            <span class="section-kicker">Pastoral Letter — about AD 62-64</span>
+            <h2>Titus</h2>
+            <h3>When, Where and to Whom</h3>
+            <p>Written to Titus, a Gentile co-worker whom Paul had left on the island of Crete to put the churches in order, probably between Paul's two Roman imprisonments.</p>
+            <h3>Why Paul Wrote</h3>
+            <p>The Cretan churches needed leaders, and some were disrupting whole households with false teaching. Titus needed help appointing elders and teaching believers how to live.</p>
+            <h3>The Big Idea</h3>
+            <p>Sound doctrine produces good works: the grace of God that brings salvation also trains us to live godly lives while we wait for Christ's appearing.</p>
+            <h3>Outline</h3>
+            <p><strong>Chapters 1:</strong> Appoint godly elders; silence false teachers<br><strong>Chapters 2:</strong> Teach what fits sound doctrine to every age group<br><strong>Chapters 3:</strong> Saved by mercy, devoted to good works</p>
+            <h3>Reading It Today</h3>
+            <p>Doctrine is meant to be lived. The same grace that saves us trains us to be people who do good.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'PUEYCVXJM3k')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="PUEYCVXJM3k"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Book of Titus Summary: A Complete Animated Overview<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'AmNUgBbmeKE')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="AmNUgBbmeKE"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Titus: The Bible Explained<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Titus 2:11-14')">Titus 2:11-14</span> — The grace of God has appeared, bringing salvation for all people, training us to renounce ungodliness.</li>
+                <li><span class="verse-ref" onclick="showVerse('Titus 3:4-7')">Titus 3:4-7</span> — He saved us, not because of works done by us in righteousness, but according to his own mercy.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="philemon">
+            <span class="section-kicker">Prison Letter — about AD 60-62</span>
+            <h2>Philemon</h2>
+            <h3>When, Where and to Whom</h3>
+            <p>A short personal letter from prison to Philemon, a believer in Colossae whose home hosted a church. It traveled with the letter to the Colossians.</p>
+            <h3>Why Paul Wrote</h3>
+            <p>Onesimus, Philemon's slave, had run away and, it seems, wronged him. He met Paul and came to faith. Paul sends him back, asking Philemon to receive him as a brother and offering to pay whatever he owed.</p>
+            <h3>The Big Idea</h3>
+            <p>The gospel reconciles: in Christ a runaway slave and his master become brothers, and Paul's offer to take on Onesimus's debt is a small picture of what Christ has done for us.</p>
+            <h3>Outline</h3>
+            <p><strong>Verses 1-7:</strong> Thanksgiving for Philemon's love<br><strong>Verses 8-22:</strong> Paul's appeal for Onesimus<br><strong>Verses 23-25:</strong> Greetings</p>
+            <h3>Reading It Today</h3>
+            <p>The gospel reshapes relationships: forgiveness, reconciliation, and treating one another as family in Christ.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'aW9Q3Jt6Yvk')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="aW9Q3Jt6Yvk"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Book of Philemon Summary: A Complete Animated Overview<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'uXdzpJqgRwk')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="uXdzpJqgRwk"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Philemon: The Bible Explained<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Philemon 15-16')">Philemon 15-16</span> — No longer as a bondservant but more than a bondservant, as a beloved brother.</li>
+                <li><span class="verse-ref" onclick="showVerse('Philemon 17-18')">Philemon 17-18</span> — If he has wronged you at all, or owes you anything, charge that to my account.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="pauls-gospel">
+            <span class="section-kicker">Through All Thirteen</span>
+            <h2>Paul's Gospel in Brief</h2>
+            <h3>Justification by Faith</h3>
+            <p>We are declared righteous before God not by what we do but by trusting Christ, who died for our sins and was raised (Romans 3-5; Galatians 2-3). See <a href="words-of-salvation.html" style="color:var(--accent-link);">Words of Salvation</a>.</p>
+            <h3>Union with Christ</h3>
+            <p>Paul's favorite phrase is "in Christ." Believers have died and risen with Him, are hidden in Him, and receive every blessing in Him (Romans 6; Ephesians 1; Colossians 3). "It is no longer I who live, but Christ who lives in me" (Galatians 2:20).</p>
+            <h3>The Holy Spirit</h3>
+            <p>The Spirit is the mark of belonging to Christ: "Anyone who does not have the Spirit of Christ does not belong to him" (Romans 8:9). He gives life, assurance, gifts and fruit. See <a href="the-holy-spirit.html" style="color:var(--accent-link);">The Holy Spirit</a>.</p>
+            <h3>The Church as One Body</h3>
+            <p>Jews and Gentiles, slave and free, are made one new people. "There is one body and one Spirit ... one Lord, one faith, one baptism" (Ephesians 4:4-5). See <a href="the-church.html" style="color:var(--accent-link);">The Church</a>.</p>
+            <h3>Grace and Obedience</h3>
+            <p>Grace never makes sin safe: "Are we to continue in sin that grace may abound? By no means!" (Romans 6:1-2). Paul's letters move from what God has done to how we should live, and the order matters. Obedience is the fruit of grace, never the price of it.</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Romans 6:1-2')">Romans 6:1-2</span> — Are we to continue in sin that grace may abound? By no means!</li>
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 4:4-6')">Ephesians 4:4-6</span> — There is one body and one Spirit ... one Lord, one faith, one baptism, one God and Father of all.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="hebrews">
+            <span class="section-kicker">A Note</span>
+            <h2>Why Hebrews Is Not on the List</h2>
+            <h3>Why It Is Not Counted Here</h3>
+            <p>Hebrews was long printed with Paul's letters, and some in the early church believed he wrote it. But the letter never names its author, its Greek style is different from Paul's, and the writer says he received the message from those who heard the Lord (Hebrews 2:3), which Paul insisted he did not. Many suggest Apollos, Barnabas or another of Paul's circle. It mentions "our brother Timothy" (Hebrews 13:23), so it came from someone close to Paul's work. Its authority does not depend on knowing the author, and the church has received it as Scripture from the beginning.</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 13:23')">Hebrews 13:23</span> — You should know that our brother Timothy has been released.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="reading-paul-well">
+            <span class="section-kicker">Living the Letters</span>
+            <h2>Reading Paul Well</h2>
+            <h3>Hard Things and Good Things</h3>
+            <p>Peter admitted that Paul's letters contain "some things in them that are hard to understand, which the ignorant and unstable twist to their own destruction" (2 Peter 3:16). That is an encouragement to read slowly and humbly, not a reason to skip them.</p>
+            <p>A few habits help. Read a whole letter in one sitting at least once, as its first hearers did. Ask what problem Paul was addressing before applying a verse to today. Notice the turn in many letters from doctrine to duty, often marked by "therefore" (Romans 12:1; Ephesians 4:1). Let clear passages explain harder ones. And read Paul alongside Acts, which gives his letters their setting.</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('2 Peter 3:15-16')">2 Peter 3:15-16</span> — Our beloved brother Paul also wrote to you according to the wisdom given him.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="related-studies">
+            <h2>Related Studies</h2>
+            <p style="margin:0;line-height:1.9;"><a href="the-book-of-acts.html" style="color:var(--accent-link);font-weight:600;">The Book of Acts</a> &middot; <a href="leaders-of-the-early-church.html" style="color:var(--accent-link);font-weight:600;">Leaders of the Early Church</a> &middot; <a href="the-gospel.html" style="color:var(--accent-link);font-weight:600;">The Gospel</a></p>
+        </div>
+        <footer class="site-links" style="text-align:center;padding:20px 16px;font-size:0.75rem;color:var(--text-faint);line-height:1.8;border-top:1px solid var(--rule-warm);margin-top:32px;">
+            <p><a href="about.html" style="color:var(--text-faint);">How this site is made</a> &middot; <a href="privacy.html" style="color:var(--text-faint);">Privacy</a> &middot; <a href="contact.html?page=the-letters-of-paul" style="color:var(--text-faint);">Contact</a></p>
+        </footer>
+        </main>
+    <script src="site/script.js?v=d1887deb"></script>
+    <script src="site/i18n.js?v=644dc605"></script>
+    <script src="site/search.js?v=f2726bdb"></script>
+    <script>
+        function loadYT(el,id){el.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen style="width:100%;height:100%;position:absolute;top:0;left:0;border-radius:10px;"></iframe>';el.style.position='relative';}
+    </script>
+    <div class="verse-popup-overlay" id="verseOverlay" onclick="closeVerse()"></div>
+    <div class="verse-popup" id="versePopup">
+        <button class="popup-close" onclick="closeVerse()">&times;</button>
+        <div class="popup-ref" id="popupRef"></div>
+        <div class="popup-text" id="popupText"></div>
+    </div>
+    <script>
+    function showVerse(passage) {
+        var overlay = document.getElementById('verseOverlay');
+        var popup = document.getElementById('versePopup');
+        var refEl = document.getElementById('popupRef');
+        var textEl = document.getElementById('popupText');
+        refEl.textContent = passage;
+        textEl.innerHTML = '<span class="popup-loading">Loading verse...</span>';
+        overlay.classList.add('show');
+        popup.classList.add('show');
+        fetch('https://esv-proxy.cloudflare-dust598.workers.dev/?q=' + encodeURIComponent(passage))
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+            if (data.passages && data.passages[0]) {
+                textEl.innerHTML = data.passages[0];
+            } else {
+                textEl.innerHTML = '<em>Could not load this passage.</em>';
+            }
+        })
+        .catch(function() {
+            textEl.innerHTML = '<em>Unable to fetch verse. Try again later.</em>';
+        });
+    }
+    function closeVerse() {
+        document.getElementById('verseOverlay').classList.remove('show');
+        document.getElementById('versePopup').classList.remove('show');
+    }
+    </script>
+</body>
+</html>
