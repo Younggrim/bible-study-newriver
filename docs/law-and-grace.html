@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="site/apple-touch-icon.png"><meta name="theme-color" content="#2f4f6f">
+    <title>Law &amp; Grace — Bible Study</title>
+    <!-- seo -->
+    <meta name="description" content="Law and grace in the Bible: what the Law was for, moral, ceremonial and civil law, how the Law shows our sin and cannot save, Christ fulfilling the Law, grace defined, why grace is not license, how grace teaches, legalism, the law written on the heart, and living under grace today.">
+    <link rel="canonical" href="https://bible.nrc.macdwellings.com/law-and-grace.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bible Study">
+    <meta property="og:title" content="Law &amp; Grace — Bible Study">
+    <meta property="og:description" content="Law and grace in the Bible: what the Law was for, moral, ceremonial and civil law, how the Law shows our sin and cannot save, Christ fulfilling the Law, grace defined, why grace is not license, how grace teaches, legalism, the law written on the heart, and living under grace today.">
+    <meta property="og:url" content="https://bible.nrc.macdwellings.com/law-and-grace.html">
+    <meta property="og:image" content="https://bible.nrc.macdwellings.com/site/share/law-and-grace.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- /seo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site/style.css?v=fb24a2e6">
+    <style>
+        .topic-hero { position: relative; overflow: hidden; border: none; border-radius: var(--radius-lg); padding: 48px 36px; text-align: center; margin-bottom: 24px; box-shadow: var(--shadow-sm); }
+        .topic-hero h1 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 2.2rem; color: #fff; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); margin-bottom: 8px; }
+        .topic-hero .subtitle { font-family: 'Inter', sans-serif; font-size: 0.9rem; font-weight: 600; color: var(--banner-gold); letter-spacing: 1.4px; text-transform: uppercase; }
+
+        .back-link { display: inline-block; margin-bottom: 20px; font-size: 0.88rem; color: #2f4f6f; text-decoration: none; font-weight: 600; transition: color 0.2s; }
+        .back-link:hover { color: #213a52; }
+        .back-link i { margin-right: 6px; }
+
+        .jump-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 6px; margin-bottom: 24px; }
+        .jump-card { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 8px; padding: 8px 10px; text-align: center; font-size: 0.76rem; font-weight: 600; color: #2f4f6f; text-decoration: none; transition: background 0.15s, transform 0.15s; }
+        .jump-card:hover { background: var(--bg-tint); transform: translateY(-1px); }
+
+        .section-block { background: var(--bg-card, #fff); border: 1px solid var(--border-light, var(--border-light)); border-radius: 12px; padding: 28px 32px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); margin-bottom: 24px; scroll-margin-top: 76px; }
+        .section-block h2 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 1.35rem; color: #2f4f6f; margin-bottom: 4px; }
+        .section-block .section-kicker { display: block; font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: var(--text-faint); margin-bottom: 6px; }
+        .section-block h3 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.95rem; color: #2f4f6f; margin: 20px 0 12px; }
+        .section-block h4 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.88rem; color: #2f4f6f; margin: 18px 0 10px; }
+        .section-block p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 14px; }
+        .section-block p:last-child { margin-bottom: 0; }
+
+        .verse-list { list-style: none; padding: 0; margin: 0; }
+        .verse-list li { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border-light); }
+        .verse-list li:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+        .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-bottom: 20px; }
+        .video-grid:last-child { margin-bottom: 0; }
+
+        .verse-ref { color: #2f4f6f; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; font-weight: 600; }
+        .verse-ref:hover { color: #213a52; }
+        .verse-popup-overlay { display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.4); z-index:9998; }
+        .verse-popup-overlay.show { display:block; }
+        .verse-popup { display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:var(--bg-card); border-radius:12px; padding:24px 28px; max-width:500px; width:90%; max-height:70vh; overflow-y:auto; box-shadow:0 16px 48px rgba(0,0,0,0.2); z-index:9999; }
+        .verse-popup.show { display:block; }
+        .verse-popup .popup-ref { font-family:'Poppins','Inter',sans-serif; font-size:1rem; color:#2f4f6f; margin-bottom:12px; font-weight:700; }
+        .verse-popup .popup-text { font-family:'Merriweather',serif; font-size:0.92rem; line-height:1.9; color:var(--ink-deep); }
+        .verse-popup .popup-close { position:absolute; top:12px; right:16px; background:none; border:none; font-size:1.3rem; cursor:pointer; color:var(--text-faint); }
+        .verse-popup .popup-loading { font-size:0.85rem; color:var(--text-faint); font-style:italic; }
+
+        @media (max-width: 768px) { .topic-hero h1 { font-size: 1.6rem; } .topic-hero { padding: 28px 16px; } .section-block { padding: 20px 16px; } .video-grid { grid-template-columns: 1fr; } }
+        /* lighter accent so headings and links stay readable on the dark theme */
+        @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .back-link, :root:not([data-theme="light"]) .jump-card, :root:not([data-theme="light"]) .section-block h2, :root:not([data-theme="light"]) .section-block h3, :root:not([data-theme="light"]) .section-block h4, :root:not([data-theme="light"]) .verse-ref, :root:not([data-theme="light"]) .verse-popup .popup-ref { color: #a9c4df; } }
+        :root[data-theme="dark"] .back-link, :root[data-theme="dark"] .jump-card, :root[data-theme="dark"] .section-block h2, :root[data-theme="dark"] .section-block h3, :root[data-theme="dark"] .section-block h4, :root[data-theme="dark"] .verse-ref, :root[data-theme="dark"] .verse-popup .popup-ref { color: #a9c4df; }
+
+    </style>
+</head>
+<body>
+    <main class="main-content" style="margin-left:auto; margin-right:auto; max-width:1100px; margin-top:0;">
+
+        <div class="topic-hero">
+            <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 56V20A8 8 0 0 1 24 20V56"/><path d="M24 56V20A8 8 0 0 1 40 20V56"/><path d="M12 30H20"/><path d="M12 38H20"/><path d="M28 30H36"/><path d="M28 38H36"/><path d="M50 10V56"/><path d="M43 22H57"/><path d="M4 56H60"/></svg></div>
+            <p class="subtitle">Topical Study</p>
+            <h1>Law &amp; Grace</h1>
+        </div>
+
+        <a href="topical-studies.html" class="back-link"><i class="fas fa-arrow-left"></i>All Subjects</a>
+
+        <nav class="jump-grid">
+            <a href="#overview" class="jump-card">Overview</a>
+            <a href="#what-the-law-was-for" class="jump-card">What the Law Was For</a>
+            <a href="#three-kinds-of-law" class="jump-card">Three Kinds</a>
+            <a href="#law-shows-our-sin" class="jump-card">Shows Our Sin</a>
+            <a href="#law-cannot-save" class="jump-card">Cannot Save</a>
+            <a href="#christ-fulfilled-the-law" class="jump-card">Christ Fulfilled It</a>
+            <a href="#grace-defined" class="jump-card">Grace Defined</a>
+            <a href="#grace-is-not-license" class="jump-card">Not License</a>
+            <a href="#grace-teaches-us" class="jump-card">Grace Teaches</a>
+            <a href="#legalism" class="jump-card">Legalism</a>
+            <a href="#law-written-on-the-heart" class="jump-card">On the Heart</a>
+            <a href="#living-under-grace" class="jump-card">Living Under Grace</a>
+        </nav>
+
+        <div class="section-block" id="overview">
+            <span class="section-kicker">The Foundation — Romans 6:1-2</span>
+            <h2>Law and Grace</h2>
+            <h3>A Common Confusion</h3>
+            <p>Few questions cause more confusion among Christians than how God's Law and God's grace fit together. Some believers live as if their standing with God depends on how well they performed this week. Others assume that because we are saved by grace, God's commands no longer matter much. Both mistakes are old, and the New Testament answers both.</p>
+            <p>Paul anticipated the second one directly. After explaining that "where sin increased, grace abounded all the more" (Romans 5:20), he asked the obvious question: "What shall we say then? Are we to continue in sin that grace may abound? By no means! How can we who died to sin still live in it?" (Romans 6:1-2). If someone hears the gospel and wonders whether it gives permission to sin, they have heard it rightly: it really is that free. If they conclude that it does give permission, they have not understood it at all.</p>
+            <h3>The Big Picture</h3>
+            <p>In short: the Law is good, holy and true, but it cannot make sinners righteous. It shows us God's character and our need. Christ kept the Law perfectly, bore its curse in our place, and gives us His righteousness as a free gift. Then, by His Spirit, He writes God's will on our hearts so that we begin to love what the Law commands. We are saved by grace alone, through faith alone, for a life of joyful obedience. For the gospel itself, see <a href="the-gospel.html" style="color:var(--accent-link);">The Gospel</a>; for the key terms, see <a href="words-of-salvation.html#grace" style="color:var(--accent-link);">Grace</a> and <a href="words-of-salvation.html#justification" style="color:var(--accent-link);">Justification</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'vmx4UjRFp0M')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="vmx4UjRFp0M"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Book of Galatians Summary: A Complete Animated Overview<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">BibleProject</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Romans 6:1-2')">Romans 6:1-2</span> — Are we to continue in sin that grace may abound? By no means! How can we who died to sin still live in it?</li>
+                <li><span class="verse-ref" onclick="showVerse('John 1:17')">John 1:17</span> — For the law was given through Moses; grace and truth came through Jesus Christ.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 3:31')">Romans 3:31</span> — Do we then overthrow the law by this faith? By no means! On the contrary, we uphold the law.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="what-the-law-was-for">
+            <span class="section-kicker">Exodus 19-20</span>
+            <h2>What the Law Was For</h2>
+            <h3>Grace Came First</h3>
+            <p>The order of events at Sinai matters. God did not give Israel the Law in Egypt and say, "Keep this and I will rescue you." He rescued them first. The Ten Commandments open with a reminder of grace: "I am the LORD your God, who brought you out of the land of Egypt, out of the house of slavery" (Exodus 20:2). The Law was given to a people already redeemed, to show them how to live as God's own.</p>
+            <p>God described the purpose in covenant terms: "you shall be my treasured possession among all peoples . . . and you shall be to me a kingdom of priests and a holy nation" (Exodus 19:5-6). The Law set Israel apart, revealed what God is like, ordered their worship and their life together, and made them a picture to the nations of life under the true King.</p>
+            <h3>A Guardian Until Christ</h3>
+            <p>The Law also had a temporary role in God's larger plan. Paul says it "was our guardian until Christ came, in order that we might be justified by faith" (Galatians 3:24). The word describes a household servant who supervised a child until he came of age. The Mosaic covenant pointed forward, through its sacrifices, priesthood and feasts, to the One who would fulfill it. For the commands themselves, see <a href="ten-commandments.html" style="color:var(--accent-link);">The Ten Commandments</a>; for the covenant at Sinai in the story of Scripture, see <a href="covenants.html#mosaic-covenant" style="color:var(--accent-link);">The Mosaic Covenant</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'Ts_FJ7TDNHo')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="Ts_FJ7TDNHo"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Exodus 20 - I AM The Lord Who Speaks<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Exodus 20:2')">Exodus 20:2</span> — "I am the LORD your God, who brought you out of the land of Egypt, out of the house of slavery."</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 19:5-6')">Exodus 19:5-6</span> — You shall be my treasured possession among all peoples . . . and you shall be to me a kingdom of priests and a holy nation.</li>
+                <li><span class="verse-ref" onclick="showVerse('Galatians 3:24')">Galatians 3:24</span> — So then, the law was our guardian until Christ came, in order that we might be justified by faith.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="three-kinds-of-law">
+            <span class="section-kicker">A Traditional Distinction</span>
+            <h2>Moral, Ceremonial and Civil Law</h2>
+            <h3>The Threefold Distinction</h3>
+            <p>Since at least the early church, and especially since the Reformation, many Christians have found it helpful to speak of three kinds of laws in the Old Testament. The <strong>moral law</strong>, summed up in the Ten Commandments, reflects God's own unchanging character: worship Him alone, honor parents, do not murder, commit adultery, steal, lie or covet. The <strong>ceremonial law</strong> governed Israel's worship: sacrifices, priesthood, clean and unclean foods, festivals and purity rules. The <strong>civil law</strong> ordered Israel's life as a nation, with its courts, penalties, land and property.</p>
+            <p>On this view the ceremonial laws are fulfilled in Christ and no longer bind us in their outward form. Hebrews says "the law has but a shadow of the good things to come" (Hebrews 10:1), and Paul calls food laws, festivals and Sabbaths "a shadow of the things to come, but the substance belongs to Christ" (Colossians 2:16-17). The civil laws expired with Israel as a theocratic nation, though their wisdom and justice still instruct us. The moral law continues as a guide for Christian living, and the New Testament repeats nearly all of it.</p>
+            <h3>Its Limits</h3>
+            <p>The distinction is useful, but it should be held with some humility. The Old Testament itself does not sort its laws into three labeled boxes, and many single commands mix moral, ceremonial and civil elements. For that reason some evangelical teachers prefer to say that the whole Mosaic covenant has been fulfilled in Christ, and that believers now live under "the law of Christ" (1 Corinthians 9:21), which takes up God's unchanging moral will and restates it in the New Testament.</p>
+            <p>Both approaches agree on the main points: Christians are not under the Mosaic covenant as a way of life with God; the sacrifices and food laws are fulfilled in Jesus; and God's moral will, love for Him and love for neighbor, remains the shape of the life He calls us to.</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 10:1')">Hebrews 10:1</span> — For since the law has but a shadow of the good things to come instead of the true form of these realities . . .</li>
+                <li><span class="verse-ref" onclick="showVerse('Colossians 2:16-17')">Colossians 2:16-17</span> — These are a shadow of the things to come, but the substance belongs to Christ.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 9:21')">1 Corinthians 9:21</span> — Not being outside the law of God but under the law of Christ.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="law-shows-our-sin">
+            <span class="section-kicker">Romans 3:19-20; 7:7-12</span>
+            <h2>The Law Shows Us Our Sin</h2>
+            <h3>A Mirror, Not a Washcloth</h3>
+            <p>One of the Law's main jobs is to tell us the truth about ourselves. "Through the law comes knowledge of sin" (Romans 3:20). It works like a mirror: it shows the dirt on your face very clearly, but you cannot wash your face with it. The Law speaks "so that every mouth may be stopped, and the whole world may be held accountable to God" (Romans 3:19). No one can stand before it and claim to have kept it.</p>
+            <p>Paul tells his own story: "if it had not been for the law, I would not have known sin. For I would not have known what it is to covet if the law had not said, 'You shall not covet'" (Romans 7:7). The tenth commandment reaches past outward actions to the desires of the heart, and Paul discovered that he was guilty there. The Law even provoked the sin it forbade, the way a "wet paint" sign makes people want to touch.</p>
+            <h3>The Problem Is Not the Law</h3>
+            <p>None of this means the Law is bad. "So the law is holy, and the commandment is holy and righteous and good" (Romans 7:12). The problem is us. The Law is a perfect standard given to imperfect people, and it does exactly what it was designed to do: it shows us that we need a Savior.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'iL_9y3XlQg4')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="iL_9y3XlQg4"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Romans 3:1-20 – God is God and We are Not<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'LQCasWKAIgM')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="LQCasWKAIgM"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Romans 7:1-12 – God's Grace is Greater than the Law<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Romans 3:20')">Romans 3:20</span> — For by works of the law no human being will be justified in his sight, since through the law comes knowledge of sin.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 7:7')">Romans 7:7</span> — If it had not been for the law, I would not have known sin.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 7:12')">Romans 7:12</span> — So the law is holy, and the commandment is holy and righteous and good.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="law-cannot-save">
+            <span class="section-kicker">Galatians 2:16; 3:10-13</span>
+            <h2>The Law Cannot Save</h2>
+            <h3>No One Is Justified by the Law</h3>
+            <p>Galatians is Paul's most urgent letter, written because teachers were telling Gentile believers that faith in Jesus was not enough; they must also be circumcised and keep the Law to be fully accepted by God. Paul's answer is blunt: "a person is not justified by works of the law but through faith in Jesus Christ . . . because by works of the law no one will be justified" (Galatians 2:16).</p>
+            <p>The reason is that the Law demands perfection. "For all who rely on works of the law are under a curse; for it is written, 'Cursed be everyone who does not abide by all things written in the Book of the Law, and do them'" (Galatians 3:10). To rely on law-keeping for acceptance with God is to choose a test no sinner can pass.</p>
+            <h3>Christ Took the Curse</h3>
+            <p>The good news is that Jesus did not set the Law aside; He absorbed its penalty. "Christ redeemed us from the curse of the law by becoming a curse for us—for it is written, 'Cursed is everyone who is hanged on a tree'" (Galatians 3:13). On the cross He stood where lawbreakers stand, so that lawbreakers who trust Him can stand where He stands. "Christ is the end of the law for righteousness to everyone who believes" (Romans 10:4).</p>
+            <p>For how faith receives this, see <a href="the-gospel.html#faith-alone" style="color:var(--accent-link);">Faith Alone</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'FULfg_NQ3Zc')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="FULfg_NQ3Zc"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Galatians 2:15-21 - By What We Do or by What Jesus has Done?<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'M6n0u_YehC4')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="M6n0u_YehC4"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Galatians 3:10-22 - God's Kind of Jailbreak<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'u8UPjPxlPVs')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="u8UPjPxlPVs"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Galatians 3 | All You Need is Faith | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Galatians 2:16')">Galatians 2:16</span> — A person is not justified by works of the law but through faith in Jesus Christ.</li>
+                <li><span class="verse-ref" onclick="showVerse('Galatians 3:13')">Galatians 3:13</span> — Christ redeemed us from the curse of the law by becoming a curse for us.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 10:4')">Romans 10:4</span> — For Christ is the end of the law for righteousness to everyone who believes.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="christ-fulfilled-the-law">
+            <span class="section-kicker">Matthew 5:17-20</span>
+            <h2>Christ Fulfilled the Law</h2>
+            <h3>Not to Abolish but to Fulfill</h3>
+            <p>In the Sermon on the Mount Jesus made one thing clear before He said anything else about the Law: "Do not think that I have come to abolish the Law or the Prophets; I have not come to abolish them but to fulfill them" (Matthew 5:17). He fulfilled the Law in every sense. He obeyed it perfectly, the only person who ever has. He completed what its sacrifices, priests and feasts pictured. And He brought out its full meaning, showing that anger breaks the command against murder and lust breaks the command against adultery.</p>
+            <p>Then He set a bar that seems impossible: "unless your righteousness exceeds that of the scribes and Pharisees, you will never enter the kingdom of heaven" (Matthew 5:20). The Pharisees were the most careful law-keepers of their day. Jesus is not asking for slightly better rule-keeping. He is pointing to a righteousness that only He can give, a righteousness credited to those who trust Him and worked out in a changed heart.</p>
+            <h3>What This Means for Us</h3>
+            <p>Because Christ fulfilled the Law <em>for</em> us, His perfect obedience counts as ours when we believe. Because He fulfills it <em>in</em> us by His Spirit, we begin to keep God's commands from the inside. For the whole passage, see <a href="sermon-on-the-mount.html#fulfilling-the-law" style="color:var(--accent-link);">Fulfilling the Law</a> on the Sermon on the Mount page.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'ECFMYzGGqOA')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="ECFMYzGGqOA"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Fulfilling The Law: For Us And In Us - Matthew 5:17-18<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'Hd4yYc9Pbaw')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="Hd4yYc9Pbaw"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">A Different Kind Of Righteousness - Matthew 5:19-20<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 5:17')">Matthew 5:17</span> — "I have not come to abolish them but to fulfill them."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 5:18')">Matthew 5:18</span> — Not an iota, not a dot, will pass from the Law until all is accomplished.</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 5:20')">Matthew 5:20</span> — "Unless your righteousness exceeds that of the scribes and Pharisees, you will never enter the kingdom of heaven."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="grace-defined">
+            <span class="section-kicker">Ephesians 2:8-10; Romans 3:23-24</span>
+            <h2>Grace Defined</h2>
+            <h3>Undeserved Favor</h3>
+            <p>Grace is God's favor given to people who deserve the opposite. It is not a reward for effort, not a boost for those who are trying hard, and not God lowering His standards. It is God meeting His own standard for us in Christ and then giving us the benefit as a gift. "All have sinned and fall short of the glory of God, and are justified by his grace as a gift, through the redemption that is in Christ Jesus" (Romans 3:23-24).</p>
+            <p>Ephesians 2 puts it most clearly: "For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast" (Ephesians 2:8-9). Grace is the source, faith is the empty hand that receives, and Christ is the gift. If we contributed anything, we could boast. Grace leaves us only gratitude.</p>
+            <h3>Saved For Good Works</h3>
+            <p>The very next verse keeps grace from being misunderstood: "For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them" (Ephesians 2:10). We are not saved <em>by</em> good works, but we are saved <em>for</em> them. Grace is not only pardon; it is also new creation. For more, see <a href="words-of-salvation.html#grace" style="color:var(--accent-link);">Grace</a> in Words of Salvation.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'WWeWn2FCJeI')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="WWeWn2FCJeI"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Bad News and Good News - Romans 3:23-24<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'SrLIKpAf0x8')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="SrLIKpAf0x8"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Romans 3:21-31 – God Reveals His Righteousness<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 2:8-9')">Ephesians 2:8-9</span> — For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast.</li>
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 2:10')">Ephesians 2:10</span> — For we are his workmanship, created in Christ Jesus for good works.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 3:24')">Romans 3:24</span> — And are justified by his grace as a gift, through the redemption that is in Christ Jesus.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="grace-is-not-license">
+            <span class="section-kicker">Romans 6</span>
+            <h2>Grace Is Not License</h2>
+            <h3>Dead to Sin, Alive to God</h3>
+            <p>Paul's answer to "shall we sin that grace may abound?" is not "be careful, grace has limits." It is that a person who has received grace has been joined to Christ in His death and resurrection. The old self that loved sin was crucified with Him, and a new life has begun. Sinning freely would not be using grace; it would be denying what grace has done.</p>
+            <p>So Paul can say with confidence, "sin will have no dominion over you, since you are not under law but under grace" (Romans 6:14). Being under grace does not weaken the fight against sin; it is what makes victory possible. The Law could command but never empower. Grace frees us from sin's guilt and also breaks its rule.</p>
+            <h3>A New Master</h3>
+            <p>Then Paul raises the question again: "Are we to sin because we are not under law but under grace? By no means!" (Romans 6:15). Everyone serves something. Before Christ we were slaves of sin; now, "having been set free from sin, [we] have become slaves of righteousness" (Romans 6:18). Grace changes our master, and with Him our desires and direction.</p>
+            <p>This is why someone who claims grace while happily living in sin should be gently warned. Grace does not produce perfection overnight, and every believer still struggles, but it does produce a new direction and a real fight.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'YRBC3dbwc9k')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="YRBC3dbwc9k"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Romans 6:1-14 – God's Grace is Greater than My Stubborn Sin<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'HQHDvvo_UwI')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="HQHDvvo_UwI"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Romans 6 | Dead to Sin, Alive to God | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Romans 6:14')">Romans 6:14</span> — For sin will have no dominion over you, since you are not under law but under grace.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 6:15')">Romans 6:15</span> — Are we to sin because we are not under law but under grace? By no means!</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 6:17-18')">Romans 6:17-18</span> — Having been set free from sin, [you] have become slaves of righteousness.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="grace-teaches-us">
+            <span class="section-kicker">Titus 2:11-14</span>
+            <h2>Grace Teaches Us</h2>
+            <h3>Grace as a Trainer</h3>
+            <p>Titus 2 gives a surprising description of grace: it is a teacher. "For the grace of God has appeared, bringing salvation for all people, training us to renounce ungodliness and worldly passions, and to live self-controlled, upright, and godly lives in the present age" (Titus 2:11-12). The word for <em>training</em> was used of raising and disciplining children. The same grace that saves us goes on to shape us.</p>
+            <p>Grace trains in two directions: saying no and saying yes. It teaches us to renounce what dishonors God and to embrace a life that is self-controlled toward ourselves, upright toward others and godly toward God. And it gives us a reason that the Law alone could not: Christ "gave himself for us to redeem us from all lawlessness and to purify for himself a people for his own possession who are zealous for good works" (Titus 2:14).</p>
+            <h3>Motivation That Lasts</h3>
+            <p>Fear and guilt can change behavior for a while, but they rarely change the heart. Grace works differently. When we see what it cost Christ to redeem us, obedience becomes gratitude rather than payment. As Jesus said, "If you love me, you will keep my commandments" (John 14:15), and John adds that "his commandments are not burdensome" (1 John 5:3).</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'4IMJPnOdDkU')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="4IMJPnOdDkU"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Titus 2:11-15 - Grace Saves, Grace Teaches<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Titus 2:11-12')">Titus 2:11-12</span> — For the grace of God has appeared, bringing salvation for all people, training us to renounce ungodliness and worldly passions.</li>
+                <li><span class="verse-ref" onclick="showVerse('Titus 2:14')">Titus 2:14</span> — Who gave himself for us to redeem us from all lawlessness and to purify for himself a people for his own possession who are zealous for good works.</li>
+                <li><span class="verse-ref" onclick="showVerse('John 14:15')">John 14:15</span> — "If you love me, you will keep my commandments."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="legalism">
+            <span class="section-kicker">Galatians; Colossians 2:16-23; Acts 15</span>
+            <h2>Legalism</h2>
+            <h3>What Legalism Is</h3>
+            <p>Legalism is trying to earn or keep God's acceptance by our performance, or adding human rules to the gospel as requirements for being a real Christian. In the first century it looked like requiring Gentiles to be circumcised and keep the food laws. The apostles met in Jerusalem to settle it, and Peter asked why they would place "a yoke on the neck of the disciples that neither our fathers nor we have been able to bear" when "we believe that we will be saved through the grace of the Lord Jesus, just as they will" (Acts 15:10-11).</p>
+            <p>Paul was even sharper with the Galatians: "Are you so foolish? Having begun by the Spirit, are you now being perfected by the flesh?" (Galatians 3:3). And he called them to hold their ground: "For freedom Christ has set us free; stand firm therefore, and do not submit again to a yoke of slavery" (Galatians 5:1).</p>
+            <h3>Legalism Today</h3>
+            <p>Few churches today demand circumcision, but legalism takes new shapes: making a particular style of music, dress, schooling, diet or political position a test of true faith; measuring our standing with God by our quiet-time streak; or looking down on believers who use their freedom differently. Paul warns that man-made rules like "Do not handle, Do not taste, Do not touch" may have "an appearance of wisdom" but "are of no value in stopping the indulgence of the flesh" (Colossians 2:21-23).</p>
+            <p>The cure for legalism is not lawlessness. It is the gospel: remembering that our acceptance rests entirely on Christ, and letting that security free us to obey out of love.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'HeNNDwVvOzg')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="HeNNDwVvOzg"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Galatians 5:1-12 - Standing Fast in the Liberty of Jesus<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'TlkF-yAF-dQ')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="TlkF-yAF-dQ"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Colossians 2:8-23 - Against Philosophies, Empty Deceit, and the Tradition of Men<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Galatians 5:1')">Galatians 5:1</span> — For freedom Christ has set us free; stand firm therefore, and do not submit again to a yoke of slavery.</li>
+                <li><span class="verse-ref" onclick="showVerse('Galatians 3:3')">Galatians 3:3</span> — Having begun by the Spirit, are you now being perfected by the flesh?</li>
+                <li><span class="verse-ref" onclick="showVerse('Colossians 2:23')">Colossians 2:23</span> — These have indeed an appearance of wisdom . . . but they are of no value in stopping the indulgence of the flesh.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="law-written-on-the-heart">
+            <span class="section-kicker">Jeremiah 31:33; Romans 8:3-4</span>
+            <h2>The Law Written on the Heart</h2>
+            <h3>The New Covenant Promise</h3>
+            <p>The Old Testament prophets saw that the problem was never the Law but the human heart. So God promised a new covenant: "I will put my law within them, and I will write it on their hearts. And I will be their God, and they shall be my people" (Jeremiah 31:33). The old covenant wrote God's will on stone; the new covenant writes it within.</p>
+            <p>Jesus inaugurated this covenant with His blood, and the Holy Spirit carries it out. For the full promise and its fulfillment, see <a href="covenants.html#new-covenant" style="color:var(--accent-link);">The New Covenant</a>.</p>
+            <h3>What the Law Could Not Do</h3>
+            <p>Romans 8 explains how it works: "For God has done what the law, weakened by the flesh, could not do. By sending his own Son in the likeness of sinful flesh and for sin, he condemned sin in the flesh, in order that the righteous requirement of the law might be fulfilled in us, who walk not according to the flesh but according to the Spirit" (Romans 8:3-4).</p>
+            <p>Notice the goal: that the Law's righteous requirement might be fulfilled <em>in us</em>. Grace does not lower God's standard. It meets it in Christ and then, by the Spirit, begins to reproduce it in us, so that we increasingly love God and our neighbor, which is what the Law was always about.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'GwJpMZG8mqI')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="GwJpMZG8mqI"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Jeremiah 30-31 | A New Covenant | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'dzfCKYzlPG4')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="dzfCKYzlPG4"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Romans 8:1-11 – God's Grace Gives Me So Much in Jesus<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Jeremiah 31:33')">Jeremiah 31:33</span> — I will put my law within them, and I will write it on their hearts. And I will be their God, and they shall be my people.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 8:3')">Romans 8:3</span> — For God has done what the law, weakened by the flesh, could not do.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 8:4')">Romans 8:4</span> — In order that the righteous requirement of the law might be fulfilled in us, who walk not according to the flesh but according to the Spirit.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="living-under-grace">
+            <span class="section-kicker">Galatians 5:13-14</span>
+            <h2>Living Under Grace Today</h2>
+            <h3>Freedom to Love</h3>
+            <p>Christian freedom is not freedom to do whatever we want; it is freedom from sin's guilt and power, and freedom for love. "For you were called to freedom, brothers. Only do not use your freedom as an opportunity for the flesh, but through love serve one another. For the whole law is fulfilled in one word: 'You shall love your neighbor as yourself'" (Galatians 5:13-14). "Love is the fulfilling of the law" (Romans 13:10).</p>
+            <h3>Practical Steps</h3>
+            <p>Start each day from acceptance, not toward it. Your standing with God rests on Christ's finished work, not on yesterday's performance, so you can come to Him boldly even after failure.</p>
+            <p>Read God's commands as a description of the life He is forming in you, not as a ladder to climb. Ask, "What does this show me about God, and how does it point me to Christ?" before asking, "What should I do?"</p>
+            <p>When you sin, run to the cross rather than away from it. Confess, receive forgiveness and get up. Grace that is real makes you quicker to repent, not slower.</p>
+            <p>Give other believers the freedom you have received. Hold firm on what Scripture commands, but don't bind consciences where Scripture is silent. For more on growing in grace, see <a href="spiritual-disciplines.html" style="color:var(--accent-link);">Spiritual Disciplines</a> and <a href="words-of-salvation.html#sanctification" style="color:var(--accent-link);">Sanctification</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'91ZZR6izQXc')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="91ZZR6izQXc"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Galatians 5:13-18 - How to Live in the Liberty of Jesus<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Galatians 5:13')">Galatians 5:13</span> — For you were called to freedom, brothers. Only do not use your freedom as an opportunity for the flesh, but through love serve one another.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 13:10')">Romans 13:10</span> — Love does no wrong to a neighbor; therefore love is the fulfilling of the law.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 John 5:3')">1 John 5:3</span> — For this is the love of God, that we keep his commandments. And his commandments are not burdensome.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="related-studies">
+            <h2>Related Studies</h2>
+            <p style="margin:0;line-height:1.9;"><a href="the-gospel.html" style="color:var(--accent-link);font-weight:600;">The Gospel</a> &middot; <a href="ten-commandments.html" style="color:var(--accent-link);font-weight:600;">The Ten Commandments</a> &middot; <a href="words-of-salvation.html" style="color:var(--accent-link);font-weight:600;">Words of Salvation</a></p>
+        </div>
+        <footer class="site-links" style="text-align:center;padding:20px 16px;font-size:0.75rem;color:var(--text-faint);line-height:1.8;border-top:1px solid var(--rule-warm);margin-top:32px;">
+            <p><a href="about.html" style="color:var(--text-faint);">How this site is made</a> &middot; <a href="privacy.html" style="color:var(--text-faint);">Privacy</a> &middot; <a href="contact.html?page=law-and-grace" style="color:var(--text-faint);">Contact</a></p>
+        </footer>
+        </main>
+    <script src="site/script.js?v=d1887deb"></script>
+    <script src="site/i18n.js?v=644dc605"></script>
+    <script src="site/search.js?v=f2726bdb"></script>
+    <script>
+        function loadYT(el,id){el.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen style="width:100%;height:100%;position:absolute;top:0;left:0;border-radius:10px;"></iframe>';el.style.position='relative';}
+    </script>
+    <div class="verse-popup-overlay" id="verseOverlay" onclick="closeVerse()"></div>
+    <div class="verse-popup" id="versePopup">
+        <button class="popup-close" onclick="closeVerse()">&times;</button>
+        <div class="popup-ref" id="popupRef"></div>
+        <div class="popup-text" id="popupText"></div>
+    </div>
+    <script>
+    function showVerse(passage) {
+        var overlay = document.getElementById('verseOverlay');
+        var popup = document.getElementById('versePopup');
+        var refEl = document.getElementById('popupRef');
+        var textEl = document.getElementById('popupText');
+        refEl.textContent = passage;
+        textEl.innerHTML = '<span class="popup-loading">Loading verse...</span>';
+        overlay.classList.add('show');
+        popup.classList.add('show');
+        fetch('https://esv-proxy.cloudflare-dust598.workers.dev/?q=' + encodeURIComponent(passage))
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+            if (data.passages && data.passages[0]) {
+                textEl.innerHTML = data.passages[0];
+            } else {
+                textEl.innerHTML = '<em>Could not load this passage.</em>';
+            }
+        })
+        .catch(function() {
+            textEl.innerHTML = '<em>Unable to fetch verse. Try again later.</em>';
+        });
+    }
+    function closeVerse() {
+        document.getElementById('verseOverlay').classList.remove('show');
+        document.getElementById('versePopup').classList.remove('show');
+    }
+    </script>
+</body>
+</html>
