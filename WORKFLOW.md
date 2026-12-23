@@ -199,6 +199,8 @@ their thumbnail up front, and stale devotional parts. Run it before pushing.
 
 **Church History photos.** `heroes-of-church-history.html` shows a drawn symbol in each person's photo spot. To add a portrait, put the image in `docs/site/img/people/` (square or portrait; it is cropped to a circle) and add an entry to `docs/site/img/people/photos.json`: `{"slug": "martin-luther", "file": "martin-luther.jpg", "credit": "Lucas Cranach the Elder, 1529", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:..."}`. `slug` is the person's section id. Use only public-domain or CC-licensed images and keep the credit. Then sync New River as usual.
 
+**Route maps.** `make_route_maps.py` draws the inline route maps on Acts (Paul's journeys), the Patriarchs, Exodus & Wilderness, Return from Exile and Revelation (the seven churches) from the coastlines in `site/mapgeo.js`. Places and routes are data in the script; it writes between `<!-- route-map:ID -->` markers, so rerunning it is safe (`--check` reports drift). The Church History and Crusades maps were drawn the same way before this script existed.
+
 **Speed.** Video cards carry the video id in `data-thumb` and `site/script.js`
 sets the thumbnail as the card nears the screen, so a page with 30 videos no
 longer downloads 30 images on open (`add_video.py` writes cards this way). The
