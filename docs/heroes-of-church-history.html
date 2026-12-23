@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="site/apple-touch-icon.png"><meta name="theme-color" content="#3d3a52">
+    <title>Heroes of Church History — Bible Study</title>
+    <!-- seo -->
+    <meta name="description" content="Heroes of church history from Polycarp to Billy Graham: the stories of Athanasius, Augustine, Patrick, Wycliffe, Hus, Luther, Tyndale, Calvin, Knox, Bunyan, Edwards, Whitefield, Wesley, Carey, the Judsons, Spurgeon, Hudson Taylor, Müller, Moody, Fanny Crosby, Amy Carmichael, Bonhoeffer, Corrie ten Boom, C.S. Lewis and the Elliots, with what God did through them and a lesson from each.">
+    <link rel="canonical" href="https://bible.nrc.macdwellings.com/heroes-of-church-history.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bible Study">
+    <meta property="og:title" content="Heroes of Church History — Bible Study">
+    <meta property="og:description" content="Heroes of church history from Polycarp to Billy Graham: the stories of Athanasius, Augustine, Patrick, Wycliffe, Hus, Luther, Tyndale, Calvin, Knox, Bunyan, Edwards, Whitefield, Wesley, Carey, the Judsons, Spurgeon, Hudson Taylor, Müller, Moody, Fanny Crosby, Amy Carmichael, Bonhoeffer, Corrie ten Boom, C.S. Lewis and the Elliots, with what God did through them and a lesson from each.">
+    <meta property="og:url" content="https://bible.nrc.macdwellings.com/heroes-of-church-history.html">
+    <meta property="og:image" content="https://bible.nrc.macdwellings.com/site/share/heroes-of-church-history.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- /seo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site/style.css?v=fb24a2e6">
+    <style>
+        .topic-hero { position: relative; overflow: hidden; border: none; border-radius: var(--radius-lg); padding: 48px 36px; text-align: center; margin-bottom: 24px; box-shadow: var(--shadow-sm); }
+        .topic-hero h1 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 2.2rem; color: #fff; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); margin-bottom: 8px; }
+        .topic-hero .subtitle { font-family: 'Inter', sans-serif; font-size: 0.9rem; font-weight: 600; color: var(--banner-gold); letter-spacing: 1.4px; text-transform: uppercase; }
+
+        .back-link { display: inline-block; margin-bottom: 20px; font-size: 0.88rem; color: #3d3a52; text-decoration: none; font-weight: 600; transition: color 0.2s; }
+        .back-link:hover { color: #2a2840; }
+        .back-link i { margin-right: 6px; }
+
+        .jump-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 6px; margin-bottom: 24px; }
+        .jump-card { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 8px; padding: 8px 10px; text-align: center; font-size: 0.76rem; font-weight: 600; color: #3d3a52; text-decoration: none; transition: background 0.15s, transform 0.15s; }
+        .jump-card:hover { background: var(--bg-tint); transform: translateY(-1px); }
+
+        .section-block { background: var(--bg-card, #fff); border: 1px solid var(--border-light, var(--border-light)); border-radius: 12px; padding: 28px 32px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); margin-bottom: 24px; scroll-margin-top: 76px; }
+        .section-block h2 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 1.35rem; color: #3d3a52; margin-bottom: 4px; }
+        .section-block .section-kicker { display: block; font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: var(--text-faint); margin-bottom: 6px; }
+        .section-block h3 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.95rem; color: #3d3a52; margin: 20px 0 12px; }
+        .section-block h4 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.88rem; color: #3d3a52; margin: 18px 0 10px; }
+        .section-block p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 14px; }
+        .section-block p:last-child { margin-bottom: 0; }
+
+        .verse-list { list-style: none; padding: 0; margin: 0; }
+        .verse-list li { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border-light); }
+        .verse-list li:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+        .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-bottom: 20px; }
+        .video-grid:last-child { margin-bottom: 0; }
+
+        .verse-ref { color: #3d3a52; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; font-weight: 600; }
+        .verse-ref:hover { color: #2a2840; }
+        .verse-popup-overlay { display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.4); z-index:9998; }
+        .verse-popup-overlay.show { display:block; }
+        .verse-popup { display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:var(--bg-card); border-radius:12px; padding:24px 28px; max-width:500px; width:90%; max-height:70vh; overflow-y:auto; box-shadow:0 16px 48px rgba(0,0,0,0.2); z-index:9999; }
+        .verse-popup.show { display:block; }
+        .verse-popup .popup-ref { font-family:'Poppins','Inter',sans-serif; font-size:1rem; color:#3d3a52; margin-bottom:12px; font-weight:700; }
+        .verse-popup .popup-text { font-family:'Merriweather',serif; font-size:0.92rem; line-height:1.9; color:var(--ink-deep); }
+        .verse-popup .popup-close { position:absolute; top:12px; right:16px; background:none; border:none; font-size:1.3rem; cursor:pointer; color:var(--text-faint); }
+        .verse-popup .popup-loading { font-size:0.85rem; color:var(--text-faint); font-style:italic; }
+
+        @media (max-width: 768px) { .topic-hero h1 { font-size: 1.6rem; } .topic-hero { padding: 28px 16px; } .section-block { padding: 20px 16px; } .video-grid { grid-template-columns: 1fr; } }
+        /* lighter accent so headings and links stay readable on the dark theme */
+        @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .back-link, :root:not([data-theme="light"]) .jump-card, :root:not([data-theme="light"]) .section-block h2, :root:not([data-theme="light"]) .section-block h3, :root:not([data-theme="light"]) .section-block h4, :root:not([data-theme="light"]) .verse-ref, :root:not([data-theme="light"]) .verse-popup .popup-ref { color: #c9c3e6; } }
+        :root[data-theme="dark"] .back-link, :root[data-theme="dark"] .jump-card, :root[data-theme="dark"] .section-block h2, :root[data-theme="dark"] .section-block h3, :root[data-theme="dark"] .section-block h4, :root[data-theme="dark"] .verse-ref, :root[data-theme="dark"] .verse-popup .popup-ref { color: #c9c3e6; }
+
+        .jump-era { grid-column: 1 / -1; font-family: 'Inter', sans-serif; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: var(--text-faint); margin: 8px 0 0; }
+        .jump-era:first-child { margin-top: 0; }
+        .person-card { display: flex; gap: 16px; align-items: flex-start; background: var(--bg-tint); border: 1px solid var(--border-light); border-radius: 12px; padding: 14px; margin: 12px 0 8px; }
+        .person-figure { flex: 0 0 88px; width: 88px; margin: 0; text-align: center; }
+        .person-photo { width: 88px; height: 88px; border-radius: 50%; border: 1.5px solid var(--border-light); background: var(--bg-card); display: flex; align-items: center; justify-content: center; color: var(--accent-link); overflow: hidden; }
+        .person-photo svg { width: 50px; height: 50px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+        .person-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+        .photo-credit { font-size: 0.62rem; line-height: 1.35; color: var(--text-faint); margin: 6px 0 0; overflow-wrap: anywhere; }
+        .photo-credit a { color: var(--text-faint); }
+        .glance { list-style: none; margin: 0; padding: 0; flex: 1; min-width: 0; }
+        .glance li { font-size: 0.86rem; line-height: 1.55; color: var(--text-secondary); padding: 4px 0; border-bottom: 1px solid var(--border-light); }
+        .glance li:last-child { border-bottom: none; }
+        .glance b { color: var(--ink-deep); font-weight: 700; margin-right: 4px; }
+        .person-quote { margin: 4px 0 14px; padding: 12px 16px; border-left: 3px solid var(--accent-link); background: var(--bg-tint); border-radius: 0 8px 8px 0; font-family: 'Merriweather', serif; font-size: 0.92rem; line-height: 1.75; color: var(--ink-deep); font-style: italic; }
+        .person-quote .quote-src { display: block; font-family: 'Inter', sans-serif; font-style: normal; font-size: 0.74rem; line-height: 1.5; color: var(--text-faint); margin-top: 8px; }
+        .reading-list { list-style: none; margin: 0; padding: 0; }
+        .reading-list li { font-size: 0.92rem; line-height: 1.7; color: var(--text-secondary); margin-bottom: 10px; }
+        @media (max-width: 420px) { .person-card { gap: 12px; padding: 12px; } .person-figure { flex-basis: 72px; width: 72px; } .person-photo { width: 72px; height: 72px; } .person-photo svg { width: 42px; height: 42px; } }
+    </style>
+</head>
+<body>
+    <main class="main-content" style="margin-left:auto; margin-right:auto; max-width:1100px; margin-top:0;">
+
+        <div class="topic-hero">
+            <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M26 30H38L35 58H29Z"/><path d="M24 30H40"/><path d="M32 26C24 20 26 12 32 4C38 12 40 20 32 26Z"/><path d="M32 22C29 19 30 15 32 12"/><path d="M14 16L18 18"/><path d="M50 16L46 18"/><path d="M10 28H15"/><path d="M49 28H54"/></svg></div>
+            <p class="subtitle">Church History</p>
+            <h1>Heroes of Church History</h1>
+        </div>
+
+        <a href="topical-studies.html" class="back-link"><i class="fas fa-arrow-left"></i>All Subjects</a>
+
+        <nav class="jump-grid" aria-label="People on this page">
+            <a href="#overview" class="jump-card">Overview</a>
+            <span class="jump-era">The Early Church · c. 100–500</span>
+            <a href="#polycarp" class="jump-card">Polycarp</a>
+            <a href="#athanasius" class="jump-card">Athanasius</a>
+            <a href="#augustine" class="jump-card">Augustine</a>
+            <a href="#patrick" class="jump-card">Patrick</a>
+            <span class="jump-era">The Middle Ages · c. 500–1500</span>
+            <a href="#bernard-of-clairvaux" class="jump-card">Bernard</a>
+            <a href="#john-wycliffe" class="jump-card">Wycliffe</a>
+            <a href="#jan-hus" class="jump-card">Hus</a>
+            <span class="jump-era">The Reformation · 1500s–1600s</span>
+            <a href="#martin-luther" class="jump-card">Luther</a>
+            <a href="#william-tyndale" class="jump-card">Tyndale</a>
+            <a href="#john-calvin" class="jump-card">Calvin</a>
+            <a href="#john-knox" class="jump-card">Knox</a>
+            <a href="#john-bunyan" class="jump-card">Bunyan</a>
+            <span class="jump-era">Awakening and Missions · 1700s–1800s</span>
+            <a href="#jonathan-edwards" class="jump-card">Edwards</a>
+            <a href="#john-wesley" class="jump-card">Wesley</a>
+            <a href="#george-whitefield" class="jump-card">Whitefield</a>
+            <a href="#william-carey" class="jump-card">Carey</a>
+            <a href="#adoniram-and-ann-judson" class="jump-card">The Judsons</a>
+            <a href="#george-muller" class="jump-card">Müller</a>
+            <a href="#fanny-crosby" class="jump-card">Fanny Crosby</a>
+            <a href="#hudson-taylor" class="jump-card">Hudson Taylor</a>
+            <a href="#charles-spurgeon" class="jump-card">Spurgeon</a>
+            <a href="#dl-moody" class="jump-card">Moody</a>
+            <span class="jump-era">The Modern Era · 1900s</span>
+            <a href="#amy-carmichael" class="jump-card">Amy Carmichael</a>
+            <a href="#corrie-ten-boom" class="jump-card">Corrie ten Boom</a>
+            <a href="#cs-lewis" class="jump-card">C.S. Lewis</a>
+            <a href="#dietrich-bonhoeffer" class="jump-card">Bonhoeffer</a>
+            <a href="#billy-graham" class="jump-card">Billy Graham</a>
+            <a href="#jim-and-elisabeth-elliot" class="jump-card">The Elliots</a>
+            <span class="jump-era">More</span>
+            <a href="#further-reading" class="jump-card">Further Reading</a>
+        </nav>
+
+        <div class="section-block" id="overview">
+            <span class="section-kicker">The Foundation</span>
+            <h2>A Great Cloud of Witnesses</h2>
+            <h3>Why Remember Them?</h3>
+            <p>"Remember your leaders, those who spoke to you the word of God. Consider the outcome of their way of life, and imitate their faith" (Hebrews 13:7). The Bible itself teaches us to learn from those who went before. Hebrews 11 walks through the faithful of the Old Testament, and the story did not stop with the apostles. For two thousand years God has kept His promise that the gates of hell will not prevail against His church, and He has done it through ordinary men and women who trusted Him. For the biblical roll call, see <a href="heroes-of-faith.html" style="color:var(--accent-link);">Heroes of Faith (Hebrews 11)</a>; for the first generation, <a href="leaders-of-the-early-church.html" style="color:var(--accent-link);">Leaders of the Early Church</a>; and for the larger story these people belong to, <a href="church-history.html" style="color:var(--accent-link);">Church History</a>.</p>
+            <p>The people on this page are a small sample, chosen because their lives changed the course of the church or because their stories are still widely told. They come from different centuries and traditions, and they did not all agree with one another. Some were martyrs, some scholars, some missionaries, some hymn writers. What they share is the conviction that Jesus Christ is Lord and that His Word is worth any cost.</p>
+            <h3>Flawed People, Faithful God</h3>
+            <p>None of them was perfect, and this page does not pretend otherwise. Where a hero of the faith did serious wrong, such as Luther's writings against the Jews, Calvin's part in the execution of Servetus, or Edwards and Whitefield owning slaves, it is named honestly. Scripture does the same with Abraham, Moses and David. The point is not to admire people as if they were saints in stained glass, but to see the grace of God at work in sinners like us, and to imitate their faith where it followed Christ.</p>
+            <h3>How to Read This Page</h3>
+            <p>Each person has an "at a glance" card with dates, places and what they are known for, a short telling of their story, what God did through them, one line in their own words, and a lesson for us. Quotations are given only where the source is well established, and traditional sayings that cannot be traced to the person are marked as such.</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 13:7')">Hebrews 13:7</span> — "Remember your leaders, those who spoke to you the word of God. Consider the outcome of their way of life, and imitate their faith."</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 12:1')">Hebrews 12:1</span> — "Since we are surrounded by so great a cloud of witnesses, let us also lay aside every weight, and sin which clings so closely, and let us run with endurance the race that is set before us."</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 11:4')">Hebrews 11:4</span> — "Through his faith, though he died, he still speaks."</li>
+                <li><span class="verse-ref" onclick="showVerse('Psalm 145:4')">Psalm 145:4</span> — "One generation shall commend your works to another, and shall declare your mighty acts."</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Timothy 4:7')">2 Timothy 4:7</span> — "I have fought the good fight, I have finished the race, I have kept the faith."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="polycarp">
+            <span class="section-kicker">The Early Church · c. 100–500</span>
+            <h2>Polycarp</h2>
+            <div class="person-card">
+                <figure class="person-figure">
+                    <div class="person-photo" data-photo="polycarp" data-name="Polycarp"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M32 58V38"/><path d="M22 58H42"/><path d="M32 32C23 24 27 14 32 6C37 14 41 24 32 32Z"/><path d="M22 36C17 30 19 22 24 18"/><path d="M42 36C47 30 45 22 40 18"/></svg></div>
+                </figure>
+                <ul class="glance" aria-label="Polycarp at a glance"><li><b>Lived:</b> c. AD 69–155</li><li><b>Where:</b> Smyrna (modern İzmir, Turkey)</li><li><b>Known for:</b> Bishop of Smyrna, a link to the apostle John, faithful martyr</li></ul>
+            </div>
+            <h3>Their Story</h3>
+            <p>Polycarp was bishop of Smyrna, one of the seven churches addressed in Revelation. Early writers say he had been taught by the apostle John, and his student Irenaeus remembered him describing his conversations with John and others who had seen the Lord. His one surviving letter, to the church at Philippi, is full of quotations from the New Testament and calls believers to hold fast to the hope of Christ.</p>
+            <p>When persecution came to Smyrna around 155, the elderly bishop was arrested and brought into the stadium. The proconsul urged him to swear by Caesar and curse Christ to save his life. His answer, recorded in the <em>Martyrdom of Polycarp</em>, one of the earliest Christian accounts outside the New Testament, has strengthened believers ever since. He was burned and then killed with a dagger.</p>
+            <h3>What God Did Through Them</h3>
+            <p>Through Polycarp God kept the apostles' teaching alive into the second century and gave the church a model of courage that was unshaken by old age or the threat of death.</p>
+            <h3>In Their Words</h3>
+            <blockquote class="person-quote">"Eighty-six years I have served him, and he has done me no wrong. How then can I blaspheme my King who saved me?"<span class="quote-src"><em>Martyrdom of Polycarp</em> 9.3 (translations vary slightly)</span></blockquote>
+            <h3>A Lesson for Us</h3>
+            <p>Faithfulness is a long obedience. Polycarp's courage at the end came from decades of walking with Christ day by day.</p>
+        </div>
+
+        <div class="section-block" id="athanasius">
+            <span class="section-kicker">The Early Church · c. 100–500</span>
+            <h2>Athanasius</h2>
+            <div class="person-card">
+                <figure class="person-figure">
+                    <div class="person-photo" data-photo="athanasius" data-name="Athanasius"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M32 6L52 14V30C52 44 43 53 32 58C21 53 12 44 12 30V14Z"/><path d="M32 18V46"/><path d="M22 28H42"/></svg></div>
+                </figure>
+                <ul class="glance" aria-label="Athanasius at a glance"><li><b>Lived:</b> c. 296–373</li><li><b>Where:</b> Alexandria, Egypt</li><li><b>Known for:</b> Defending the full deity of Christ against Arianism; <em>On the Incarnation</em></li></ul>
+            </div>
+            <h3>Their Story</h3>
+            <p>In the early 300s a teacher named Arius taught that the Son of God was a created being, exalted but not eternal. The view spread quickly. The Council of Nicaea in 325 rejected it and confessed that the Son is "of one substance" with the Father. A young deacon from Alexandria named Athanasius was there, and for the next fifty years he became the leading defender of that confession.</p>
+            <p>As bishop of Alexandria he was exiled five times by emperors who favored the Arian side, spending years in hiding, sometimes among the desert monks. He kept writing. His <em>On the Incarnation</em> explains why only God himself could rescue fallen humanity, and his Easter letter of 367 is the earliest known list of exactly the twenty-seven books of our New Testament. The later phrase "Athanasius against the world" captures how alone he sometimes stood.</p>
+            <h3>What God Did Through Them</h3>
+            <p>God used Athanasius to guard the truth that Jesus is fully God, the heart of the gospel, at a moment when much of the church's leadership was ready to let it go. See also <a href="the-trinity.html#son" style="color:var(--accent-link);">God the Son</a>.</p>
+            <h3>In Their Words</h3>
+            <blockquote class="person-quote">"He took to Himself a body, and that of no different sort from ours."<span class="quote-src"><em>On the Incarnation</em> 8</span></blockquote>
+            <h3>A Lesson for Us</h3>
+            <p>Truth is worth contending for, even when you seem to stand alone (Jude 3). Popularity is not the test of what is true.</p>
+        </div>
+
+        <div class="section-block" id="augustine">
+            <span class="section-kicker">The Early Church · c. 100–500</span>
+            <h2>Augustine of Hippo</h2>
+            <div class="person-card">
+                <figure class="person-figure">
+                    <div class="person-photo" data-photo="augustine" data-name="Augustine of Hippo"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M32 56C16 44 10 36 10 27A11 11 0 0 1 32 22A11 11 0 0 1 54 27C54 36 48 44 32 56Z"/><path d="M32 22C28 16 30 10 34 6C35 11 38 13 36 18"/></svg></div>
+                </figure>
+                <ul class="glance" aria-label="Augustine of Hippo at a glance"><li><b>Lived:</b> 354–430</li><li><b>Where:</b> North Africa (Thagaste, Carthage, Hippo) and Milan</li><li><b>Known for:</b> <em>Confessions</em>, <em>City of God</em>, teaching on grace</li></ul>
+            </div>
+            <h3>Their Story</h3>
+            <p>Augustine grew up in Roman North Africa with a praying Christian mother, Monica, and a restless heart. He became a gifted teacher of rhetoric, lived with a mistress for years, and chased philosophy and a dualistic sect called the Manichees. In Milan he heard the preaching of Bishop Ambrose and began to take Christianity seriously, but he could not break with his sin.</p>
+            <p>In a garden in 386, in tears, he heard a child's voice chanting "take up and read." He opened Paul's letters to Romans 13:13-14, "put on the Lord Jesus Christ, and make no provision for the flesh," and his resistance broke. He was baptized by Ambrose the next year, returned to Africa, and became bishop of Hippo, where he preached and wrote for over thirty years. His <em>Confessions</em> tells his story as a prayer to God.</p>
+            <h3>What God Did Through Them</h3>
+            <p>Augustine's writings on sin and grace, on the church, and on the two cities shaped Western Christianity more than any writer after the apostles. Both Luther and Calvin drew deeply on him.</p>
+            <h3>In Their Words</h3>
+            <blockquote class="person-quote">"You have made us for yourself, and our heart is restless until it rests in you."<span class="quote-src"><em>Confessions</em> 1.1</span></blockquote>
+            <h3>A Lesson for Us</h3>
+            <p>No one is too far gone. God answered a mother's long prayers and turned a proud, restless man into a servant of grace.</p>
+        </div>
+
+        <div class="section-block" id="patrick">
+            <span class="section-kicker">The Early Church · c. 100–500</span>
+            <h2>Patrick</h2>
+            <div class="person-card">
+                <figure class="person-figure">
+                    <div class="person-photo" data-photo="patrick" data-name="Patrick"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="24" r="10"/><path d="M32 6V58"/><path d="M16 24H48"/></svg></div>
+                </figure>
+                <ul class="glance" aria-label="Patrick at a glance"><li><b>Lived:</b> 5th century (dates uncertain)</li><li><b>Where:</b> Britain and Ireland</li><li><b>Known for:</b> Missionary to Ireland; his <em>Confession</em></li></ul>
+            </div>
+            <h3>Their Story</h3>
+            <p>Patrick was born in Roman Britain to a Christian family. At about sixteen he was kidnapped by Irish raiders and spent six years as a slave tending animals. There, by his own account, he began to pray constantly and turned to God. He escaped, made his way home, and later felt called to return to the very people who had enslaved him.</p>
+            <p>As a missionary bishop he preached across Ireland, baptized thousands, ordained clergy and opposed the slave trade. Much of what is told about him, like driving out snakes or teaching the Trinity with a shamrock, is later legend. The prayer known as "St. Patrick's Breastplate" is traditionally attributed to him but was probably written later. What we can trust most is his own short <em>Confession</em>, a humble, Scripture-soaked account of God's grace.</p>
+            <h3>What God Did Through Them</h3>
+            <p>God used a former slave to bring the gospel to a land outside the Roman world, and the Irish church that grew from his work later sent missionaries across Europe.</p>
+            <h3>In Their Words</h3>
+            <blockquote class="person-quote">"I, Patrick, a sinner, a most simple countryman, the least of all the faithful."<span class="quote-src"><em>Confession</em> 1 (translations vary)</span></blockquote>
+            <h3>A Lesson for Us</h3>
+            <p>God can send us back with the gospel to the very people who hurt us. Forgiveness becomes mission (Matthew 5:44).</p>
+        </div>
+
+        <div class="section-block" id="bernard-of-clairvaux">
+            <span class="section-kicker">The Middle Ages · c. 500–1500</span>
+            <h2>Bernard of Clairvaux</h2>
+            <div class="person-card">
+                <figure class="person-figure">
+                    <div class="person-photo" data-photo="bernard-of-clairvaux" data-name="Bernard of Clairvaux"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M20 52H44"/><path d="M16 52C16 30 22 14 32 14C42 14 48 30 48 52"/><path d="M18 42H46"/><path d="M17 32H47"/><path d="M22 24H42"/><path d="M28 52V46H36V52"/></svg></div>
+                </figure>
+                <ul class="glance" aria-label="Bernard of Clairvaux at a glance"><li><b>Lived:</b> 1090–1153</li><li><b>Where:</b> Clairvaux, France</li><li><b>Known for:</b> Monastic reformer, preacher of the love of God</li></ul>
+            </div>
+            <h3>Their Story</h3>
+            <p>Bernard joined the strict Cistercian order as a young man and in 1115 founded the abbey of Clairvaux, which grew into one of the most influential monasteries in Europe. He was a powerful preacher and writer, especially on the love of God and on Christ himself; his sermons on the Song of Songs were treasured for centuries, and Luther and Calvin both quoted him with respect.</p>
+            <p>He also used his great influence badly. In 1146 he preached the Second Crusade across France and Germany, and it ended in disaster. Bernard is a reminder that deep devotion and serious error can live in the same heart.</p>
+            <h3>What God Did Through Them</h3>
+            <p>God used Bernard to call a wealthy, worldly church back to prayer, simplicity and love for Christ.</p>
+            <h3>In Their Words</h3>
+            <blockquote class="person-quote">"The reason for loving God is God himself; the measure of loving him is to love him without measure."<span class="quote-src"><em>On Loving God</em> 1</span></blockquote>
+            <h3>A Lesson for Us</h3>
+            <p>Love for Christ must be joined to discernment. Even the most devoted believer needs Scripture to check his zeal.</p>
+        </div>
+
+        <div class="section-block" id="john-wycliffe">
+            <span class="section-kicker">The Middle Ages · c. 500–1500</span>
+            <h2>John Wycliffe</h2>
+            <div class="person-card">
+                <figure class="person-figure">
+                    <div class="person-photo" data-photo="john-wycliffe" data-name="John Wycliffe"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M12 10H40V56H12Z"/><path d="M18 20H34"/><path d="M18 28H34"/><path d="M18 36H30"/><path d="M56 8L44 40"/><path d="M56 8C58 16 54 26 46 34"/></svg></div>
+                </figure>
+                <ul class="glance" aria-label="John Wycliffe at a glance"><li><b>Lived:</b> c. 1330–1384</li><li><b>Where:</b> Oxford and Lutterworth, England</li><li><b>Known for:</b> The first complete English Bible; "the morning star of the Reformation"</li></ul>
+            </div>
+            <h3>Their Story</h3>
+            <p>Wycliffe was a leading Oxford theologian who came to believe that Scripture, not the pope or church tradition, was the final authority for Christians. He criticized the wealth of the church, the sale of spiritual favors and the doctrine of transubstantiation, and he argued that ordinary people should be able to read God's Word for themselves.</p>
+            <p>He and his followers translated the whole Bible from the Latin Vulgate into English, completed in the 1380s and revised after his death. His followers, called Lollards, carried hand-copied Bibles and preached across England. Wycliffe died of a stroke in 1384; the Council of Constance later condemned him, and in 1428 his bones were dug up, burned and thrown into a river. For more on English translation, see <a href="how-we-got-the-bible.html#translations" style="color:var(--accent-link);">How We Got the Bible</a>.</p>
+            <h3>What God Did Through Them</h3>
+            <p>God used Wycliffe to put the Bible into the language of the English people more than a century before the Reformation, preparing the ground for it.</p>
+            <h3>In Their Words</h3>
+            <blockquote class="person-quote">"This Bible is for the government of the people, by the people, and for the people."<span class="quote-src">Traditionally attributed to Wycliffe's Bible; the attribution is uncertain</span></blockquote>
+            <h3>A Lesson for Us</h3>
+            <p>God's Word belongs in the hands of ordinary believers. Read it for yourself.</p>
+        </div>
+
+        <div class="section-block" id="jan-hus">
+            <span class="section-kicker">The Middle Ages · c. 500–1500</span>
+            <h2>Jan Hus</h2>
+            <div class="person-card">
+                <figure class="person-figure">
+                    <div class="person-photo" data-photo="jan-hus" data-name="Jan Hus"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M14 40C14 50 24 54 36 54C48 54 54 46 54 40H14Z"/><path d="M50 40C50 30 44 24 44 16A6 6 0 0 1 56 14"/><path d="M56 14L62 16L56 18"/><path d="M22 40C26 34 34 34 38 40"/></svg></div>
+                </figure>
+                <ul class="glance" aria-label="Jan Hus at a glance"><li><b>Lived:</b> c. 1372–1415</li><li><b>Where:</b> Prague, Bohemia (Czech Republic)</li><li><b>Known for:</b> Preacher and reformer, martyred at the Council of Constance</li></ul>
+            </div>
+            <h3>Their Story</h3>
+            <p>Hus was a priest and university master in Prague who preached in Czech at the Bethlehem Chapel. Influenced by Wycliffe's writings, he taught that Christ, not the pope, is head of the church, and he condemned the sale of indulgences and the moral corruption of the clergy.</p>
+            <p>Summoned to the Council of Constance in 1414 with a promise of safe conduct from the emperor, he was arrested anyway, tried and ordered to recant. He refused to deny what he believed Scripture taught and was burned at the stake on July 6, 1415. His name means "goose" in Czech, and a well-known later legend says he foretold that a swan would come after him whom they could not silence; Lutherans later applied it to Luther.</p>
+            <h3>What God Did Through Them</h3>
+            <p>Hus's courage kept a reforming movement alive in Bohemia for a century and inspired Luther, who later said he had discovered that he and his colleagues were "all Hussites" without knowing it.</p>
+            <h3>In Their Words</h3>
+            <blockquote class="person-quote">"Seek the truth, hear the truth, learn the truth, love the truth, speak the truth, hold the truth, and defend the truth until death."<span class="quote-src">Hus, <em>Exposition of the Faith</em> (1412), as commonly translated</span></blockquote>
+            <h3>A Lesson for Us</h3>
+            <p>Truth is not only to be believed but held and defended, even at great cost.</p>
+        </div>
+
+        <div class="section-block" id="martin-luther">
+            <span class="section-kicker">The Reformation · 1500s–1600s</span>
+            <h2>Martin Luther</h2>
+            <div class="person-card">
+                <figure class="person-figure">
+                    <div class="person-photo" data-photo="martin-luther" data-name="Martin Luther"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M10 58V10H38V58"/><path d="M6 58H42"/><path d="M16 18H32"/><path d="M16 24H32"/><path d="M16 30H28"/><circle cx="33" cy="40" r="1.5"/><path d="M44 32L56 20"/><path d="M50 12L62 24L58 28L46 16Z"/></svg></div>
+                </figure>
+                <ul class="glance" aria-label="Martin Luther at a glance"><li><b>Lived:</b> 1483–1546</li><li><b>Where:</b> Wittenberg, Germany</li><li><b>Known for:</b> The 95 Theses, justification by faith, the German Bible</li></ul>
+            </div>
+            <h3>Their Story</h3>
+            <p>Luther was an Augustinian monk and professor who tried desperately to make himself right with God through confession, fasting and good works, and found no peace. Studying Romans, he came to see that "the righteousness of God" in Romans 1:17 is not the standard God demands of us but the gift He gives to those who believe: "The righteous shall live by faith." He later wrote that it was as if the gates of paradise had opened.</p>
+            <p>On October 31, 1517, he posted his 95 Theses against the sale of indulgences in Wittenberg, and the debate spread across Europe. Called before the Diet of Worms in 1521 and ordered to recant his writings, he refused. Hidden afterward in the Wartburg castle, he translated the New Testament into German. He married a former nun, Katharina von Bora, wrote hymns like "A Mighty Fortress Is Our God," and taught and preached until his death.</p>
+            <p>Luther had real flaws. His language could be harsh and crude, and late in life he wrote <em>On the Jews and Their Lies</em> (1543), a vicious tract that Lutheran churches today have formally repudiated and that was later exploited by the Nazis.</p>
+            <h3>What God Did Through Them</h3>
+            <p>God used Luther to recover the gospel of justification by grace alone through faith alone and to put the Bible back into the hands and language of ordinary Christians. See <a href="words-of-salvation.html#justification" style="color:var(--accent-link);">Justification</a>.</p>
+            <h3>In Their Words</h3>
+            <blockquote class="person-quote">"Unless I am convinced by the testimony of the Scriptures or by clear reason ... my conscience is captive to the Word of God. I cannot and will not recant anything. ... May God help me. Amen."<span class="quote-src">Diet of Worms, 1521. The famous words "Here I stand, I can do no other" were added in early printed accounts and may not have been spoken.</span></blockquote>
+            <h3>A Lesson for Us</h3>
+            <p>Peace with God is a gift received by faith, not a wage earned by effort. And a conscience bound to God's Word can stand before any authority.</p>
+        </div>
+
+        <div class="section-block" id="william-tyndale">
+            <span class="section-kicker">The Reformation · 1500s–1600s</span>
+            <h2>William Tyndale</h2>
+            <div class="person-card">
+                <figure class="person-figure">
+                    <div class="person-photo" data-photo="william-tyndale" data-name="William Tyndale"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M32 16C26 12 16 12 8 14V52C16 50 26 50 32 54C38 50 48 50 56 52V14C48 12 38 12 32 16Z"/><path d="M32 16V54"/><path d="M14 22H26"/><path d="M14 30H26"/><path d="M38 22H50"/><path d="M38 30H50"/></svg></div>
+                </figure>
+                <ul class="glance" aria-label="William Tyndale at a glance"><li><b>Lived:</b> c. 1494–1536</li><li><b>Where:</b> England, then Germany and Antwerp</li><li><b>Known for:</b> First printed English New Testament, translated from the Greek</li></ul>
+            </div>
+            <h3>Their Story</h3>
+            <p>Tyndale was an Oxford- and Cambridge-trained scholar who wanted every English believer to read Scripture. Foxe's <em>Book of Martyrs</em> records his famous reply to a clergyman: if God spared his life, he would cause a boy who drives the plough to know more of the Scripture than he did. Since translating the Bible into English without permission was forbidden, he left England and never returned.</p>
+            <p>In 1526 his New Testament, translated directly from Greek, was printed in Worms and smuggled into England in bales of cloth; church authorities bought and burned copies. He went on to translate much of the Old Testament from Hebrew. In 1535 he was betrayed by a man who had befriended him in Antwerp, imprisoned near Brussels, and in 1536 strangled and burned.</p>
+            <h3>What God Did Through Them</h3>
+            <p>Tyndale's clear, beautiful English shaped every English Bible after him. Scholars estimate that most of the King James New Testament follows his wording.</p>
+            <h3>In Their Words</h3>
+            <blockquote class="person-quote">"Lord, open the King of England's eyes."<span class="quote-src">His dying prayer, as recorded by John Foxe</span></blockquote>
+            <h3>A Lesson for Us</h3>
+            <p>Every Bible you hold cost someone dearly. Read it with gratitude.</p>
+            <h3>Video</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'XDMZhLr7oEM')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="XDMZhLr7oEM"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">William Tyndale’s Gift to the World<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Desiring God</span></p></div>
+            </div>
+        </div>
+
+        <div class="section-block" id="john-calvin">
+            <span class="section-kicker">The Reformation · 1500s–1600s</span>
+            <h2>John Calvin</h2>
+            <div class="person-card">
+                <figure class="person-figure">
+                    <div class="person-photo" data-photo="john-calvin" data-name="John Calvin"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M32 38C23 31 19 26 19 21A6.5 6.5 0 0 1 32 18A6.5 6.5 0 0 1 45 21C45 26 41 31 32 38Z"/><path d="M8 50H24L36 46C40 45 42 48 39 50L30 54H8"/><path d="M36 46H50L56 42"/></svg></div>
+                </figure>
+                <ul class="glance" aria-label="John Calvin at a glance"><li><b>Lived:</b> 1509–1564</li><li><b>Where:</b> France, then Geneva, Switzerland</li><li><b>Known for:</b> <em>Institutes of the Christian Religion</em>, Bible commentaries, Reformed theology</li></ul>
+            </div>
+            <h3>Their Story</h3>
+            <p>Calvin was a French scholar trained in law who embraced the Reformation in his twenties and had to flee France. He published the first edition of his <em>Institutes of the Christian Religion</em> in 1536 and expanded it for the rest of his life. Passing through Geneva that year, he was pressed to stay by the reformer William Farel, and except for a few years in Strasbourg he served there until his death.</p>
+            <p>He preached almost daily, wrote commentaries on most of the Bible, trained pastors who carried the Reformation to France, Scotland, the Netherlands and beyond, and welcomed refugees. His emblem was a hand offering a heart with the words "My heart I offer to you, Lord, promptly and sincerely." He also supported the trial of Michael Servetus, who was burned in Geneva in 1553 for denying the Trinity; Calvin asked for a more merciful execution, but he approved the sentence, a stain most of his admirers today readily admit.</p>
+            <h3>What God Did Through Them</h3>
+            <p>God used Calvin to give the Reformation careful, Bible-centered teaching on the sovereignty of God and the grace of Christ that still shapes Reformed, Presbyterian and Baptist churches.</p>
+            <h3>In Their Words</h3>
+            <blockquote class="person-quote">"Nearly all the wisdom we possess, that is to say, true and sound wisdom, consists of two parts: the knowledge of God and of ourselves."<span class="quote-src"><em>Institutes</em> 1.1.1</span></blockquote>
+            <h3>A Lesson for Us</h3>
+            <p>Know God and you will know yourself truly. Theology is meant to lead to worship and humble service.</p>
+        </div>
+
+        <div class="section-block" id="john-knox">
+            <span class="section-kicker">The Reformation · 1500s–1600s</span>
+            <h2>John Knox</h2>
+            <div class="person-card">
+                <figure class="person-figure">
+                    <div class="person-photo" data-photo="john-knox" data-name="John Knox"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M32 58V30"/><path d="M24 30H40L38 22H26Z"/><path d="M26 22L22 12"/><path d="M30 22L29 10"/><path d="M34 22L35 10"/><path d="M38 22L42 12"/><path d="M32 44L22 38"/><path d="M32 50L42 44"/></svg></div>
+                </figure>
+                <ul class="glance" aria-label="John Knox at a glance"><li><b>Lived:</b> c. 1514–1572</li><li><b>Where:</b> Scotland, England and Geneva</li><li><b>Known for:</b> Leader of the Scottish Reformation</li></ul>
+            </div>
+            <h3>Their Story</h3>
+            <p>Knox was a Scottish priest who embraced the Reformation and was captured by French forces in 1547, spending about nineteen months as a galley slave. After his release he served in England, then fled to Geneva when the Catholic Queen Mary came to the English throne, and there he learned from Calvin.</p>
+            <p>He returned to Scotland in 1559, and his fiery preaching helped lead the Scottish Reformation of 1560, which produced the Scots Confession and the Presbyterian Church of Scotland. He clashed openly with Mary, Queen of Scots. At his burial the Earl of Morton is reported to have said, "Here lies one who never feared the face of man."</p>
+            <h3>What God Did Through Them</h3>
+            <p>God used Knox to reform the church of a whole nation, and Scottish Presbyterianism later spread to America and around the world.</p>
+            <h3>In Their Words</h3>
+            <blockquote class="person-quote">"O God, give me Scotland or I die."<span class="quote-src">Traditionally attributed to Knox; there is no contemporary record</span></blockquote>
+            <h3>A Lesson for Us</h3>
+            <p>Pray boldly for your own people and place. God answers prayers for nations.</p>
+        </div>
+
+        <div class="section-block" id="john-bunyan">
+            <span class="section-kicker">The Reformation · 1500s–1600s</span>
+            <h2>John Bunyan</h2>
+            <div class="person-card">
+                <figure class="person-figure">
+                    <div class="person-photo" data-photo="john-bunyan" data-name="John Bunyan"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M46 6V58"/><path d="M42 6H50"/><circle cx="24" cy="16" r="6"/><path d="M24 22V42"/><path d="M24 42L18 58"/><path d="M24 42L30 58"/><path d="M24 30L46 34"/><circle cx="14" cy="32" r="7"/></svg></div>
+                </figure>
+                <ul class="glance" aria-label="John Bunyan at a glance"><li><b>Lived:</b> 1628–1688</li><li><b>Where:</b> Bedford, England</li><li><b>Known for:</b> <em>The Pilgrim's Progress</em>, <em>Grace Abounding</em></li></ul>
+            </div>
+            <h3>Their Story</h3>
+            <p>Bunyan was a tinker, a mender of pots, with little formal schooling. After a long and painful spiritual struggle, which he told in <em>Grace Abounding to the Chief of Sinners</em>, he found peace in Christ and began preaching among the nonconformist churches of Bedford.</p>
+            <p>After 1660 it became illegal to preach outside the Church of England, and Bunyan refused to stop. He spent about twelve years in Bedford jail, separated from his wife and children, including a blind daughter he dearly loved. He used the time to write. <em>The Pilgrim's Progress</em> (1678), the allegory of Christian's journey from the City of Destruction to the Celestial City, became for centuries the most widely read book in English after the Bible.</p>
+            <h3>What God Did Through Them</h3>
+            <p>God turned a prison cell into a pulpit that has reached millions through one of the greatest Christian books ever written.</p>
+            <h3>In Their Words</h3>
+            <blockquote class="person-quote">"He hath given me rest by his sorrow, and life by his death."<span class="quote-src"><em>The Pilgrim's Progress</em>, Christian at the cross</span></blockquote>
+            <h3>A Lesson for Us</h3>
+            <p>Seasons of suffering and confinement are not wasted. God can make them the most fruitful of your life.</p>
+        </div>
+
+        <div class="section-block" id="jonathan-edwards">
+            <span class="section-kicker">Awakening and Missions · 1700s–1800s</span>
+            <h2>Jonathan Edwards</h2>
+            <div class="person-card">
+                <figure class="person-figure">
+                    <div class="person-photo" data-photo="jonathan-edwards" data-name="Jonathan Edwards"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="18" r="7"/><path d="M32 4V7"/><path d="M20 8L22 10"/><path d="M44 8L42 10"/><path d="M16 18H20"/><path d="M44 18H48"/><path d="M14 52C22 46 28 46 32 50C36 46 42 46 50 52V36C42 30 36 30 32 34C28 30 22 30 14 36Z"/><path d="M32 34V50"/></svg></div>
+                </figure>
+                <ul class="glance" aria-label="Jonathan Edwards at a glance"><li><b>Lived:</b> 1703–1758</li><li><b>Where:</b> Northampton and Stockbridge, Massachusetts; Princeton, New Jersey</li><li><b>Known for:</b> The Great Awakening, <em>Religious Affections</em>, "Sinners in the Hands of an Angry God"</li></ul>
+            </div>
+            <h3>Their Story</h3>
+            <p>Edwards was a pastor in Northampton, Massachusetts, and one of the finest minds America has produced. Revival broke out in his church in 1734-35 and again during the Great Awakening of the 1740s, and he wrote careful books on how to tell real work of the Spirit from emotion, especially <em>Religious Affections</em>. His 1741 sermon "Sinners in the Hands of an Angry God" is the best-known sermon in American history, though most of his preaching dwelt on the beauty and glory of God.</p>
+            <p>In 1750 his congregation dismissed him after a dispute over who could take the Lord's Supper. He became a missionary pastor to Native Americans at Stockbridge, writing some of his greatest works there, and in 1758 he became president of the College of New Jersey (Princeton), dying weeks later after a smallpox inoculation. Like many in his time and place, he owned slaves, a contradiction of the gospel he preached.</p>
+            <h3>What God Did Through Them</h3>
+            <p>God used Edwards to lead and explain a great revival, and his writings on God's glory and true religion still shape preachers and missionaries.</p>
+            <h3>In Their Words</h3>
+            <blockquote class="person-quote">"Resolved, never to lose one moment of time; but improve it the most profitable way I possibly can."<span class="quote-src">Edwards's <em>Resolutions</em>, no. 5 (1722-23)</span></blockquote>
+            <h3>A Lesson for Us</h3>
+            <p>Real revival shows itself in changed lives and love for God, not only in strong feelings.</p>
+            <h3>Video</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'ciLG6YD9KCI')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="ciLG6YD9KCI"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">What Made Jonathan Edwards a Christian Hedonist?<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Desiring God</span></p></div>
+            </div>
+        </div>
+
+        <div class="section-block" id="john-wesley">
+            <span class="section-kicker">Awakening and Missions · 1700s–1800s</span>
+            <h2>John Wesley</h2>
+            <div class="person-card">
+                <figure class="person-figure">
+                    <div class="person-photo" data-photo="john-wesley" data-name="John Wesley"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M14 24H50V46H14Z"/><path d="M14 30H50"/><path d="M28 30V36H36V30"/><path d="M20 24C20 16 44 16 44 24"/><path d="M6 56H58"/><path d="M12 52H52"/></svg></div>
+                </figure>
+                <ul class="glance" aria-label="John Wesley at a glance"><li><b>Lived:</b> 1703–1791</li><li><b>Where:</b> England, Ireland, Scotland, America</li><li><b>Known for:</b> Founder of Methodism, itinerant preacher</li></ul>
+            </div>
+            <h3>Their Story</h3>
+            <p>Wesley, a Church of England clergyman, was strict and devout but lacked assurance of his salvation, which a failed mission to Georgia made painfully clear. On May 24, 1738, at a meeting on Aldersgate Street in London, while someone read Luther's preface to Romans, he felt his heart "strangely warmed" and trusted Christ alone.</p>
+            <p>From then on he preached in fields, market squares and mine pits, traveling an estimated 250,000 miles on horseback and preaching some 40,000 sermons. He organized converts into small classes and societies for accountability and growth, which became the Methodist movement; his brother Charles wrote thousands of hymns, including "And Can It Be." Wesley strongly opposed slavery, and one of his last letters encouraged William Wilberforce in his campaign against it.</p>
+            <h3>What God Did Through Them</h3>
+            <p>God used Wesley to bring the gospel to the working poor of Britain and to build a movement of disciplined discipleship that spread around the world.</p>
+            <h3>In Their Words</h3>
+            <blockquote class="person-quote">"I felt my heart strangely warmed. I felt I did trust in Christ, Christ alone, for salvation."<span class="quote-src">Wesley's <em>Journal</em>, May 24, 1738</span></blockquote>
+            <h3>A Lesson for Us</h3>
+            <p>Religion without assurance of grace is wearying. Trust Christ alone, and then organize your life to grow.</p>
+        </div>
+
+        <div class="section-block" id="george-whitefield">
+            <span class="section-kicker">Awakening and Missions · 1700s–1800s</span>
+            <h2>George Whitefield</h2>
+            <div class="person-card">
+                <figure class="person-figure">
+                    <div class="person-photo" data-photo="george-whitefield" data-name="George Whitefield"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M8 56C20 44 44 44 56 56"/><circle cx="28" cy="20" r="5"/><path d="M28 25V42"/><path d="M28 30L20 24"/><path d="M28 30L36 24"/><path d="M42 14C46 18 46 24 42 28"/><path d="M48 10C54 16 54 26 48 32"/></svg></div>
+                </figure>
+                <ul class="glance" aria-label="George Whitefield at a glance"><li><b>Lived:</b> 1714–1770</li><li><b>Where:</b> England and the American colonies</li><li><b>Known for:</b> Open-air preaching in the Great Awakening</li></ul>
+            </div>
+            <h3>Their Story</h3>
+            <p>Whitefield came to faith at Oxford, where he belonged to the "Holy Club" with John and Charles Wesley. When churches closed their pulpits to his preaching on the new birth, he began preaching in the open air, first to coal miners near Bristol, and crowds of thousands, sometimes tens of thousands, gathered to hear him.</p>
+            <p>He made seven preaching trips to America and preached from Georgia to New England; Benjamin Franklin, who never professed faith, became his friend and printer and marveled at how far his voice carried. He preached thousands of times and died in Massachusetts in 1770, worn out, the day after his final sermon. He also founded an orphanage in Georgia, and he owned slaves there and campaigned for slavery to be made legal in the colony, a grievous inconsistency.</p>
+            <h3>What God Did Through Them</h3>
+            <p>God used Whitefield to carry the gospel of the new birth across denominational lines and to help unite the American colonies in a shared awakening.</p>
+            <h3>In Their Words</h3>
+            <blockquote class="person-quote">"I had rather wear out than rust out."<span class="quote-src">Traditionally attributed to Whitefield</span></blockquote>
+            <h3>A Lesson for Us</h3>
+            <p>The gospel is worth spending your whole strength on. Take it to where people are.</p>
+        </div>
+
+        <div class="section-block" id="william-carey">
+            <span class="section-kicker">Awakening and Missions · 1700s–1800s</span>
+            <h2>William Carey</h2>
+            <div class="person-card">
+                <figure class="person-figure">
+                    <div class="person-photo" data-photo="william-carey" data-name="William Carey"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="28" r="20"/><path d="M12 28H52"/><path d="M32 8C24 16 24 40 32 48"/><path d="M32 8C40 16 40 40 32 48"/><path d="M20 58H44"/><path d="M32 48V58"/></svg></div>
+                </figure>
+                <ul class="glance" aria-label="William Carey at a glance"><li><b>Lived:</b> 1761–1834</li><li><b>Where:</b> England, then Serampore, India</li><li><b>Known for:</b> "Father of modern missions"; Bible translation</li></ul>
+            </div>
+            <h3>Their Story</h3>
+            <p>Carey was a poor English shoemaker and Baptist pastor who taught himself several languages and kept a homemade map of the world on his workshop wall. In 1792 he published <em>An Enquiry</em> arguing that the Great Commission still applied, preached a sermon urging Christians to "expect great things" and "attempt great things," and helped found the Baptist Missionary Society.</p>
+            <p>In 1793 he sailed for India, where he endured poverty, the death of a son and his wife's mental illness. With colleagues at Serampore he translated the whole Bible into Bengali and portions into dozens of other languages, founded a college, and campaigned for the end of widow burning (sati), which was banned in 1829.</p>
+            <h3>What God Did Through Them</h3>
+            <p>God used Carey's example to launch the modern missionary movement, as many new mission societies followed in the decades after him.</p>
+            <h3>In Their Words</h3>
+            <blockquote class="person-quote">"Expect great things from God; attempt great things for God."<span class="quote-src">Summary of his 1792 sermon on Isaiah 54:2-3; the wording is reported in several forms</span></blockquote>
+            <h3>A Lesson for Us</h3>
+            <p>Ordinary people with ordinary jobs can obey the Great Commission (Matthew 28:19-20). Faithful plodding counts.</p>
+        </div>
+
+        <div class="section-block" id="adoniram-and-ann-judson">
+            <span class="section-kicker">Awakening and Missions · 1700s–1800s</span>
+            <h2>Adoniram and Ann Judson</h2>
+            <div class="person-card">
+                <figure class="person-figure">
+                    <div class="person-photo" data-photo="adoniram-and-ann-judson" data-name="Adoniram and Ann Judson"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M8 30C8 22 14 20 32 20C50 20 56 22 56 30C56 38 50 40 32 40C14 40 8 38 8 30Z"/><path d="M24 26H40V34H24Z"/><path d="M32 26V34"/><path d="M12 52H24"/><path d="M28 52H36"/><path d="M40 52H52"/></svg></div>
+                </figure>
+                <ul class="glance" aria-label="Adoniram and Ann Judson at a glance"><li><b>Lived:</b> Adoniram 1788–1850; Ann 1789–1826</li><li><b>Where:</b> Massachusetts, then Burma (Myanmar)</li><li><b>Known for:</b> Among the first American overseas missionaries; the Burmese Bible</li></ul>
+            </div>
+            <h3>Their Story</h3>
+            <p>Adoniram Judson and Ann Hasseltine married in 1812 and sailed for Asia among America's first overseas missionaries. On the voyage, studying baptism, they became Baptists, and they ended up in Burma, where they labored for years before seeing their first convert.</p>
+            <p>During war with Britain in 1824, Adoniram was imprisoned for well over a year in terrible conditions. Ann followed him from prison to prison, pleading for him, bringing food, and, as the story goes, hiding his precious translation manuscript in a pillow. Weakened, she died in 1826, and their young daughter soon after. Adoniram went through deep darkness but kept working, completing the Burmese Bible in 1834. At his death there were thousands of Burmese believers.</p>
+            <h3>What God Did Through Them</h3>
+            <p>God used the Judsons' suffering and perseverance to plant a church in Burma that remains strong today, and their story inspired generations of missionaries.</p>
+            <h3>In Their Words</h3>
+            <blockquote class="person-quote">"The future is as bright as the promises of God."<span class="quote-src">Widely attributed to Adoniram Judson</span></blockquote>
+            <h3>A Lesson for Us</h3>
+            <p>Fruit may come slowly and at great cost. God's promises, not visible results, are the ground of hope.</p>
+        </div>
+
+        <div class="section-block" id="george-muller">
+            <span class="section-kicker">Awakening and Missions · 1700s–1800s</span>
+            <h2>George Müller</h2>
+            <div class="person-card">
+                <figure class="person-figure">
+                    <div class="person-photo" data-photo="george-muller" data-name="George Müller"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M10 40C10 26 20 20 32 20C44 20 54 26 54 40V48H10Z"/><path d="M22 26L26 36"/><path d="M32 24V36"/><path d="M42 26L38 36"/><path d="M6 54H58"/></svg></div>
+                </figure>
+                <ul class="glance" aria-label="George Müller at a glance"><li><b>Lived:</b> 1805–1898</li><li><b>Where:</b> Germany, then Bristol, England</li><li><b>Known for:</b> Orphan houses run by prayer alone</li></ul>
+            </div>
+            <h3>Their Story</h3>
+            <p>Müller was a wild, dishonest young man in Prussia until he was converted at a Bible study in 1825. He moved to England as a pastor and in 1836 opened a home for orphans in Bristol, resolving never to ask anyone but God for money, so that the work would show that God answers prayer.</p>
+            <p>The work grew to five large houses on Ashley Down that cared for more than 10,000 children over his lifetime, and the records he kept of prayers and answers fill volumes. Stories of bread and milk arriving just in time are told from those years. In his seventies he began preaching tours that took him to dozens of countries.</p>
+            <h3>What God Did Through Them</h3>
+            <p>God used Müller to show a skeptical age that He is real and hears prayer, and to care for thousands of children no one else would (Psalm 68:5).</p>
+            <h3>In Their Words</h3>
+            <blockquote class="person-quote">"I saw more clearly than ever, that the first great and primary business to which I ought to attend every day was, to have my soul happy in the Lord."<span class="quote-src">Müller's <em>Narrative</em>, May 1841</span></blockquote>
+            <h3>A Lesson for Us</h3>
+            <p>Begin each day by feeding your soul on God's Word and prayer. Everything else flows from that.</p>
+        </div>
+
+        <div class="section-block" id="fanny-crosby">
+            <span class="section-kicker">Awakening and Missions · 1700s–1800s</span>
+            <h2>Fanny Crosby</h2>
+            <div class="person-card">
+                <figure class="person-figure">
+                    <div class="person-photo" data-photo="fanny-crosby" data-name="Fanny Crosby"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M12 10H44V56H12Z"/><path d="M17 10V56"/><path d="M28 40V22L38 20V36"/><circle cx="25" cy="40" r="3"/><circle cx="35" cy="36" r="3"/></svg></div>
+                </figure>
+                <ul class="glance" aria-label="Fanny Crosby at a glance"><li><b>Lived:</b> 1820–1915</li><li><b>Where:</b> New York</li><li><b>Known for:</b> Hymn writer: "Blessed Assurance," "To God Be the Glory"</li></ul>
+            </div>
+            <h3>Their Story</h3>
+            <p>Fanny Crosby lost her sight as a baby after an illness. Rather than resenting it, she later said that if she could, she would not choose to see in this life, because the first face she would look on would be her Savior's.</p>
+            <p>She wrote more than 8,000 hymns, many under pseudonyms, often composing whole songs in her head. "Blessed Assurance," written in 1873 to a tune by her friend Phoebe Knapp, along with "To God Be the Glory" and "Pass Me Not, O Gentle Savior," are still sung around the world. She spent much of her life serving in the rescue missions of New York's poorest neighborhoods.</p>
+            <h3>What God Did Through Them</h3>
+            <p>God used a blind woman to give the church words of joy and assurance that millions have sung (2 Corinthians 12:9).</p>
+            <h3>In Their Words</h3>
+            <blockquote class="person-quote">"Blessed assurance, Jesus is mine! O what a foretaste of glory divine!"<span class="quote-src">"Blessed Assurance" (1873)</span></blockquote>
+            <h3>A Lesson for Us</h3>
+            <p>Our limitations are no barrier to God's purposes. Sing about what is true, whatever your circumstances.</p>
+        </div>
+
+        <div class="section-block" id="hudson-taylor">
+            <span class="section-kicker">Awakening and Missions · 1700s–1800s</span>
+            <h2>Hudson Taylor</h2>
+            <div class="person-card">
+                <figure class="person-figure">
+                    <div class="person-photo" data-photo="hudson-taylor" data-name="Hudson Taylor"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M10 42H54L46 52H18Z"/><path d="M32 8V42"/><path d="M32 12L48 36H32"/><path d="M32 16L20 36H32"/><path d="M4 58C12 54 20 62 32 58S52 54 60 58"/><path d="M50 10H58"/><path d="M54 6V14"/></svg></div>
+                </figure>
+                <ul class="glance" aria-label="Hudson Taylor at a glance"><li><b>Lived:</b> 1832–1905</li><li><b>Where:</b> England and China</li><li><b>Known for:</b> Founder of the China Inland Mission</li></ul>
+            </div>
+            <h3>Their Story</h3>
+            <p>Hudson Taylor sailed for China at twenty-one. He shocked many missionaries by wearing Chinese clothes and hair in the Chinese style so that the gospel would not seem foreign, and he went inland when most missionaries stayed in the coastal cities.</p>
+            <p>In 1865 he founded the China Inland Mission, which never solicited funds but made its needs known to God in prayer, and which grew to hundreds of missionaries, many of them single women and people without formal education. Taylor buried his first wife and several children in China. He learned to rest in what he called the "exchanged life": not striving for Christ but abiding in Him (John 15).</p>
+            <h3>What God Did Through Them</h3>
+            <p>God used Taylor to open China's interior to the gospel; the church in China today numbers in the tens of millions.</p>
+            <h3>In Their Words</h3>
+            <blockquote class="person-quote">"God's work done in God's way will never lack God's supply."<span class="quote-src">Often quoted as Taylor's principle for the mission</span></blockquote>
+            <h3>A Lesson for Us</h3>
+            <p>Depend on God in prayer, and take the gospel to people in a way they can receive it.</p>
+        </div>
+
+        <div class="section-block" id="charles-spurgeon">
+            <span class="section-kicker">Awakening and Missions · 1700s–1800s</span>
+            <h2>Charles Spurgeon</h2>
+            <div class="person-card">
+                <figure class="person-figure">
+                    <div class="person-photo" data-photo="charles-spurgeon" data-name="Charles Spurgeon"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M18 26H46L42 50H22Z"/><path d="M14 26H50"/><path d="M26 26V18H38V26"/><path d="M20 58H44"/><path d="M32 50V58"/><path d="M28 36H36"/></svg></div>
+                </figure>
+                <ul class="glance" aria-label="Charles Spurgeon at a glance"><li><b>Lived:</b> 1834–1892</li><li><b>Where:</b> London, England</li><li><b>Known for:</b> "Prince of Preachers" at the Metropolitan Tabernacle</li></ul>
+            </div>
+            <h3>Their Story</h3>
+            <p>On a snowy Sunday in January 1850, fifteen-year-old Charles Spurgeon ducked into a small Primitive Methodist chapel in Colchester. The preacher, a substitute, took Isaiah 45:22, "Turn to me and be saved, all the ends of the earth!" ("Look unto me, and be ye saved" in the King James), and told the boy to look to Christ. He looked, and believed.</p>
+            <p>At nineteen he became pastor of New Park Street Chapel in London; crowds grew so large that the Metropolitan Tabernacle, seating about 5,000, was built for him in 1861. His sermons were printed weekly and sold around the world. He founded a pastors' college, orphanages and many ministries, and he wrote <em>The Treasury of David</em> on the Psalms. He also suffered from gout and serious depression and was not afraid to speak about it. In his last years he stood firm against doctrinal drift in the "Downgrade Controversy."</p>
+            <h3>What God Did Through Them</h3>
+            <p>God used Spurgeon's preaching, still widely read, to bring countless people to Christ and to show that a gospel ministry can be both doctrinally firm and warmly evangelistic.</p>
+            <h3>In Their Words</h3>
+            <blockquote class="person-quote">"I looked until I could almost have looked my eyes away."<span class="quote-src">Spurgeon on his conversion, <em>Autobiography</em></span></blockquote>
+            <h3>A Lesson for Us</h3>
+            <p>Salvation comes by looking to Christ, not inside ourselves. And depression is no sign that God has left you.</p>
+            <h3>Video</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'028S_gnFcJQ')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="028S_gnFcJQ"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">The Life and Ministry of Charles Spurgeon<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Desiring God</span></p></div>
+            </div>
+        </div>
+
+        <div class="section-block" id="dl-moody">
+            <span class="section-kicker">Awakening and Missions · 1700s–1800s</span>
+            <h2>D.L. Moody</h2>
+            <div class="person-card">
+                <figure class="person-figure">
+                    <div class="person-photo" data-photo="dl-moody" data-name="D.L. Moody"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M8 44V28H22C24 34 30 38 40 40L54 42C58 43 58 52 54 52H8Z"/><path d="M8 46H58"/><path d="M26 32L30 30"/><path d="M30 36L34 34"/></svg></div>
+                </figure>
+                <ul class="glance" aria-label="D.L. Moody at a glance"><li><b>Lived:</b> 1837–1899</li><li><b>Where:</b> Northfield, Massachusetts; Chicago; Britain</li><li><b>Known for:</b> Evangelist; Moody Bible Institute</li></ul>
+            </div>
+            <h3>Their Story</h3>
+            <p>Dwight Lyman Moody had little education when, as a young shoe salesman in Boston, he was led to Christ in 1855 by his Sunday school teacher, Edward Kimball, who came to the store to speak with him. Moving to Chicago, he started a Sunday school for poor children that grew into a church.</p>
+            <p>After the Great Chicago Fire of 1871 destroyed his home and church, he sensed a fresh call to evangelism. With the singer Ira Sankey he held campaigns in Britain and America that drew millions. He founded schools in Northfield and in 1886 the training school in Chicago that became Moody Bible Institute.</p>
+            <h3>What God Did Through Them</h3>
+            <p>God used an unschooled shoe salesman to preach to more people than perhaps anyone before him, through simple, warm presentations of Christ.</p>
+            <h3>In Their Words</h3>
+            <blockquote class="person-quote">"Some day you will read in the papers that D. L. Moody, of East Northfield, is dead. Don't you believe a word of it! At that moment I shall be more alive than I am now."<span class="quote-src">Quoted in his son's <em>The Life of Dwight L. Moody</em> (1900)</span></blockquote>
+            <h3>A Lesson for Us</h3>
+            <p>God uses ordinary people. And one faithful Sunday school teacher can change history.</p>
+        </div>
+
+        <div class="section-block" id="amy-carmichael">
+            <span class="section-kicker">The Modern Era · 1900s</span>
+            <h2>Amy Carmichael</h2>
+            <div class="person-card">
+                <figure class="person-figure">
+                    <div class="person-photo" data-photo="amy-carmichael" data-name="Amy Carmichael"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="22" cy="14" r="6"/><path d="M22 20V42"/><path d="M22 42L16 58"/><path d="M22 42L28 58"/><path d="M22 28L36 36"/><circle cx="42" cy="28" r="5"/><path d="M42 33V46"/><path d="M42 46L38 58"/><path d="M42 46L46 58"/></svg></div>
+                </figure>
+                <ul class="glance" aria-label="Amy Carmichael at a glance"><li><b>Lived:</b> 1867–1951</li><li><b>Where:</b> Northern Ireland, then Dohnavur, India</li><li><b>Known for:</b> Rescuing children from temple prostitution; devotional writer</li></ul>
+            </div>
+            <h3>Their Story</h3>
+            <p>Amy Carmichael grew up in Northern Ireland and served briefly in Japan before going to India in 1895, where she remained for fifty-five years without a furlough. She wore Indian dress and learned the language. She discovered that young girls were being dedicated to Hindu temples and forced into prostitution, and she began taking in children who fled or were rescued.</p>
+            <p>The Dohnavur Fellowship she founded cared for hundreds of girls, and later boys, as a family. In 1931 a fall left her largely bedridden for the last twenty years of her life, and from her room she wrote many books, including <em>If</em>, a searching description of "Calvary love."</p>
+            <h3>What God Did Through Them</h3>
+            <p>God used Amy to rescue and raise hundreds of children and, through her writings, to call later missionaries like Elisabeth Elliot to wholehearted devotion.</p>
+            <h3>In Their Words</h3>
+            <blockquote class="person-quote">"If I have not compassion on my fellow servant, even as my Lord had pity on me, then I know nothing of Calvary love."<span class="quote-src"><em>If</em> (1938)</span></blockquote>
+            <h3>A Lesson for Us</h3>
+            <p>Love that costs us something is the love Christ showed. And a sickroom can still be a place of fruitful service.</p>
+        </div>
+
+        <div class="section-block" id="corrie-ten-boom">
+            <span class="section-kicker">The Modern Era · 1900s</span>
+            <h2>Corrie ten Boom</h2>
+            <div class="person-card">
+                <figure class="person-figure">
+                    <div class="person-photo" data-photo="corrie-ten-boom" data-name="Corrie ten Boom"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="36" r="20"/><circle cx="32" cy="10" r="4"/><path d="M32 36V24"/><path d="M32 36L41 41"/><path d="M28 14H36"/></svg></div>
+                </figure>
+                <ul class="glance" aria-label="Corrie ten Boom at a glance"><li><b>Lived:</b> 1892–1983</li><li><b>Where:</b> Haarlem, Netherlands, then worldwide</li><li><b>Known for:</b> Hiding Jews from the Nazis; <em>The Hiding Place</em></li></ul>
+            </div>
+            <h3>Their Story</h3>
+            <p>Corrie ten Boom was the first licensed female watchmaker in the Netherlands, working in her father's shop in Haarlem. During the German occupation the family built a hidden room in their house and sheltered Jews and resistance workers. In February 1944 they were betrayed and arrested. Her elderly father died ten days later; Corrie and her sister Betsie were sent to Ravensbrück concentration camp, where Betsie died in December 1944.</p>
+            <p>Corrie was released shortly afterward, she later said because of a clerical error. She spent the rest of her life traveling the world to tell of God's love and forgiveness. In 1947, after speaking in Munich, she was approached by a former Ravensbrück guard who asked her forgiveness, and she described how she could only extend her hand by asking Jesus for His love. Her story is told in <em>The Hiding Place</em>.</p>
+            <h3>What God Did Through Them</h3>
+            <p>God used the ten Booms to save many lives and then used Corrie's testimony of forgiveness to reach people across the world (Matthew 5:44).</p>
+            <h3>In Their Words</h3>
+            <blockquote class="person-quote">"There is no pit so deep that He is not deeper still."<span class="quote-src">Betsie ten Boom's words in Ravensbrück, as Corrie recorded them in <em>The Hiding Place</em></span></blockquote>
+            <h3>A Lesson for Us</h3>
+            <p>Forgiveness is possible even for the deepest wounds, not by our strength but by Christ's love given to us.</p>
+        </div>
+
+        <div class="section-block" id="cs-lewis">
+            <span class="section-kicker">The Modern Era · 1900s</span>
+            <h2>C.S. Lewis</h2>
+            <div class="person-card">
+                <figure class="person-figure">
+                    <div class="person-photo" data-photo="cs-lewis" data-name="C.S. Lewis"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M10 56H54V46H10Z"/><path d="M14 46H50V36H14Z"/><path d="M10 36H52V26H10Z"/><path d="M42 20L54 8"/><path d="M50 6L56 12"/></svg></div>
+                </figure>
+                <ul class="glance" aria-label="C.S. Lewis at a glance"><li><b>Lived:</b> 1898–1963</li><li><b>Where:</b> Belfast; Oxford and Cambridge, England</li><li><b>Known for:</b> <em>Mere Christianity</em>, the Narnia stories, Christian apologetics</li></ul>
+            </div>
+            <h3>Their Story</h3>
+            <p>Clive Staples Lewis grew up in Belfast, lost his mother as a boy, served in the trenches of World War I, and became an atheist and a scholar of English literature at Oxford. Through long conversations with friends like J.R.R. Tolkien, he came to believe in God in 1929 and, two years later, in Christ. He later called himself "the most dejected and reluctant convert in all England."</p>
+            <p>His wartime radio talks became <em>Mere Christianity</em>, still one of the most widely read explanations of the faith. He wrote <em>The Screwtape Letters</em>, <em>The Problem of Pain</em>, seven children's books set in Narnia, and much more. Late in life he married Joy Davidman; her death from cancer led to <em>A Grief Observed</em>. He died on November 22, 1963, the same day President Kennedy was assassinated.</p>
+            <h3>What God Did Through Them</h3>
+            <p>God used a former atheist's clear reasoning and imagination to lead countless skeptics and seekers to Christ and to strengthen the faith of believers.</p>
+            <h3>In Their Words</h3>
+            <blockquote class="person-quote">"You can shut Him up for a fool, you can spit at Him and kill Him as a demon; or you can fall at His feet and call Him Lord and God."<span class="quote-src"><em>Mere Christianity</em>, Book 2, chapter 3</span></blockquote>
+            <h3>A Lesson for Us</h3>
+            <p>Christianity is reasonable as well as beautiful. Bring both your mind and your imagination to faith.</p>
+            <h3>Video</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'4b5lXt9rqIQ')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="4b5lXt9rqIQ"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Tim Keller and John Piper Discuss the Influence of C.S. Lewis<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Desiring God</span></p></div>
+            </div>
+        </div>
+
+        <div class="section-block" id="dietrich-bonhoeffer">
+            <span class="section-kicker">The Modern Era · 1900s</span>
+            <h2>Dietrich Bonhoeffer</h2>
+            <div class="person-card">
+                <figure class="person-figure">
+                    <div class="person-photo" data-photo="dietrich-bonhoeffer" data-name="Dietrich Bonhoeffer"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M14 10H50V54H14Z"/><path d="M23 10V54"/><path d="M32 10V54"/><path d="M41 10V54"/><path d="M14 30H50"/></svg></div>
+                </figure>
+                <ul class="glance" aria-label="Dietrich Bonhoeffer at a glance"><li><b>Lived:</b> 1906–1945</li><li><b>Where:</b> Germany</li><li><b>Known for:</b> <em>The Cost of Discipleship</em>, <em>Life Together</em>, resistance to Nazism</li></ul>
+            </div>
+            <h3>Their Story</h3>
+            <p>Bonhoeffer was a brilliant young German theologian and pastor. When the Nazis took power in 1933 and pressured the churches to support them, he helped form the Confessing Church, which refused to let the state rule over Christ's church. He ran an underground seminary at Finkenwalde until the Gestapo closed it. Out of those years came <em>The Cost of Discipleship</em>, which warns against "cheap grace," and <em>Life Together</em>.</p>
+            <p>He was given the chance to stay safely in America in 1939 but returned to Germany to share his people's suffering. He became involved with resistance circles connected to plots against Hitler, a decision Christians still discuss seriously. Arrested in 1943, he was hanged at Flossenbürg concentration camp on April 9, 1945, weeks before the war in Europe ended.</p>
+            <h3>What God Did Through Them</h3>
+            <p>God used Bonhoeffer's writings and costly obedience to call Christians everywhere to a discipleship that follows Jesus whatever the price.</p>
+            <h3>In Their Words</h3>
+            <blockquote class="person-quote">"When Christ calls a man, he bids him come and die."<span class="quote-src"><em>The Cost of Discipleship</em> (English translation)</span></blockquote>
+            <h3>A Lesson for Us</h3>
+            <p>Grace is free, but it is never cheap. Following Jesus means taking up your cross.</p>
+        </div>
+
+        <div class="section-block" id="billy-graham">
+            <span class="section-kicker">The Modern Era · 1900s</span>
+            <h2>Billy Graham</h2>
+            <div class="person-card">
+                <figure class="person-figure">
+                    <div class="person-photo" data-photo="billy-graham" data-name="Billy Graham"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect x="24" y="6" width="16" height="26" rx="8"/><path d="M16 26A16 16 0 0 0 48 26"/><path d="M32 42V54"/><path d="M22 58H42"/></svg></div>
+                </figure>
+                <ul class="glance" aria-label="Billy Graham at a glance"><li><b>Lived:</b> 1918–2018</li><li><b>Where:</b> North Carolina, then worldwide</li><li><b>Known for:</b> Evangelist who preached to millions in crusades around the world</li></ul>
+            </div>
+            <h3>Their Story</h3>
+            <p>Billy Graham grew up on a dairy farm near Charlotte, North Carolina, and came to faith as a teenager at a revival meeting led by evangelist Mordecai Ham in 1934. In 1949, troubled by doubts about the reliability of the Bible, he knelt at a stump in the California mountains and chose to accept it by faith as God's Word. Weeks later his Los Angeles crusade made him nationally known.</p>
+            <p>Over six decades he preached in person to an estimated 215 million people in more than 185 countries and territories, with his simple refrain, "The Bible says." His team set strict standards of financial and personal integrity. He insisted that his crusades be racially integrated in the 1950s, invited Martin Luther King Jr. to pray at his 1957 New York crusade, and helped convene the 1974 Lausanne Congress on world evangelization.</p>
+            <h3>What God Did Through Them</h3>
+            <p>God used Graham to preach the simple gospel to more people than anyone in history, and his integrity gave evangelism credibility for a generation.</p>
+            <h3>In Their Words</h3>
+            <blockquote class="person-quote">"Father, I am going to accept this as Thy Word, by faith."<span class="quote-src">Graham's prayer at Forest Home, 1949, as told in his autobiography <em>Just As I Am</em></span></blockquote>
+            <h3>A Lesson for Us</h3>
+            <p>Trust God's Word and preach it plainly. Guard your integrity, because the message is worth protecting.</p>
+        </div>
+
+        <div class="section-block" id="jim-and-elisabeth-elliot">
+            <span class="section-kicker">The Modern Era · 1900s</span>
+            <h2>Jim and Elisabeth Elliot</h2>
+            <div class="person-card">
+                <figure class="person-figure">
+                    <div class="person-photo" data-photo="jim-and-elisabeth-elliot" data-name="Jim and Elisabeth Elliot"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M10 28H54"/><path d="M28 28L24 16H30L36 28"/><path d="M30 28L26 40H32L38 28"/><path d="M54 28L58 24"/><path d="M8 26V30"/><path d="M4 52C12 48 20 56 32 52S52 48 60 52"/></svg></div>
+                </figure>
+                <ul class="glance" aria-label="Jim and Elisabeth Elliot at a glance"><li><b>Lived:</b> Jim 1927–1956; Elisabeth 1926–2015</li><li><b>Where:</b> Ecuador and the United States</li><li><b>Known for:</b> Martyrdom among the Waorani; Elisabeth's books and teaching</li></ul>
+            </div>
+            <h3>Their Story</h3>
+            <p>Jim Elliot and four other young missionaries, Nate Saint, Ed McCully, Pete Fleming and Roger Youderian, sought to reach the Waorani (then called "Auca"), an isolated and feared people in Ecuador's rainforest. After friendly contacts from Nate Saint's small plane, they landed on a river beach. On January 8, 1956, Waorani warriors speared all five to death. Their story was told around the world.</p>
+            <p>Jim's widow, Elisabeth, with their small daughter and Rachel Saint, Nate's sister, later went to live among the very people who had killed their loved ones, and many Waorani, including some of the killers, came to faith. Elisabeth went on to write and speak for decades on obedience, suffering and trust, in books like <em>Through Gates of Splendor</em>.</p>
+            <h3>What God Did Through Them</h3>
+            <p>God used the deaths of five young men, and the forgiveness of their families, to bring the gospel to the Waorani and to send a generation of missionaries into the world (John 12:24).</p>
+            <h3>In Their Words</h3>
+            <blockquote class="person-quote">"He is no fool who gives what he cannot keep to gain what he cannot lose."<span class="quote-src">Jim Elliot's journal, October 28, 1949</span></blockquote>
+            <h3>A Lesson for Us</h3>
+            <p>Nothing given to Christ is wasted. Obedience can be costly and still be the wisest thing you ever do.</p>
+        </div>
+
+        <div class="section-block" id="further-reading">
+            <span class="section-kicker">Keep Going</span>
+            <h2>Further Reading</h2>
+            <p>Christian biography is one of the best ways to grow in faith. These free resources from trusted teachers go deeper into many of the people above.</p>
+            <ul class="reading-list">
+                <li><span aria-hidden="true" style="color:var(--accent-gold-light);">&#10022;</span> <strong>Ligonier Ministries:</strong> <a href="https://learn.ligonier.org/series/heroes-of-the-christian-faith" target="_blank" rel="noopener" style="color:var(--accent-link);">Heroes of the Christian Faith</a>, a teaching series by R.C. Sproul on Polycarp, Athanasius, Augustine, Aquinas, Luther, Calvin and Edwards.</li>
+                <li><span aria-hidden="true" style="color:var(--accent-gold-light);">&#10022;</span> <strong>Ligonier Ministries:</strong> <a href="https://learn.ligonier.org/guides/general-church-history" target="_blank" rel="noopener" style="color:var(--accent-link);">General Church History</a>, a short guide to the eras of church history with recommended books from each.</li>
+                <li><span aria-hidden="true" style="color:var(--accent-gold-light);">&#10022;</span> <strong>Desiring God:</strong> <a href="https://www.desiringgod.org/articles/leave-your-century-for-a-while" target="_blank" rel="noopener" style="color:var(--accent-link);">Leave Your Century for a While</a>, John Piper on why reading Christian biography strengthens faith.</li>
+            </ul>
+            <p style="font-size:0.78rem;color:var(--text-faint);margin-top:14px;line-height:1.7;">Links open on the publisher's own site. Nothing here is reproduced on this page.</p>
+        </div>
+
+        <div class="section-block" id="related-studies">
+            <h2>Related Studies</h2>
+            <p style="margin:0;line-height:1.9;"><a href="heroes-of-faith.html" style="color:var(--accent-link);font-weight:600;">Heroes of Faith (Hebrews 11)</a> &middot; <a href="leaders-of-the-early-church.html" style="color:var(--accent-link);font-weight:600;">Leaders of the Early Church</a> &middot; <a href="men-of-the-bible.html" style="color:var(--accent-link);font-weight:600;">Men of the Bible</a></p>
+        </div>
+        <footer class="site-links" style="text-align:center;padding:20px 16px;font-size:0.75rem;color:var(--text-faint);line-height:1.8;border-top:1px solid var(--rule-warm);margin-top:32px;">
+            <p><a href="about.html" style="color:var(--text-faint);">How this site is made</a> &middot; <a href="privacy.html" style="color:var(--text-faint);">Privacy</a> &middot; <a href="contact.html?page=heroes-of-church-history" style="color:var(--text-faint);">Contact</a></p>
+        </footer>
+        </main>
+    <script src="site/script.js?v=d1887deb"></script>
+    <script src="site/i18n.js?v=644dc605"></script>
+    <script src="site/search.js?v=f2726bdb"></script>
+    <script>
+        function loadYT(el,id){el.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen style="width:100%;height:100%;position:absolute;top:0;left:0;border-radius:10px;"></iframe>';el.style.position='relative';}
+    </script>
+    <div class="verse-popup-overlay" id="verseOverlay" onclick="closeVerse()"></div>
+    <div class="verse-popup" id="versePopup">
+        <button class="popup-close" onclick="closeVerse()">&times;</button>
+        <div class="popup-ref" id="popupRef"></div>
+        <div class="popup-text" id="popupText"></div>
+    </div>
+    <script>
+    function showVerse(passage) {
+        var overlay = document.getElementById('verseOverlay');
+        var popup = document.getElementById('versePopup');
+        var refEl = document.getElementById('popupRef');
+        var textEl = document.getElementById('popupText');
+        refEl.textContent = passage;
+        textEl.innerHTML = '<span class="popup-loading">Loading verse...</span>';
+        overlay.classList.add('show');
+        popup.classList.add('show');
+        fetch('https://esv-proxy.cloudflare-dust598.workers.dev/?q=' + encodeURIComponent(passage))
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+            if (data.passages && data.passages[0]) {
+                textEl.innerHTML = data.passages[0];
+            } else {
+                textEl.innerHTML = '<em>Could not load this passage.</em>';
+            }
+        })
+        .catch(function() {
+            textEl.innerHTML = '<em>Unable to fetch verse. Try again later.</em>';
+        });
+    }
+    function closeVerse() {
+        document.getElementById('verseOverlay').classList.remove('show');
+        document.getElementById('versePopup').classList.remove('show');
+    }
+    </script>
+    <script>
+    /* Portraits. Each person shows a drawn symbol until a photo is listed in
+       site/img/people/photos.json as {"slug","file","credit","license","source"}
+       with the image saved as site/img/people/<file>. Nothing is downloaded
+       from anywhere else; if the list is empty or missing, the symbols stay. */
+    (function () {
+        if (!window.fetch) return;
+        fetch('site/img/people/photos.json', { cache: 'no-cache' })
+            .then(function (r) { return r.ok ? r.json() : []; })
+            .then(function (list) {
+                if (!list || !list.forEach) return;
+                list.forEach(function (p) {
+                    if (!p || !p.slug || !p.file || /[\/]|\.\./.test(p.file)) return;
+                    var slot = document.querySelector('.person-photo[data-photo="' + p.slug + '"]');
+                    if (!slot) return;
+                    var img = new Image();
+                    img.alt = 'Portrait of ' + (slot.getAttribute('data-name') || '');
+                    img.decoding = 'async';   // not loading=lazy: a detached image with lazy loading never fetches
+                    img.onload = function () {
+                        slot.innerHTML = '';
+                        slot.appendChild(img);
+                        if (p.credit || p.license) {
+                            var cap = document.createElement('figcaption');
+                            cap.className = 'photo-credit';
+                            var text = [p.credit, p.license].filter(Boolean).join(' · ');
+                            if (p.source && /^https:\/\//.test(p.source)) {
+                                var a = document.createElement('a');
+                                a.href = p.source; a.target = '_blank'; a.rel = 'noopener';
+                                a.textContent = text;
+                                cap.appendChild(a);
+                            } else {
+                                cap.textContent = text;
+                            }
+                            slot.parentNode.appendChild(cap);
+                        }
+                    };
+                    img.src = 'site/img/people/' + p.file;
+                });
+            })
+            .catch(function () { /* keep the symbols */ });
+    })();
+    </script>
+</body>
+</html>
