@@ -84,6 +84,11 @@
         .reading-list span { display: block; font-size: 0.8rem; color: var(--text-faint); }
         @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) table.compare tbody th { color: #e0b0e0; } }
         :root[data-theme="dark"] table.compare tbody th { color: #e0b0e0; }
+        .hist-people { display: flex; flex-wrap: wrap; gap: 10px 14px; margin: 4px 0 16px; padding: 0; list-style: none; }
+        .hist-people a { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: var(--text-secondary); font-size: 0.85rem; font-weight: 600; }
+        .hist-people img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; border: 1px solid var(--border-light); background: var(--bg-tint); }
+        .hist-people a:hover span, .hist-people a:focus-visible span { color: var(--accent-link); text-decoration: underline; }
+        .section-block p.hist-people-label { font-size: 0.72rem; line-height: 1.4; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-faint); margin: 0 0 6px; }
     </style>
 </head>
 <body>
@@ -219,11 +224,17 @@
             <p>Icons, defended at the council of 787 as windows to heaven, venerated but not worshiped; deep reverence for Mary as Theotokos (God-bearer); rejection of the <em>filioque</em> and of papal supremacy; married parish priests (bishops are drawn from monks); a strong monastic tradition.</p>
             <h3>Where Evangelicals Agree and Differ</h3>
             <p>Evangelicals share with the Orthodox the Trinity and the great creeds, a high view of Christ's incarnation and resurrection, and a deep sense of worship and holiness. Many evangelicals value the Orthodox emphasis on union with Christ, which Scripture also teaches. The differences are similar to those with Rome: the authority of tradition alongside Scripture, salvation as cooperative process rather than a gift received by faith alone, the veneration of icons and saints, and the role of the sacraments in salvation.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'1gmgBELx-GA')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="1gmgBELx-GA"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">The Byzantine Empire and Eastern Christianity<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
         </div>
 
         <div class="section-block" id="lutheran">
             <span class="section-kicker">The First Protestants</span>
             <h2>Lutheran</h2>
+            <p class="hist-people-label">People from this tradition</p>
+            <ul class="hist-people"><li><a href="heroes-of-church-history.html#martin-luther"><img src="site/img/people/martin-luther.jpg" alt="" loading="lazy" width="44" height="44"><span>Martin Luther</span></a></li><li><a href="heroes-of-church-history.html#dietrich-bonhoeffer"><img src="site/img/people/dietrich-bonhoeffer.jpg" alt="" loading="lazy" width="44" height="44"><span>Dietrich Bonhoeffer</span></a></li></ul>
             <dl class="glance">
                 <dt>Origins</dt><dd>Martin Luther's reform in Germany beginning in 1517; the Augsburg Confession (1530); the Book of Concord (1580)</dd>
                 <dt>Key figures</dt><dd>Martin Luther, Philip Melanchthon</dd>
@@ -241,11 +252,17 @@
             <p>In the United States the Evangelical Lutheran Church in America (ELCA, formed 1988) is the larger, mainline body and has moved in a progressive direction on Scripture and sexuality. The Lutheran Church-Missouri Synod (LCMS, 1847) and the Wisconsin Synod (WELS) are confessional and conservative.</p>
             <h3>Where Evangelicals Agree and Differ</h3>
             <p>Evangelicals owe Luther a great debt: justification by faith alone and Scripture alone are their own convictions. Most evangelicals differ from Lutherans on baptism (many hold to believer's baptism and do not see baptism as the means of regeneration) and on the Lord's Supper, where most hold a spiritual-presence or memorial view.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'x-EOpanXoNs')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="x-EOpanXoNs"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Later Lutheranism (part I)<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Ryan M Reeves</span></p></div>
+            </div>
         </div>
 
         <div class="section-block" id="reformed-and-presbyterian">
             <span class="section-kicker">Calvin and the Reformed Churches</span>
             <h2>Reformed and Presbyterian</h2>
+            <p class="hist-people-label">People from this tradition</p>
+            <ul class="hist-people"><li><a href="heroes-of-church-history.html#john-calvin"><img src="site/img/people/john-calvin.jpg" alt="" loading="lazy" width="44" height="44"><span>John Calvin</span></a></li><li><a href="heroes-of-church-history.html#john-knox"><img src="site/img/people/john-knox.jpg" alt="" loading="lazy" width="44" height="44"><span>John Knox</span></a></li><li><a href="heroes-of-church-history.html#jonathan-edwards"><img src="site/img/people/jonathan-edwards.jpg" alt="" loading="lazy" width="44" height="44"><span>Jonathan Edwards</span></a></li></ul>
             <dl class="glance">
                 <dt>Origins</dt><dd>Zurich under Ulrich Zwingli (1520s) and Geneva under John Calvin (from 1536); Scotland under John Knox (1560); the Westminster Confession (1646)</dd>
                 <dt>Key figures</dt><dd>Ulrich Zwingli, John Calvin, John Knox, Jonathan Edwards</dd>
@@ -263,11 +280,17 @@
             <p>The Presbyterian Church (USA) is the large mainline body and is theologically progressive. The Presbyterian Church in America (PCA), formed in 1973, and the Orthodox Presbyterian Church (1936) are conservative and confessional.</p>
             <h3>Where Evangelicals Agree and Differ</h3>
             <p>Evangelicals of every stripe share the Reformed commitment to Scripture, preaching and justification by faith. Many evangelicals, especially Baptists, are themselves Reformed in their view of salvation. Others, following Wesley, hold an Arminian view (see below). The main practical differences are infant baptism and presbyterian church government.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'Y1k6VZ2ERkM')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="Y1k6VZ2ERkM"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Calvin and Bullinger: the Reformed Tradition<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Ryan M Reeves</span></p></div>
+            </div>
         </div>
 
         <div class="section-block" id="anglican-and-episcopal">
             <span class="section-kicker">The Church of England and Its Family</span>
             <h2>Anglican and Episcopal</h2>
+            <p class="hist-people-label">People from this tradition</p>
+            <ul class="hist-people"><li><a href="heroes-of-church-history.html#cs-lewis"><img src="site/img/people/cs-lewis.jpg" alt="" loading="lazy" width="44" height="44"><span>C.S. Lewis</span></a></li></ul>
             <dl class="glance">
                 <dt>Origins</dt><dd>The English break with Rome under Henry VIII (1534); reformed under Thomas Cranmer; the Book of Common Prayer (1549) and the Thirty-Nine Articles (1563-1571)</dd>
                 <dt>Key figures</dt><dd>Thomas Cranmer, Richard Hooker, J.C. Ryle, C.S. Lewis, J.I. Packer</dd>
@@ -285,6 +308,10 @@
             <p>The Episcopal Church in the United States is mainline and progressive. Conservative Anglicans formed the Anglican Church in North America (ACNA) in 2009, and many African and Asian provinces, now the majority of Anglicans, are strongly evangelical and orthodox.</p>
             <h3>Where Evangelicals Agree and Differ</h3>
             <p>Evangelicals have a long Anglican heritage, from the English Reformers to John Stott and J.I. Packer. Evangelical Anglicans and other evangelicals agree on the gospel. Differences are mainly about liturgy, bishops, infant baptism, and the wide theological range tolerated within the Anglican family.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'8oa2Po4Lw60')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="8oa2Po4Lw60"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Henry VIII &amp; Early Anglicanism<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Ryan M Reeves</span></p></div>
+            </div>
         </div>
 
         <div class="section-block" id="anabaptist-and-mennonite">
@@ -307,11 +334,17 @@
             <p>Separation of church and state, nonresistance (refusing violence and military service), simple living and community, church discipline. Early Anabaptists were persecuted and martyred by Catholics and Protestants alike. The Amish and Hutterites keep the most separated ways of life.</p>
             <h3>Where Evangelicals Agree and Differ</h3>
             <p>Evangelicals share the Anabaptist insistence on believer's baptism, a gathered church of true disciples, and religious freedom; Baptists in particular owe them much. Most evangelicals do not hold to pacifism or to separation from public life and government service, though they respect the Anabaptist witness to the way of the cross.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'2vpKKG1SnHo')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="2vpKKG1SnHo"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">14 - The Radical Reformation: The Anabaptists<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
         </div>
 
         <div class="section-block" id="baptist">
             <span class="section-kicker">Believers and Their Baptism</span>
             <h2>Baptist</h2>
+            <p class="hist-people-label">People from this tradition</p>
+            <ul class="hist-people"><li><a href="heroes-of-church-history.html#charles-spurgeon"><img src="site/img/people/charles-spurgeon.jpg" alt="" loading="lazy" width="44" height="44"><span>Charles Spurgeon</span></a></li><li><a href="heroes-of-church-history.html#william-carey"><img src="site/img/people/william-carey.jpg" alt="" loading="lazy" width="44" height="44"><span>William Carey</span></a></li><li><a href="heroes-of-church-history.html#adoniram-and-ann-judson"><img src="site/img/people/adoniram-and-ann-judson.jpg" alt="" loading="lazy" width="44" height="44"><span>Adoniram and Ann Judson</span></a></li><li><a href="heroes-of-church-history.html#billy-graham"><img src="site/img/people/billy-graham.jpg" alt="" loading="lazy" width="44" height="44"><span>Billy Graham</span></a></li></ul>
             <dl class="glance">
                 <dt>Origins</dt><dd>English Separatists in Amsterdam, 1609, under John Smyth and Thomas Helwys; the Particular (Calvinistic) Baptists of London in the 1630s-1640s</dd>
                 <dt>Key figures</dt><dd>Roger Williams, Charles Spurgeon, William Carey, Billy Graham</dd>
@@ -329,11 +362,17 @@
             <p>A regenerate church membership, the autonomy of the local church, the priesthood of all believers, religious liberty (Baptists were early champions of the separation of church and state), and a strong missionary and evangelistic tradition. The Southern Baptist Convention, founded in 1845, is the largest Protestant denomination in the United States.</p>
             <h3>Where Evangelicals Agree and Differ</h3>
             <p>Baptists are a large part of the evangelical world, and their convictions are widely shared among evangelicals generally. Differences with other evangelicals are mainly about baptism (believers only, by immersion) and congregational government.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'WV17mlmGnnc')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="WV17mlmGnnc"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Unitarians, Baptists, and Quakers<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Ryan M Reeves</span></p></div>
+            </div>
         </div>
 
         <div class="section-block" id="methodist-and-wesleyan">
             <span class="section-kicker">A Revival Becomes a Church</span>
             <h2>Methodist and Wesleyan</h2>
+            <p class="hist-people-label">People from this tradition</p>
+            <ul class="hist-people"><li><a href="heroes-of-church-history.html#john-wesley"><img src="site/img/people/john-wesley.jpg" alt="" loading="lazy" width="44" height="44"><span>John Wesley</span></a></li></ul>
             <dl class="glance">
                 <dt>Origins</dt><dd>A renewal movement in the Church of England under John and Charles Wesley in the 1700s; the Methodist Episcopal Church in America (1784)</dd>
                 <dt>Key figures</dt><dd>John Wesley, Charles Wesley, George Whitefield (a Calvinist co-laborer), Francis Asbury</dd>
@@ -351,6 +390,10 @@
             <p>In 2022, after years of debate over sexuality and Scripture, many conservative congregations left the United Methodist Church to form the Global Methodist Church. The Wesleyan Church, the Free Methodists, the Nazarenes and the Salvation Army are also part of the wider Wesleyan family.</p>
             <h3>Where Evangelicals Agree and Differ</h3>
             <p>Evangelicals share the Methodist zeal for evangelism, conversion, holy living and care for the poor; the Great Awakening and the camp meetings were evangelical movements. Evangelicals who hold a Reformed view of salvation differ on election and perseverance, and most evangelicals do not hold Wesley's teaching on entire sanctification in this life.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'QVQXpS0-wOA')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="QVQXpS0-wOA"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">John Wesley and the Formation of the Methodist Society<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Ligonier Ministries</span></p></div>
+            </div>
         </div>
 
         <div class="section-block" id="pentecostal-and-charismatic">
@@ -382,6 +425,8 @@
         <div class="section-block" id="non-denominational-and-evangelical">
             <span class="section-kicker">Independent Churches</span>
             <h2>Non-Denominational and Evangelical</h2>
+            <p class="hist-people-label">People from this tradition</p>
+            <ul class="hist-people"><li><a href="heroes-of-church-history.html#dl-moody"><img src="site/img/people/dl-moody.jpg" alt="" loading="lazy" width="44" height="44"><span>D.L. Moody</span></a></li></ul>
             <dl class="glance">
                 <dt>Origins</dt><dd>Independent churches have existed for centuries; they multiplied in the later 20th century through movements such as Calvary Chapel (from 1965), the Vineyard and the megachurch movement</dd>
                 <dt>Key figures</dt><dd>Chuck Smith (Calvary Chapel), and many independent pastors; the wider evangelical movement includes Billy Graham, John Stott and others</dd>
@@ -397,6 +442,10 @@
             <p>Independent churches often have freedom, energy and a clear focus on the Bible and evangelism. Without a wider denomination, though, they can lack accountability for their leaders, depth in historical doctrine, and connection to the wider church. The best ones build in elders, a clear statement of faith and partnerships with other churches.</p>
             <h3>Where Evangelicals Agree and Differ</h3>
             <p>This site writes from a broadly evangelical perspective. Its main commentary source, David Guzik, comes from the Calvary Chapel movement. Evangelicals hold that what makes a church faithful is not its label but whether it preaches the true gospel and teaches the whole counsel of Scripture.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'XZtUyEoQBiU')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="XZtUyEoQBiU"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">The Rise of Evangelicalism<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Ryan M Reeves</span></p></div>
+            </div>
         </div>
 
         <div class="section-block" id="comparison-table">
