@@ -197,6 +197,8 @@ used but not drawn, missing preview images, banners without an emblem, missing
 linked files and service-worker entries that do not exist, video cards that load
 their thumbnail up front, and stale devotional parts. Run it before pushing.
 
+**Church History photos.** `heroes-of-church-history.html` shows a drawn symbol in each person's photo spot. To add a portrait, put the image in `docs/site/img/people/` (square or portrait; it is cropped to a circle) and add an entry to `docs/site/img/people/photos.json`: `{"slug": "martin-luther", "file": "martin-luther.jpg", "credit": "Lucas Cranach the Elder, 1529", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:..."}`. `slug` is the person's section id. Use only public-domain or CC-licensed images and keep the credit. Then sync New River as usual.
+
 **Speed.** Video cards carry the video id in `data-thumb` and `site/script.js`
 sets the thumbnail as the card nears the screen, so a page with 30 videos no
 longer downloads 30 images on open (`add_video.py` writes cards this way). The
