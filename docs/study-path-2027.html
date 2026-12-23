@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="site/apple-touch-icon.png"><meta name="theme-color" content="#8a4a00">
+    <title>2027 Study Path — Bible Study</title>
+    <!-- seo -->
+    <meta name="description" content="A month-by-month 2027 study path: read the Bible in a year in chronological order and pick up the topical, life and church-history studies that match each month&#x27;s reading, with the dates for Lent, Easter, Pentecost, Reformation Day, Thanksgiving and Advent.">
+    <link rel="canonical" href="https://bible.nrc.macdwellings.com/study-path-2027.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bible Study">
+    <meta property="og:title" content="2027 Study Path — Bible Study">
+    <meta property="og:description" content="A month-by-month 2027 study path: read the Bible in a year in chronological order and pick up the topical, life and church-history studies that match each month&#x27;s reading, with the dates for Lent, Easter, Pentecost, Reformation Day, Thanksgiving and Advent.">
+    <meta property="og:url" content="https://bible.nrc.macdwellings.com/study-path-2027.html">
+    <meta property="og:image" content="https://bible.nrc.macdwellings.com/site/share/study-path-2027.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- /seo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site/style.css?v=fb24a2e6">
+    <style>
+        .topic-hero { position: relative; overflow: hidden; border: none; border-radius: var(--radius-lg); padding: 48px 36px; text-align: center; margin-bottom: 24px; box-shadow: var(--shadow-sm); }
+        .topic-hero h1 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 2.2rem; color: #fff; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); margin-bottom: 8px; }
+        .topic-hero .subtitle { font-family: 'Inter', sans-serif; font-size: 0.9rem; font-weight: 600; color: var(--banner-gold); letter-spacing: 1.4px; text-transform: uppercase; }
+
+        .back-link { display: inline-block; margin-bottom: 20px; font-size: 0.88rem; color: #8a4a00; text-decoration: none; font-weight: 600; transition: color 0.2s; }
+        .back-link:hover { color: #6a3800; }
+        .back-link i { margin-right: 6px; }
+
+        .jump-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 6px; margin-bottom: 24px; }
+        .jump-card { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 8px; padding: 8px 10px; text-align: center; font-size: 0.76rem; font-weight: 600; color: #8a4a00; text-decoration: none; transition: background 0.15s, transform 0.15s; }
+        .jump-card:hover { background: var(--bg-tint); transform: translateY(-1px); }
+
+        .section-block { background: var(--bg-card, #fff); border: 1px solid var(--border-light, var(--border-light)); border-radius: 12px; padding: 28px 32px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); margin-bottom: 24px; scroll-margin-top: 76px; }
+        .section-block h2 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 1.35rem; color: #8a4a00; margin-bottom: 4px; }
+        .section-block .section-kicker { display: block; font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: var(--text-faint); margin-bottom: 6px; }
+        .section-block h3 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.95rem; color: #8a4a00; margin: 20px 0 12px; }
+        .section-block h4 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.88rem; color: #8a4a00; margin: 18px 0 10px; }
+        .section-block p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 14px; }
+        .section-block p:last-child { margin-bottom: 0; }
+
+        .verse-list { list-style: none; padding: 0; margin: 0; }
+        .verse-list li { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border-light); }
+        .verse-list li:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+        .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-bottom: 20px; }
+        .video-grid:last-child { margin-bottom: 0; }
+
+        .verse-ref { color: #8a4a00; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; font-weight: 600; }
+        .verse-ref:hover { color: #6a3800; }
+        .verse-popup-overlay { display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.4); z-index:9998; }
+        .verse-popup-overlay.show { display:block; }
+        .verse-popup { display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:var(--bg-card); border-radius:12px; padding:24px 28px; max-width:500px; width:90%; max-height:70vh; overflow-y:auto; box-shadow:0 16px 48px rgba(0,0,0,0.2); z-index:9999; }
+        .verse-popup.show { display:block; }
+        .verse-popup .popup-ref { font-family:'Poppins','Inter',sans-serif; font-size:1rem; color:#8a4a00; margin-bottom:12px; font-weight:700; }
+        .verse-popup .popup-text { font-family:'Merriweather',serif; font-size:0.92rem; line-height:1.9; color:var(--ink-deep); }
+        .verse-popup .popup-close { position:absolute; top:12px; right:16px; background:none; border:none; font-size:1.3rem; cursor:pointer; color:var(--text-faint); }
+        .verse-popup .popup-loading { font-size:0.85rem; color:var(--text-faint); font-style:italic; }
+
+        @media (max-width: 768px) { .topic-hero h1 { font-size: 1.6rem; } .topic-hero { padding: 28px 16px; } .section-block { padding: 20px 16px; } .video-grid { grid-template-columns: 1fr; } }
+        /* lighter accent so headings and links stay readable on the dark theme */
+        @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .back-link, :root:not([data-theme="light"]) .jump-card, :root:not([data-theme="light"]) .section-block h2, :root:not([data-theme="light"]) .section-block h3, :root:not([data-theme="light"]) .section-block h4, :root:not([data-theme="light"]) .verse-ref, :root:not([data-theme="light"]) .verse-popup .popup-ref { color: #f0b870; } }
+        :root[data-theme="dark"] .back-link, :root[data-theme="dark"] .jump-card, :root[data-theme="dark"] .section-block h2, :root[data-theme="dark"] .section-block h3, :root[data-theme="dark"] .section-block h4, :root[data-theme="dark"] .verse-ref, :root[data-theme="dark"] .verse-popup .popup-ref { color: #f0b870; }
+
+        .path-list { list-style: none; padding: 0; margin: 0 0 8px; }
+        .path-list li { padding: 8px 0; border-bottom: 1px solid var(--rule-soft); font-size: 0.93rem; line-height: 1.6; color: var(--text-body); }
+        .path-list li:last-child { border-bottom: none; }
+        .path-read { background: var(--bg-tint); border-radius: var(--radius-md); padding: 12px 14px; margin: 10px 0 6px; font-size: 0.93rem; line-height: 1.65; color: var(--text-body); }
+        .path-season { border-left: 3px solid #8a4a00; padding: 8px 12px; margin: 14px 0 4px; font-size: 0.92rem; line-height: 1.65; color: var(--text-body); background: var(--bg-tint-2); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; }
+        @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .path-season { border-left-color: #f0b870; } }
+        :root[data-theme="dark"] .path-season { border-left-color: #f0b870; }
+    </style>
+</head>
+<body>
+    <main class="main-content" style="margin-left:auto; margin-right:auto; max-width:1100px; margin-top:0;">
+
+        <div class="topic-hero">
+            <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 14H54V56H10Z"/><path d="M10 24H54"/><path d="M20 8V18"/><path d="M44 8V18"/><path d="M32 30V50"/><path d="M24 37H40"/></svg></div>
+            <p class="subtitle">Study Path</p>
+            <h1>2027 Study Path</h1>
+        </div>
+
+        <a href="topical-studies.html" class="back-link"><i class="fas fa-arrow-left"></i>All Subjects</a>
+
+        <nav class="jump-grid">
+            <a href="#overview" class="jump-card">Overview</a>
+            <a href="#january" class="jump-card">January</a>
+            <a href="#february" class="jump-card">February</a>
+            <a href="#march" class="jump-card">March</a>
+            <a href="#april" class="jump-card">April</a>
+            <a href="#may" class="jump-card">May</a>
+            <a href="#june" class="jump-card">June</a>
+            <a href="#july" class="jump-card">July</a>
+            <a href="#august" class="jump-card">August</a>
+            <a href="#september" class="jump-card">September</a>
+            <a href="#october" class="jump-card">October</a>
+            <a href="#november" class="jump-card">November</a>
+            <a href="#december" class="jump-card">December</a>
+        </nav>
+
+        <div class="section-block" id="overview">
+            <span class="section-kicker">How to Use It</span>
+            <h2>A Year in the Word, With the Studies Alongside</h2>
+            <p>This path is built around the <strong>Bible in a year (chronological)</strong> plan in <a href="plans.html" style="color:var(--accent-link);">Reading Plans</a>. That plan reads the whole Bible in the order the events happened: Job sits with the patriarchs, the Psalms sit with David, the prophets sit with the kings they spoke to, and Paul's letters sit inside the story of Acts. Starting it on January 1 puts you on the dates below.</p>
+            <h3>Each Day</h3>
+            <p>Read the day's chapters from the plan, using the chapter pages for the notes, the Deep Dive and the videos as you want them. That is the main thing.</p>
+            <h3>Each Month</h3>
+            <p>Pick up one or two of the studies listed for that month. They follow what you are reading, so the background, the themes and the connections to Christ are fresh when you meet them in the text. Each month also suggests a study "for your life" that grows out of the same chapters, and sometimes a story from church history.</p>
+            <h3>Starting Late, or Falling Behind</h3>
+            <p>You can start any time. If you begin in, say, March, start the plan at day 1 and use this page by what you are reading rather than by the calendar. If you fall behind, skip ahead to today's reading rather than trying to catch up; the plan marks what you have read, so you can come back to the rest. The seasonal plans (Lent, Holy Week and Advent) can run alongside it for a few weeks.</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Psalm 119:105')">Psalm 119:105</span> — "Your word is a lamp to my feet and a light to my path."</li>
+                <li><span class="verse-ref" onclick="showVerse('Psalm 1:2-3')">Psalm 1:2-3</span> — His delight is in the law of the LORD, "and on his law he meditates day and night. He is like a tree planted by streams of water."</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 24:27')">Luke 24:27</span> — "Beginning with Moses and all the Prophets, he interpreted to them in all the Scriptures the things concerning himself."</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 15:4')">Romans 15:4</span> — "Whatever was written in former days was written for our instruction, that through endurance and through the encouragement of the Scriptures we might have hope."</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Timothy 3:16-17')">2 Timothy 3:16-17</span> — "All Scripture is breathed out by God and profitable for teaching, for reproof, for correction, and for training in righteousness."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="january">
+            <span class="section-kicker">Genesis 1 to Exodus 8, with Job</span>
+            <h2>January: Genesis 1–Exodus 8</h2>
+            <p class="path-read"><strong>You’ll be reading:</strong> Creation and the fall, Noah and Babel, then Job (read in the time of the patriarchs), Abraham, Isaac, Jacob and Joseph, and the start of the exodus.</p>
+            <h3>Study Alongside</h3>
+            <ul class="path-list">
+                <li><a href="creation-and-the-fall.html" style="color:var(--accent-link);font-weight:600;">Creation &amp; the Fall</a> — Creation, the image of God, the fall and the first promise of a Savior in Genesis 1-11.</li>
+                <li><a href="the-patriarchs.html#call-of-abram" style="color:var(--accent-link);font-weight:600;">The Patriarchs</a> — Follows Abraham, Isaac, Jacob and Joseph chapter by chapter alongside Genesis 12-50.</li>
+                <li><a href="covenants.html#abrahamic-covenant" style="color:var(--accent-link);font-weight:600;">Covenants of the Bible</a> — The promise to Abraham that the rest of the Bible unfolds.</li>
+                <li><a href="the-wisdom-books.html#jobs-losses" style="color:var(--accent-link);font-weight:600;">The Wisdom Books</a> — Job read where the plan places it, with the whirlwind speeches explained.</li>
+                <li><a href="exodus-and-wilderness.html#israel-in-egypt" style="color:var(--accent-link);font-weight:600;">The Exodus &amp; Wilderness</a> — For the last week of the month, when Moses is called and the plagues begin.</li>
+            </ul>
+            <h3>For Your Life</h3>
+            <ul class="path-list">
+                <li><a href="suffering.html" style="color:var(--accent-link);font-weight:600;">Suffering</a> — Pairs with Job.</li>
+                <li><a href="identity-and-self-worth.html" style="color:var(--accent-link);font-weight:600;">Identity &amp; Self-Worth</a> — Made in the image of God, Genesis 1:27.</li>
+            </ul>
+            <h3>From Church History</h3>
+            <ul class="path-list">
+                <li><a href="heroes-of-faith.html#abraham" style="color:var(--accent-link);font-weight:600;">Heroes of Faith: Abraham</a> — Hebrews 11 on Abel, Enoch, Noah, Abraham and the patriarchs.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="february">
+            <span class="section-kicker">Exodus 9 to Numbers 33</span>
+            <h2>February: Exodus 9–Numbers 33</h2>
+            <p class="path-read"><strong>You’ll be reading:</strong> The plagues and the Passover, the Red Sea, Sinai and the Law, the tabernacle, Leviticus, and the wilderness years in Numbers.</p>
+            <h3>Study Alongside</h3>
+            <ul class="path-list">
+                <li><a href="exodus-and-wilderness.html#passover" style="color:var(--accent-link);font-weight:600;">The Exodus &amp; Wilderness</a> — The whole journey from Egypt to the edge of the land.</li>
+                <li><a href="ten-commandments.html" style="color:var(--accent-link);font-weight:600;">Ten Commandments</a> — One commandment at a time as you reach Exodus 20.</li>
+                <li><a href="tabernacle-and-temple.html#the-tabernacle" style="color:var(--accent-link);font-weight:600;">The Tabernacle &amp; Temple</a> — Every piece of the tabernacle and how it points to Christ, for Exodus 25-40.</li>
+                <li><a href="feasts-of-israel.html" style="color:var(--accent-link);font-weight:600;">Feasts of Israel</a> — The appointed feasts of Leviticus 23.</li>
+                <li><a href="law-and-grace.html#what-the-law-was-for" style="color:var(--accent-link);font-weight:600;">Law &amp; Grace</a> — Why the Law was given and why it cannot save, while you read Leviticus.</li>
+            </ul>
+            <h3>For Your Life</h3>
+            <ul class="path-list">
+                <li><a href="temptation.html" style="color:var(--accent-link);font-weight:600;">Temptation</a> — The golden calf and the grumbling in the wilderness.</li>
+                <li><a href="anxiety-and-fear.html" style="color:var(--accent-link);font-weight:600;">Anxiety &amp; Fear</a> — Trusting God for daily manna.</li>
+            </ul>
+            <p class="path-season">Lent begins on <strong>Ash Wednesday, February 10</strong>. If you want a second, shorter plan for the season, the <strong>Lent: the road to the cross in 46 days</strong> plan starts that day.</p>
+        </div>
+
+        <div class="section-block" id="march">
+            <span class="section-kicker">Numbers 34 to 1 Samuel 14</span>
+            <h2>March: Numbers 34–1 Samuel 14</h2>
+            <p class="path-read"><strong>You’ll be reading:</strong> The end of Numbers, Moses’ farewell in Deuteronomy, Joshua and the conquest, the cycle of the judges, Ruth, and the start of Samuel.</p>
+            <h3>Study Alongside</h3>
+            <ul class="path-list">
+                <li><a href="joshua-and-the-promised-land.html#crossing-the-jordan" style="color:var(--accent-link);font-weight:600;">Joshua &amp; the Promised Land</a> — Joshua chapter by chapter, including the hard questions about the conquest.</li>
+                <li><a href="judges-of-israel.html" style="color:var(--accent-link);font-weight:600;">Judges of Israel</a> — Each judge in turn, and the downward cycle of the book.</li>
+                <li><a href="samuel-saul-and-david.html#hannahs-prayer" style="color:var(--accent-link);font-weight:600;">Samuel, Saul &amp; David</a> — Hannah, Samuel and Israel’s demand for a king, for the last days of the month.</li>
+                <li><a href="holy-week.html" style="color:var(--accent-link);font-weight:600;">Holy Week &amp; the Resurrection</a> — For Holy Week itself (see the dates below).</li>
+            </ul>
+            <h3>For Your Life</h3>
+            <ul class="path-list">
+                <li><a href="courage.html" style="color:var(--accent-link);font-weight:600;">Courage</a> — "Be strong and courageous," Joshua 1.</li>
+                <li><a href="knowing-gods-will.html" style="color:var(--accent-link);font-weight:600;">Knowing God's Will</a> — Gideon’s fleece and how God guides.</li>
+            </ul>
+            <p class="path-season"><strong>Palm Sunday is March 21</strong> and <strong>Easter is March 28</strong>. The <strong>Easter: Holy Week in 8 days</strong> plan starts on Palm Sunday and pairs with the Holy Week study day by day.</p>
+        </div>
+
+        <div class="section-block" id="april">
+            <span class="section-kicker">1 Samuel 15 to Psalm 27</span>
+            <h2>April: 1 Samuel 15–Psalm 27</h2>
+            <p class="path-read"><strong>You’ll be reading:</strong> Saul’s rejection, David and Goliath, David on the run and David as king, Chronicles’ retelling, and the first Psalms of David.</p>
+            <h3>Study Alongside</h3>
+            <ul class="path-list">
+                <li><a href="samuel-saul-and-david.html#david-anointed" style="color:var(--accent-link);font-weight:600;">Samuel, Saul &amp; David</a> — David’s rise, his friendship with Jonathan, his sin and its cost.</li>
+                <li><a href="kings-of-israel.html#david" style="color:var(--accent-link);font-weight:600;">Kings of Israel &amp; Judah</a> — David and Solomon among the kings who followed.</li>
+                <li><a href="covenants.html#davidic-covenant" style="color:var(--accent-link);font-weight:600;">Covenants of the Bible</a> — God’s promise of a forever throne, 2 Samuel 7.</li>
+                <li><a href="prayers-in-the-bible.html#david-repentance" style="color:var(--accent-link);font-weight:600;">Prayers in the Bible</a> — Psalm 51, read with 2 Samuel 11-12.</li>
+                <li><a href="the-wisdom-books.html#the-book-of-psalms" style="color:var(--accent-link);font-weight:600;">The Wisdom Books</a> — How the Psalms work, as you begin them.</li>
+            </ul>
+            <h3>For Your Life</h3>
+            <ul class="path-list">
+                <li><a href="friendship-and-community.html" style="color:var(--accent-link);font-weight:600;">Friendship &amp; Community</a> — David and Jonathan.</li>
+                <li><a href="conflict-and-reconciliation.html" style="color:var(--accent-link);font-weight:600;">Conflict &amp; Reconciliation</a> — David sparing Saul twice.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="may">
+            <span class="section-kicker">Psalms 28 to Proverbs 19</span>
+            <h2>May: Psalms 28–Proverbs 19</h2>
+            <p class="path-read"><strong>You’ll be reading:</strong> Most of the Psalms, Solomon’s reign and the temple in 1 Kings and 2 Chronicles, and the first half of Proverbs.</p>
+            <h3>Study Alongside</h3>
+            <ul class="path-list">
+                <li><a href="the-wisdom-books.html#the-fear-of-the-lord" style="color:var(--accent-link);font-weight:600;">The Wisdom Books</a> — Lady Wisdom and the fear of the LORD, for Proverbs 1-9.</li>
+                <li><a href="worship.html#the-psalms" style="color:var(--accent-link);font-weight:600;">Worship</a> — The Psalms as Israel’s songbook.</li>
+                <li><a href="tabernacle-and-temple.html#solomons-temple" style="color:var(--accent-link);font-weight:600;">The Tabernacle &amp; Temple</a> — Solomon’s temple, 1 Kings 6-8.</li>
+                <li><a href="prayers-in-the-bible.html#solomon-wisdom" style="color:var(--accent-link);font-weight:600;">Prayers in the Bible</a> — Solomon’s prayer for wisdom.</li>
+            </ul>
+            <h3>For Your Life</h3>
+            <ul class="path-list">
+                <li><a href="the-tongue.html" style="color:var(--accent-link);font-weight:600;">The Tongue &amp; Our Words</a> — Proverbs on words.</li>
+                <li><a href="money-and-generosity.html" style="color:var(--accent-link);font-weight:600;">Money &amp; Generosity</a> — Proverbs on wealth, work and giving.</li>
+            </ul>
+            <p class="path-season"><strong>Pentecost is May 16</strong>. Read about the coming of the Spirit in <a href="the-holy-spirit.html#pentecost" style="color:var(--accent-link);font-weight:600;">The Holy Spirit</a>.</p>
+        </div>
+
+        <div class="section-block" id="june">
+            <span class="section-kicker">Proverbs 20 to Hosea 8</span>
+            <h2>June: Proverbs 20–Hosea 8</h2>
+            <p class="path-read"><strong>You’ll be reading:</strong> The rest of Proverbs, Song of Songs and Ecclesiastes, the divided kingdom with Elijah and Elisha, and the first prophets sent to it: Obadiah, Joel, Jonah, Amos and Hosea.</p>
+            <h3>Study Alongside</h3>
+            <ul class="path-list">
+                <li><a href="the-wisdom-books.html#vanity-under-the-sun" style="color:var(--accent-link);font-weight:600;">The Wisdom Books</a> — Ecclesiastes and the Song of Songs.</li>
+                <li><a href="kings-of-israel.html#rehoboam" style="color:var(--accent-link);font-weight:600;">Kings of Israel &amp; Judah</a> — How the kingdom split and why.</li>
+                <li><a href="the-prophets.html#elijah" style="color:var(--accent-link);font-weight:600;">The Prophets</a> — Elijah and Elisha, then each prophet as you reach him.</li>
+                <li><a href="the-prophets.html#hosea" style="color:var(--accent-link);font-weight:600;">The Prophets</a> — Hosea’s marriage as a picture of God’s faithful love.</li>
+            </ul>
+            <h3>For Your Life</h3>
+            <ul class="path-list">
+                <li><a href="marriage-and-family.html" style="color:var(--accent-link);font-weight:600;">Marriage &amp; Family</a> — With the Song of Songs.</li>
+                <li><a href="work-rest-and-burnout.html" style="color:var(--accent-link);font-weight:600;">Work, Rest &amp; Burnout</a> — With Ecclesiastes on toil.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="july">
+            <span class="section-kicker">Hosea 9 to 2 Chronicles 36</span>
+            <h2>July: Hosea 9–2 Chronicles 36</h2>
+            <p class="path-read"><strong>You’ll be reading:</strong> The end of Hosea, Micah, all of Isaiah, and the last kings of Judah, Hezekiah and Josiah, down to the fall of Jerusalem.</p>
+            <h3>Study Alongside</h3>
+            <ul class="path-list">
+                <li><a href="the-prophets.html#isaiah" style="color:var(--accent-link);font-weight:600;">The Prophets</a> — Isaiah, the prophet quoted most in the New Testament.</li>
+                <li><a href="prophecy-and-fulfillment.html#suffering-servant" style="color:var(--accent-link);font-weight:600;">Prophecy &amp; Fulfillment</a> — Isaiah 53 and the other promises Jesus fulfilled.</li>
+                <li><a href="names-of-god.html#immanuel" style="color:var(--accent-link);font-weight:600;">Names of God</a> — God with us, Isaiah 7:14.</li>
+                <li><a href="kings-of-israel.html#hezekiah" style="color:var(--accent-link);font-weight:600;">Kings of Israel &amp; Judah</a> — Hezekiah and Josiah, Judah’s reforming kings.</li>
+            </ul>
+            <h3>For Your Life</h3>
+            <ul class="path-list">
+                <li><a href="hope.html" style="color:var(--accent-link);font-weight:600;">Hope</a> — Isaiah 40, "they who wait for the LORD shall renew their strength."</li>
+                <li><a href="pride.html" style="color:var(--accent-link);font-weight:600;">Pride</a> — Isaiah 2 and the humbling of the proud.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="august">
+            <span class="section-kicker">Nahum to Ezekiel 35</span>
+            <h2>August: Nahum–Ezekiel 35</h2>
+            <p class="path-read"><strong>You’ll be reading:</strong> Nahum, Zephaniah and Habakkuk, then Jeremiah, Lamentations and most of Ezekiel, the prophets of Jerusalem’s fall and the exile.</p>
+            <h3>Study Alongside</h3>
+            <ul class="path-list">
+                <li><a href="the-prophets.html#jeremiah" style="color:var(--accent-link);font-weight:600;">The Prophets</a> — The weeping prophet and the promise of a new covenant.</li>
+                <li><a href="covenants.html#new-covenant" style="color:var(--accent-link);font-weight:600;">Covenants of the Bible</a> — Jeremiah 31 and the law written on the heart.</li>
+                <li><a href="the-prophets.html#ezekiel" style="color:var(--accent-link);font-weight:600;">The Prophets</a> — Ezekiel’s visions in Babylon.</li>
+                <li><a href="the-prophets.html#habakkuk" style="color:var(--accent-link);font-weight:600;">The Prophets</a> — Habakkuk’s honest questions and "the righteous shall live by his faith."</li>
+            </ul>
+            <h3>For Your Life</h3>
+            <ul class="path-list">
+                <li><a href="grief-and-loss.html" style="color:var(--accent-link);font-weight:600;">Grief &amp; Loss</a> — Lamentations, and "his mercies never come to an end."</li>
+                <li><a href="waiting-and-uncertainty.html" style="color:var(--accent-link);font-weight:600;">Waiting &amp; Uncertainty</a> — Seventy years of exile.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="september">
+            <span class="section-kicker">Ezekiel 36 to Zechariah 5</span>
+            <h2>September: Ezekiel 36–Zechariah 5</h2>
+            <p class="path-read"><strong>You’ll be reading:</strong> Ezekiel’s dry bones and new temple, Daniel in Babylon, the rest of the Psalms, and the first returns from exile with Ezra, Haggai and Zechariah.</p>
+            <h3>Study Alongside</h3>
+            <ul class="path-list">
+                <li><a href="the-prophets.html#daniel" style="color:var(--accent-link);font-weight:600;">The Prophets</a> — Daniel’s faithfulness and his visions of the kingdoms.</li>
+                <li><a href="kingdom-of-god.html#the-promised-kingdom" style="color:var(--accent-link);font-weight:600;">The Kingdom of God</a> — The stone that becomes a mountain, Daniel 2.</li>
+                <li><a href="return-from-exile.html#cyrus-decree" style="color:var(--accent-link);font-weight:600;">Return from Exile</a> — Cyrus’s decree and the rebuilding of the temple.</li>
+                <li><a href="return-from-exile.html#haggai-and-zechariah" style="color:var(--accent-link);font-weight:600;">Return from Exile</a> — Haggai and Zechariah stirring the builders.</li>
+            </ul>
+            <h3>For Your Life</h3>
+            <ul class="path-list">
+                <li><a href="courage.html" style="color:var(--accent-link);font-weight:600;">Courage</a> — Daniel and his friends in Babylon.</li>
+                <li><a href="gratitude-and-joy.html" style="color:var(--accent-link);font-weight:600;">Gratitude &amp; Joy</a> — The praise psalms, 91-150.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="october">
+            <span class="section-kicker">Zechariah 6 to Luke 16</span>
+            <h2>October: Zechariah 6–Luke 16</h2>
+            <p class="path-read"><strong>You’ll be reading:</strong> The end of Zechariah, Esther, Ezra and Nehemiah, Malachi, then the birth of Jesus and all of Matthew and Mark.</p>
+            <h3>Study Alongside</h3>
+            <ul class="path-list">
+                <li><a href="return-from-exile.html#nehemiah-rebuilds-the-wall" style="color:var(--accent-link);font-weight:600;">Return from Exile</a> — Esther, Ezra and Nehemiah.</li>
+                <li><a href="life-of-jesus.html#birth-of-jesus" style="color:var(--accent-link);font-weight:600;">The Life of Jesus</a> — The life of Jesus in order, as the Gospels begin.</li>
+                <li><a href="sermon-on-the-mount.html" style="color:var(--accent-link);font-weight:600;">The Sermon on the Mount</a> — Matthew 5-7, section by section.</li>
+                <li><a href="parables-of-jesus.html" style="color:var(--accent-link);font-weight:600;">Parables of Jesus</a> — Each parable as you reach it.</li>
+                <li><a href="miracles-of-jesus.html" style="color:var(--accent-link);font-weight:600;">Miracles of Jesus</a> — The signs in Matthew and Mark.</li>
+            </ul>
+            <h3>For Your Life</h3>
+            <ul class="path-list">
+                <li><a href="the-gospel.html" style="color:var(--accent-link);font-weight:600;">The Gospel</a> — Mark’s Gospel, "the beginning of the gospel of Jesus Christ."</li>
+                <li><a href="sharing-your-faith.html" style="color:var(--accent-link);font-weight:600;">Sharing Your Faith</a> — Jesus calling fishers of men.</li>
+            </ul>
+            <h3>From Church History</h3>
+            <ul class="path-list">
+                <li><a href="church-history.html#the-reformation" style="color:var(--accent-link);font-weight:600;">The Reformation</a> — Reformation Day is October 31: the story of Luther, Tyndale, Calvin and Knox.</li>
+                <li><a href="heroes-of-church-history.html#martin-luther" style="color:var(--accent-link);font-weight:600;">Martin Luther</a> — Martin Luther and the 95 Theses, posted on October 31, 1517.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="november">
+            <span class="section-kicker">Luke 17 to Romans 3</span>
+            <h2>November: Luke 17–Romans 3</h2>
+            <p class="path-read"><strong>You’ll be reading:</strong> The end of Luke, the Gospel of John, Acts with James, Galatians, the Thessalonian and Corinthian letters fitted in where they were written, and the start of Romans.</p>
+            <h3>Study Alongside</h3>
+            <ul class="path-list">
+                <li><a href="i-am-statements.html" style="color:var(--accent-link);font-weight:600;">I AM Statements</a> — The seven "I am" sayings in John.</li>
+                <li><a href="holy-week.html" style="color:var(--accent-link);font-weight:600;">Holy Week &amp; the Resurrection</a> — The last week of Jesus’ life as you read the Passion.</li>
+                <li><a href="the-book-of-acts.html#pentecost" style="color:var(--accent-link);font-weight:600;">The Book of Acts</a> — Acts from Pentecost to Rome.</li>
+                <li><a href="the-holy-spirit.html" style="color:var(--accent-link);font-weight:600;">The Holy Spirit</a> — The Spirit’s work, from John 14-16 to Acts.</li>
+                <li><a href="the-letters-of-paul.html#letters-and-acts" style="color:var(--accent-link);font-weight:600;">The Letters of Paul</a> — How each letter fits Paul’s journeys.</li>
+            </ul>
+            <h3>For Your Life</h3>
+            <ul class="path-list">
+                <li><a href="gratitude-and-joy.html" style="color:var(--accent-link);font-weight:600;">Gratitude &amp; Joy</a> — Thanksgiving is November 25.</li>
+                <li><a href="the-church.html" style="color:var(--accent-link);font-weight:600;">The Church &amp; Its Ordinances</a> — Acts 2:42 and the first church.</li>
+            </ul>
+            <h3>From Church History</h3>
+            <ul class="path-list">
+                <li><a href="church-history.html#the-apostolic-church" style="color:var(--accent-link);font-weight:600;">The Apostolic Church</a> — What happened to the church after Acts.</li>
+            </ul>
+            <p class="path-season"><strong>Thanksgiving is November 25.</strong> <strong>Advent begins Sunday, November 28.</strong> The <strong>Advent: 25 days to Christmas</strong> plan starts on December 1.</p>
+        </div>
+
+        <div class="section-block" id="december">
+            <span class="section-kicker">Romans 4 to Revelation 22</span>
+            <h2>December: Romans 4–Revelation 22</h2>
+            <p class="path-read"><strong>You’ll be reading:</strong> The rest of Romans, the prison and pastoral letters, Hebrews, Peter, Jude, John’s letters, and Revelation.</p>
+            <h3>Study Alongside</h3>
+            <ul class="path-list">
+                <li><a href="the-letters-of-paul.html#romans" style="color:var(--accent-link);font-weight:600;">The Letters of Paul</a> — Each of Paul’s letters on its own page section.</li>
+                <li><a href="assurance-of-salvation.html" style="color:var(--accent-link);font-weight:600;">Assurance of Salvation</a> — Romans 8 and 1 John 5:13.</li>
+                <li><a href="heroes-of-faith.html" style="color:var(--accent-link);font-weight:600;">Heroes of Faith (Hebrews 11)</a> — Hebrews 11 in full.</li>
+                <li><a href="the-book-of-revelation.html#overview" style="color:var(--accent-link);font-weight:600;">The Book of Revelation</a> — Revelation, with the main ways of reading it.</li>
+                <li><a href="heaven-and-the-last-things.html#new-heavens-and-new-earth" style="color:var(--accent-link);font-weight:600;">Heaven, Hell &amp; the Last Things</a> — All things made new.</li>
+            </ul>
+            <h3>For Your Life</h3>
+            <ul class="path-list">
+                <li><a href="holiness-and-sanctification.html" style="color:var(--accent-link);font-weight:600;">Holiness &amp; Sanctification</a> — Colossians 3 and 1 Peter 1.</li>
+                <li><a href="aging-and-finishing-well.html" style="color:var(--accent-link);font-weight:600;">Aging &amp; Finishing Well</a> — "I have finished the race," 2 Timothy 4.</li>
+            </ul>
+            <h3>From Church History</h3>
+            <ul class="path-list">
+                <li><a href="church-history.html#the-global-church-today" style="color:var(--accent-link);font-weight:600;">The Global Church Today</a> — Where the church is growing today.</li>
+            </ul>
+            <p class="path-season"><strong>Christmas is December 25.</strong> Read <a href="advent-and-the-incarnation.html" style="color:var(--accent-link);font-weight:600;">Advent &amp; the Incarnation</a> alongside the Advent plan.</p>
+        </div>
+
+        <div class="section-block" id="related-studies">
+            <h2>Related Studies</h2>
+            <p style="margin:0;line-height:1.9;"><a href="how-we-got-the-bible.html" style="color:var(--accent-link);font-weight:600;">How We Got the Bible</a> &middot; <a href="spiritual-disciplines.html" style="color:var(--accent-link);font-weight:600;">Spiritual Disciplines</a> &middot; <a href="life-of-jesus.html" style="color:var(--accent-link);font-weight:600;">The Life of Jesus</a></p>
+        </div>
+        <footer class="site-links" style="text-align:center;padding:20px 16px;font-size:0.75rem;color:var(--text-faint);line-height:1.8;border-top:1px solid var(--rule-warm);margin-top:32px;">
+            <p><a href="about.html" style="color:var(--text-faint);">How this site is made</a> &middot; <a href="privacy.html" style="color:var(--text-faint);">Privacy</a> &middot; <a href="contact.html?page=study-path-2027" style="color:var(--text-faint);">Contact</a></p>
+        </footer>
+        </main>
+    <script src="site/script.js?v=d1887deb"></script>
+    <script src="site/i18n.js?v=644dc605"></script>
+    <script src="site/search.js?v=f2726bdb"></script>
+    <script>
+        function loadYT(el,id){el.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen style="width:100%;height:100%;position:absolute;top:0;left:0;border-radius:10px;"></iframe>';el.style.position='relative';}
+    </script>
+    <div class="verse-popup-overlay" id="verseOverlay" onclick="closeVerse()"></div>
+    <div class="verse-popup" id="versePopup">
+        <button class="popup-close" onclick="closeVerse()">&times;</button>
+        <div class="popup-ref" id="popupRef"></div>
+        <div class="popup-text" id="popupText"></div>
+    </div>
+    <script>
+    function showVerse(passage) {
+        var overlay = document.getElementById('verseOverlay');
+        var popup = document.getElementById('versePopup');
+        var refEl = document.getElementById('popupRef');
+        var textEl = document.getElementById('popupText');
+        refEl.textContent = passage;
+        textEl.innerHTML = '<span class="popup-loading">Loading verse...</span>';
+        overlay.classList.add('show');
+        popup.classList.add('show');
+        fetch('https://esv-proxy.cloudflare-dust598.workers.dev/?q=' + encodeURIComponent(passage))
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+            if (data.passages && data.passages[0]) {
+                textEl.innerHTML = data.passages[0];
+            } else {
+                textEl.innerHTML = '<em>Could not load this passage.</em>';
+            }
+        })
+        .catch(function() {
+            textEl.innerHTML = '<em>Unable to fetch verse. Try again later.</em>';
+        });
+    }
+    function closeVerse() {
+        document.getElementById('verseOverlay').classList.remove('show');
+        document.getElementById('versePopup').classList.remove('show');
+    }
+    </script>
+</body>
+</html>
