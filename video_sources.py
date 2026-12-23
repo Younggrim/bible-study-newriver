@@ -60,6 +60,10 @@ BIBLE_STUDY_ALLOW = {
     "Crossway",
     "Gospel in Life",
     "Cross Examined",
+    # Dec 2026: church history biographies (official channels)
+    "Vision Video",
+    "Billy Graham Evangelistic Association",
+    "Ryan M Reeves",
 }
 
 # New River: 21 of the above (the 15 Dec 2026 additions were approved for both sites), plus its own church videos which live in
@@ -86,6 +90,10 @@ NEW_RIVER_ALLOW = {
     "Crossway",
     "Gospel in Life",
     "Cross Examined",
+    # Dec 2026: church history biographies (official channels)
+    "Vision Video",
+    "Billy Graham Evangelistic Association",
+    "Ryan M Reeves",
 }
 
 # Individual videos to keep off both sites even though their channel is allowed.
