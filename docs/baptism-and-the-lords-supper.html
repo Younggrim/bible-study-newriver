@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="site/apple-touch-icon.png"><meta name="theme-color" content="#1c6078">
+    <title>Baptism &amp; the Lord's Supper — Bible Study</title>
+    <!-- seo -->
+    <meta name="description" content="Baptism and the Lord&#x27;s Supper: where they come from, what they mean, whether baptism saves, whether to be baptized, how Passover became the Supper, how to examine yourself, and practical questions about the table.">
+    <link rel="canonical" href="https://bible.nrc.macdwellings.com/baptism-and-the-lords-supper.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bible Study">
+    <meta property="og:title" content="Baptism &amp; the Lord&#x27;s Supper — Bible Study">
+    <meta property="og:description" content="Baptism and the Lord&#x27;s Supper: where they come from, what they mean, whether baptism saves, whether to be baptized, how Passover became the Supper, how to examine yourself, and practical questions about the table.">
+    <meta property="og:url" content="https://bible.nrc.macdwellings.com/baptism-and-the-lords-supper.html">
+    <meta property="og:image" content="https://bible.nrc.macdwellings.com/site/share/baptism-and-the-lords-supper.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- /seo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site/style.css?v=fb24a2e6">
+    <style>
+        .topic-hero { position: relative; overflow: hidden; border: none; border-radius: var(--radius-lg); padding: 48px 36px; text-align: center; margin-bottom: 24px; box-shadow: var(--shadow-sm); }
+        .topic-hero h1 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 2.2rem; color: #fff; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); margin-bottom: 8px; }
+        .topic-hero .subtitle { font-family: 'Inter', sans-serif; font-size: 0.9rem; font-weight: 600; color: var(--banner-gold); letter-spacing: 1.4px; text-transform: uppercase; }
+
+        .back-link { display: inline-block; margin-bottom: 20px; font-size: 0.88rem; color: #1c6078; text-decoration: none; font-weight: 600; transition: color 0.2s; }
+        .back-link:hover { color: #134556; }
+        .back-link i { margin-right: 6px; }
+
+        .jump-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 6px; margin-bottom: 24px; }
+        .jump-card { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 8px; padding: 8px 10px; text-align: center; font-size: 0.76rem; font-weight: 600; color: #1c6078; text-decoration: none; transition: background 0.15s, transform 0.15s; }
+        .jump-card:hover { background: var(--bg-tint); transform: translateY(-1px); }
+
+        .section-block { background: var(--bg-card, #fff); border: 1px solid var(--border-light, var(--border-light)); border-radius: 12px; padding: 28px 32px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); margin-bottom: 24px; scroll-margin-top: 76px; }
+        .section-block h2 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 1.35rem; color: #1c6078; margin-bottom: 4px; }
+        .section-block .section-kicker { display: block; font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: var(--text-faint); margin-bottom: 6px; }
+        .section-block h3 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.95rem; color: #1c6078; margin: 20px 0 12px; }
+        .section-block h4 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.88rem; color: #1c6078; margin: 18px 0 10px; }
+        .section-block p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 14px; }
+        .section-block p:last-child { margin-bottom: 0; }
+
+        .verse-list { list-style: none; padding: 0; margin: 0; }
+        .verse-list li { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border-light); }
+        .verse-list li:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+        .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-bottom: 20px; }
+        .video-grid:last-child { margin-bottom: 0; }
+
+        .verse-ref { color: #1c6078; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; font-weight: 600; }
+        .verse-ref:hover { color: #134556; }
+        .verse-popup-overlay { display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.4); z-index:9998; }
+        .verse-popup-overlay.show { display:block; }
+        .verse-popup { display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:var(--bg-card); border-radius:12px; padding:24px 28px; max-width:500px; width:90%; max-height:70vh; overflow-y:auto; box-shadow:0 16px 48px rgba(0,0,0,0.2); z-index:9999; }
+        .verse-popup.show { display:block; }
+        .verse-popup .popup-ref { font-family:'Poppins','Inter',sans-serif; font-size:1rem; color:#1c6078; margin-bottom:12px; font-weight:700; }
+        .verse-popup .popup-text { font-family:'Merriweather',serif; font-size:0.92rem; line-height:1.9; color:var(--ink-deep); }
+        .verse-popup .popup-close { position:absolute; top:12px; right:16px; background:none; border:none; font-size:1.3rem; cursor:pointer; color:var(--text-faint); }
+        .verse-popup .popup-loading { font-size:0.85rem; color:var(--text-faint); font-style:italic; }
+
+        @media (max-width: 768px) { .topic-hero h1 { font-size: 1.6rem; } .topic-hero { padding: 28px 16px; } .section-block { padding: 20px 16px; } .video-grid { grid-template-columns: 1fr; } }
+        /* lighter accent so headings and links stay readable on the dark theme */
+        @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .back-link, :root:not([data-theme="light"]) .jump-card, :root:not([data-theme="light"]) .section-block h2, :root:not([data-theme="light"]) .section-block h3, :root:not([data-theme="light"]) .section-block h4, :root:not([data-theme="light"]) .verse-ref, :root:not([data-theme="light"]) .verse-popup .popup-ref { color: #9fd3e6; } }
+        :root[data-theme="dark"] .back-link, :root[data-theme="dark"] .jump-card, :root[data-theme="dark"] .section-block h2, :root[data-theme="dark"] .section-block h3, :root[data-theme="dark"] .section-block h4, :root[data-theme="dark"] .verse-ref, :root[data-theme="dark"] .verse-popup .popup-ref { color: #9fd3e6; }
+
+    </style>
+</head>
+<body>
+    <main class="main-content" style="margin-left:auto; margin-right:auto; max-width:1100px; margin-top:0;">
+
+        <div class="topic-hero">
+            <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6C24 16 20 21 20 27A12 12 0 0 0 44 27C44 21 40 16 32 6Z"/><path d="M8 44C14 40 20 40 26 44C32 48 38 48 44 44C48 41 53 41 56 44"/><path d="M8 54C14 50 20 50 26 54C32 58 38 58 44 54C48 51 53 51 56 54"/><path d="M32 18V32"/><path d="M27 23H37"/></svg></div>
+            <p class="subtitle">Topical Study</p>
+            <h1>Baptism &amp; the Lord's Supper</h1>
+        </div>
+
+        <a href="topical-studies.html" class="back-link"><i class="fas fa-arrow-left"></i>All Subjects</a>
+
+        <nav class="jump-grid">
+            <a href="#overview" class="jump-card">Overview</a>
+            <a href="#roots-of-baptism" class="jump-card">Roots of Baptism</a>
+            <a href="#baptism-of-jesus" class="jump-card">Baptism of Jesus</a>
+            <a href="#what-baptism-means" class="jump-card">Baptism Meaning</a>
+            <a href="#does-baptism-save" class="jump-card">Does It Save?</a>
+            <a href="#who-and-how" class="jump-card">Who and How</a>
+            <a href="#should-i-be-baptized" class="jump-card">Should I?</a>
+            <a href="#from-passover-to-supper" class="jump-card">Passover to Supper</a>
+            <a href="#what-the-supper-means" class="jump-card">Supper Meaning</a>
+            <a href="#examine-yourself" class="jump-card">Examine Yourself</a>
+            <a href="#questions-about-the-table" class="jump-card">Table Questions</a>
+            <a href="#until-he-comes" class="jump-card">Until He Comes</a>
+        </nav>
+
+        <div class="section-block" id="overview">
+            <span class="section-kicker">Two Signs Jesus Gave</span>
+            <h2>Water, Bread and Cup</h2>
+            <h3>Simple Things With a Great Meaning</h3>
+            <p>Jesus left His church two acts to do with their hands and bodies, not only their ears. One uses water and happens once, at the start of the Christian life. The other uses bread and a cup and is repeated until He returns. Baptism says, "I belong to Jesus." The Lord's Supper says, "I still live by what He did for me." Both preach the same gospel: Christ died, Christ rose, and we share in it by faith.</p>
+            <p>Some churches call these <em>ordinances</em>, because Christ ordained, or commanded, them. Others call them <em>sacraments</em>, an old word for a sacred sign or pledge. The words carry different shades of meaning, but nearly all Protestant churches agree on the two, because these are the two that Jesus Himself told His people to keep.</p>
+            <h3>Where This Page Goes</h3>
+            <p>The first half follows baptism, from its Old Testament roots to the question of whether to be baptized. The second half follows the Supper, from the Passover table to the wedding feast still to come. For how these fit into church life, see <a href="the-church.html" style="color:var(--accent-link);">The Church</a>. For how each tradition practices them, see <a href="denominations.html" style="color:var(--accent-link);">Denominations</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'BqKIROGSGAQ')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="BqKIROGSGAQ"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">What is Baptism? / What is the Importance of Christian Baptism? | GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 28:19-20')">Matthew 28:19-20</span> — Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe all that I have commanded you.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 11:26')">1 Corinthians 11:26</span> — As often as you eat this bread and drink the cup, you proclaim the Lord's death until he comes.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="roots-of-baptism">
+            <span class="section-kicker">Ezekiel 36:25-26; Mark 1:4</span>
+            <h2>The Roots of Baptism</h2>
+            <h3>Washing in the Old Testament</h3>
+            <p>Baptism did not appear from nowhere. Israel's priests washed before they served (Exodus 30:18-21), and people who had become ceremonially unclean bathed in water before rejoining the community (Leviticus 15). The washings taught a lesson every Israelite could feel: God is holy, and we need to be made clean.</p>
+            <p>The prophets saw that the deeper problem was not on the skin. Through Ezekiel God promised, "I will sprinkle clean water on you, and you shall be clean from all your uncleannesses" and "I will give you a new heart, and a new spirit I will put within you" (Ezekiel 36:25-26). Water outside would picture something God would do inside.</p>
+            <h3>John's Baptism</h3>
+            <p>John the Baptist came "baptizing in the wilderness and proclaiming a baptism of repentance for the forgiveness of sins" (Mark 1:4). What startled people was who he called to it. Gentiles joining Israel were, by many accounts, expected to wash; John told Israelites, the insiders, that they needed cleansing too. His baptism looked forward. "I have baptized you with water," he said, "but he will baptize you with the Holy Spirit" (Mark 1:8). That is why Paul later baptized some of John's disciples in the name of Jesus once they had heard the full message (Acts 19:1-5).</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'WmhGnpwv0Sw')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="WmhGnpwv0Sw"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">John the Baptist as a Pattern of Revival - Matthew 3:1-17<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Ezekiel 36:25-26')">Ezekiel 36:25-26</span> — I will sprinkle clean water on you, and you shall be clean from all your uncleannesses, and from all your idols I will cleanse you. And I will give you a new heart, and a new spirit I will put within you.</li>
+                <li><span class="verse-ref" onclick="showVerse('Mark 1:4')">Mark 1:4</span> — John appeared, baptizing in the wilderness and proclaiming a baptism of repentance for the forgiveness of sins.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="baptism-of-jesus">
+            <span class="section-kicker">Matthew 3:13-17</span>
+            <h2>Why Was Jesus Baptized?</h2>
+            <h3>He Stood in Our Line</h3>
+            <p>John tried to stop Him: "I need to be baptized by you, and do you come to me?" (Matthew 3:14). It was a fair question. John's baptism was for sinners, and Jesus had no sin to confess. Jesus answered, "Let it be so now, for thus it is fitting for us to fulfill all righteousness" (Matthew 3:15).</p>
+            <p>He was not repenting; He was identifying with us. At the very start of His public ministry the sinless one stepped into the water where sinners stood, which is a preview of the cross, where He would take the place of sinners completely. Then heaven opened. The Spirit came down like a dove, and the Father said, "This is my beloved Son, with whom I am well pleased" (Matthew 3:17). Father, Son and Spirit are all present, and it is into that one name that His disciples are baptized.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'nJK2ojAbPEw')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="nJK2ojAbPEw"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">The Baptism of John: Matthew 3:13-17<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'N866RBgC62o')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="N866RBgC62o"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Matthew 3 | Jesus' Baptism | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 3:15')">Matthew 3:15</span> — Let it be so now, for thus it is fitting for us to fulfill all righteousness.</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 3:16-17')">Matthew 3:16-17</span> — When Jesus was baptized, the Spirit of God came to rest on Him and the Father's voice named Him His beloved Son.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="what-baptism-means">
+            <span class="section-kicker">Romans 6:3-5</span>
+            <h2>What Baptism Means</h2>
+            <h3>Buried and Raised With Christ</h3>
+            <p>Paul's fullest explanation is in Romans 6: "We were buried therefore with him by baptism into death, in order that, just as Christ was raised from the dead by the glory of the Father, we too might walk in newness of life" (Romans 6:4). Baptism is a funeral and a resurrection in one act. The old life ruled by sin is finished, and a new life has begun. It has that meaning because of our union with Jesus: what happened to Him counts for us.</p>
+            <h3>Clothed, Cleansed, Named</h3>
+            <p>Scripture uses other pictures too. Baptism is like putting on new clothes: "as many of you as were baptized into Christ have put on Christ" (Galatians 3:27). It speaks of washing: "Rise and be baptized and wash away your sins, calling on his name" (Acts 22:16). And it gives a name. To be baptized "in the name of the Father and of the Son and of the Holy Spirit" (Matthew 28:19) is to be marked publicly as God's own.</p>
+            <p>It also joins us to people. On the day of Pentecost about three thousand were baptized and "added" (Acts 2:41), and the next verse finds them devoted to teaching, fellowship, the breaking of bread and prayer. Baptism is personal, but it was never meant to be private.</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Romans 6:4')">Romans 6:4</span> — We were buried therefore with him by baptism into death, in order that, just as Christ was raised from the dead by the glory of the Father, we too might walk in newness of life.</li>
+                <li><span class="verse-ref" onclick="showVerse('Galatians 3:27')">Galatians 3:27</span> — For as many of you as were baptized into Christ have put on Christ.</li>
+                <li><span class="verse-ref" onclick="showVerse('Colossians 2:12')">Colossians 2:12</span> — Having been buried with him in baptism, in which you were also raised with him through faith in the powerful working of God, who raised him from the dead.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="does-baptism-save">
+            <span class="section-kicker">Acts 2:38; 1 Peter 3:21</span>
+            <h2>Does Baptism Save?</h2>
+            <h3>Saved by Grace Through Faith</h3>
+            <p>The clearest statement comes from Paul: "by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast" (Ephesians 2:8-9). The thief on the cross had no chance to be baptized, and Jesus told him, "today you will be with me in paradise" (Luke 23:43). Cornelius and his household received the Holy Spirit first and were baptized afterward (Acts 10:44-48). And Paul could write, "Christ did not send me to baptize but to preach the gospel" (1 Corinthians 1:17), which would be a strange thing to say if the water itself were what saves.</p>
+            <h3>The Verses People Ask About</h3>
+            <p><strong>Acts 2:38</strong> joins repentance, baptism and forgiveness in one sentence. In the New Testament they belong together, because baptism was how a person openly answered the gospel. But when Peter preaches again in the next chapter he says simply, "Repent therefore, and turn back, that your sins may be blotted out" (Acts 3:19).</p>
+            <p><strong>1 Peter 3:21</strong> says baptism "now saves you," and then explains at once: "not as a removal of dirt from the body but as an appeal to God for a good conscience, through the resurrection of Jesus Christ." The power is in the risen Christ and the heart's appeal to Him, not in getting wet.</p>
+            <p>Not every tradition reads these verses alike. Catholic, Orthodox and Lutheran churches teach that God gives new birth through baptism, and Churches of Christ see it as the moment of forgiveness. Most evangelicals, David Guzik among them, understand baptism as the God-given sign of a salvation received by faith.</p>
+            <h3>Not Necessary, but Not Optional</h3>
+            <p>A wedding ring does not make a marriage, but a husband who refused to wear one or tell anybody he was married would raise questions. In the same way, baptism does not make a person a Christian, but the New Testament does not picture a believer who shrugs it off. Jesus commanded it. Love obeys.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'rTyTiOBjGzw')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="rTyTiOBjGzw"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Does Acts 2:38 teach that baptism is necessary for salvation?  |  GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+                
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 2:8-9')">Ephesians 2:8-9</span> — For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast.</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 23:43')">Luke 23:43</span> — Truly, I say to you, today you will be with me in paradise.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Peter 3:21')">1 Peter 3:21</span> — Baptism, which corresponds to this, now saves you, not as a removal of dirt from the body but as an appeal to God for a good conscience, through the resurrection of Jesus Christ.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="who-and-how">
+            <span class="section-kicker">Acts 8:12; Acts 16:33</span>
+            <h2>Who Is Baptized, and How?</h2>
+            <h3>Believers, or Believers and Their Children?</h3>
+            <p>Everyone agrees that an adult who comes to faith should be baptized. Christians part ways over the children of believers. Those who baptize <strong>believers only</strong> point out that people are said to believe and then be baptized: "when they believed Philip as he preached good news ... they were baptized, both men and women" (Acts 8:12). Those who also baptize <strong>infants</strong> see baptism as the covenant sign that took the place of circumcision (Colossians 2:11-12), and note that whole households were baptized (Acts 16:15, 33). The first group answers that the jailer's household also heard the word and rejoiced (Acts 16:32-34). Believers who love the same Lord hold both views.</p>
+            <h3>Under, Poured or Sprinkled?</h3>
+            <p>The Greek word <em>baptizo</em> commonly means to dip or immerse, and Philip and the Ethiopian "both went down into the water" (Acts 8:38). Going under and coming up is the clearest picture of burial and resurrection. Churches that pour or sprinkle point to Ezekiel's sprinkled water and to the Spirit being poured out (Acts 2:33). The amount of water has never been the heart of the matter. Christ is.</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 8:12')">Acts 8:12</span> — But when they believed Philip as he preached good news about the kingdom of God and the name of Jesus Christ, they were baptized, both men and women.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 16:33')">Acts 16:33</span> — He took them the same hour of the night and washed their wounds; and he was baptized at once, he and all his family.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="should-i-be-baptized">
+            <span class="section-kicker">Acts 8:36</span>
+            <h2>Should I Be Baptized?</h2>
+            <h3>"What Prevents Me?"</h3>
+            <p>An Ethiopian official had just understood Isaiah 53 and the good news about Jesus. Seeing water beside the road he said, "See, here is water! What prevents me from being baptized?" (Acts 8:36). It is still a good question for anyone who trusts Christ and has not yet been baptized. Usually the honest answer is nerves, busyness or a feeling of not being ready.</p>
+            <h3>Common Hesitations</h3>
+            <p><strong>"I'm not good enough yet."</strong> Baptism is not a graduation. The jailer in Philippi was baptized within hours of believing. It marks the start of following Jesus, not the finish.</p>
+            <p><strong>"I've been a Christian for years. It would be embarrassing."</strong> Late obedience is still obedience, and it often encourages others who have been putting it off.</p>
+            <p><strong>"I was baptized as a baby."</strong> Churches differ here. Those that baptize infants regard that baptism as real and do not repeat it. Those that baptize believers only would encourage baptism now that the faith is personally yours. Study the passages, pray, and talk it through with your pastor.</p>
+            <p><strong>"I was baptized, but I'm not sure I meant it."</strong> Many people grow in understanding after baptism, and that alone is no reason to repeat it. If you have come to believe that you were not trusting Christ at all, a pastor can help you think it through.</p>
+            <p>The next step is simple: tell a pastor or elder that you want to be baptized, and ask how your church does it.</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 8:36')">Acts 8:36</span> — See, here is water! What prevents me from being baptized?</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 22:16')">Acts 22:16</span> — And now why do you wait? Rise and be baptized and wash away your sins, calling on his name.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="from-passover-to-supper">
+            <span class="section-kicker">Exodus 12; Luke 22:14-20</span>
+            <h2>From Passover to the Supper</h2>
+            <h3>A Meal of Remembrance</h3>
+            <p>On the night Israel left Egypt, each family killed a lamb and put its blood on the doorframe. God said, "when I see the blood, I will pass over you" (Exodus 12:13). He told them to keep the meal every year, so that when children asked, "What do you mean by this service?" parents could tell the story (Exodus 12:26-27). For well over a thousand years Israel ate its way back into the rescue.</p>
+            <h3>"My Body ... My Blood"</h3>
+            <p>Jesus chose that table for His last evening with the disciples: "I have earnestly desired to eat this Passover with you before I suffer" (Luke 22:15). Then He gave the old meal a new center. The bread was "my body, which is given for you." The cup was "the new covenant in my blood" (Luke 22:19-20).</p>
+            <p>Those words reach back to two places. At Sinai Moses threw blood on the people and said, "Behold the blood of the covenant" (Exodus 24:8). And through Jeremiah God had promised a new covenant in which "I will forgive their iniquity, and I will remember their sin no more" (Jeremiah 31:34). Jesus was saying that the promise would come true by His own death the next day. He is the Lamb. See <a href="feasts-of-israel.html" style="color:var(--accent-link);">Feasts of Israel</a> and <a href="covenants.html" style="color:var(--accent-link);">Covenants of the Bible</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'Tp8PlvPm4N0')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="Tp8PlvPm4N0"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Exodus 11-12:36 - I AM Your Passover<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'aKq9eiwhU0A')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="aKq9eiwhU0A"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">The Passover Meal - Matthew 26:17-30<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Exodus 12:13')">Exodus 12:13</span> — The blood shall be a sign for you, on the houses where you are. And when I see the blood, I will pass over you.</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 22:19-20')">Luke 22:19-20</span> — This is my body, which is given for you. Do this in remembrance of me ... This cup that is poured out for you is the new covenant in my blood.</li>
+                <li><span class="verse-ref" onclick="showVerse('Jeremiah 31:34')">Jeremiah 31:34</span> — For I will forgive their iniquity, and I will remember their sin no more.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="what-the-supper-means">
+            <span class="section-kicker">1 Corinthians 10:16-17; 11:23-26</span>
+            <h2>What the Lord's Supper Means</h2>
+            <h3>Looking Back, Around and Ahead</h3>
+            <p><strong>Back, to the cross.</strong> "Do this in remembrance of me" (1 Corinthians 11:24). We forget easily, so Jesus gave us something to hold and taste. <strong>Up, to the living Christ.</strong> The cup and the bread are "a participation" in His blood and body (1 Corinthians 10:16). We are not only remembering someone who is gone. <strong>Around, to one another.</strong> "Because there is one bread, we who are many are one body" (1 Corinthians 10:17). <strong>Ahead, to His return.</strong> We proclaim His death "until he comes" (1 Corinthians 11:26).</p>
+            <h3>How Is Christ Present?</h3>
+            <p>Christians have debated this for centuries. Some see the Supper mainly as a memorial. Others hold that Christ is spiritually present and truly feeds His people by faith. Lutherans teach that His body and blood are present with the bread and wine, and Roman Catholics that the bread and wine become His body and blood. <a href="denominations.html" style="color:var(--accent-link);">Denominations</a> lays the views side by side. Whatever our view, the point of the meal is the same: Christ gave Himself for us, and we need Him as surely as we need food.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'vitLms8o1us')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="vitLms8o1us"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">What does the Bible say about communion?  |  GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 10:16-17')">1 Corinthians 10:16-17</span> — The cup of blessing that we bless, is it not a participation in the blood of Christ? The bread that we break, is it not a participation in the body of Christ? Because there is one bread, we who are many are one body.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 11:26')">1 Corinthians 11:26</span> — For as often as you eat this bread and drink the cup, you proclaim the Lord's death until he comes.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="examine-yourself">
+            <span class="section-kicker">1 Corinthians 11:27-34</span>
+            <h2>Let a Person Examine Himself</h2>
+            <h3>What Went Wrong in Corinth</h3>
+            <p>Paul's warning about eating "in an unworthy manner" (1 Corinthians 11:27) has frightened many tender consciences, so it helps to see what he was correcting. In Corinth the Supper was part of a shared meal, and the better-off started without the poor: "One goes hungry, another gets drunk" (1 Corinthians 11:21). They were humiliating the very people Christ died for, at the table that celebrates His death. God took it seriously enough to discipline them.</p>
+            <h3>An Unworthy Manner, Not an Unworthy Person</h3>
+            <p>The warning is about <em>how</em> we come. If only worthy people could come, the table would be empty. Notice what Paul tells the person who has examined himself: "and so eat of the bread and drink of the cup" (1 Corinthians 11:28). The goal is to come honestly, not to stay away.</p>
+            <p>So before you eat, be quiet with God. Is there sin I have been hiding or excusing? Confess it. Is there someone I have wronged or am refusing to forgive? Take a step toward peace. Am I treating this lightly? Then look away from yourself to Christ and receive with thanks. The person grieving over sin is exactly the person this meal is for. Someone who is determined to hold on to a sin, though, should not use the table to cover it.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'BubuFQKdyVg')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="BubuFQKdyVg"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">1 Corinthians 11:17-34 – How to Take Communion<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 11:28')">1 Corinthians 11:28</span> — Let a person examine himself, then, and so eat of the bread and drink of the cup.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 John 1:9')">1 John 1:9</span> — If we confess our sins, he is faithful and just to forgive us our sins and to cleanse us from all unrighteousness.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="questions-about-the-table">
+            <span class="section-kicker">Acts 2:42; Acts 20:7</span>
+            <h2>Questions About the Table</h2>
+            <h3>Practical Questions</h3>
+            <p><strong>How often?</strong> Jesus said "as often as you drink it" and set no schedule. The Jerusalem church devoted itself to "the breaking of bread" (Acts 2:42), and believers in Troas gathered for it on the first day of the week (Acts 20:7). Churches today range from weekly to a few times a year.</p>
+            <p><strong>Who should take it?</strong> The Supper is for those who trust Jesus. Many churches also ask that people be baptized first, and some keep it to their own members. If you are visiting, listen for how the church invites people, and feel free to ask.</p>
+            <p><strong>What if I'm not a believer yet?</strong> Let the bread and cup pass without embarrassment, and think about what they say. What Jesus offers first is Himself.</p>
+            <p><strong>What about my children?</strong> Families and churches differ. A good rule is to wait until a child trusts Jesus and can say in simple words what the bread and cup mean. Until then, their question is a gift. Like Passover, the meal is meant to make children ask.</p>
+            <p><strong>Wine or juice? One cup or many?</strong> Scripture speaks of bread and "the fruit of the vine" (Matthew 26:29). Many churches use grape juice out of love for those who should not drink alcohol, which fits Paul's concern for the weaker brother (Romans 14:21).</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 2:42')">Acts 2:42</span> — And they devoted themselves to the apostles' teaching and the fellowship, to the breaking of bread and the prayers.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 20:7')">Acts 20:7</span> — On the first day of the week, when we were gathered together to break bread, Paul talked with them.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="until-he-comes">
+            <span class="section-kicker">Matthew 26:29; Revelation 19:9</span>
+            <h2>Until He Comes</h2>
+            <h3>The Feast Still Ahead</h3>
+            <p>At the last supper Jesus made a promise: "I will not drink again of this fruit of the vine until that day when I drink it new with you in my Father's kingdom" (Matthew 26:29). He is looking forward to a table too. John heard it announced: "Blessed are those who are invited to the marriage supper of the Lamb" (Revelation 19:9).</p>
+            <p>Baptism and the Supper are signs for travelers. One marks the start of the road and the other feeds us along it. When we see Him face to face, we will not need signs any longer. Until then, remember your baptism on the days you feel like an outsider, and come to the table on the days you feel empty. Both say that you are His because of what He has done.</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 26:29')">Matthew 26:29</span> — I tell you I will not drink again of this fruit of the vine until that day when I drink it new with you in my Father's kingdom.</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 19:9')">Revelation 19:9</span> — Blessed are those who are invited to the marriage supper of the Lamb.</li>
+            </ul>
+        </div>
+
+        <div class="section-block">
+            <h2>Articles</h2>
+            <!-- articles -->
+            <ul style="padding-left:20px;list-style:none;margin:0;">
+                <li style="font-size:0.92rem;line-height:1.7;color:var(--text-secondary);margin-bottom:10px;"><span aria-hidden="true" style="color:var(--accent-gold-light);">&#10022;</span> <strong>GotQuestions.org:</strong> <a href="https://www.gotquestions.org/Christian-baptism.html" target="_blank" rel="noopener" style="color:var(--accent-link);text-decoration:none;border-bottom:1px dotted var(--accent-link);">gotquestions.org</a> Why baptism matters as a step of obedience after salvation, and how it differs from the baptism of John.</li>
+                <li style="font-size:0.92rem;line-height:1.7;color:var(--text-secondary);margin-bottom:10px;"><span aria-hidden="true" style="color:var(--accent-gold-light);">&#10022;</span> <strong>Crossway:</strong> <a href="https://www.crossway.org/articles/why-do-we-get-baptized-one-time-but-take-communion-many-times/" target="_blank" rel="noopener" style="color:var(--accent-link);text-decoration:none;border-bottom:1px dotted var(--accent-link);">crossway.org</a> How baptism marks the beginning of union with Christ and the Supper our continuing communion with Him.</li>
+                <li style="font-size:0.92rem;line-height:1.7;color:var(--text-secondary);margin-bottom:10px;"><span aria-hidden="true" style="color:var(--accent-gold-light);">&#10022;</span> <strong>Crossway:</strong> <a href="https://www.crossway.org/articles/4-questions-about-the-lords-supper/" target="_blank" rel="noopener" style="color:var(--accent-link);text-decoration:none;border-bottom:1px dotted var(--accent-link);">crossway.org</a> Short answers on what the Lord's Supper means, who it is for and how to take part well.</li>
+            </ul>
+            <p style="font-size:0.78rem;color:var(--text-faint);margin-top:14px;line-height:1.7;">Links open on the publisher's own site. Nothing here is reproduced on this page.</p>
+            <!-- /articles -->
+        </div>
+        <div class="section-block" id="related-studies">
+            <h2>Related Studies</h2>
+            <p style="margin:0;line-height:1.9;"><a href="the-church.html" style="color:var(--accent-link);font-weight:600;">The Church &amp; Its Ordinances</a> &middot; <a href="denominations.html" style="color:var(--accent-link);font-weight:600;">Denominations: What Christians Share and Where They Differ</a> &middot; <a href="the-gospel.html" style="color:var(--accent-link);font-weight:600;">The Gospel</a> &middot; <a href="covenants.html" style="color:var(--accent-link);font-weight:600;">Covenants of the Bible</a> &middot; <a href="feasts-of-israel.html" style="color:var(--accent-link);font-weight:600;">Feasts of Israel</a></p>
+        </div>
+        <footer class="site-links" style="text-align:center;padding:20px 16px;font-size:0.75rem;color:var(--text-faint);line-height:1.8;border-top:1px solid var(--rule-warm);margin-top:32px;">
+            <p><a href="about.html" style="color:var(--text-faint);">How this site is made</a> &middot; <a href="privacy.html" style="color:var(--text-faint);">Privacy</a> &middot; <a href="contact.html?page=baptism-and-the-lords-supper" style="color:var(--text-faint);">Contact</a></p>
+        </footer>
+        </main>
+    <script src="site/script.js?v=d1887deb"></script>
+    <script src="site/i18n.js?v=644dc605"></script>
+    <script src="site/search.js?v=f2726bdb"></script>
+    <script>
+        function loadYT(el,id){el.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen style="width:100%;height:100%;position:absolute;top:0;left:0;border-radius:10px;"></iframe>';el.style.position='relative';}
+    </script>
+    <div class="verse-popup-overlay" id="verseOverlay" onclick="closeVerse()"></div>
+    <div class="verse-popup" id="versePopup">
+        <button class="popup-close" onclick="closeVerse()">&times;</button>
+        <div class="popup-ref" id="popupRef"></div>
+        <div class="popup-text" id="popupText"></div>
+    </div>
+    <script>
+    function showVerse(passage) {
+        var overlay = document.getElementById('verseOverlay');
+        var popup = document.getElementById('versePopup');
+        var refEl = document.getElementById('popupRef');
+        var textEl = document.getElementById('popupText');
+        refEl.textContent = passage;
+        textEl.innerHTML = '<span class="popup-loading">Loading verse...</span>';
+        overlay.classList.add('show');
+        popup.classList.add('show');
+        fetch('https://esv-proxy.cloudflare-dust598.workers.dev/?q=' + encodeURIComponent(passage))
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+            if (data.passages && data.passages[0]) {
+                textEl.innerHTML = data.passages[0];
+            } else {
+                textEl.innerHTML = '<em>Could not load this passage.</em>';
+            }
+        })
+        .catch(function() {
+            textEl.innerHTML = '<em>Unable to fetch verse. Try again later.</em>';
+        });
+    }
+    function closeVerse() {
+        document.getElementById('verseOverlay').classList.remove('show');
+        document.getElementById('versePopup').classList.remove('show');
+    }
+    </script>
+</body>
+</html>

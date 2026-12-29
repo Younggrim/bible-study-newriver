@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="site/apple-touch-icon.png"><meta name="theme-color" content="#6a4e12">
+    <title>Reasons to Believe — Bible Study</title>
+    <!-- seo -->
+    <meta name="description" content="Reasons to believe: evidence for God from the world and the conscience, Jesus in history, whether the Gospels can be trusted, the resurrection, why God allows suffering, hard questions, and how to answer a friend with gentleness.">
+    <link rel="canonical" href="https://bible.nrc.macdwellings.com/reasons-to-believe.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bible Study">
+    <meta property="og:title" content="Reasons to Believe — Bible Study">
+    <meta property="og:description" content="Reasons to believe: evidence for God from the world and the conscience, Jesus in history, whether the Gospels can be trusted, the resurrection, why God allows suffering, hard questions, and how to answer a friend with gentleness.">
+    <meta property="og:url" content="https://bible.nrc.macdwellings.com/reasons-to-believe.html">
+    <meta property="og:image" content="https://bible.nrc.macdwellings.com/site/share/reasons-to-believe.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- /seo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site/style.css?v=fb24a2e6">
+    <style>
+        .topic-hero { position: relative; overflow: hidden; border: none; border-radius: var(--radius-lg); padding: 48px 36px; text-align: center; margin-bottom: 24px; box-shadow: var(--shadow-sm); }
+        .topic-hero h1 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 2.2rem; color: #fff; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); margin-bottom: 8px; }
+        .topic-hero .subtitle { font-family: 'Inter', sans-serif; font-size: 0.9rem; font-weight: 600; color: var(--banner-gold); letter-spacing: 1.4px; text-transform: uppercase; }
+
+        .back-link { display: inline-block; margin-bottom: 20px; font-size: 0.88rem; color: #6a4e12; text-decoration: none; font-weight: 600; transition: color 0.2s; }
+        .back-link:hover { color: #4c380d; }
+        .back-link i { margin-right: 6px; }
+
+        .jump-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 6px; margin-bottom: 24px; }
+        .jump-card { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 8px; padding: 8px 10px; text-align: center; font-size: 0.76rem; font-weight: 600; color: #6a4e12; text-decoration: none; transition: background 0.15s, transform 0.15s; }
+        .jump-card:hover { background: var(--bg-tint); transform: translateY(-1px); }
+
+        .section-block { background: var(--bg-card, #fff); border: 1px solid var(--border-light, var(--border-light)); border-radius: 12px; padding: 28px 32px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); margin-bottom: 24px; scroll-margin-top: 76px; }
+        .section-block h2 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 1.35rem; color: #6a4e12; margin-bottom: 4px; }
+        .section-block .section-kicker { display: block; font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: var(--text-faint); margin-bottom: 6px; }
+        .section-block h3 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.95rem; color: #6a4e12; margin: 20px 0 12px; }
+        .section-block h4 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.88rem; color: #6a4e12; margin: 18px 0 10px; }
+        .section-block p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 14px; }
+        .section-block p:last-child { margin-bottom: 0; }
+
+        .verse-list { list-style: none; padding: 0; margin: 0; }
+        .verse-list li { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border-light); }
+        .verse-list li:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+        .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-bottom: 20px; }
+        .video-grid:last-child { margin-bottom: 0; }
+
+        .verse-ref { color: #6a4e12; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; font-weight: 600; }
+        .verse-ref:hover { color: #4c380d; }
+        .verse-popup-overlay { display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.4); z-index:9998; }
+        .verse-popup-overlay.show { display:block; }
+        .verse-popup { display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:var(--bg-card); border-radius:12px; padding:24px 28px; max-width:500px; width:90%; max-height:70vh; overflow-y:auto; box-shadow:0 16px 48px rgba(0,0,0,0.2); z-index:9999; }
+        .verse-popup.show { display:block; }
+        .verse-popup .popup-ref { font-family:'Poppins','Inter',sans-serif; font-size:1rem; color:#6a4e12; margin-bottom:12px; font-weight:700; }
+        .verse-popup .popup-text { font-family:'Merriweather',serif; font-size:0.92rem; line-height:1.9; color:var(--ink-deep); }
+        .verse-popup .popup-close { position:absolute; top:12px; right:16px; background:none; border:none; font-size:1.3rem; cursor:pointer; color:var(--text-faint); }
+        .verse-popup .popup-loading { font-size:0.85rem; color:var(--text-faint); font-style:italic; }
+
+        @media (max-width: 768px) { .topic-hero h1 { font-size: 1.6rem; } .topic-hero { padding: 28px 16px; } .section-block { padding: 20px 16px; } .video-grid { grid-template-columns: 1fr; } }
+        /* lighter accent so headings and links stay readable on the dark theme */
+        @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .back-link, :root:not([data-theme="light"]) .jump-card, :root:not([data-theme="light"]) .section-block h2, :root:not([data-theme="light"]) .section-block h3, :root:not([data-theme="light"]) .section-block h4, :root:not([data-theme="light"]) .verse-ref, :root:not([data-theme="light"]) .verse-popup .popup-ref { color: #e6c98a; } }
+        :root[data-theme="dark"] .back-link, :root[data-theme="dark"] .jump-card, :root[data-theme="dark"] .section-block h2, :root[data-theme="dark"] .section-block h3, :root[data-theme="dark"] .section-block h4, :root[data-theme="dark"] .verse-ref, :root[data-theme="dark"] .verse-popup .popup-ref { color: #e6c98a; }
+
+    </style>
+</head>
+<body>
+    <main class="main-content" style="margin-left:auto; margin-right:auto; max-width:1100px; margin-top:0;">
+
+        <div class="topic-hero">
+            <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="26" cy="26" r="18"/><path d="M39 39L56 56"/><path d="M26 15V37"/><path d="M18 22H34"/></svg></div>
+            <p class="subtitle">Topical Study</p>
+            <h1>Reasons to Believe</h1>
+        </div>
+
+        <a href="topical-studies.html" class="back-link"><i class="fas fa-arrow-left"></i>All Subjects</a>
+
+        <nav class="jump-grid">
+            <a href="#overview" class="jump-card">Overview</a>
+            <a href="#what-reasons-can-do" class="jump-card">What Reasons Can Do</a>
+            <a href="#the-world-around-us" class="jump-card">The World Around Us</a>
+            <a href="#the-world-within-us" class="jump-card">The World Within Us</a>
+            <a href="#jesus-in-history" class="jump-card">Jesus in History</a>
+            <a href="#can-we-trust-the-gospels" class="jump-card">Trust the Gospels?</a>
+            <a href="#the-resurrection" class="jump-card">The Resurrection</a>
+            <a href="#why-evil-and-suffering" class="jump-card">Why Suffering?</a>
+            <a href="#hard-questions" class="jump-card">Hard Questions</a>
+            <a href="#how-to-answer" class="jump-card">How to Answer</a>
+            <a href="#come-and-see" class="jump-card">Come and See</a>
+        </nav>
+
+        <div class="section-block" id="overview">
+            <span class="section-kicker">1 Peter 3:15</span>
+            <h2>Is There Good Reason to Believe?</h2>
+            <h3>Faith Is Not a Leap in the Dark</h3>
+            <p>Some people assume that faith means believing without evidence. The Bible does not talk that way. Luke gathered the eyewitness accounts and investigated so that his reader could "have certainty concerning the things you have been taught" (Luke 1:4). John says he wrote down Jesus' signs "so that you may believe" (John 20:31). Paul, on trial, told a Roman governor, "I am speaking true and rational words" (Acts 26:25). Faith is trust, and trust can have good reasons.</p>
+            <h3>Where This Page Goes</h3>
+            <p>This page walks through the main reasons Christians give, and then some of the hardest questions people ask. It is written both for believers who want to answer a friend and for anyone still deciding. For personal struggles with doubt, see <a href="doubt-and-unbelief.html" style="color:var(--accent-link);">Doubt &amp; Unbelief</a>; for starting a conversation, see <a href="sharing-your-faith.html" style="color:var(--accent-link);">Sharing Your Faith</a>.</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('1 Peter 3:15')">1 Peter 3:15</span> — In your hearts honor Christ the Lord as holy, always being prepared to make a defense to anyone who asks you for a reason for the hope that is in you; yet do it with gentleness and respect.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 26:25')">Acts 26:25</span> — I am not out of my mind, most excellent Festus, but I am speaking true and rational words.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="what-reasons-can-do">
+            <span class="section-kicker">1 Corinthians 2:4-5</span>
+            <h2>What Reasons Can and Cannot Do</h2>
+            <h3>Clearing the Path</h3>
+            <p>The word translated "defense" in 1 Peter 3:15 is <em>apologia</em>, the speech a person gave in court. From it comes <em>apologetics</em>, the practice of giving reasons for the faith. Good reasons can clear away obstacles, correct false pictures of Christianity and steady a believer who is under pressure.</p>
+            <h3>Only God Opens Eyes</h3>
+            <p>Reasons cannot do everything. Paul wanted his hearers' faith to rest not "in the wisdom of men but in the power of God" (1 Corinthians 2:5). None of the arguments below is a proof in the way a math problem has a proof, and thoughtful people have raised objections to each of them. Together they make a strong case, like strands in a rope. And the heart matters along with the mind. Jesus said, "If anyone's will is to do God's will, he will know whether the teaching is from God" (John 7:17).</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 2:4-5')">1 Corinthians 2:4-5</span> — My speech and my message were not in plausible words of wisdom, but in demonstration of the Spirit and of power, so that your faith might not rest in the wisdom of men but in the power of God.</li>
+                <li><span class="verse-ref" onclick="showVerse('John 7:17')">John 7:17</span> — If anyone's will is to do God's will, he will know whether the teaching is from God or whether I am speaking on my own authority.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="the-world-around-us">
+            <span class="section-kicker">Psalm 19:1; Romans 1:20</span>
+            <h2>The World Around Us</h2>
+            <h3>Why Is There Something and Not Nothing?</h3>
+            <p>Everything we know of that begins has a cause. The universe itself appears to have begun: the standard scientific picture traces it back to an early, hot, dense state, and time as we know it along with it. Whatever brought all of nature into being cannot itself be a piece of nature. The Bible's opening words name Him: "In the beginning, God created the heavens and the earth" (Genesis 1:1). Hebrews puts the reasoning in one line: "every house is built by someone, but the builder of all things is God" (Hebrews 3:4).</p>
+            <h3>A World Set Up for Life</h3>
+            <p>Physicists, including many who are not religious, have noticed that several basic features of the universe, such as the strength of gravity, sit within narrow ranges that allow stars, chemistry and life. Some explain this by suggesting there are vast numbers of universes and we live in a lucky one. Christians see something simpler: it looks intended because it was. "The heavens declare the glory of God, and the sky above proclaims his handiwork" (Psalm 19:1). Paul says God's "eternal power and divine nature" can be seen "in the things that have been made" (Romans 1:20).</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Psalm 19:1')">Psalm 19:1</span> — The heavens declare the glory of God, and the sky above proclaims his handiwork.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 1:20')">Romans 1:20</span> — His invisible attributes, namely, his eternal power and divine nature, have been clearly perceived, ever since the creation of the world, in the things that have been made.</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 3:4')">Hebrews 3:4</span> — For every house is built by someone, but the builder of all things is God.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="the-world-within-us">
+            <span class="section-kicker">Romans 2:14-15; Ecclesiastes 3:11</span>
+            <h2>The World Within Us</h2>
+            <h3>Right and Wrong</h3>
+            <p>People argue about particular moral questions, but nearly everyone believes that some things, such as cruelty to a child, are truly wrong, and not merely unpopular. If we are only the product of blind processes, it is hard to say where a real "ought" comes from. Paul says that people without the Bible still "show that the work of the law is written on their hearts, while their conscience also bears witness" (Romans 2:15). This does not mean that unbelievers cannot be good neighbors; many are. It means that the goodness they recognize has a source.</p>
+            <h3>A Longing Nothing Here Satisfies</h3>
+            <p>God "has put eternity into man's heart" (Ecclesiastes 3:11). We want love that does not end, justice that is finally done and a life that means something. Hunger does not prove that we will be fed, but it does suggest that we belong to a world where food exists. Paul told the Athenians that God arranged history so that people "should seek God, and perhaps feel their way toward him and find him" (Acts 17:27).</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'9nqu4N32OVM')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="9nqu4N32OVM"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Acts 17:16-34 - At Mars Hill<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Romans 2:15')">Romans 2:15</span> — They show that the work of the law is written on their hearts, while their conscience also bears witness.</li>
+                <li><span class="verse-ref" onclick="showVerse('Ecclesiastes 3:11')">Ecclesiastes 3:11</span> — He has made everything beautiful in its time. Also, he has put eternity into man's heart.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 17:27')">Acts 17:27</span> — That they should seek God, and perhaps feel their way toward him and find him. Yet he is actually not far from each one of us.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="jesus-in-history">
+            <span class="section-kicker">Luke 1:1-4; Acts 26:26</span>
+            <h2>Jesus in History</h2>
+            <h3>He Really Lived</h3>
+            <p>Almost no historian of the period, believing or not, doubts that Jesus of Nazareth existed and was crucified. Early non-Christian writers mention Him. The Roman historian Tacitus, writing in the early second century, says that Christ was put to death under Pontius Pilate in the reign of Tiberius (<em>Annals</em> 15.44). The Jewish historian Josephus mentions James, "the brother of Jesus, who was called Christ" (<em>Antiquities</em> 20.9.1). A longer passage about Jesus in the same work was probably touched up by later Christian copyists, though many scholars think a genuine mention lies underneath. Pliny, a Roman governor writing around AD 112, reports that Christians met before dawn to sing to Christ as to a god (<em>Letters</em> 10.96).</p>
+            <p>Paul could appeal to public knowledge: "this has not been done in a corner" (Acts 26:26).</p>
+            <h3>Who Did He Say He Was?</h3>
+            <p>Many people are happy to call Jesus a great teacher. But He forgave sins as only God can (Mark 2:5-7), accepted worship (John 20:28-29) and said, "Before Abraham was, I am" (John 8:58). If that was untrue, He was either deceiving others or badly deceived Himself, and neither fits the wisdom, humility and courage we see in Him. Some answer that the claims were invented later. Yet Paul's letters, the earliest Christian writings we have, already call Him Lord and pray to Him within about twenty-five years of the cross (1 Corinthians 8:6; 16:22). See <a href="names-of-jesus.html" style="color:var(--accent-link);">Names &amp; Titles of Jesus</a> and <a href="i-am-statements.html" style="color:var(--accent-link);">I AM Statements</a>.</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Acts 26:26')">Acts 26:26</span> — I am persuaded that none of these things has escaped his notice, for this has not been done in a corner.</li>
+                <li><span class="verse-ref" onclick="showVerse('John 8:58')">John 8:58</span> — Truly, truly, I say to you, before Abraham was, I am.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="can-we-trust-the-gospels">
+            <span class="section-kicker">2 Peter 1:16</span>
+            <h2>Can We Trust the Gospels?</h2>
+            <h3>Early and Close to the Events</h3>
+            <p>The Gospels were written within the lifetime of people who had known Jesus, or very near it. Luke says he drew on "eyewitnesses and ministers of the word" and "followed all things closely for some time past" (Luke 1:2-3). Peter insists, "we did not follow cleverly devised myths" (2 Peter 1:16). The writers also keep details that a public-relations team would have cut: disciples who miss the point, Peter's denial, and women as the first witnesses of the empty tomb.</p>
+            <h3>Places You Can Visit</h3>
+            <p>John describes a pool in Jerusalem called Bethesda with "five roofed colonnades" (John 5:2), and excavations by the church of St. Anne have uncovered a large double pool that fits. A stone found at Caesarea in 1961 carries the name of Pontius Pilate. Archaeology cannot prove a miracle, but again and again it shows writers who knew the world they described.</p>
+            <h3>Copied Faithfully</h3>
+            <p>We do not have the original pages, but we have thousands of Greek manuscripts to compare, more than for any other ancient writing. The differences are real, mostly small, and openly noted in modern Bibles. <a href="how-we-got-the-bible.html" style="color:var(--accent-link);">How We Got the Bible</a> explains them honestly.</p>
+            <h3>What About Contradictions?</h3>
+            <p>Different witnesses choose different details. One Gospel mentions one angel at the tomb and another mentions two; if there were two, there was also one who spoke. Many supposed contradictions ease once we allow for summary, arrangement by topic and ordinary round numbers. A few remain hard, and it is fine to say, "I don't know yet."</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'7kcufpHq-gs')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="7kcufpHq-gs"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Is the New Testament too late to be reliable?<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Cross Examined</span></p></div>
+                
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Luke 1:3-4')">Luke 1:3-4</span> — It seemed good to me also, having followed all things closely for some time past, to write an orderly account for you, most excellent Theophilus, that you may have certainty concerning the things you have been taught.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Peter 1:16')">2 Peter 1:16</span> — For we did not follow cleverly devised myths when we made known to you the power and coming of our Lord Jesus Christ, but we were eyewitnesses of his majesty.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="the-resurrection">
+            <span class="section-kicker">1 Corinthians 15:3-20</span>
+            <h2>The Resurrection</h2>
+            <h3>Everything Hangs on This</h3>
+            <p>Christianity can be tested at one point above all others: "if Christ has not been raised, then our preaching is in vain and your faith is in vain" (1 Corinthians 15:14). Paul does not say the resurrection is a comforting idea that is true for him. He says it happened, and names the people who saw.</p>
+            <h3>Four Things to Explain</h3>
+            <p><strong>Jesus died and was buried.</strong> Roman soldiers knew how to kill, and the crucifixion is among the most widely accepted facts about Him. <strong>The tomb was found empty.</strong> Even the opposing story, that the disciples stole the body (Matthew 28:13), assumes the body was gone. <strong>People were sure they had seen Him.</strong> Paul lists Peter, the Twelve, James and more than five hundred at once, "most of whom are still alive" (1 Corinthians 15:6). <strong>Enemies and skeptics changed.</strong> Paul had been hunting Christians, and James had not believed in his own brother (John 7:5).</p>
+            <p>Other explanations have been offered: that He only fainted, that the disciples lied, that they saw visions. Each handles one of these facts and struggles with the rest. The fuller case is laid out on <a href="holy-week.html#evidence-for-the-resurrection" style="color:var(--accent-link);">Holy Week &amp; the Resurrection</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'rYaPfzk6d3g')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="rYaPfzk6d3g"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Witnesses to the Resurrection - 1 Corinthians 15:5-8<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'c14tyj4Xpww')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="c14tyj4Xpww"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">The Best Way to Argue for the Resurrection (IMO)<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Testify</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 15:3-4')">1 Corinthians 15:3-4</span> — Christ died for our sins in accordance with the Scriptures ... he was buried ... he was raised on the third day in accordance with the Scriptures.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 15:14')">1 Corinthians 15:14</span> — And if Christ has not been raised, then our preaching is in vain and your faith is in vain.</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 15:20')">1 Corinthians 15:20</span> — But in fact Christ has been raised from the dead, the firstfruits of those who have fallen asleep.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="why-evil-and-suffering">
+            <span class="section-kicker">Genesis 18:25; Revelation 21:4</span>
+            <h2>If God Is Good, Why Is There Suffering?</h2>
+            <h3>Often a Wound Before It Is an Argument</h3>
+            <p>This is the hardest question, and for many people it is not theoretical. If a friend asks it after a funeral, sit down and listen before you explain anything. At Lazarus's tomb Jesus knew exactly what He was about to do, and still He wept (John 11:35).</p>
+            <h3>What Christians Can Say</h3>
+            <p>God made a good world and people able to love Him, which means able to refuse. Much suffering flows from what people do to each other, and the whole creation has been broken by the fall (Genesis 3; Romans 8:20-22). That does not explain every case. Job never was told why. But not seeing a reason is different from there being none, and a God great enough to be blamed for not stopping evil is great enough to know things we do not.</p>
+            <p>Our very outrage says something too. To call the world unjust is to believe in a justice the world is failing. Abraham appealed to it: "Shall not the Judge of all the earth do what is just?" (Genesis 18:25).</p>
+            <h3>What God Did</h3>
+            <p>Christianity's deepest answer is a Person on a cross. God did not stay at a safe distance from pain; in Jesus He entered it. And the story is not over: "He will wipe away every tear from their eyes, and death shall be no more" (Revelation 21:4). See <a href="suffering.html" style="color:var(--accent-link);">Suffering</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'xZaOjKoAVyE')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="xZaOjKoAVyE"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Suffering: If God is good, why is there so much evil in the world? – Timothy Keller [Sermon]<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Gospel in Life</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'9V8f5w7aO38')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="9V8f5w7aO38"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Why does God allow the innocent to suffer? | GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Genesis 18:25')">Genesis 18:25</span> — Shall not the Judge of all the earth do what is just?</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 21:4')">Revelation 21:4</span> — He will wipe away every tear from their eyes, and death shall be no more, neither shall there be mourning, nor crying, nor pain anymore, for the former things have passed away.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="hard-questions">
+            <span class="section-kicker">Questions Friends Ask</span>
+            <h2>More Hard Questions</h2>
+            <h3>Hasn't Science Replaced God?</h3>
+            <p>Science is very good at asking how nature works. It cannot say why there is a nature to study, or what a life is for. Many founders of modern science, Johannes Kepler and Robert Boyle among them, studied the world because they believed a wise God had ordered it. Christians differ on the age of the earth and how to read the days of Genesis 1, but all agree that God is the Creator. Nobody has to settle that debate before coming to Jesus.</p>
+            <h3>Is Jesus Really the Only Way?</h3>
+            <p>Jesus said so Himself: "I am the way, and the truth, and the life. No one comes to the Father except through me" (John 14:6). It sounds narrow. But the major religions disagree about who God is and what our problem is, so they cannot all be right, and it is respectful to admit that. The claim is not that Christians are better than others. It is that only one Person has died for sins and risen. The door is a single door, and it stands open to everyone.</p>
+            <h3>What About People Who Never Heard?</h3>
+            <p>Scripture does not answer every part of this. It does tell us that God is just, that He has shown something of Himself to everyone (Romans 1:19-20), that He is "not wishing that any should perish" (2 Peter 3:9), and that salvation is found in Jesus alone (Acts 4:12). Christians draw the lines differently from there. All of us can trust the Judge, and all of us can help take the message to those who have not heard.</p>
+            <h3>What About Hypocrites and the Church's Sins?</h3>
+            <p>Some of the harm done in Christ's name is terrible, and it should be admitted, not excused. Jesus was harder on religious hypocrisy than any critic has been (Matthew 23). When Christians act cruelly they are disobeying Him, not following Him. Judge Christianity by Christ. See <a href="the-crusades.html" style="color:var(--accent-link);">The Crusades</a> for one honest example.</p>
+            <h3>How Could a Loving God Judge Anyone?</h3>
+            <p>A judge who shrugged at evil would not be loving toward its victims. God's judgment means that wrong matters and will be put right. The surprise of the gospel is that the Judge took the sentence Himself: "while we were still sinners, Christ died for us" (Romans 5:8). See <a href="heaven-and-the-last-things.html" style="color:var(--accent-link);">Heaven, Hell &amp; the Last Things</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'uRtvwdLYUeU')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="uRtvwdLYUeU"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Jesus the Only Way - Hebrews 6:4-9<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('John 14:6')">John 14:6</span> — I am the way, and the truth, and the life. No one comes to the Father except through me.</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 4:12')">Acts 4:12</span> — There is salvation in no one else, for there is no other name under heaven given among men by which we must be saved.</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 5:8')">Romans 5:8</span> — God shows his love for us in that while we were still sinners, Christ died for us.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="how-to-answer">
+            <span class="section-kicker">Colossians 4:5-6; 2 Timothy 2:24-25</span>
+            <h2>How to Answer a Friend</h2>
+            <h3>Gentleness and Respect</h3>
+            <p>Peter's command to be ready comes with a manner: "with gentleness and respect" (1 Peter 3:15). Paul agrees: "the Lord's servant must not be quarrelsome but kind to everyone" (2 Timothy 2:24). You can win an argument and lose a friend.</p>
+            <h3>A Few Habits That Help</h3>
+            <p><strong>Ask before you answer.</strong> "What makes you say that?" often uncovers the real question. <strong>Say what is true about their point.</strong> Hard questions are hard. <strong>Admit when you don't know,</strong> and offer to find out together. <strong>Keep bringing it back to Jesus,</strong> since everything stands or falls with Him. <strong>Invite them to read a Gospel with you.</strong> Mark is short and John was written for this purpose. <strong>Pray,</strong> because God is the one who opens hearts. And live in such a way that somebody might ask.</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Colossians 4:6')">Colossians 4:6</span> — Let your speech always be gracious, seasoned with salt, so that you may know how you ought to answer each person.</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Timothy 2:24-25')">2 Timothy 2:24-25</span> — The Lord's servant must not be quarrelsome but kind to everyone, able to teach, patiently enduring evil, correcting his opponents with gentleness.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="come-and-see">
+            <span class="section-kicker">John 20:27-31</span>
+            <h2>Come and See</h2>
+            <h3>Thomas and the Risen Lord</h3>
+            <p>Thomas would not take the others' word for it. A week later Jesus stood in front of him and said, "Put your finger here, and see my hands ... Do not disbelieve, but believe" (John 20:27). He did not shame the question. He answered it with Himself, and Thomas said, "My Lord and my God!" (John 20:28).</p>
+            <h3>If You Are Still Deciding</h3>
+            <p>You do not need every question answered to take a step. Read the Gospel of John a chapter at a time and ask, "Who is this man?" Tell God honestly where you are. The father in Mark 9 prayed, "I believe; help my unbelief!" (Mark 9:24), and Jesus helped him. In the end the evidence leads to a Person, and He says, "Come to me" (Matthew 11:28). <a href="the-gospel.html" style="color:var(--accent-link);">The Gospel</a> explains what it means to come.</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('John 20:31')">John 20:31</span> — These are written so that you may believe that Jesus is the Christ, the Son of God, and that by believing you may have life in his name.</li>
+                <li><span class="verse-ref" onclick="showVerse('Mark 9:24')">Mark 9:24</span> — I believe; help my unbelief!</li>
+                <li><span class="verse-ref" onclick="showVerse('Jude 22')">Jude 22</span> — And have mercy on those who doubt.</li>
+            </ul>
+        </div>
+
+        <div class="section-block">
+            <h2>Articles</h2>
+            <!-- articles -->
+            <ul style="padding-left:20px;list-style:none;margin:0;">
+                <li style="font-size:0.92rem;line-height:1.7;color:var(--text-secondary);margin-bottom:10px;"><span aria-hidden="true" style="color:var(--accent-gold-light);">&#10022;</span> <strong>Crossway:</strong> <a href="https://www.crossway.org/articles/4-points-of-evidence-for-the-resurrection/" target="_blank" rel="noopener" style="color:var(--accent-link);text-decoration:none;border-bottom:1px dotted var(--accent-link);">crossway.org</a> Neil Shenvi on the burial, the empty tomb, the apostles' belief and the conversion of Paul.</li>
+                <li style="font-size:0.92rem;line-height:1.7;color:var(--text-secondary);margin-bottom:10px;"><span aria-hidden="true" style="color:var(--accent-gold-light);">&#10022;</span> <strong>Desiring God:</strong> <a href="https://www.desiringgod.org/articles/historical-evidence-for-the-resurrection" target="_blank" rel="noopener" style="color:var(--accent-link);text-decoration:none;border-bottom:1px dotted var(--accent-link);">desiringgod.org</a> Matt Perman sets out the historical case that Jesus rose from the dead.</li>
+                <li style="font-size:0.92rem;line-height:1.7;color:var(--text-secondary);margin-bottom:10px;"><span aria-hidden="true" style="color:var(--accent-gold-light);">&#10022;</span> <strong>GotQuestions.org:</strong> <a href="https://www.gotquestions.org/why-believe-resurrection.html" target="_blank" rel="noopener" style="color:var(--accent-link);text-decoration:none;border-bottom:1px dotted var(--accent-link);">gotquestions.org</a> Several lines of evidence for the resurrection, beginning with the sincerity of the eyewitnesses.</li>
+            </ul>
+            <p style="font-size:0.78rem;color:var(--text-faint);margin-top:14px;line-height:1.7;">Links open on the publisher's own site. Nothing here is reproduced on this page.</p>
+            <!-- /articles -->
+        </div>
+        <div class="section-block" id="related-studies">
+            <h2>Related Studies</h2>
+            <p style="margin:0;line-height:1.9;"><a href="doubt-and-unbelief.html" style="color:var(--accent-link);font-weight:600;">Doubt &amp; Unbelief</a> &middot; <a href="how-we-got-the-bible.html" style="color:var(--accent-link);font-weight:600;">How We Got the Bible</a> &middot; <a href="holy-week.html" style="color:var(--accent-link);font-weight:600;">Holy Week &amp; the Resurrection</a> &middot; <a href="prophecy-and-fulfillment.html" style="color:var(--accent-link);font-weight:600;">Prophecy &amp; Fulfillment</a> &middot; <a href="suffering.html" style="color:var(--accent-link);font-weight:600;">Suffering</a> &middot; <a href="sharing-your-faith.html" style="color:var(--accent-link);font-weight:600;">Sharing Your Faith</a></p>
+        </div>
+        <footer class="site-links" style="text-align:center;padding:20px 16px;font-size:0.75rem;color:var(--text-faint);line-height:1.8;border-top:1px solid var(--rule-warm);margin-top:32px;">
+            <p><a href="about.html" style="color:var(--text-faint);">How this site is made</a> &middot; <a href="privacy.html" style="color:var(--text-faint);">Privacy</a> &middot; <a href="contact.html?page=reasons-to-believe" style="color:var(--text-faint);">Contact</a></p>
+        </footer>
+        </main>
+    <script src="site/script.js?v=d1887deb"></script>
+    <script src="site/i18n.js?v=644dc605"></script>
+    <script src="site/search.js?v=f2726bdb"></script>
+    <script>
+        function loadYT(el,id){el.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen style="width:100%;height:100%;position:absolute;top:0;left:0;border-radius:10px;"></iframe>';el.style.position='relative';}
+    </script>
+    <div class="verse-popup-overlay" id="verseOverlay" onclick="closeVerse()"></div>
+    <div class="verse-popup" id="versePopup">
+        <button class="popup-close" onclick="closeVerse()">&times;</button>
+        <div class="popup-ref" id="popupRef"></div>
+        <div class="popup-text" id="popupText"></div>
+    </div>
+    <script>
+    function showVerse(passage) {
+        var overlay = document.getElementById('verseOverlay');
+        var popup = document.getElementById('versePopup');
+        var refEl = document.getElementById('popupRef');
+        var textEl = document.getElementById('popupText');
+        refEl.textContent = passage;
+        textEl.innerHTML = '<span class="popup-loading">Loading verse...</span>';
+        overlay.classList.add('show');
+        popup.classList.add('show');
+        fetch('https://esv-proxy.cloudflare-dust598.workers.dev/?q=' + encodeURIComponent(passage))
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+            if (data.passages && data.passages[0]) {
+                textEl.innerHTML = data.passages[0];
+            } else {
+                textEl.innerHTML = '<em>Could not load this passage.</em>';
+            }
+        })
+        .catch(function() {
+            textEl.innerHTML = '<em>Unable to fetch verse. Try again later.</em>';
+        });
+    }
+    function closeVerse() {
+        document.getElementById('verseOverlay').classList.remove('show');
+        document.getElementById('versePopup').classList.remove('show');
+    }
+    </script>
+</body>
+</html>
