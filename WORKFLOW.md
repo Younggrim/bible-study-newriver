@@ -171,14 +171,14 @@ carries its own filter.
 
 **Share cards** are 1200x630 PNGs in `docs/site/share/`, one per study page plus
 `default.png`, which every other page uses. `add_seo_meta.py` points each page's
-`og:image` at its own card if one exists. They are palette- and brand-specific,
+`og:image` at its own card if one exists. They carry each site's domain,
 so New River keeps its own set (`site/share/` is a preserved directory in
 `sync_from_bible_study.py`; the files have the same names so the mirrored HTML
 needs no rewrite). Regenerate both sets after adding or retitling a page:
 
 ```bash
 python3 make_cards.py bs docs docs/site/share
-python3 make_cards.py nr docs ../bible-study-newriver/docs/site/share ../bible-study-newriver/docs
+python3 make_cards.py nr docs ../bible-study-newriver/docs/site/share
 ```
 
 Chapter pages share one card per book (`book-<name>.png`, 66 of them, made by
