@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="site/apple-touch-icon.png"><meta name="theme-color" content="#6e2a1e">
+    <title>The Seven Sayings from the Cross — Bible Study</title>
+    <!-- seo -->
+    <meta name="description" content="The seven sayings of Jesus from the cross, one by one: Father, forgive them; today in paradise; behold your son; why have you forsaken me; I thirst; it is finished; into your hands.">
+    <link rel="canonical" href="https://bible.nrc.macdwellings.com/seven-sayings-from-the-cross.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bible Study">
+    <meta property="og:title" content="The Seven Sayings from the Cross — Bible Study">
+    <meta property="og:description" content="The seven sayings of Jesus from the cross, one by one: Father, forgive them; today in paradise; behold your son; why have you forsaken me; I thirst; it is finished; into your hands.">
+    <meta property="og:url" content="https://bible.nrc.macdwellings.com/seven-sayings-from-the-cross.html">
+    <meta property="og:image" content="https://bible.nrc.macdwellings.com/site/share/seven-sayings-from-the-cross.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- /seo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site/style.css?v=fb24a2e6">
+    <style>
+        .topic-hero { position: relative; overflow: hidden; border: none; border-radius: var(--radius-lg); padding: 48px 36px; text-align: center; margin-bottom: 24px; box-shadow: var(--shadow-sm); }
+        .topic-hero h1 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 2.2rem; color: #fff; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); margin-bottom: 8px; }
+        .topic-hero .subtitle { font-family: 'Inter', sans-serif; font-size: 0.9rem; font-weight: 600; color: var(--banner-gold); letter-spacing: 1.4px; text-transform: uppercase; }
+
+        .back-link { display: inline-block; margin-bottom: 20px; font-size: 0.88rem; color: #6e2a1e; text-decoration: none; font-weight: 600; transition: color 0.2s; }
+        .back-link:hover { color: #4e1c13; }
+        .back-link i { margin-right: 6px; }
+
+        .jump-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 6px; margin-bottom: 24px; }
+        .jump-card { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 8px; padding: 8px 10px; text-align: center; font-size: 0.76rem; font-weight: 600; color: #6e2a1e; text-decoration: none; transition: background 0.15s, transform 0.15s; }
+        .jump-card:hover { background: var(--bg-tint); transform: translateY(-1px); }
+
+        .section-block { background: var(--bg-card, #fff); border: 1px solid var(--border-light, var(--border-light)); border-radius: 12px; padding: 28px 32px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); margin-bottom: 24px; scroll-margin-top: 76px; }
+        .section-block h2 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 1.35rem; color: #6e2a1e; margin-bottom: 4px; }
+        .section-block .section-kicker { display: block; font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: var(--text-faint); margin-bottom: 6px; }
+        .section-block h3 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.95rem; color: #6e2a1e; margin: 20px 0 12px; }
+        .section-block h4 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.88rem; color: #6e2a1e; margin: 18px 0 10px; }
+        .section-block p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 14px; }
+        .section-block p:last-child { margin-bottom: 0; }
+
+        .verse-list { list-style: none; padding: 0; margin: 0; }
+        .verse-list li { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border-light); }
+        .verse-list li:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+        .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-bottom: 20px; }
+        .video-grid:last-child { margin-bottom: 0; }
+
+        .verse-ref { color: #6e2a1e; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; font-weight: 600; }
+        .verse-ref:hover { color: #4e1c13; }
+        .verse-popup-overlay { display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.4); z-index:9998; }
+        .verse-popup-overlay.show { display:block; }
+        .verse-popup { display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:var(--bg-card); border-radius:12px; padding:24px 28px; max-width:500px; width:90%; max-height:70vh; overflow-y:auto; box-shadow:0 16px 48px rgba(0,0,0,0.2); z-index:9999; }
+        .verse-popup.show { display:block; }
+        .verse-popup .popup-ref { font-family:'Poppins','Inter',sans-serif; font-size:1rem; color:#6e2a1e; margin-bottom:12px; font-weight:700; }
+        .verse-popup .popup-text { font-family:'Merriweather',serif; font-size:0.92rem; line-height:1.9; color:var(--ink-deep); }
+        .verse-popup .popup-close { position:absolute; top:12px; right:16px; background:none; border:none; font-size:1.3rem; cursor:pointer; color:var(--text-faint); }
+        .verse-popup .popup-loading { font-size:0.85rem; color:var(--text-faint); font-style:italic; }
+
+        @media (max-width: 768px) { .topic-hero h1 { font-size: 1.6rem; } .topic-hero { padding: 28px 16px; } .section-block { padding: 20px 16px; } .video-grid { grid-template-columns: 1fr; } }
+        /* lighter accent so headings and links stay readable on the dark theme */
+        @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .back-link, :root:not([data-theme="light"]) .jump-card, :root:not([data-theme="light"]) .section-block h2, :root:not([data-theme="light"]) .section-block h3, :root:not([data-theme="light"]) .section-block h4, :root:not([data-theme="light"]) .verse-ref, :root:not([data-theme="light"]) .verse-popup .popup-ref { color: #e3a08f; } }
+        :root[data-theme="dark"] .back-link, :root[data-theme="dark"] .jump-card, :root[data-theme="dark"] .section-block h2, :root[data-theme="dark"] .section-block h3, :root[data-theme="dark"] .section-block h4, :root[data-theme="dark"] .verse-ref, :root[data-theme="dark"] .verse-popup .popup-ref { color: #e3a08f; }
+
+    </style>
+</head>
+<body>
+    <main class="main-content" style="margin-left:auto; margin-right:auto; max-width:1100px; margin-top:0;">
+
+        <div class="topic-hero">
+            <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 16V58"/><path d="M23 26H41"/><path d="M18 58H46"/><circle cx="8.0" cy="32.0" r="1.6"/><circle cx="11.2" cy="20.0" r="1.6"/><circle cx="20.0" cy="11.2" r="1.6"/><circle cx="32.0" cy="8.0" r="1.6"/><circle cx="44.0" cy="11.2" r="1.6"/><circle cx="52.8" cy="20.0" r="1.6"/><circle cx="56.0" cy="32.0" r="1.6"/></svg></div>
+            <p class="subtitle">Topical Study</p>
+            <h1>The Seven Sayings from the Cross</h1>
+        </div>
+
+        <a href="topical-studies.html" class="back-link"><i class="fas fa-arrow-left"></i>All Subjects</a>
+
+        <nav class="jump-grid">
+            <a href="#overview" class="jump-card">Overview</a>
+            <a href="#father-forgive-them" class="jump-card">Forgive Them</a>
+            <a href="#today-in-paradise" class="jump-card">Paradise</a>
+            <a href="#behold-your-son" class="jump-card">Behold Your Son</a>
+            <a href="#my-god-my-god" class="jump-card">Forsaken</a>
+            <a href="#i-thirst" class="jump-card">I Thirst</a>
+            <a href="#it-is-finished" class="jump-card">It Is Finished</a>
+            <a href="#into-your-hands" class="jump-card">Into Your Hands</a>
+            <a href="#living-at-the-cross" class="jump-card">Living It</a>
+        </nav>
+
+        <div class="section-block" id="overview">
+            <span class="section-kicker">The Foundation — Matthew 27; Mark 15; Luke 23; John 19</span>
+            <h2>Words from the Center of the Gospel</h2>
+            <h3>Why These Words Matter</h3>
+            <p>Crucifixion was designed to humiliate and silence. A crucified man hung for hours, fighting for every breath, and speaking at all meant pushing up against the nails to fill his lungs. So it is striking that the Gospels record Jesus speaking from the cross seven separate times. These are not random last gasps. Each saying opens a window onto who He is and what He was doing there: praying for His enemies, saving a criminal, caring for His mother, bearing the weight of sin, sharing real human need, announcing a completed work, and entrusting Himself to His Father.</p>
+            <p>Christians have treasured these words because they let us stand at the foot of the cross and listen. The apostle Peter, who watched from a distance, later wrote that Jesus "himself bore our sins in his body on the tree, that we might die to sin and live to righteousness" (1 Peter 2:24). The seven sayings show what that looked like from the inside. They reveal a Savior who was not a helpless victim but the willing Lamb, who said of His life, "No one takes it from me, but I lay it down of my own accord" (John 10:18).</p>
+            <h3>Four Gospels, Seven Sayings</h3>
+            <p>No single Gospel records all seven. Each writer, guided by the Holy Spirit, chose what served his purpose, and together they give the full picture:</p>
+            <p><strong>Luke</strong> records three: "Father, forgive them" (Luke 23:34), "Today you will be with me in paradise" (Luke 23:43), and "Father, into your hands I commit my spirit!" (Luke 23:46). Luke, who loves to show Jesus' mercy to outsiders and His life of prayer, gives us the sayings of forgiveness and trust.</p>
+            <p><strong>John</strong> records three: "Woman, behold, your son!" (John 19:26-27), "I thirst" (John 19:28), and "It is finished" (John 19:30). John, the eyewitness standing at the cross, emphasizes Jesus' control over events and the fulfillment of Scripture.</p>
+            <p><strong>Matthew and Mark</strong> record one, the same one: "My God, my God, why have you forsaken me?" (Matthew 27:46; Mark 15:34), given first in Jesus' own Aramaic. They also note that Jesus cried out with a loud voice just before He died (Matthew 27:50; Mark 15:37), a cry that Luke and John put into words.</p>
+            <h3>The Traditional Order</h3>
+            <p>Because the sayings are spread across four books, their order has to be pieced together. The order this study follows is a traditional harmony, not a sequence any one Gospel lays out, but it rests on good clues. Luke places the prayer for forgiveness at the moment of crucifixion and the promise to the thief during the mocking that followed. John's word to Mary fits the earlier hours, while friends could still stand near. Matthew and Mark tie the cry of forsakenness to "about the ninth hour," around three in the afternoon, after three hours of darkness (Matthew 27:45-46). John says "I thirst" came when Jesus knew "that all was now finished," followed immediately by "It is finished" (John 19:28-30), and Luke makes "into your hands" the last thing He said before He "breathed his last" (Luke 23:46). Careful readers differ on small details, such as exactly how the last two sayings relate to the loud cry, but the overall shape is widely shared.</p>
+            <h3>The Seven Last Words in Church Tradition</h3>
+            <p>Many churches hold a Good Friday service built around the seven sayings, often called the "Seven Last Words." In one form, sometimes called the Three Hours' devotion, worshipers gather from noon to three, the hours of darkness, and hear a short reading, reflection, prayer or hymn for each saying. The practice is often traced to Jesuit missionaries in Peru in the late 1600s and spread widely from there, and composers such as Joseph Haydn wrote music for it. It is a church tradition rather than a biblical command, but it has helped generations of believers slow down and meditate on the cross. For the wider story of the day, see <a href="holy-week.html#crucifixion" style="color:var(--accent-link);">The Crucifixion</a> in Holy Week; for the prophecies behind it, see <a href="prophecy-and-fulfillment.html#crucifixion" style="color:var(--accent-link);">Prophecy &amp; Fulfillment</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'en_rIvUDk8o')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="en_rIvUDk8o"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">The Seven Last Words of Christ  |  What were the seven last words of Jesus Christ on the cross...<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('John 10:17-18')">John 10:17-18</span> — "No one takes it from me, but I lay it down of my own accord."</li>
+                <li><span class="verse-ref" onclick="showVerse('Isaiah 53:12')">Isaiah 53:12</span> — He "was numbered with the transgressors; yet he bore the sin of many, and makes intercession for the transgressors."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Peter 2:24')">1 Peter 2:24</span> — "He himself bore our sins in his body on the tree, that we might die to sin and live to righteousness."</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 12:2')">Hebrews 12:2</span> — Jesus, "who for the joy that was set before him endured the cross, despising the shame."</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 24:44')">Luke 24:44</span> — "Everything written about me in the Law of Moses and the Prophets and the Psalms must be fulfilled."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="father-forgive-them">
+            <span class="section-kicker">The First Saying — Luke 23:32-38</span>
+            <h2>"Father, Forgive Them"</h2>
+            <h3>The Passage</h3>
+            <p>Luke tells the moment with stark simplicity. Two criminals were led out with Jesus to a place called The Skull, "there they crucified him, and the criminals, one on his right and one on his left. And Jesus said, 'Father, forgive them, for they know not what they do.' And they cast lots to divide his garments" (Luke 23:33-34). The soldiers were still at work, the rulers were scoffing, and the first words from the cross were not a curse or a cry of pain but a prayer.</p>
+            <h3>What It Means</h3>
+            <p>Jesus had taught His followers, "Love your enemies, do good to those who hate you, bless those who curse you, pray for those who abuse you" (Luke 6:27-28). Here He did exactly that, at the moment it cost the most. He still called God "Father." The nails had not broken His trust or His love.</p>
+            <p>Who are "them"? Most immediately the soldiers who drove the nails, who were doing a day's work with no idea whom they were executing. But the prayer reaches wider: to the crowd, to the leaders who handed Him over, and in a real sense to all of us whose sins put Him there. "They know not what they do" does not mean they were innocent. They were guilty, which is why they needed forgiveness. It means they did not grasp the full horror of what they were doing. Peter later told the people of Jerusalem, "I know that you acted in ignorance, as did also your rulers" (Acts 3:17), and Paul wrote that if the rulers of this age had understood, "they would not have crucified the Lord of glory" (1 Corinthians 2:8).</p>
+            <p>The prayer also fulfilled Isaiah's picture of the Suffering Servant, who "was numbered with the transgressors; yet he bore the sin of many, and makes intercession for the transgressors" (Isaiah 53:12). Jesus was praying for sinners while dying for them. His prayer did not mean everyone at the cross was automatically forgiven; forgiveness is received through repentance and faith. But it was answered in a remarkable way. Weeks later, on the day of Pentecost, about three thousand people in the same city repented and were baptized, and Luke notes that even the centurion at the cross praised God (Luke 23:47).</p>
+            <h3>A Question About the Text</h3>
+            <p>Readers of the ESV and other modern translations will notice a footnote at Luke 23:34 saying that some manuscripts omit the first sentence. That is true, and it is worth understanding fairly. Several early and highly respected manuscripts, including an early papyrus known as P75 and Codex Vaticanus, do not have the prayer. Many others, including the original hand of Codex Sinaiticus and the great majority of later manuscripts, do, and early Christian writers were quoting it by the second century.</p>
+            <p>Scholars weigh this in different ways. Some think a scribe added a genuine saying of Jesus that had been passed down outside Luke. Others think it is original to Luke and was dropped by some copyists, perhaps because they struggled with the idea of Jesus praying for the people who killed Him, especially after the destruction of Jerusalem. Many point out how closely it matches Luke's own style: in Acts, also written by Luke, the dying Stephen echoes it, crying, "Lord, do not hold this sin against them" (Acts 7:60). Whatever one concludes about this verse, the church has received it as a true word of Jesus, and nothing in Christian teaching hangs on this verse alone. Jesus' command to pray for enemies and His intercession for sinners stand firm across the New Testament.</p>
+            <h3>Living It</h3>
+            <p>If Jesus could pray for the men nailing Him to a cross, there is no one outside the reach of His mercy, including us. And there is no one we are excused from forgiving. Paul ties the two together: "forgiving one another, as God in Christ forgave you" (Ephesians 4:32). Peter adds that when Jesus was reviled, "he did not revile in return," but "continued entrusting himself to him who judges justly" (1 Peter 2:23). Forgiving those who wound us is not pretending the wrong was small; it is handing the case to God and asking Him to show them the mercy He has shown us. For more, see <a href="unforgiveness-and-bitterness.html" style="color:var(--accent-link);">Unforgiveness &amp; Bitterness</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'UGBVhON1LuU')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="UGBVhON1LuU"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Why did Jesus say “Father, forgive them” on the cross?<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Luke 23:34')">Luke 23:34</span> — "Father, forgive them, for they know not what they do."</li>
+                <li><span class="verse-ref" onclick="showVerse('Isaiah 53:12')">Isaiah 53:12</span> — He "bore the sin of many, and makes intercession for the transgressors."</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 6:27-28')">Luke 6:27-28</span> — "Love your enemies, do good to those who hate you, bless those who curse you, pray for those who abuse you."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 7:60')">Acts 7:60</span> — Stephen cried out, "Lord, do not hold this sin against them."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 3:17')">Acts 3:17</span> — "I know that you acted in ignorance, as did also your rulers."</li>
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 4:32')">Ephesians 4:32</span> — "Be kind to one another, tenderhearted, forgiving one another, as God in Christ forgave you."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="today-in-paradise">
+            <span class="section-kicker">The Second Saying — Luke 23:39-43</span>
+            <h2>"Today You Will Be with Me in Paradise"</h2>
+            <h3>The Passage</h3>
+            <p>At first both criminals joined the mockery; Matthew says "the robbers who were crucified with him also reviled him in the same way" (Matthew 27:44). But somewhere in those hours one of them changed. When the other railed, "Are you not the Christ? Save yourself and us!" this man rebuked him: "Do you not fear God, since you are under the same sentence of condemnation? And we indeed justly, for we are receiving the due reward of our deeds; but this man has done nothing wrong." Then he turned to Jesus: "Jesus, remember me when you come into your kingdom." And Jesus answered, "Truly, I say to you, today you will be with me in paradise" (Luke 23:39-43).</p>
+            <h3>What It Means</h3>
+            <p>In a few sentences this dying man shows the heart of saving faith. He feared God. He admitted his guilt without excuse: "we indeed justly." He recognized that Jesus was innocent. And he believed that this bleeding, mocked man on the next cross was a King with a kingdom still to come, and he asked for mercy. He had nothing to bring. He could not be baptized, join a church, make restitution or do a single good work. Yet Jesus promised him not only a future remembrance but His own company that very day. It is hard to find a clearer picture of the truth that "by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works" (Ephesians 2:8-9). The thief is the first person Jesus welcomed into paradise by way of the cross.</p>
+            <p>The word "paradise" comes from a Persian word for a walled garden, and the Greek Old Testament used it for the garden of Eden. In the New Testament it describes the blessed presence of God: Paul was "caught up into paradise" (2 Corinthians 12:3-4), and the risen Christ promises "the tree of life, which is in the paradise of God" (Revelation 2:7). Jesus was promising that the man who lost everything would be with Him in the place of restored life and fellowship with God.</p>
+            <h3>Questions Readers Ask</h3>
+            <p><strong>What about "today"?</strong> Ancient Greek manuscripts had no punctuation, and a few groups place the comma after "today" ("I say to you today, you will be...") to avoid the idea that the man would be with Christ immediately after death. But Jesus uses the phrase "Truly, I say to you" dozens of times in the Gospels and never adds "today" to it, and the contrast with the thief's request ("when you come into your kingdom") is the point: not someday, but today. Nearly all translations and interpreters read it this way.</p>
+            <p><strong>Where is paradise?</strong> Christians agree that the saying teaches conscious fellowship with Christ right after death for those who belong to Him, which matches Paul's hope to be "away from the body and at home with the Lord" (2 Corinthians 5:8) and his desire "to depart and be with Christ, for that is far better" (Philippians 1:23). They differ on details. Many understand paradise as heaven itself, the presence of God. Others, drawing on Jesus' story of the rich man and Lazarus (Luke 16:19-31), think of a place of rest for the righteous dead that was later brought into heaven after Christ's resurrection. Either way, the comfort is the same: "with me." See <a href="heaven-and-the-last-things.html#death-and-the-intermediate-state" style="color:var(--accent-link);">Death and the Intermediate State</a>.</p>
+            <h3>Living It</h3>
+            <p>Two men hung equally close to Jesus. One mocked and died in his sin; the other asked for mercy and was saved. Being near Jesus is not enough; we have to turn to Him. And this scene shuts the door on two errors: despair that says it is too late for me, and pride that says I must earn my place. It is never too late while there is breath to ask, and it is never about our record. The only prayer the thief knew was "Jesus, remember me," and it was enough.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'tJr1JvpK_IY')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="tJr1JvpK_IY"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">What did Jesus mean when He said, “Today you will be with me in paradise”?  |  GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'oOxJ38BTZ38')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="oOxJ38BTZ38"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Luke 23:32-56 - Witness of the Thief on the Cross<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Luke 23:42-43')">Luke 23:42-43</span> — "Jesus, remember me when you come into your kingdom." "Truly, I say to you, today you will be with me in paradise."</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 23:40-41')">Luke 23:40-41</span> — "We indeed justly, for we are receiving the due reward of our deeds; but this man has done nothing wrong."</li>
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 2:8-9')">Ephesians 2:8-9</span> — "For by grace you have been saved through faith. And this is not your own doing; it is the gift of God."</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Corinthians 5:8')">2 Corinthians 5:8</span> — "We would rather be away from the body and at home with the Lord."</li>
+                <li><span class="verse-ref" onclick="showVerse('Philippians 1:23')">Philippians 1:23</span> — "My desire is to depart and be with Christ, for that is far better."</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 2:7')">Revelation 2:7</span> — "To the one who conquers I will grant to eat of the tree of life, which is in the paradise of God."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="behold-your-son">
+            <span class="section-kicker">The Third Saying — John 19:25-27</span>
+            <h2>"Woman, Behold, Your Son"</h2>
+            <h3>The Passage</h3>
+            <p>John, who was there, tells us who stood by the cross: "his mother and his mother's sister, Mary the wife of Clopas, and Mary Magdalene." Then, "When Jesus saw his mother and the disciple whom he loved standing nearby, he said to his mother, 'Woman, behold, your son!' Then he said to the disciple, 'Behold, your mother!' And from that hour the disciple took her to his own home" (John 19:25-27). John never names himself in his Gospel, but from early on the church has understood "the disciple whom he loved" to be John the apostle.</p>
+            <h3>What It Means</h3>
+            <p>More than thirty years earlier, the old man Simeon had held the baby Jesus and told Mary, "a sword will pierce through your own soul also" (Luke 2:35). Here that word came true. Mary watched her son die the most shameful death Rome could devise. And in the middle of His own agony, with the sins of the world about to fall on Him, Jesus saw her and cared for her.</p>
+            <p>"Woman" sounds cold in English, but it was a respectful form of address; Jesus used it with Mary at the wedding in Cana as well (John 2:4). Some think He used it here rather than "Mother" to spare her, or to mark that their relationship was now changing: He was dying as her Savior as well as her son. Either way, the act itself was deep tenderness. As the eldest son, Jesus was responsible for His widowed mother, and He kept the commandment to "honor your father and your mother" (Exodus 20:12) to the very end. His half-brothers did not yet believe in Him (John 7:5), so He entrusted her to a disciple who did. The arrangement bore fruit: after the resurrection Mary is found praying with the apostles, and by then "his brothers" were with them too (Acts 1:14).</p>
+            <h3>A Family Formed at the Cross</h3>
+            <p>Many readers also see a larger meaning. Jesus had said, "whoever does the will of God, he is my brother and sister and mother" (Mark 3:35). At the cross He created a new family bond, not by blood but by faith in Him. The church is a family where believers take one another into their homes and lives. Roman Catholic and Orthodox tradition have gone further, seeing Mary here as given to be the spiritual mother of all believers; Protestant interpreters generally read the scene more simply as Jesus providing for His mother and modeling the care His family of faith owes one another. All agree on the beauty of a Savior who, while saving the world, did not overlook one grieving woman.</p>
+            <h3>Living It</h3>
+            <p>Jesus' great work never crowded out ordinary love. If He could care for His mother from a cross, we are not too busy or too burdened to care for aging parents, widows and the lonely. And if we feel alone in our grief, the cross says Jesus sees us standing there, and He puts people around us. For practical help, see <a href="caring-for-aging-parents.html" style="color:var(--accent-link);">Caring for Aging Parents</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'KlpuXRiYxCI')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="KlpuXRiYxCI"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Why did Jesus say, “Woman, behold your son” on the cross?  | GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('John 19:26-27')">John 19:26-27</span> — "Woman, behold, your son!" ... "Behold, your mother!" And from that hour the disciple took her to his own home.</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 2:34-35')">Luke 2:34-35</span> — Simeon told Mary, "a sword will pierce through your own soul also."</li>
+                <li><span class="verse-ref" onclick="showVerse('Exodus 20:12')">Exodus 20:12</span> — "Honor your father and your mother."</li>
+                <li><span class="verse-ref" onclick="showVerse('Mark 3:35')">Mark 3:35</span> — "Whoever does the will of God, he is my brother and sister and mother."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 1:14')">Acts 1:14</span> — They devoted themselves to prayer, "together with the women and Mary the mother of Jesus, and his brothers."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="my-god-my-god">
+            <span class="section-kicker">The Fourth Saying — Matthew 27:45-49; Mark 15:33-36</span>
+            <h2>"My God, My God, Why Have You Forsaken Me?"</h2>
+            <h3>The Passage</h3>
+            <p>"Now from the sixth hour there was darkness over all the land until the ninth hour. And about the ninth hour Jesus cried out with a loud voice, saying, 'Eli, Eli, lema sabachthani?' that is, 'My God, my God, why have you forsaken me?'" (Matthew 27:45-46). Mark gives the Aramaic as "Eloi, Eloi" (Mark 15:34). Some bystanders misheard and thought He was calling Elijah. This is the only saying recorded in more than one Gospel, and the only time in the Gospels that Jesus addresses God not as "Father" but as "My God."</p>
+            <h3>The Psalm Behind the Cry</h3>
+            <p>Jesus was quoting the first line of Psalm 22, a psalm of David: "My God, my God, why have you forsaken me? Why are you so far from saving me, from the words of my groaning?" (Psalm 22:1). The psalm reads like a description of the crucifixion written centuries ahead: mockers who "wag their heads" and say, "He trusts in the LORD; let him deliver him" (Psalm 22:7-8), words the chief priests nearly repeated at the cross (Matthew 27:43); "they have pierced my hands and feet"; and "they divide my garments among them, and for my clothing they cast lots" (Psalm 22:16-18). But the psalm does not end in darkness. It turns to deliverance, "he has not hidden his face from him, but has heard, when he cried to him" (Psalm 22:24), to the nations turning to the LORD (Psalm 22:27), and it closes with a people yet unborn proclaiming "that he has done it" (Psalm 22:31). See <a href="prophecy-and-fulfillment.html#crucifixion" style="color:var(--accent-link);">Prophecy &amp; Fulfillment</a>.</p>
+            <h3>What Did "Forsaken" Mean?</h3>
+            <p>Few words in Scripture are holier or harder. Faithful Christians have understood them in a few main ways, and the views often overlap.</p>
+            <p><strong>Forsaken as the sin-bearer.</strong> Many evangelical interpreters, in line with the Reformers, see here the real heart of the atonement. "For our sake he made him to be sin who knew no sin" (2 Corinthians 5:21), and Christ became "a curse for us" (Galatians 3:13). Sin separates people from God (Isaiah 59:2), and in those hours of darkness Jesus experienced, in His human soul, the withdrawal of the Father's favor and the judgment that sinners deserve. "It was the will of the LORD to crush him" (Isaiah 53:10). In this view He was forsaken so that we never will be.</p>
+            <p><strong>A cry that claims the whole psalm.</strong> Others emphasize that in Jesus' day, quoting the opening of a psalm could call the whole psalm to mind. On this reading Jesus, still saying "My God," was praying Psalm 22 from the cross: naming real anguish, but also pointing to the vindication and worldwide praise the psalm promises. It is a cry of faith from within the darkness, not a cry of lost faith.</p>
+            <p><strong>Truly felt, not a broken Trinity.</strong> Theologians across traditions are careful to add that the Father and the Son were never divided in their eternal being or in their shared will; the Son was doing the very work the Father gave Him, and the Father loved Him for laying down His life (John 10:17). Whatever "forsaken" means, it does not mean the Trinity was torn apart. It describes what Jesus, as a man bearing sin, truly endured. Some also cite Habakkuk's words that God is "of purer eyes than to see evil" (Habakkuk 1:13), though others note that Habakkuk's point in that verse is a complaint that God seems to tolerate evil.</p>
+            <p>These views are not rivals so much as angles. Jesus' anguish was real and unimaginably deep, He bore the judgment of sin in our place, and He did it still holding to "my God" and to the promises of the psalm He prayed.</p>
+            <h3>Living It</h3>
+            <p>Because Jesus was forsaken, those who trust Him have a promise He never had on the cross: "I will never leave you nor forsake you" (Hebrews 13:5). And because He prayed Psalm 22 in His darkest hour, we know we can bring our rawest questions to God. Honest lament is not unbelief. The way through the darkness is to keep saying "my God," even when we cannot yet see the end of the psalm. See <a href="suffering.html" style="color:var(--accent-link);">Suffering</a> and <a href="depression-and-hopelessness.html" style="color:var(--accent-link);">Depression &amp; Hopelessness</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'KsorSzhhoCQ')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="KsorSzhhoCQ"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Why did Jesus say, "My God, my God, why have you forsaken me?"<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'GEDIIl6_60o')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="GEDIIl6_60o"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Psalm 22 | My God, Why Have You Forsaken Me? | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 27:46')">Matthew 27:46</span> — "Eli, Eli, lema sabachthani?" that is, "My God, my God, why have you forsaken me?"</li>
+                <li><span class="verse-ref" onclick="showVerse('Psalm 22:1')">Psalm 22:1</span> — "My God, my God, why have you forsaken me? Why are you so far from saving me?"</li>
+                <li><span class="verse-ref" onclick="showVerse('Psalm 22:24')">Psalm 22:24</span> — "He has not hidden his face from him, but has heard, when he cried to him."</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Corinthians 5:21')">2 Corinthians 5:21</span> — "For our sake he made him to be sin who knew no sin, so that in him we might become the righteousness of God."</li>
+                <li><span class="verse-ref" onclick="showVerse('Galatians 3:13')">Galatians 3:13</span> — "Christ redeemed us from the curse of the law by becoming a curse for us."</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 13:5')">Hebrews 13:5</span> — "I will never leave you nor forsake you."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="i-thirst">
+            <span class="section-kicker">The Fifth Saying — John 19:28-29</span>
+            <h2>"I Thirst"</h2>
+            <h3>The Passage</h3>
+            <p>"After this, Jesus, knowing that all was now finished, said (to fulfill the Scripture), 'I thirst.' A jar full of sour wine stood there, so they put a sponge full of the sour wine on a hyssop branch and held it to his mouth" (John 19:28-29). It is the shortest saying, a single word in Greek, and the only one that speaks of His body's need.</p>
+            <h3>What It Means</h3>
+            <p><strong>He was truly human.</strong> Early in the day, when Jesus arrived at Golgotha, He had been offered "wine to drink, mixed with gall," and when He tasted it, "he would not drink it" (Matthew 27:34). That drink was likely meant to dull pain, and He chose to face the cross with a clear mind. Now, after hours of blood loss and heat, His mouth was parched. The eternal Word who made the rivers and seas felt thirst. Hebrews says He "had to be made like his brothers in every respect, so that he might become a merciful and faithful high priest" (Hebrews 2:17). We do not have a Savior who cannot sympathize with our weakness (Hebrews 4:15).</p>
+            <p><strong>He was fulfilling Scripture.</strong> John makes a point of saying this was "to fulfill the Scripture," most likely Psalm 69:21: "for my thirst they gave me sour wine to drink." Even at the point of exhaustion, Jesus was consciously completing everything written about Him. The "sour wine" was a cheap, vinegary wine that soldiers and laborers drank, and here it seems to have been offered, at least by some, as a small mercy.</p>
+            <p><strong>A hyssop branch.</strong> Only John mentions hyssop, and many see a deliberate echo. At the first Passover, Israel was told to "take a bunch of hyssop and dip it in the blood" and mark their doorposts (Exodus 12:22). John, who introduced Jesus as "the Lamb of God, who takes away the sin of the world" (John 1:29), shows the Passover Lamb being offered a drink on a hyssop branch in His final moments.</p>
+            <h3>Living It</h3>
+            <p>There is a beautiful reversal here. Jesus once told a Samaritan woman, "whoever drinks of the water that I will give him will never be thirsty again" (John 4:14), and He cried out in the temple, "If anyone thirsts, let him come to me and drink" (John 7:37). The One who offers living water went thirsty so that we could drink freely. The last invitation of the Bible still stands: "let the one who is thirsty come; let the one who desires take the water of life without price" (Revelation 22:17).</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'4qW8aJJcIU4')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="4qW8aJJcIU4"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Glory Crucified - John 19:17-30<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('John 19:28')">John 19:28</span> — "Jesus, knowing that all was now finished, said (to fulfill the Scripture), 'I thirst.'"</li>
+                <li><span class="verse-ref" onclick="showVerse('Psalm 69:21')">Psalm 69:21</span> — "For my thirst they gave me sour wine to drink."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 27:34')">Matthew 27:34</span> — They offered Him wine mixed with gall, "but when he tasted it, he would not drink it."</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 4:15')">Hebrews 4:15</span> — "We do not have a high priest who is unable to sympathize with our weaknesses."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 7:37')">John 7:37</span> — "If anyone thirsts, let him come to me and drink."</li>
+                <li><span class="verse-ref" onclick="showVerse('Revelation 22:17')">Revelation 22:17</span> — "Let the one who is thirsty come; let the one who desires take the water of life without price."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="it-is-finished">
+            <span class="section-kicker">The Sixth Saying — John 19:30</span>
+            <h2>"It Is Finished"</h2>
+            <h3>The Passage</h3>
+            <p>"When Jesus had received the sour wine, he said, 'It is finished,' and he bowed his head and gave up his spirit" (John 19:30). Matthew and Mark say that just before He died Jesus cried out with a loud voice (Matthew 27:50; Mark 15:37). This was not the whisper of a defeated man but the shout of one who had completed what He came to do.</p>
+            <h3>Tetelestai</h3>
+            <p>In Greek the saying is one word, <em>tetelestai</em>, from a verb meaning to bring to an end, complete or accomplish. Its tense describes an action completed in the past whose results continue: it has been finished and it stands finished. John had used the same verb two verses earlier, "knowing that all was now finished" (John 19:28), so the word frames Jesus' last moments. The word was used in everyday life for finishing a task or carrying out an order, and it could be used of paying what was owed. Many preachers point to receipts from the period marked with related words to explain it as "paid in full." That picture fits the New Testament's teaching well, even if the word itself is broader than a banking term: Paul says God forgave us "by canceling the record of debt that stood against us... nailing it to the cross" (Colossians 2:13-14).</p>
+            <h3>What Was Finished?</h3>
+            <p><strong>The work the Father gave Him.</strong> The night before, Jesus had prayed, "I glorified you on earth, having accomplished the work that you gave me to do" (John 17:4). Early in His ministry He said, "My food is to do the will of him who sent me and to accomplish his work" (John 4:34). At the cross that work of obedience reached its goal.</p>
+            <p><strong>The Scriptures about His suffering.</strong> Every prophecy and pattern of the suffering Messiah, from the Passover lamb to the Servant of Isaiah 53, had now come to its fulfillment.</p>
+            <p><strong>The sacrifice for sin.</strong> Hebrews draws the sharpest contrast. The priests of the old covenant stood "daily at his service, offering repeatedly the same sacrifices, which can never take away sins. But when Christ had offered for all time a single sacrifice for sins, he sat down at the right hand of God" (Hebrews 10:11-12). "For by a single offering he has perfected for all time those who are being sanctified" (Hebrews 10:14). Priests never sat down, because their work was never done. Jesus' work is done. See <a href="words-of-salvation.html#redemption" style="color:var(--accent-link);">Redemption</a> and <a href="words-of-salvation.html#propitiation" style="color:var(--accent-link);">Propitiation</a> in Words of Salvation.</p>
+            <p>"It is finished" does not mean that nothing further happens. The resurrection, ascension, the sending of the Spirit and Christ's return were still ahead. It means the price of redemption was fully paid; nothing remains to be added to it.</p>
+            <h3>Living It</h3>
+            <p>Many people live as though the cross were a down payment and they must make up the balance with good behavior, religious effort or a lifetime of feeling bad enough. Jesus' last word on that subject was "finished." We cannot add to a finished work; we can only receive it. That is not an excuse for careless living but the ground of grateful obedience: we serve because we are forgiven, not in order to be. When guilt accuses, the believer can point to the cross and say, "It is finished." See <a href="assurance-of-salvation.html" style="color:var(--accent-link);">Assurance of Salvation</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'6GKNNu8Qg_I')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="6GKNNu8Qg_I"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">What did Jesus mean when He said, “It is finished”?<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'2R-AYBiN7xg')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="2R-AYBiN7xg"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">John 19 | Jesus' Death | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('John 19:30')">John 19:30</span> — "It is finished," and He bowed His head and gave up His spirit.</li>
+                <li><span class="verse-ref" onclick="showVerse('John 17:4')">John 17:4</span> — "I glorified you on earth, having accomplished the work that you gave me to do."</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 10:12')">Hebrews 10:12</span> — "When Christ had offered for all time a single sacrifice for sins, he sat down at the right hand of God."</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 10:14')">Hebrews 10:14</span> — "By a single offering he has perfected for all time those who are being sanctified."</li>
+                <li><span class="verse-ref" onclick="showVerse('Colossians 2:13-14')">Colossians 2:13-14</span> — God forgave us all our trespasses, "canceling the record of debt that stood against us... nailing it to the cross."</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 9:12')">Hebrews 9:12</span> — He entered once for all into the holy places by means of His own blood, "thus securing an eternal redemption."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="into-your-hands">
+            <span class="section-kicker">The Seventh Saying — Luke 23:44-49</span>
+            <h2>"Father, into Your Hands I Commit My Spirit"</h2>
+            <h3>The Passage</h3>
+            <p>Luke records the end: "It was now about the sixth hour, and there was darkness over the whole land until the ninth hour, while the sun's light failed. And the curtain of the temple was torn in two. Then Jesus, calling out with a loud voice, said, 'Father, into your hands I commit my spirit!' And having said this he breathed his last" (Luke 23:44-46). The centurion who watched praised God and said, "Certainly this man was innocent!" (Luke 23:47).</p>
+            <h3>What It Means</h3>
+            <p><strong>"Father" again.</strong> The darkness of "My God, my God" has passed. Jesus' first and last words from the cross both begin with "Father." The relationship that was never truly broken is spoken aloud once more, with full confidence.</p>
+            <p><strong>A psalm of trust.</strong> Jesus was again praying Scripture, this time Psalm 31:5: "Into your hand I commit my spirit; you have redeemed me, O LORD, faithful God." Some commentators note that this verse came to be used in Jewish evening prayers, a prayer of trust at the close of the day. Jesus added one word, "Father," and made it His prayer at death. The psalm is a song of refuge for someone surrounded by enemies, and Jesus died resting in the faithfulness of God.</p>
+            <p><strong>A death He chose.</strong> Jesus did not have His life taken from Him by exhaustion; He gave it. "I lay it down of my own accord," He had said. "I have authority to lay it down, and I have authority to take it up again" (John 10:18). John's wording, "he bowed his head and gave up his spirit" (John 19:30), and Matthew's, "yielded up his spirit" (Matthew 27:50), both describe a deliberate act. He entrusted His spirit to the Father, and three days later the Father raised Him from the dead.</p>
+            <h3>Living It</h3>
+            <p>The first Christian martyr died the same way. As they stoned him, Stephen prayed, "Lord Jesus, receive my spirit" (Acts 7:59), now addressing that prayer to Jesus Himself. Believers can live and die with the same confidence. Peter urges those who suffer to "entrust their souls to a faithful Creator while doing good" (1 Peter 4:19), and Paul wrote from prison, "I know whom I have believed, and I am convinced that he is able to guard until that day what has been entrusted to me" (2 Timothy 1:12). Psalm 31:5 makes a good prayer at the end of every day, not only at the end of life: my life, my loved ones and my future are safe in His hands.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'W9-BX0znBzs')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="W9-BX0znBzs"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Psalm 31 | Into Your Hands I Commit My Spirit | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Luke 23:46')">Luke 23:46</span> — "Father, into your hands I commit my spirit!" And having said this He breathed His last.</li>
+                <li><span class="verse-ref" onclick="showVerse('Psalm 31:5')">Psalm 31:5</span> — "Into your hand I commit my spirit; you have redeemed me, O LORD, faithful God."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 10:18')">John 10:18</span> — "I have authority to lay it down, and I have authority to take it up again."</li>
+                <li><span class="verse-ref" onclick="showVerse('Acts 7:59')">Acts 7:59</span> — Stephen called out, "Lord Jesus, receive my spirit."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Peter 4:19')">1 Peter 4:19</span> — "Let those who suffer according to God's will entrust their souls to a faithful Creator while doing good."</li>
+                <li><span class="verse-ref" onclick="showVerse('2 Timothy 1:12')">2 Timothy 1:12</span> — "I know whom I have believed, and I am convinced that he is able to guard until that day what has been entrusted to me."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="living-at-the-cross">
+            <span class="section-kicker">Putting It Together — Galatians 2:20</span>
+            <h2>Living at the Foot of the Cross</h2>
+            <h3>Seven Words, One Savior</h3>
+            <p>Taken together, the seven sayings form a portrait. The first three look outward: to enemies, to a dying sinner, to a grieving mother. The fourth goes down into the depths of the judgment He bore. The last three look toward completion: a body spent, a work accomplished, a spirit entrusted to the Father. In them we hear the Savior's mercy, His power to save, His love for His own, His substitution, His humanity, His finished work and His trust. Each saying is also a word for our lives:</p>
+            <p><strong>Forgive,</strong> as you have been forgiven. <strong>Come,</strong> as the thief came, with empty hands. <strong>Care</strong> for the people God has placed beside you. <strong>Cry out</strong> honestly to God in the dark, still calling Him "my God." <strong>Drink</strong> from the One who went thirsty for you. <strong>Rest</strong> in a work that is finished. <strong>Entrust</strong> your life and death to the Father's hands.</p>
+            <h3>Boasting in the Cross</h3>
+            <p>Paul wrote, "far be it from me to boast except in the cross of our Lord Jesus Christ" (Galatians 6:14). To the world the cross looks like weakness and folly, "but to us who are being saved it is the power of God" (1 Corinthians 1:18). And it is personal: "the Son of God, who loved me and gave himself for me" (Galatians 2:20). The seven sayings were spoken on one afternoon long ago, but they still speak. "God shows his love for us in that while we were still sinners, Christ died for us" (Romans 5:8). For what happened next, see <a href="holy-week.html#resurrection" style="color:var(--accent-link);">He Is Risen</a>.</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Galatians 2:20')">Galatians 2:20</span> — "I have been crucified with Christ. It is no longer I who live, but Christ who lives in me."</li>
+                <li><span class="verse-ref" onclick="showVerse('Galatians 6:14')">Galatians 6:14</span> — "Far be it from me to boast except in the cross of our Lord Jesus Christ."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Corinthians 1:18')">1 Corinthians 1:18</span> — "The word of the cross is folly to those who are perishing, but to us who are being saved it is the power of God."</li>
+                <li><span class="verse-ref" onclick="showVerse('Romans 5:8')">Romans 5:8</span> — "God shows his love for us in that while we were still sinners, Christ died for us."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 13:1')">John 13:1</span> — "Having loved his own who were in the world, he loved them to the end."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="related-studies">
+            <h2>Related Studies</h2>
+            <p style="margin:0;line-height:1.9;"><a href="holy-week.html" style="color:var(--accent-link);font-weight:600;">Holy Week &amp; the Resurrection</a> &middot; <a href="prophecy-and-fulfillment.html" style="color:var(--accent-link);font-weight:600;">Prophecy &amp; Fulfillment</a> &middot; <a href="words-of-salvation.html" style="color:var(--accent-link);font-weight:600;">Words of Salvation</a></p>
+        </div>
+        <footer class="site-links" style="text-align:center;padding:20px 16px;font-size:0.75rem;color:var(--text-faint);line-height:1.8;border-top:1px solid var(--rule-warm);margin-top:32px;">
+            <p><a href="about.html" style="color:var(--text-faint);">How this site is made</a> &middot; <a href="privacy.html" style="color:var(--text-faint);">Privacy</a> &middot; <a href="contact.html?page=seven-sayings-from-the-cross" style="color:var(--text-faint);">Contact</a></p>
+        </footer>
+        </main>
+    <script src="site/script.js?v=d1887deb"></script>
+    <script src="site/i18n.js?v=644dc605"></script>
+    <script src="site/search.js?v=f2726bdb"></script>
+    <script>
+        function loadYT(el,id){el.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen style="width:100%;height:100%;position:absolute;top:0;left:0;border-radius:10px;"></iframe>';el.style.position='relative';}
+    </script>
+    <div class="verse-popup-overlay" id="verseOverlay" onclick="closeVerse()"></div>
+    <div class="verse-popup" id="versePopup">
+        <button class="popup-close" onclick="closeVerse()">&times;</button>
+        <div class="popup-ref" id="popupRef"></div>
+        <div class="popup-text" id="popupText"></div>
+    </div>
+    <script>
+    function showVerse(passage) {
+        var overlay = document.getElementById('verseOverlay');
+        var popup = document.getElementById('versePopup');
+        var refEl = document.getElementById('popupRef');
+        var textEl = document.getElementById('popupText');
+        refEl.textContent = passage;
+        textEl.innerHTML = '<span class="popup-loading">Loading verse...</span>';
+        overlay.classList.add('show');
+        popup.classList.add('show');
+        fetch('https://esv-proxy.cloudflare-dust598.workers.dev/?q=' + encodeURIComponent(passage))
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+            if (data.passages && data.passages[0]) {
+                textEl.innerHTML = data.passages[0];
+            } else {
+                textEl.innerHTML = '<em>Could not load this passage.</em>';
+            }
+        })
+        .catch(function() {
+            textEl.innerHTML = '<em>Unable to fetch verse. Try again later.</em>';
+        });
+    }
+    function closeVerse() {
+        document.getElementById('verseOverlay').classList.remove('show');
+        document.getElementById('versePopup').classList.remove('show');
+    }
+    </script>
+</body>
+</html>

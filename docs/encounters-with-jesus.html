@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="site/apple-touch-icon.png"><meta name="theme-color" content="#1f6a5a">
+    <title>Encounters with Jesus — Bible Study</title>
+    <!-- seo -->
+    <meta name="description" content="How Jesus met Nicodemus, the woman at the well, the rich young ruler, Mary and Martha, the Syrophoenician woman, the Emmaus travelers, Thomas and Peter, and brought each to a decision about Himself.">
+    <link rel="canonical" href="https://bible.nrc.macdwellings.com/encounters-with-jesus.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bible Study">
+    <meta property="og:title" content="Encounters with Jesus — Bible Study">
+    <meta property="og:description" content="How Jesus met Nicodemus, the woman at the well, the rich young ruler, Mary and Martha, the Syrophoenician woman, the Emmaus travelers, Thomas and Peter, and brought each to a decision about Himself.">
+    <meta property="og:url" content="https://bible.nrc.macdwellings.com/encounters-with-jesus.html">
+    <meta property="og:image" content="https://bible.nrc.macdwellings.com/site/share/encounters-with-jesus.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- /seo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site/style.css?v=fb24a2e6">
+    <style>
+        .topic-hero { position: relative; overflow: hidden; border: none; border-radius: var(--radius-lg); padding: 48px 36px; text-align: center; margin-bottom: 24px; box-shadow: var(--shadow-sm); }
+        .topic-hero h1 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 2.2rem; color: #fff; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); margin-bottom: 8px; }
+        .topic-hero .subtitle { font-family: 'Inter', sans-serif; font-size: 0.9rem; font-weight: 600; color: var(--banner-gold); letter-spacing: 1.4px; text-transform: uppercase; }
+
+        .back-link { display: inline-block; margin-bottom: 20px; font-size: 0.88rem; color: #1f6a5a; text-decoration: none; font-weight: 600; transition: color 0.2s; }
+        .back-link:hover { color: #164d41; }
+        .back-link i { margin-right: 6px; }
+
+        .jump-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 6px; margin-bottom: 24px; }
+        .jump-card { background: var(--bg-card); border: 1px solid var(--border-light); border-radius: 8px; padding: 8px 10px; text-align: center; font-size: 0.76rem; font-weight: 600; color: #1f6a5a; text-decoration: none; transition: background 0.15s, transform 0.15s; }
+        .jump-card:hover { background: var(--bg-tint); transform: translateY(-1px); }
+
+        .section-block { background: var(--bg-card, #fff); border: 1px solid var(--border-light, var(--border-light)); border-radius: 12px; padding: 28px 32px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); margin-bottom: 24px; scroll-margin-top: 76px; }
+        .section-block h2 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 1.35rem; color: #1f6a5a; margin-bottom: 4px; }
+        .section-block .section-kicker { display: block; font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; color: var(--text-faint); margin-bottom: 6px; }
+        .section-block h3 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.95rem; color: #1f6a5a; margin: 20px 0 12px; }
+        .section-block h4 { font-family: 'Poppins', 'Inter', sans-serif; font-weight:700; font-size: 0.88rem; color: #1f6a5a; margin: 18px 0 10px; }
+        .section-block p { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 14px; }
+        .section-block p:last-child { margin-bottom: 0; }
+
+        .verse-list { list-style: none; padding: 0; margin: 0; }
+        .verse-list li { margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border-light); }
+        .verse-list li:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+        .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-bottom: 20px; }
+        .video-grid:last-child { margin-bottom: 0; }
+
+        .verse-ref { color: #1f6a5a; cursor: pointer; text-decoration: underline; text-decoration-style: dotted; font-weight: 600; }
+        .verse-ref:hover { color: #164d41; }
+        .verse-popup-overlay { display:none; position:fixed; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.4); z-index:9998; }
+        .verse-popup-overlay.show { display:block; }
+        .verse-popup { display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:var(--bg-card); border-radius:12px; padding:24px 28px; max-width:500px; width:90%; max-height:70vh; overflow-y:auto; box-shadow:0 16px 48px rgba(0,0,0,0.2); z-index:9999; }
+        .verse-popup.show { display:block; }
+        .verse-popup .popup-ref { font-family:'Poppins','Inter',sans-serif; font-size:1rem; color:#1f6a5a; margin-bottom:12px; font-weight:700; }
+        .verse-popup .popup-text { font-family:'Merriweather',serif; font-size:0.92rem; line-height:1.9; color:var(--ink-deep); }
+        .verse-popup .popup-close { position:absolute; top:12px; right:16px; background:none; border:none; font-size:1.3rem; cursor:pointer; color:var(--text-faint); }
+        .verse-popup .popup-loading { font-size:0.85rem; color:var(--text-faint); font-style:italic; }
+
+        @media (max-width: 768px) { .topic-hero h1 { font-size: 1.6rem; } .topic-hero { padding: 28px 16px; } .section-block { padding: 20px 16px; } .video-grid { grid-template-columns: 1fr; } }
+        /* lighter accent so headings and links stay readable on the dark theme */
+        @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .back-link, :root:not([data-theme="light"]) .jump-card, :root:not([data-theme="light"]) .section-block h2, :root:not([data-theme="light"]) .section-block h3, :root:not([data-theme="light"]) .section-block h4, :root:not([data-theme="light"]) .verse-ref, :root:not([data-theme="light"]) .verse-popup .popup-ref { color: #8fd6c4; } }
+        :root[data-theme="dark"] .back-link, :root[data-theme="dark"] .jump-card, :root[data-theme="dark"] .section-block h2, :root[data-theme="dark"] .section-block h3, :root[data-theme="dark"] .section-block h4, :root[data-theme="dark"] .verse-ref, :root[data-theme="dark"] .verse-popup .popup-ref { color: #8fd6c4; }
+
+    </style>
+</head>
+<body>
+    <main class="main-content" style="margin-left:auto; margin-right:auto; max-width:1100px; margin-top:0;">
+
+        <div class="topic-hero">
+            <div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="22" cy="18" r="6"/><path d="M10 50V40A12 12 0 0 1 34 40V50"/><circle cx="44" cy="23" r="5"/><path d="M34 50V44A10 10 0 0 1 54 44V50"/><path d="M8 56H56"/></svg></div>
+            <p class="subtitle">Topical Study</p>
+            <h1>Encounters with Jesus</h1>
+        </div>
+
+        <a href="topical-studies.html" class="back-link"><i class="fas fa-arrow-left"></i>All Subjects</a>
+
+        <nav class="jump-grid">
+            <a href="#overview" class="jump-card">Overview</a>
+            <a href="#nicodemus" class="jump-card">Nicodemus</a>
+            <a href="#woman-at-the-well" class="jump-card">At the Well</a>
+            <a href="#rich-young-ruler" class="jump-card">Rich Young Ruler</a>
+            <a href="#mary-and-martha" class="jump-card">Mary &amp; Martha</a>
+            <a href="#syrophoenician-woman" class="jump-card">Syrophoenician</a>
+            <a href="#road-to-emmaus" class="jump-card">Emmaus</a>
+            <a href="#thomas" class="jump-card">Thomas</a>
+            <a href="#peter-restored" class="jump-card">Peter Restored</a>
+        </nav>
+
+        <div class="section-block" id="overview">
+            <span class="section-kicker">The Foundation</span>
+            <h2>One Person at a Time</h2>
+            <h3>Why These Stories Matter</h3>
+            <p>Jesus preached to crowds of thousands, but the Gospels slow down again and again to show Him with one person: a respected teacher who came at night, a Samaritan woman at noon, a wealthy young man on the road, a grieving sister, a foreign mother, two discouraged travelers, a doubting disciple, and a failed friend by a charcoal fire. The Gospel writers kept these conversations because they show what Jesus is like up close. He did not deal in slogans. He listened, asked, answered, confronted and comforted, and every person walked away changed or walked away sad, but no one walked away the same.</p>
+            <p>These meetings also show us what it means to meet Him today. John says he wrote his Gospel "so that you may believe that Jesus is the Christ, the Son of God, and that by believing you may have life in his name" (John 20:31). The people in these stories are not only figures from history. They are mirrors. Most of us will see ourselves in at least one of them.</p>
+            <h3>Common Threads</h3>
+            <p><strong>He takes the initiative.</strong> Jesus "came to seek and to save the lost" (Luke 19:10). He sat down by a well in Samaria because "he had to pass through Samaria" (John 4:4), He drew near to the Emmaus travelers before they knew who He was, and He came back to the upper room a second time for Thomas. Even when people came to Him, like Nicodemus or the rich young man, He steered the conversation to what they actually needed.</p>
+            <p><strong>He asks questions.</strong> The first words of Jesus in John's Gospel are a question: "What are you seeking?" (John 1:38). He asked the Emmaus disciples what they were discussing, asked the rich man why he called Him good, asked Martha, "Do you believe this?", and asked Peter three times, "Do you love me?" His questions were never because He lacked information. They invited people to say out loud what was really in their hearts.</p>
+            <p><strong>He meets people where they are.</strong> With a scholar He talked about Scripture and the Spirit; with a woman drawing water He talked about thirst; with a fisherman who had failed Him He cooked breakfast. He crossed lines of race, sex, religion and reputation that others would not cross, and "we do not have a high priest who is unable to sympathize with our weaknesses" (Hebrews 4:15).</p>
+            <p><strong>He always brings them to a decision about Himself.</strong> Jesus never left these conversations as pleasant spiritual talk. Each one narrowed to Him: "I who speak to you am he" (John 4:26), "come, follow me" (Mark 10:21), "I am the resurrection and the life... Do you believe this?" (John 11:25-26). It is the same question He put to the Twelve: "But who do you say that I am?" (Matthew 16:15).</p>
+            <h3>Other Encounters on This Site</h3>
+            <p>The Life of Jesus study tells three more of these meetings: <a href="life-of-jesus.html#zacchaeus" style="color:var(--accent-link);">Zacchaeus</a> in the sycamore tree, the <a href="life-of-jesus.html#sinful-woman" style="color:var(--accent-link);">sinful woman</a> who anointed Jesus' feet at a Pharisee's table, and the <a href="life-of-jesus.html#woman-caught-in-adultery" style="color:var(--accent-link);">woman caught in adultery</a>. Many of the healings in <a href="miracles-of-jesus.html" style="color:var(--accent-link);">Miracles of Jesus</a> are personal encounters as well.</p>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Luke 19:10')">Luke 19:10</span> — "For the Son of Man came to seek and to save the lost."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 1:38')">John 1:38</span> — Jesus turned and saw them following and said to them, "What are you seeking?"</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 16:15')">Matthew 16:15</span> — "But who do you say that I am?"</li>
+                <li><span class="verse-ref" onclick="showVerse('Hebrews 4:15')">Hebrews 4:15</span> — We do not have a high priest who is unable to sympathize with our weaknesses.</li>
+                <li><span class="verse-ref" onclick="showVerse('John 20:31')">John 20:31</span> — These are written so that you may believe that Jesus is the Christ, the Son of God, and that by believing you may have life in his name.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="nicodemus">
+            <span class="section-kicker">John 3:1-21; also John 7:50-51; 19:39</span>
+            <h2>Nicodemus: The Teacher Who Came by Night</h2>
+            <h3>The Encounter</h3>
+            <p>Nicodemus had everything religion could give a man. He was a Pharisee, "a ruler of the Jews" (John 3:1), a member of the council, and Jesus calls him "the teacher of Israel" (John 3:10). He came to Jesus by night, perhaps for privacy, perhaps out of caution, and opened politely: "Rabbi, we know that you are a teacher come from God, for no one can do these signs that you do unless God is with him" (John 3:2).</p>
+            <p>Jesus skipped the compliments and went straight to the heart: "Truly, truly, I say to you, unless one is born again he cannot see the kingdom of God" (John 3:3). The word translated "again" can also mean "from above," and both ideas are in view: a new beginning that comes from God. Nicodemus took it literally and asked how a grown man could be born a second time. Jesus answered that "unless one is born of water and the Spirit, he cannot enter the kingdom of God" (John 3:5), and compared the Spirit's work to the wind, unseen but unmistakable in its effects (John 3:8). When Nicodemus asked, "How can these things be?", Jesus pointed him to a story he knew well. When Israel was dying from snakebites in the wilderness, anyone who looked at the bronze serpent Moses lifted on a pole lived (Numbers 21:8-9). "As Moses lifted up the serpent in the wilderness, so must the Son of Man be lifted up, that whoever believes in him may have eternal life" (John 3:14-15). Then comes the most famous verse in the Bible: "For God so loved the world, that he gave his only Son, that whoever believes in him should not perish but have eternal life" (John 3:16).</p>
+            <h3>What Jesus Did</h3>
+            <p>Jesus honored Nicodemus's honest seeking but would not let his learning or position stand in for new life. The point was not that Nicodemus needed to improve; a baby contributes nothing to its own birth. He needed God to make him new. Christians read "born of water and the Spirit" in a few ways: some take water as natural birth, some as a reference to baptism, and many see an echo of Ezekiel's promise that God would cleanse His people and put a new spirit within them (Ezekiel 36:25-27). On every reading, the new birth is the Spirit's work, and it comes through looking in faith to the One who was lifted up on the cross.</p>
+            <p>John does not tell us what Nicodemus decided that night, but he lets us watch him afterward. When the council wanted Jesus arrested, Nicodemus spoke up: "Does our law judge a man without first giving him a hearing and learning what he does?" (John 7:51). And after the crucifixion, when the disciples had scattered, he came with Joseph of Arimathea "bringing a mixture of myrrh and aloes, about seventy-five pounds in weight" to bury Jesus (John 19:39). The man who came by night ended up honoring Jesus in broad daylight, at the moment it cost the most. Most readers take that as evidence he came to faith; the text invites that conclusion without stating it outright.</p>
+            <h3>For Us Today</h3>
+            <p>Nicodemus reminds us that being religious, moral and knowledgeable is not the same as being born again. It is possible to know a great deal about God and still need the new birth. He also encourages slow seekers. Faith sometimes grows quietly, from curiosity to conviction to courage. If you are still asking, "How can these things be?", keep coming to Jesus with your questions; He welcomes them. For more on the new birth, see <a href="the-holy-spirit.html#regeneration" style="color:var(--accent-link);">Regeneration</a> in The Holy Spirit.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'0z0y7jy8tLw')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="0z0y7jy8tLw"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">God the Son Revealed in Secret - John 3:1-21<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'mze8yKL9wto')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="mze8yKL9wto"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">John 3 | You Must be Born Again | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('John 3:3')">John 3:3</span> — "Truly, truly, I say to you, unless one is born again he cannot see the kingdom of God."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 3:8')">John 3:8</span> — "The wind blows where it wishes... So it is with everyone who is born of the Spirit."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 3:14-15')">John 3:14-15</span> — "As Moses lifted up the serpent in the wilderness, so must the Son of Man be lifted up, that whoever believes in him may have eternal life."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 3:16')">John 3:16</span> — "For God so loved the world, that he gave his only Son, that whoever believes in him should not perish but have eternal life."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 7:50-51')">John 7:50-51</span> — Nicodemus asked the council, "Does our law judge a man without first giving him a hearing?"</li>
+                <li><span class="verse-ref" onclick="showVerse('John 19:39')">John 19:39</span> — Nicodemus, who earlier had come to Jesus by night, came bringing myrrh and aloes, about seventy-five pounds in weight.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="woman-at-the-well">
+            <span class="section-kicker">John 4:1-42</span>
+            <h2>The Woman at the Well</h2>
+            <h3>The Encounter</h3>
+            <p>The next conversation in John is a deliberate contrast. Nicodemus was a named Jewish man, a respected teacher, who came at night. This was an unnamed Samaritan woman who came to draw water "about the sixth hour" (John 4:6), around noon, the hottest part of the day. Jews and Samaritans had centuries of bitterness between them, and a rabbi was not expected to speak to a woman alone in public. Jesus, "wearied as he was from his journey," was sitting beside Jacob's well near the town of Sychar (John 4:5-6), and He began the conversation by asking her for help: "Give me a drink" (John 4:7).</p>
+            <p>She was startled: "How is it that you, a Jew, ask for a drink from me, a woman of Samaria?" (John 4:9). Jesus turned the talk from water in a well to "living water": "whoever drinks of the water that I will give him will never be thirsty again. The water that I will give him will become in him a spring of water welling up to eternal life" (John 4:14). When she asked for it, He told her to go and call her husband. "I have no husband," she said, and Jesus gently laid her life open: "You are right in saying, 'I have no husband'; for you have had five husbands, and the one you now have is not your husband" (John 4:17-18).</p>
+            <p>She changed the subject to the old argument over where to worship, this mountain (Gerizim) or Jerusalem. Jesus answered that the hour was coming, "and is now here, when the true worshipers will worship the Father in spirit and truth, for the Father is seeking such people to worship him" (John 4:23). When she said that Messiah would explain everything, Jesus told her plainly what He told almost no one that early in His ministry: "I who speak to you am he" (John 4:26).</p>
+            <h3>What Jesus Did</h3>
+            <p>Jesus crossed every barrier between them, and He did it by starting with a need, first His own thirst and then hers. He spoke the truth about her life without crushing her. Readers often assume she was a notorious sinner, and her present arrangement was clearly wrong, but the text does not say why five marriages had ended. In that world a woman could be widowed or put away by a husband with little say of her own, so some commentators suggest her story held as much sorrow as scandal. Either way, Jesus knew all of it and still offered her the gift of God.</p>
+            <p>The change in her was immediate. She "left her water jar and went away into town" (John 4:28), the very town she may have been avoiding, and said, "Come, see a man who told me all that I ever did. Can this be the Christ?" (John 4:29). Many believed because of her testimony, and then many more because they heard Jesus for themselves, until they said, "we know that this is indeed the Savior of the world" (John 4:42). Meanwhile Jesus told His disciples that this was His real food, "to do the will of him who sent me," and that the fields were already "white for harvest" (John 4:34-35).</p>
+            <h3>For Us Today</h3>
+            <p>Every human heart is thirsty, and we all have our wells, the relationships, achievements or comforts we keep going back to that never quite satisfy. Jesus offers Himself as the water that does. This story also shows that being fully known by Jesus is not the end of hope but the beginning of it; the woman ran to tell others about the man who knew everything she had done. And it is a model for <a href="sharing-your-faith.html" style="color:var(--accent-link);">sharing your faith</a>: she did not have all the answers, only an invitation, "Come, see." See also <a href="worship.html#spirit-and-truth" style="color:var(--accent-link);">Spirit and Truth</a> in Worship.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'THdm2NrkTKY')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="THdm2NrkTKY"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">God the Son Revealed as Living Water - John 4:1-26<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'2DeRAbIRNM0')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="2DeRAbIRNM0"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">God the Son Revealed as the Savior of the World - John 4:27-42<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'jJ-11P8pcuM')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="jJ-11P8pcuM"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">John 4 | The Woman at the Well | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('John 4:10')">John 4:10</span> — "If you knew the gift of God, and who it is that is saying to you, 'Give me a drink,' you would have asked him, and he would have given you living water."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 4:13-14')">John 4:13-14</span> — "Whoever drinks of the water that I will give him will never be thirsty again."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 4:23-24')">John 4:23-24</span> — "God is spirit, and those who worship him must worship in spirit and truth."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 4:26')">John 4:26</span> — Jesus said to her, "I who speak to you am he."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 4:29')">John 4:29</span> — "Come, see a man who told me all that I ever did. Can this be the Christ?"</li>
+                <li><span class="verse-ref" onclick="showVerse('John 4:42')">John 4:42</span> — "We know that this is indeed the Savior of the world."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 7:37-38')">John 7:37-38</span> — "If anyone thirsts, let him come to me and drink."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="rich-young-ruler">
+            <span class="section-kicker">Mark 10:17-27; Matthew 19:16-26; Luke 18:18-27</span>
+            <h2>The Rich Young Ruler</h2>
+            <h3>The Encounter</h3>
+            <p>Putting the three Gospels together gives us the familiar name: Matthew says he was young (Matthew 19:20), Luke says he was "a ruler" (Luke 18:18), and all three say he was rich. Mark adds that he "ran up and knelt before him" (Mark 10:17). This was an eager, earnest, respectful man, and he asked the best question anyone can ask: "Good Teacher, what must I do to inherit eternal life?"</p>
+            <p>Jesus answered with a question: "Why do you call me good? No one is good except God alone" (Mark 10:18). Then He listed commandments from the second table of the law, the ones about how we treat other people. The man said sincerely, "Teacher, all these I have kept from my youth" (Mark 10:20). Matthew records him adding, "What do I still lack?" (Matthew 19:20). Then comes one of the tenderest lines in Mark: "And Jesus, looking at him, loved him, and said to him, 'You lack one thing: go, sell all that you have and give to the poor, and you will have treasure in heaven; and come, follow me'" (Mark 10:21). "Disheartened by the saying, he went away sorrowful, for he had great possessions" (Mark 10:22).</p>
+            <h3>What Jesus Did</h3>
+            <p>Jesus' first question was not a denial that He is good. It was an invitation to think: if only God is good, what does it mean to call Jesus good? And if only God is good, where does that leave the man's own goodness? The commandments Jesus listed all concern neighbors; He left out the first commandments, about having no other gods. Then He put His finger on the one place where the man's heart was divided. His wealth was his god, and Jesus asked him to give it up and follow Him.</p>
+            <p>Jesus did not give this exact command to everyone. Zacchaeus gave half his goods to the poor, and Joseph of Arimathea, "a rich man" and a disciple (Matthew 27:57), is never told to sell everything. The call was aimed at what held this particular man's heart. The disciples were amazed when Jesus said, "It is easier for a camel to go through the eye of a needle than for a rich person to enter the kingdom of God" (Mark 10:25). Some have suggested the "needle" was a small city gate, but there is no good ancient evidence for that, and it misses the point: Jesus was describing something impossible. "Then who can be saved?" they asked, and He answered, "With man it is impossible, but not with God. For all things are possible with God" (Mark 10:26-27).</p>
+            <h3>For Us Today</h3>
+            <p>He is one of the very few people in the Gospels whom Jesus personally invited to follow Him and who walked away, and the saddest part is that Jesus loved him. He came asking what he must do, and Jesus showed him that no amount of doing could bring him in; he needed to let go of his treasure and trust the One in front of him. We should ask the same question of ourselves: what is the "one thing" I would find hardest to hand over to Jesus? Salvation is not bought by giving things up, but a heart that will not let Jesus have first place has not yet received Him as Lord. The good news is in verse 27. God can do in a rich, self-sufficient heart what that heart could never do for itself. See also <a href="greed-and-materialism.html" style="color:var(--accent-link);">Greed &amp; Materialism</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'ePILECCslyo')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="ePILECCslyo"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Receiving &amp; Doing — Mark 10:13-31<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'y0kKHcAB3yA')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="y0kKHcAB3yA"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Matthew 19-20 | The Rich Young Ruler | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Mark 10:17')">Mark 10:17</span> — "Good Teacher, what must I do to inherit eternal life?"</li>
+                <li><span class="verse-ref" onclick="showVerse('Mark 10:21')">Mark 10:21</span> — Jesus, looking at him, loved him, and said, "You lack one thing... come, follow me."</li>
+                <li><span class="verse-ref" onclick="showVerse('Mark 10:22')">Mark 10:22</span> — Disheartened by the saying, he went away sorrowful, for he had great possessions.</li>
+                <li><span class="verse-ref" onclick="showVerse('Mark 10:25')">Mark 10:25</span> — "It is easier for a camel to go through the eye of a needle than for a rich person to enter the kingdom of God."</li>
+                <li><span class="verse-ref" onclick="showVerse('Mark 10:27')">Mark 10:27</span> — "With man it is impossible, but not with God. For all things are possible with God."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 6:21')">Matthew 6:21</span> — "For where your treasure is, there your heart will be also."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="mary-and-martha">
+            <span class="section-kicker">Luke 10:38-42; John 11:1-44; 12:1-3</span>
+            <h2>Mary and Martha</h2>
+            <h3>The Encounter</h3>
+            <p>In the village of Bethany, near Jerusalem, lived a family Jesus loved: "Now Jesus loved Martha and her sister and Lazarus" (John 11:5). Luke tells of a visit when "a woman named Martha welcomed him into her house" (Luke 10:38). While Martha worked to serve a houseful of guests, her sister Mary "sat at the Lord's feet and listened to his teaching" (Luke 10:39), the posture of a disciple. Martha was "distracted with much serving," and finally came to Jesus with a complaint that was really an accusation: "Lord, do you not care that my sister has left me to serve alone? Tell her then to help me" (Luke 10:40).</p>
+            <p>Jesus answered with affection, saying her name twice: "Martha, Martha, you are anxious and troubled about many things, but one thing is necessary. Mary has chosen the good portion, which will not be taken away from her" (Luke 10:41-42).</p>
+            <h3>The Second Encounter</h3>
+            <p>John shows us the sisters again when Lazarus died. Martha, true to form, went out to meet Jesus while Mary stayed in the house. Martha's first words were honest grief with faith underneath: "Lord, if you had been here, my brother would not have died. But even now I know that whatever you ask from God, God will give you" (John 11:21-22). Jesus led her from a distant hope, "I know that he will rise again in the resurrection on the last day," to Himself: "I am the resurrection and the life. Whoever believes in me, though he die, yet shall he live, and everyone who lives and believes in me shall never die. Do you believe this?" Martha answered with one of the great confessions in the Gospels: "Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into the world" (John 11:24-27).</p>
+            <p>When Mary came, she fell at His feet and said the same words her sister had said, and Jesus did not argue or explain. "When Jesus saw her weeping... he was deeply moved in his spirit and greatly troubled," and "Jesus wept" (John 11:33, 35). Then He raised Lazarus from the dead (see <a href="miracles-of-jesus.html#raising-lazarus" style="color:var(--accent-link);">Raising Lazarus</a>). Later, at a dinner in their home, "Martha served," and Mary anointed Jesus' feet with costly perfume (John 12:2-3).</p>
+            <h3>What Jesus Did</h3>
+            <p>Jesus did not scold Martha for serving; hospitality is good, and in John 12 she is still serving, apparently now without complaint. He corrected her worry and her priorities. The problem was not the kitchen but the anxiety and resentment that had crowded out the one thing needed, time with Him. And He met each sister in the way she needed. To Martha, who processed her grief with words and theology, He gave a truth to believe. To Mary, who simply wept, He gave His tears.</p>
+            <h3>For Us Today</h3>
+            <p>Many believers are Marthas, busy doing good things for Jesus and slowly forgetting to be with Him. The "good portion" is not a personality type but a choice every disciple has to keep making: to sit at His feet in Scripture and prayer before rushing to serve. When grief comes, this family shows that we can bring Jesus our rawest questions, "Lord, if you had been here...", and find that He both speaks the truth and weeps with us. See also <a href="work-rest-and-burnout.html" style="color:var(--accent-link);">Work, Rest &amp; Burnout</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'LCU7_G9aRV8')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="LCU7_G9aRV8"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Luke 10:25-42 - Witness of The Good Samaritan<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'v7nP5v1xF9c')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="v7nP5v1xF9c"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Opposed by Grief - John 11:1-27<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'x9tTdR7WS7E')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="x9tTdR7WS7E"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">I AM the Resurrection and the Life (John 11:25)<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">The Chosen</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Luke 10:39')">Luke 10:39</span> — Mary sat at the Lord's feet and listened to His teaching.</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 10:41-42')">Luke 10:41-42</span> — "Martha, Martha, you are anxious and troubled about many things, but one thing is necessary."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 11:5')">John 11:5</span> — Now Jesus loved Martha and her sister and Lazarus.</li>
+                <li><span class="verse-ref" onclick="showVerse('John 11:25-26')">John 11:25-26</span> — "I am the resurrection and the life... Do you believe this?"</li>
+                <li><span class="verse-ref" onclick="showVerse('John 11:27')">John 11:27</span> — "Yes, Lord; I believe that you are the Christ, the Son of God, who is coming into the world."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 11:35')">John 11:35</span> — Jesus wept.</li>
+                <li><span class="verse-ref" onclick="showVerse('Psalm 27:4')">Psalm 27:4</span> — "One thing have I asked of the LORD, that will I seek after."</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="syrophoenician-woman">
+            <span class="section-kicker">Mark 7:24-30; Matthew 15:21-28</span>
+            <h2>The Syrophoenician Woman</h2>
+            <h3>The Encounter</h3>
+            <p>Jesus left Galilee for "the region of Tyre and Sidon" (Mark 7:24), Gentile territory on the Mediterranean coast, and tried to stay out of sight in a house. But a mother whose little daughter was tormented by an unclean spirit heard He was there. Mark says she was "a Gentile, a Syrophoenician by birth" (Mark 7:26); Matthew calls her "a Canaanite woman" (Matthew 15:22), a name that recalls Israel's ancient enemies. She cried out, "Have mercy on me, O Lord, Son of David; my daughter is severely oppressed by a demon."</p>
+            <p>Matthew records a surprising silence: "he did not answer her a word" (Matthew 15:23). The disciples wanted her sent away. Jesus said, "I was sent only to the lost sheep of the house of Israel" (Matthew 15:24). She came closer, knelt, and said simply, "Lord, help me." He answered, "It is not right to take the children's bread and throw it to the dogs." And she replied, "Yes, Lord, yet even the dogs eat the crumbs that fall from their masters' table" (Matthew 15:25-27). Jesus answered, "O woman, great is your faith! Let it be done for you as you desire," and her daughter was healed that very moment (Matthew 15:28). Mark adds that she went home "and found the child lying in bed and the demon gone" (Mark 7:30).</p>
+            <h3>What Jesus Did</h3>
+            <p>This is one of the hardest conversations in the Gospels for modern readers, and Christians have understood it in several ways. Many commentators see Jesus testing and drawing out her faith, much as a teacher presses a student to show what she knows; the word He used often refers to small household dogs, pets under the table rather than street dogs. Others stress that Jesus was stating the real order of His mission, "Let the children be fed first" (Mark 7:27), since the gospel was to come "to the Jew first and also to the Greek" (Romans 1:16), and that the woman's answer showed she grasped that order and still trusted there was enough grace to spill over. On any reading, Jesus did not leave her humiliated. He ended by praising her faith in front of the disciples who wanted her gone, and He gave her exactly what she asked.</p>
+            <p>Her faith had a beautiful shape. She did not argue that she deserved help or dispute her place. She agreed with Jesus, "Yes, Lord," and then held on to His mercy anyway. She believed that even a crumb from His table was enough.</p>
+            <h3>For Us Today</h3>
+            <p>Sometimes God seems silent when we pray, and it is tempting to conclude that He does not care. This mother kept coming, kept worshiping and kept asking, and Jesus honored that persistent, humble faith. Her story is also a preview of the gospel going out to the nations. Those of us who were once "far off," outsiders to the promises, "have been brought near by the blood of Christ" (Ephesians 2:13). We come as she did, not on our merit but on His mercy. For the healing itself, see <a href="miracles-of-jesus.html#syrophoenician-daughter" style="color:var(--accent-link);">The Syrophoenician Woman's Daughter</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'LC1mREwCw8g')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="LC1mREwCw8g"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Great Faith - Matthew 15:21-28<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Matthew 15:22')">Matthew 15:22</span> — "Have mercy on me, O Lord, Son of David; my daughter is severely oppressed by a demon."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 15:25')">Matthew 15:25</span> — She came and knelt before Him, saying, "Lord, help me."</li>
+                <li><span class="verse-ref" onclick="showVerse('Mark 7:28')">Mark 7:28</span> — "Yes, Lord; yet even the dogs under the table eat the children's crumbs."</li>
+                <li><span class="verse-ref" onclick="showVerse('Matthew 15:28')">Matthew 15:28</span> — "O woman, great is your faith! Let it be done for you as you desire."</li>
+                <li><span class="verse-ref" onclick="showVerse('Ephesians 2:12-13')">Ephesians 2:12-13</span> — You who once were far off have been brought near by the blood of Christ.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="road-to-emmaus">
+            <span class="section-kicker">Luke 24:13-35</span>
+            <h2>The Road to Emmaus</h2>
+            <h3>The Encounter</h3>
+            <p>On the afternoon of the first Easter, two followers of Jesus were walking to "a village named Emmaus, about seven miles from Jerusalem" (Luke 24:13). One was named Cleopas; the other is not named. (Some suggest it was his wife, if he is the Clopas of John 19:25, but that is a guess.) They were going over everything that had happened when "Jesus himself drew near and went with them. But their eyes were kept from recognizing him" (Luke 24:15-16).</p>
+            <p>Jesus asked, "What is this conversation that you are holding with each other as you walk?" and "they stood still, looking sad" (Luke 24:17). Cleopas poured out the story, and his saddest words are some of the most honest in the Bible: "But we had hoped that he was the one to redeem Israel" (Luke 24:21). They had even heard the women's report of an empty tomb and angels, but it had not turned into faith. Jesus answered, "O foolish ones, and slow of heart to believe all that the prophets have spoken! Was it not necessary that the Christ should suffer these things and enter into his glory?" And "beginning with Moses and all the Prophets, he interpreted to them in all the Scriptures the things concerning himself" (Luke 24:25-27).</p>
+            <p>At the village they urged Him, "Stay with us, for it is toward evening." At the table "he took the bread and blessed and broke it and gave it to them. And their eyes were opened, and they recognized him. And he vanished from their sight" (Luke 24:29-31). They said to each other, "Did not our hearts burn within us while he talked to us on the road, while he opened to us the Scriptures?" (Luke 24:32), and though it was evening, they went straight back to Jerusalem that same hour.</p>
+            <h3>What Jesus Did</h3>
+            <p>Jesus came alongside discouraged people and walked at their pace. He asked them to tell their story before He told them His, and He let them name their disappointment. Then He did not simply show them His hands. He showed them the Scriptures, because He wanted their faith to rest on God's word and not only on a sight they might later doubt. Their problem was not a lack of information but a lack of understanding: they expected a Messiah who would skip the cross, and the Bible had been saying all along that He would suffer first and then enter His glory.</p>
+            <h3>For Us Today</h3>
+            <p>"We had hoped" is where many believers live for a season, when prayers seem unanswered and plans have died. The risen Jesus walks those roads too, often before we recognize Him. This story also shows us how to read the Bible: the whole of it, Law, Prophets and Psalms, points to Christ (Luke 24:44). When our hearts grow cold, the cure is the same as it was for them: Jesus opening the Scriptures and making Himself known at the table. Their response is ours as well, to turn around and tell others, "The Lord has risen indeed" (Luke 24:34). See also <a href="holy-week.html#resurrection" style="color:var(--accent-link);">He Is Risen</a> in Holy Week and <a href="prophecy-and-fulfillment.html" style="color:var(--accent-link);">Prophecy &amp; Fulfillment</a>.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'UmDPuUzYaps')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="UmDPuUzYaps"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Luke 24:25-53 - Witness of the Resurrected Jesus<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Luke 24:15-16')">Luke 24:15-16</span> — Jesus Himself drew near and went with them, but their eyes were kept from recognizing Him.</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 24:21')">Luke 24:21</span> — "But we had hoped that he was the one to redeem Israel."</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 24:27')">Luke 24:27</span> — Beginning with Moses and all the Prophets, He interpreted to them in all the Scriptures the things concerning Himself.</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 24:32')">Luke 24:32</span> — "Did not our hearts burn within us while he talked to us on the road, while he opened to us the Scriptures?"</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 24:35')">Luke 24:35</span> — He was known to them in the breaking of the bread.</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 24:44-45')">Luke 24:44-45</span> — Everything written about Him in the Law of Moses and the Prophets and the Psalms must be fulfilled.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="thomas">
+            <span class="section-kicker">John 20:24-29</span>
+            <h2>Thomas: From Doubt to Worship</h2>
+            <h3>The Encounter</h3>
+            <p>Thomas has been called "Doubting Thomas" for centuries, but John gives us a fuller picture. When Jesus decided to go back toward Jerusalem after Lazarus died, it was Thomas who said, "Let us also go, that we may die with him" (John 11:16). In the upper room he was the one honest enough to admit confusion: "Lord, we do not know where you are going. How can we know the way?" and he received the answer, "I am the way, and the truth, and the life" (John 14:5-6). Thomas was loyal, blunt and unwilling to pretend.</p>
+            <p>On the evening of the resurrection Jesus appeared to the disciples, but "Thomas, one of the twelve, called the Twin, was not with them" (John 20:24). When they told him, "We have seen the Lord," he set a hard condition: "Unless I see in his hands the mark of the nails, and place my finger into the mark of the nails, and place my hand into his side, I will never believe" (John 20:25). Eight days later, behind locked doors, Jesus came again and spoke directly to him, using Thomas's own words: "Put your finger here, and see my hands; and put out your hand, and place it in my side. Do not disbelieve, but believe." Thomas answered, "My Lord and my God!" (John 20:27-28).</p>
+            <h3>What Jesus Did</h3>
+            <p>Jesus did not wait for Thomas to find Him; He came back, a week later, for one man. He knew exactly what Thomas had said and offered him exactly the evidence he had asked for, without scorn. John never says Thomas actually touched the wounds. Seeing and hearing Jesus was enough, and his confession is the high point of the whole Gospel. John began by saying "the Word was God" (John 1:1), and now a skeptical disciple calls Jesus by the same title.</p>
+            <p>Then Jesus looked past Thomas to us: "Have you believed because you have seen me? Blessed are those who have not seen and yet have believed" (John 20:29). John immediately adds that he wrote these signs down so that readers who were not there "may believe that Jesus is the Christ, the Son of God" (John 20:31). Church tradition holds that Thomas later carried the gospel east as far as India; the New Testament itself does not record his later ministry.</p>
+            <h3>For Us Today</h3>
+            <p>Honest doubt brought to Jesus is not the opposite of faith; it can be the road to deeper faith. Thomas's mistake was not asking questions but staying away from the gathered disciples and setting terms for God. Jesus met him anyway, and He is patient with us too, like the father who said, "I believe; help my unbelief!" (Mark 9:24). We do not get to touch the nail prints, but we have the eyewitness testimony John wrote so that we might believe, and Peter says of believers like us, "Though you have not seen him, you love him" (1 Peter 1:8). See also <a href="doubt-and-unbelief.html" style="color:var(--accent-link);">Doubt &amp; Unbelief</a> and <a href="the-12-apostles.html#thomas" style="color:var(--accent-link);">Thomas</a> in The 12 Apostles.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'8I5dcHRP64o')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="8I5dcHRP64o"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Glory Believed - John 20:19-31<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('John 11:16')">John 11:16</span> — "Let us also go, that we may die with him."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 20:25')">John 20:25</span> — "Unless I see in his hands the mark of the nails... I will never believe."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 20:27')">John 20:27</span> — "Put your finger here, and see my hands... Do not disbelieve, but believe."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 20:28')">John 20:28</span> — Thomas answered Him, "My Lord and my God!"</li>
+                <li><span class="verse-ref" onclick="showVerse('John 20:29')">John 20:29</span> — "Blessed are those who have not seen and yet have believed."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Peter 1:8')">1 Peter 1:8</span> — Though you have not seen Him, you love Him.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="peter-restored">
+            <span class="section-kicker">John 21:1-19; also Luke 22:31-34, 54-62</span>
+            <h2>Peter Restored</h2>
+            <h3>The Encounter</h3>
+            <p>Peter had said, "Lord, I am ready to go with you both to prison and to death" (Luke 22:33), and Jesus had warned him he would deny Him three times. He also told him, "I have prayed for you that your faith may not fail. And when you have turned again, strengthen your brothers" (Luke 22:32). That night, warming himself by a charcoal fire in the high priest's courtyard (John 18:18), Peter denied knowing Jesus three times. "And the Lord turned and looked at Peter... And he went out and wept bitterly" (Luke 22:61-62). After the resurrection the angel told the women to tell "his disciples and Peter" (Mark 16:7), and Jesus appeared to Peter privately (Luke 24:34; 1 Corinthians 15:5), but the Gospels do not tell us what was said.</p>
+            <p>Later, by the Sea of Galilee, Peter and six others fished all night and caught nothing. At dawn a figure on the shore told them to cast the net on the right side, and the net filled. John said, "It is the Lord!" and Peter threw himself into the sea to get to Him (John 21:7). On the beach was "a charcoal fire in place, with fish laid out on it, and bread" (John 21:9). After breakfast Jesus asked, "Simon, son of John, do you love me more than these?" Peter said, "Yes, Lord; you know that I love you." "Feed my lambs." A second time, the same question, and "Tend my sheep." Then a third time, and "Peter was grieved because he said to him the third time, 'Do you love me?'" He answered, "Lord, you know everything; you know that I love you." Jesus said, "Feed my sheep" (John 21:15-17). Then He told Peter how he would one day die to glorify God and ended with the same words He had used by this same sea when He first called Peter (Mark 1:17): "Follow me" (John 21:18-19).</p>
+            <h3>What Jesus Did</h3>
+            <p>Jesus restored Peter deliberately and in public, in front of the other disciples who had seen him fall. Three denials by one charcoal fire were answered by three confessions of love by another. Jesus did not ask for a promise of courage, which Peter had already shown he could not keep; He asked about love. And each time He gave Peter work to do, caring for the flock that belonged to Jesus.</p>
+            <p>Two different Greek words for love appear in this conversation, and interpreters disagree about what to make of it. Some see a real difference, with Jesus asking for a higher love and Peter humbly answering with a more modest word, until Jesus comes down to Peter's word the third time. Others note that John often varies words for style, as he does with "lambs" and "sheep" and "feed" and "tend" in the same verses, and think the two words mean much the same here. Either way, the heart of the scene is clear: Jesus did not discard a failed disciple but recommissioned him.</p>
+            <h3>For Us Today</h3>
+            <p>Many believers carry a memory like Peter's, a moment when they failed Jesus badly. This story says failure does not have to be the last word. Jesus seeks us out, asks the one question that matters, and gives us something to do for Him again. Peter went on to preach at Pentecost and to lead the early church, and years later he urged other leaders to "shepherd the flock of God that is among you" (1 Peter 5:2), the same charge he received on the beach. Restoration in Christ is real, and it always leads back to "Follow me." See also <a href="the-12-apostles.html#simon-peter" style="color:var(--accent-link);">Simon Peter</a> in The 12 Apostles.</p>
+            <h3>Videos</h3>
+            <div class="video-grid">
+                <div class="yt-facade" onclick="loadYT(this,'CVR8H6fOBEc')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="CVR8H6fOBEc"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Glory's Restoration - John 21:15-25<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">David Guzik</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'5q37CoOMVWs')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="5q37CoOMVWs"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">Why did Jesus ask Peter “Do you love me?” three times?  |  GotQuestions.org<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Got Questions Ministries</span></p></div>
+                <div class="yt-facade" onclick="loadYT(this,'b7NxU9d8uyg')" style="position:relative;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid var(--border-light);aspect-ratio:16/9;background:#000 center/cover;" data-thumb="b7NxU9d8uyg"><div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);"><div style="width:60px;height:42px;background:#c0392b;border-radius:10px;display:flex;align-items:center;justify-content:center;"><div style="width:0;height:0;border-left:18px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px;"></div></div></div><p style="position:absolute;bottom:0;left:0;right:0;padding:8px 12px;margin:0;background:rgba(0,0,0,0.7);color:#fff;font-size:0.78rem;font-weight:600;">John 20-21 | Resurrection and Appearances | Bible Study<br><span class="yt-src" style="font-size:0.64rem;font-weight:400;opacity:0.75;">Spoken Gospel</span></p></div>
+            </div>
+            <h3>Key Verses</h3>
+            <ul class="verse-list">
+                <li><span class="verse-ref" onclick="showVerse('Luke 22:31-32')">Luke 22:31-32</span> — "I have prayed for you that your faith may not fail. And when you have turned again, strengthen your brothers."</li>
+                <li><span class="verse-ref" onclick="showVerse('Luke 22:61-62')">Luke 22:61-62</span> — The Lord turned and looked at Peter, and he went out and wept bitterly.</li>
+                <li><span class="verse-ref" onclick="showVerse('Mark 16:7')">Mark 16:7</span> — "Go, tell his disciples and Peter that he is going before you to Galilee."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 21:15')">John 21:15</span> — "Simon, son of John, do you love me more than these?"</li>
+                <li><span class="verse-ref" onclick="showVerse('John 21:17')">John 21:17</span> — "Lord, you know everything; you know that I love you." Jesus said to him, "Feed my sheep."</li>
+                <li><span class="verse-ref" onclick="showVerse('John 21:19')">John 21:19</span> — And after saying this He said to him, "Follow me."</li>
+                <li><span class="verse-ref" onclick="showVerse('1 Peter 5:2')">1 Peter 5:2</span> — Shepherd the flock of God that is among you.</li>
+            </ul>
+        </div>
+
+        <div class="section-block" id="related-studies">
+            <h2>Related Studies</h2>
+            <p style="margin:0;line-height:1.9;"><a href="life-of-jesus.html" style="color:var(--accent-link);font-weight:600;">The Life of Jesus</a> &middot; <a href="sharing-your-faith.html" style="color:var(--accent-link);font-weight:600;">Sharing Your Faith</a> &middot; <a href="the-gospel.html" style="color:var(--accent-link);font-weight:600;">The Gospel</a></p>
+        </div>
+        <footer class="site-links" style="text-align:center;padding:20px 16px;font-size:0.75rem;color:var(--text-faint);line-height:1.8;border-top:1px solid var(--rule-warm);margin-top:32px;">
+            <p><a href="about.html" style="color:var(--text-faint);">How this site is made</a> &middot; <a href="privacy.html" style="color:var(--text-faint);">Privacy</a> &middot; <a href="contact.html?page=encounters-with-jesus" style="color:var(--text-faint);">Contact</a></p>
+        </footer>
+        </main>
+    <script src="site/script.js?v=d1887deb"></script>
+    <script src="site/i18n.js?v=644dc605"></script>
+    <script src="site/search.js?v=f2726bdb"></script>
+    <script>
+        function loadYT(el,id){el.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen style="width:100%;height:100%;position:absolute;top:0;left:0;border-radius:10px;"></iframe>';el.style.position='relative';}
+    </script>
+    <div class="verse-popup-overlay" id="verseOverlay" onclick="closeVerse()"></div>
+    <div class="verse-popup" id="versePopup">
+        <button class="popup-close" onclick="closeVerse()">&times;</button>
+        <div class="popup-ref" id="popupRef"></div>
+        <div class="popup-text" id="popupText"></div>
+    </div>
+    <script>
+    function showVerse(passage) {
+        var overlay = document.getElementById('verseOverlay');
+        var popup = document.getElementById('versePopup');
+        var refEl = document.getElementById('popupRef');
+        var textEl = document.getElementById('popupText');
+        refEl.textContent = passage;
+        textEl.innerHTML = '<span class="popup-loading">Loading verse...</span>';
+        overlay.classList.add('show');
+        popup.classList.add('show');
+        fetch('https://esv-proxy.cloudflare-dust598.workers.dev/?q=' + encodeURIComponent(passage))
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+            if (data.passages && data.passages[0]) {
+                textEl.innerHTML = data.passages[0];
+            } else {
+                textEl.innerHTML = '<em>Could not load this passage.</em>';
+            }
+        })
+        .catch(function() {
+            textEl.innerHTML = '<em>Unable to fetch verse. Try again later.</em>';
+        });
+    }
+    function closeVerse() {
+        document.getElementById('verseOverlay').classList.remove('show');
+        document.getElementById('versePopup').classList.remove('show');
+    }
+    </script>
+</body>
+</html>
